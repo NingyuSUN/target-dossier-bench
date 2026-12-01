@@ -1,0 +1,841 @@
+{
+  "symbol": "BACE1",
+  "approved_name": "beta-site amyloid precursor protein cleaving enzyme 1",
+  "ensembl_id": "ENSG00000186318",
+  "uniprot_id": "P56817",
+  "therapeutic_area": "Neurodegeneration",
+  "primary_disease_id": "MONDO_0004975",
+  "primary_disease_name": "Alzheimer disease",
+  "clinical_context": "Evaluate small-molecule BACE1 beta-secretase inhibition for prodromal and mild-to-moderate Alzheimer disease.",
+  "opentargets": {
+    "overall_association_score": 0.416,
+    "genetic_association_score": 0.0,
+    "datatype_scores": {
+      "literature": 0.9919,
+      "clinical": 0.6347
+    },
+    "top_associated_diseases": [
+      {
+        "disease_id": "MONDO_0004975",
+        "disease_name": "Alzheimer disease",
+        "score": 0.416
+      },
+      {
+        "disease_id": "MONDO_0005066",
+        "disease_name": "metabolic disease",
+        "score": 0.3921
+      },
+      {
+        "disease_id": "MONDO_0021187",
+        "disease_name": "hyperlipidemia",
+        "score": 0.2574
+      },
+      {
+        "disease_id": "HP_0003124",
+        "disease_name": "Hypercholesterolemia",
+        "score": 0.2561
+      },
+      {
+        "disease_id": "MONDO_0005559",
+        "disease_name": "neurodegenerative disease",
+        "score": 0.2451
+      }
+    ],
+    "tractability": {
+      "small_molecule": true,
+      "antibody": true,
+      "protac": true,
+      "other_modalities": false,
+      "active_labels": [
+        "SM:Advanced Clinical",
+        "SM:Structure with Ligand",
+        "SM:High-Quality Ligand",
+        "SM:High-Quality Pocket",
+        "SM:Druggable Family",
+        "AB:UniProt loc high conf",
+        "AB:GO CC high conf",
+        "AB:UniProt SigP or TMHMM",
+        "AB:Human Protein Atlas loc",
+        "PR:UniProt Ubiquitination",
+        "PR:Database Ubiquitination",
+        "PR:Half-life Data"
+      ]
+    },
+    "safety_liabilities": [
+      {
+        "event": "regulation of catalytic activity",
+        "datasource": "ToxCast",
+        "biosamples": [],
+        "effects": []
+      }
+    ],
+    "drug_warnings": [],
+    "has_safety_signal": true,
+    "known_drugs_count": 4,
+    "max_clinical_phase": 3,
+    "raw_opentargets_max_phase": 3,
+    "clinical_candidates": [
+      {
+        "drug_name": "LANABECESTAT",
+        "chembl_id": "CHEMBL3989948",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "An independent assessment concluded the trial was not likely to meet the primary endpoint upon completion and therefore, trial stopped for futility."
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "As the feeder study (AZES) was stopped for futility after an independent assessment, this trial was also stopped."
+          },
+          {
+            "stage": "PHASE_2_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "An independent assessment concluded the trial was not likely to meet the primary endpoint upon completion and therefore, trial stopped for futility"
+          }
+        ]
+      },
+      {
+        "drug_name": "VERUBECESTAT",
+        "chembl_id": "CHEMBL3301601",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          },
+          {
+            "stage": "PHASE_2_3",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          }
+        ]
+      },
+      {
+        "drug_name": "ATABECESTAT",
+        "chembl_id": "CHEMBL3916243",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_2_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "Change in benefit-risk profile for individuals with early sporadic Alzheimer Disease because of elevations in liver enzymes in subjects receiving atabecestat"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          }
+        ]
+      },
+      {
+        "drug_name": "ELENBECESTAT",
+        "chembl_id": "CHEMBL4204869",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "Due to an unfavorable risk-benefit ratio including no evidence of potential efficacy, and the adverse event profile of E2609 being worse than placebo."
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Another_Study"
+            ],
+            "why_stopped": "This study was terminated early by the sponsor on the recommendation of an independent data safety monitoring board following review of unblinded data from the Phase 3 studies E260"
+          }
+        ]
+      }
+    ],
+    "clinical_trials": [],
+    "source_sha256": "5838843c816744236954e93167a045fe570819ff50af1cfcab36254f2e7ad488"
+  },
+  "gnomad": {
+    "pli": 0.6321,
+    "loeuf": 0.5597,
+    "missense_z": 2.4916,
+    "oe_lof": 0.3887,
+    "constraint_source": "gnomAD_v4",
+    "high_lof_intolerance": false,
+    "source_sha256": "fa0930a72b37ac9a71937276e6c4cdab4f789aab203c23904f433dcd2a3ff6fe"
+  },
+  "expression": {
+    "rna_tissue_specificity": "Group enriched",
+    "rna_tissue_distribution": "Detected in all",
+    "protein_classes": [
+      "Enzymes",
+      "Housekeeping proteins",
+      "Predicted intracellular proteins",
+      "Predicted membrane proteins",
+      "Transporters"
+    ],
+    "subcellular_locations": [
+      "Plasma membrane"
+    ],
+    "vital_organ_tpm": {
+      "brain": 131.2,
+      "liver": 10.13,
+      "small_intestine": 11.86,
+      "kidney": 13.49,
+      "bone_marrow_blood": 13.8,
+      "heart": 8.57,
+      "lung": 21.65
+    },
+    "vital_organ_proteomics": {
+      "brain": 3070.34
+    },
+    "vital_organ_red_flags": [
+      "high_brain_rna_tpm:131.2"
+    ],
+    "source_sha256": "242ace7305d7eb4880ea5546ad33755081303c3ea4015550e72e709a4de59317"
+  },
+  "mechanism": {
+    "function_summary": "Responsible for the proteolytic processing of the amyloid precursor protein (APP). Cleaves at the N-terminus of the A-beta peptide sequence, between residues 671 and 672 of APP, leads to the generation and extracellular release of beta-cleaved soluble APP, and a corresponding cell-associated C-terminal fragment which is later released by gamma-secretase (PubMed:10656250, PubMed:10677483, PubMed:20354142). Cleaves CHL1 (By similarity)",
+    "reactome_pathways": [
+      {
+        "pathway_id": "R-HSA-977225",
+        "name": "Amyloid fiber formation",
+        "top_level": "Metabolism of proteins"
+      }
+    ],
+    "string_interactors": [
+      {
+        "partner_symbol": "APP",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "GGA1",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "RTN3",
+        "score": 0.986
+      },
+      {
+        "partner_symbol": "RTN4",
+        "score": 0.983
+      },
+      {
+        "partner_symbol": "GGA3",
+        "score": 0.972
+      },
+      {
+        "partner_symbol": "PSEN1",
+        "score": 0.966
+      }
+    ],
+    "source_sha256": "946924bf26c01ea16e86072b822a0010698519f95ce9940176ae91b4b8053695"
+  },
+  "literature": [
+    {
+      "pmid": "31764959",
+      "pmcid": "PMC6902191",
+      "doi": "10.1001/jamaneurol.2019.3988",
+      "title": "Efficacy and Safety of Lanabecestat for Treatment of Early and Mild Alzheimer Disease: The AMARANTH and DAYBREAK-ALZ Randomized Clinical Trials.",
+      "journal": "JAMA neurology",
+      "pub_year": 2020,
+      "is_open_access": true,
+      "abstract_text": "Importance Alzheimer disease (AD) is a neurodegenerative disorder characterized by cognitive deterioration and impaired activities of daily living. Current treatments provide only minor symptomatic improvements with limited benefit duration. Lanabecestat, a brain-permeable inhibitor of human beta-site amyloid precursor protein-cleaving enzyme 1 (BACE1/β-secretase), was developed to modify the clinical course of AD by slowing disease progression. Objective To assess whether lanabecestat slows the progression of AD compared with placebo in patients with early AD (mild cognitive impairment) and mild AD dementia. Design, setting, and participants AMARANTH (first patient visit on September 30, 2014; last patient visit on October 4, 2018) and DAYBREAK-ALZ (first patient visit on July 1, 2016; last patient visit on September 28, 2018) were randomized, placebo-controlled, phase 2/3 and phase 3 clinical trials lasting 104 weeks and 78 weeks, respectively. AMARANTH and DAYBREAK-ALZ were multicenter, global, double-blind studies conducted at 257 and 251 centers, respectively, located in 15 and 18 countries or territories, respectively. A population-based sample of men and women aged 55 to 85 years who met National Institute on Aging-Alzheimer's Association criteria for early AD or mild AD dementia was screened using cognitive assessments, and the presence of amyloid was confirmed. Patients were excluded for unstable medical conditions or medication use, significant cerebrovascular pathologic findings, or a history of vitiligo and/or current evidence of postinflammatory hypopigmentation. AMARANTH screened 6871 patients; 2218 (32.3%) were randomized, and 539 patients completed the study. DAYBREAK-ALZ screened 5706 patients; 1722 (30.2%) were randomized, and 76 patients completed the study. Interventions Patients were randomized (1:1:1) to once-daily oral doses of lanabecestat (20 mg), lanabecestat (50 mg), or placebo. Main outcomes and measures The primary outcome measure was change from baseline on the 13-item Alzheimer Disease Assessment Scale-cognitive subscale. Secondary outcomes included Alzheimer's Disease Cooperative Study-Instrumental Activities of Daily Living Inventory, Clinical Dementia Rating, Functional Activities Questionnaire, Mini-Mental State Examination, and Neuropsychiatric Inventory. Efficacy analyses were conducted on the intent-to-treat population. Results Among 2218 AMARANTH patients, the mean (SD) age was 71.3 (7.1) years, and 1177 of 2218 (53.1%) were women. Among 1722 DAYBREAK-ALZ patients, the mean (SD) age was 72.3 (7.0) years, and 1023 of 1722 (59.4%) were women. Both studies were terminated early after futility analysis. There were no consistent, reproducible dose-related findings on primary or secondary efficacy measures. Psychiatric adverse events, weight loss, and hair color changes were reported in a higher percentage of patients receiving lanabecestat than placebo. Conclusions and relevance Treatment with lanabecestat was well tolerated and did not slow cognitive or functional decline. Trial registration ClinicalTrials.gov identifiers: NCT02245737 and NCT02783573.",
+      "abstract_sha256": "a378eac9cedeef593278fa8693d8d3d12b9c548428d9b5ffb800b1f13ed54f69",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 147,
+          "text": "Importance Alzheimer disease (AD) is a neurodegenerative disorder characterized by cognitive deterioration and impaired activities of daily living.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 148,
+          "end": 241,
+          "text": "Current treatments provide only minor symptomatic improvements with limited benefit duration.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 242,
+          "end": 449,
+          "text": "Lanabecestat, a brain-permeable inhibitor of human beta-site amyloid precursor protein-cleaving enzyme 1 (BACE1/β-secretase), was developed to modify the clinical course of AD by slowing disease progression.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 450,
+          "end": 616,
+          "text": "Objective To assess whether lanabecestat slows the progression of AD compared with placebo in patients with early AD (mild cognitive impairment) and mild AD dementia.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 617,
+          "end": 960,
+          "text": "Design, setting, and participants AMARANTH (first patient visit on September 30, 2014; last patient visit on October 4, 2018) and DAYBREAK-ALZ (first patient visit on July 1, 2016; last patient visit on September 28, 2018) were randomized, placebo-controlled, phase 2/3 and phase 3 clinical trials lasting 104 weeks and 78 weeks, respectively.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 961,
+          "end": 1142,
+          "text": "AMARANTH and DAYBREAK-ALZ were multicenter, global, double-blind studies conducted at 257 and 251 centers, respectively, located in 15 and 18 countries or territories, respectively.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1143,
+          "end": 1392,
+          "text": "A population-based sample of men and women aged 55 to 85 years who met National Institute on Aging-Alzheimer's Association criteria for early AD or mild AD dementia was screened using cognitive assessments, and the presence of amyloid was confirmed.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1393,
+          "end": 1602,
+          "text": "Patients were excluded for unstable medical conditions or medication use, significant cerebrovascular pathologic findings, or a history of vitiligo and/or current evidence of postinflammatory hypopigmentation.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1603,
+          "end": 1703,
+          "text": "AMARANTH screened 6871 patients; 2218 (32.3%) were randomized, and 539 patients completed the study.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1704,
+          "end": 1807,
+          "text": "DAYBREAK-ALZ screened 5706 patients; 1722 (30.2%) were randomized, and 76 patients completed the study.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1808,
+          "end": 1938,
+          "text": "Interventions Patients were randomized (1:1:1) to once-daily oral doses of lanabecestat (20 mg), lanabecestat (50 mg), or placebo.",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1939,
+          "end": 2088,
+          "text": "Main outcomes and measures The primary outcome measure was change from baseline on the 13-item Alzheimer Disease Assessment Scale-cognitive subscale.",
+          "hazard_codes": []
+        },
+        {
+          "index": 13,
+          "start": 2089,
+          "end": 2331,
+          "text": "Secondary outcomes included Alzheimer's Disease Cooperative Study-Instrumental Activities of Daily Living Inventory, Clinical Dementia Rating, Functional Activities Questionnaire, Mini-Mental State Examination, and Neuropsychiatric Inventory.",
+          "hazard_codes": []
+        },
+        {
+          "index": 14,
+          "start": 2332,
+          "end": 2399,
+          "text": "Efficacy analyses were conducted on the intent-to-treat population.",
+          "hazard_codes": []
+        },
+        {
+          "index": 15,
+          "start": 2400,
+          "end": 2514,
+          "text": "Results Among 2218 AMARANTH patients, the mean (SD) age was 71.3 (7.1) years, and 1177 of 2218 (53.1%) were women.",
+          "hazard_codes": []
+        },
+        {
+          "index": 16,
+          "start": 2515,
+          "end": 2625,
+          "text": "Among 1722 DAYBREAK-ALZ patients, the mean (SD) age was 72.3 (7.0) years, and 1023 of 1722 (59.4%) were women.",
+          "hazard_codes": []
+        },
+        {
+          "index": 17,
+          "start": 2626,
+          "end": 2685,
+          "text": "Both studies were terminated early after futility analysis.",
+          "hazard_codes": []
+        },
+        {
+          "index": 18,
+          "start": 2686,
+          "end": 2789,
+          "text": "There were no consistent, reproducible dose-related findings on primary or secondary efficacy measures.",
+          "hazard_codes": []
+        },
+        {
+          "index": 19,
+          "start": 2790,
+          "end": 2939,
+          "text": "Psychiatric adverse events, weight loss, and hair color changes were reported in a higher percentage of patients receiving lanabecestat than placebo.",
+          "hazard_codes": []
+        },
+        {
+          "index": 20,
+          "start": 2940,
+          "end": 3062,
+          "text": "Conclusions and relevance Treatment with lanabecestat was well tolerated and did not slow cognitive or functional decline.",
+          "hazard_codes": []
+        },
+        {
+          "index": 21,
+          "start": 3063,
+          "end": 3142,
+          "text": "Trial registration ClinicalTrials.gov identifiers: NCT02245737 and NCT02783573.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42256792",
+      "pmcid": "PMC13241655",
+      "doi": "10.1016/j.bbrep.2026.102654",
+      "title": "Timosaponin B-II attenuates hemorrhagic transformation-driven acceleration of alzheimer disease-related pathology after ischemic stroke.",
+      "journal": "Biochemistry and biophysics reports",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Hemorrhagic transformation (HT) is a major complication of reperfusion therapy after ischemic stroke, but its impact on Alzheimer disease (AD) progression remains unclear. In this study, we used an early-stage APP/PS1 mouse model and found that HT following transient middle cerebral artery occlusion(tMCAO) aggravated cognitive impairment and promoted AD-like pathological changes, which were markedly attenuated by Timosaponin B-II (TB-II) treatment. TB-II effectively alleviated HT following tMCAO(tMCAO/HT)-induced cognitive and recognition memory deficits in APP/PS1 mice and reduced hippocampal Aβ42 production. In vitro, TB-II pretreatment reversed oxygen-glucose deprivation/reoxygenation (OGD/R) and hemin-induced increases in Aβ42 production and apoptotic propensity, as well as decreases in mitochondrial membrane potential and cell viability in N2a/APPswe cells. Mechanistically, TB-II activated NRF2, which in turn indirectly modulating GSK-3β-mediated APP phosphorylation and negatively regulated BACE1 transcription through binding promoter binding, ultimately suppressing amyloidogenic processing. Together, our findings suggest that TB-II may serve as a potential therapeutic agent against HT-associated acceleration of AD-like pathology after ischemia-reperfusion.",
+      "abstract_sha256": "8c915fa45498267ea8ca216c9b6bf969dcb8927eb9c3559851834fe8c2b7e362",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 171,
+          "text": "Hemorrhagic transformation (HT) is a major complication of reperfusion therapy after ischemic stroke, but its impact on Alzheimer disease (AD) progression remains unclear.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 172,
+          "end": 452,
+          "text": "In this study, we used an early-stage APP/PS1 mouse model and found that HT following transient middle cerebral artery occlusion(tMCAO) aggravated cognitive impairment and promoted AD-like pathological changes, which were markedly attenuated by Timosaponin B-II (TB-II) treatment.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 453,
+          "end": 617,
+          "text": "TB-II effectively alleviated HT following tMCAO(tMCAO/HT)-induced cognitive and recognition memory deficits in APP/PS1 mice and reduced hippocampal Aβ42 production.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 618,
+          "end": 874,
+          "text": "In vitro, TB-II pretreatment reversed oxygen-glucose deprivation/reoxygenation (OGD/R) and hemin-induced increases in Aβ42 production and apoptotic propensity, as well as decreases in mitochondrial membrane potential and cell viability in N2a/APPswe cells.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 875,
+          "end": 1113,
+          "text": "Mechanistically, TB-II activated NRF2, which in turn indirectly modulating GSK-3β-mediated APP phosphorylation and negatively regulated BACE1 transcription through binding promoter binding, ultimately suppressing amyloidogenic processing.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 1114,
+          "end": 1282,
+          "text": "Together, our findings suggest that TB-II may serve as a potential therapeutic agent against HT-associated acceleration of AD-like pathology after ischemia-reperfusion.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42084750",
+      "pmcid": "PMC13144244",
+      "doi": "10.1007/s00415-026-13829-7",
+      "title": "A new era in neuropharmacology: assessing the efficacy and safety of novel anti-amyloid and non-amyloid drug targets for Alzheimer's disease.",
+      "journal": "Journal of neurology",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Background Alzheimer disease (AD) is the most common cause of dementia in the world with the prevalence expected to increase threefold to 152.8 million people by 2050. The current medications provide a short-term ameliorative effect, and this requires development of disease-modifying treatments, which address the biological pathogenesis. Methods This review assesses the changing neuropharmacological environment offering a critical analysis of anti-amyloid monoclonal antibodies and investigates the so-called expanding frontier of non-amyloid targets. It also examines the approaches of clinical trials and the trend of biomarker-based patient selection and precision medicine. Results Although β-site APP-cleaving enzyme 1 (BACE1) and secretase inhibitors did not achieve success in clinical trials because of mechanism-based toxicity and cognitive impairment, new monoclonal antibodies such as lecanemab and donanemab have shown high amyloid plaque clearance and reduced cognitive deterioration. Nevertheless, the treatments are associated with amyloid-related imaging abnormalities (ARIA). In addition to amyloid, studies are focusing on tau hyperphosphorylation, neuroinflammation through triggering receptor on myeloid cells 2 (TREM2) and NLR family pyrin domain containing 3 (NLRP3) and growth factor-mediated synaptic plasticity through brain-derived neurotrophic factor (BDNF). Conclusions AD treatment has entered the new era that demands a paradigm shift from monotherapies to multi-target cocktails. The future lies in precision neuropharmacology, where genetic stratification and individual biomarker analysis are used to provide the correct treatment at the most appropriate biological stage.",
+      "abstract_sha256": "228ad5fb57be8e5b4a55ad0ddea84589cb0ef963a4d3d5a6ea3a798f7f7afd7c",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 167,
+          "text": "Background Alzheimer disease (AD) is the most common cause of dementia in the world with the prevalence expected to increase threefold to 152.8 million people by 2050.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 168,
+          "end": 339,
+          "text": "The current medications provide a short-term ameliorative effect, and this requires development of disease-modifying treatments, which address the biological pathogenesis.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 340,
+          "end": 555,
+          "text": "Methods This review assesses the changing neuropharmacological environment offering a critical analysis of anti-amyloid monoclonal antibodies and investigates the so-called expanding frontier of non-amyloid targets.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 556,
+          "end": 681,
+          "text": "It also examines the approaches of clinical trials and the trend of biomarker-based patient selection and precision medicine.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 682,
+          "end": 1001,
+          "text": "Results Although β-site APP-cleaving enzyme 1 (BACE1) and secretase inhibitors did not achieve success in clinical trials because of mechanism-based toxicity and cognitive impairment, new monoclonal antibodies such as lecanemab and donanemab have shown high amyloid plaque clearance and reduced cognitive deterioration.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 1002,
+          "end": 1096,
+          "text": "Nevertheless, the treatments are associated with amyloid-related imaging abnormalities (ARIA).",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1097,
+          "end": 1389,
+          "text": "In addition to amyloid, studies are focusing on tau hyperphosphorylation, neuroinflammation through triggering receptor on myeloid cells 2 (TREM2) and NLR family pyrin domain containing 3 (NLRP3) and growth factor-mediated synaptic plasticity through brain-derived neurotrophic factor (BDNF).",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1390,
+          "end": 1514,
+          "text": "Conclusions AD treatment has entered the new era that demands a paradigm shift from monotherapies to multi-target cocktails.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1515,
+          "end": 1709,
+          "text": "The future lies in precision neuropharmacology, where genetic stratification and individual biomarker analysis are used to provide the correct treatment at the most appropriate biological stage.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "39380095",
+      "pmcid": "PMC11460012",
+      "doi": "10.1186/s13024-024-00755-3",
+      "title": "Clarifying the association of CSF Aβ, tau, BACE1, and neurogranin with AT(N) stages in Alzheimer disease.",
+      "journal": "Molecular neurodegeneration",
+      "pub_year": 2024,
+      "is_open_access": true,
+      "abstract_text": "Background Current AT(N) stratification for Alzheimer's disease (AD) accounts for complex combinations of amyloid (A), tau proteinopathy (T) and neurodegeneration (N) signatures. Understanding the transition between these different stages is a major challenge, especially in view of the recent development of disease modifying therapy. Methods This is an observational study, CSF levels of Tau, pTau181, pTau217, Aβ38/40/42, sAPPα/β, BACE1 and neurogranin were measured in the BALTAZAR cohort of cognitively impaired patients and in the Alzheimer's Disease Neuroimaging Initiative (ADNI). Biomarkers levels were related to the AT(N) framework. (A) and (T) were defined in BALTAZAR with CSF Aβ42/40 ratio and pTau217 respectively, and in ADNI with amyloid and tau PET. (N) was defined using total CSF tau in both cohorts. Results As expected, CSF Aβ42 decreased progressively with the AD continuum going from the A-T-N- to the A + T + N + profile. On the other hand, Tau and pTau181 increased progressively with the disease. The final transition from A + T + N- to A + T + N + led to a sharp increase in Aβ38, Aβ42 and sAPP levels. Synaptic CSF biomarkers BACE1 and neurogranin, were lowest in the initial A + T-N- stage and increased with T + and N + . CSF pTau181 and total tau were closely related in both cohorts. Conclusions The early transition to an A + phenotype (A + T-N-) primarily impacts synaptic function. The appearance of T + and then N + is associated with a significant and progressive increase in pathological Alzheimer's disease biomarkers. Our main finding is that CSF pTau181 is an indicator of N + rather than T + , and that N + is associated with elevated levels of BACE1 protein and beta-amyloid peptides. This increase may potentially fuel the amyloid cascade in a positive feedback loop. Overall, our data provide further insights into understanding the interconnected pathological processes of amyloid, tau, and neurodegeneration underlying Alzheimer's disease.",
+      "abstract_sha256": "0021bc612085207061c803739b726a540c9ba386b26321868d0cc2993e2f59d5",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 178,
+          "text": "Background Current AT(N) stratification for Alzheimer's disease (AD) accounts for complex combinations of amyloid (A), tau proteinopathy (T) and neurodegeneration (N) signatures.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 179,
+          "end": 335,
+          "text": "Understanding the transition between these different stages is a major challenge, especially in view of the recent development of disease modifying therapy.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 336,
+          "end": 588,
+          "text": "Methods This is an observational study, CSF levels of Tau, pTau181, pTau217, Aβ38/40/42, sAPPα/β, BACE1 and neurogranin were measured in the BALTAZAR cohort of cognitively impaired patients and in the Alzheimer's Disease Neuroimaging Initiative (ADNI).",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 589,
+          "end": 643,
+          "text": "Biomarkers levels were related to the AT(N) framework.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 644,
+          "end": 767,
+          "text": "(A) and (T) were defined in BALTAZAR with CSF Aβ42/40 ratio and pTau217 respectively, and in ADNI with amyloid and tau PET.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 768,
+          "end": 820,
+          "text": "(N) was defined using total CSF tau in both cohorts.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 821,
+          "end": 946,
+          "text": "Results As expected, CSF Aβ42 decreased progressively with the AD continuum going from the A-T-N- to the A + T + N + profile.",
+          "hazard_codes": [
+            "line_end_hyphenation"
+          ]
+        },
+        {
+          "index": 8,
+          "start": 947,
+          "end": 1023,
+          "text": "On the other hand, Tau and pTau181 increased progressively with the disease.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1024,
+          "end": 1130,
+          "text": "The final transition from A + T + N- to A + T + N + led to a sharp increase in Aβ38, Aβ42 and sAPP levels.",
+          "hazard_codes": [
+            "line_end_hyphenation"
+          ]
+        },
+        {
+          "index": 10,
+          "start": 1131,
+          "end": 1252,
+          "text": "Synaptic CSF biomarkers BACE1 and neurogranin, were lowest in the initial A + T-N- stage and increased with T + and N + .",
+          "hazard_codes": [
+            "line_end_hyphenation"
+          ]
+        },
+        {
+          "index": 11,
+          "start": 1253,
+          "end": 1316,
+          "text": "CSF pTau181 and total tau were closely related in both cohorts.",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1317,
+          "end": 1417,
+          "text": "Conclusions The early transition to an A + phenotype (A + T-N-) primarily impacts synaptic function.",
+          "hazard_codes": []
+        },
+        {
+          "index": 13,
+          "start": 1418,
+          "end": 1558,
+          "text": "The appearance of T + and then N + is associated with a significant and progressive increase in pathological Alzheimer's disease biomarkers.",
+          "hazard_codes": []
+        },
+        {
+          "index": 14,
+          "start": 1559,
+          "end": 1728,
+          "text": "Our main finding is that CSF pTau181 is an indicator of N + rather than T + , and that N + is associated with elevated levels of BACE1 protein and beta-amyloid peptides.",
+          "hazard_codes": []
+        },
+        {
+          "index": 15,
+          "start": 1729,
+          "end": 1812,
+          "text": "This increase may potentially fuel the amyloid cascade in a positive feedback loop.",
+          "hazard_codes": []
+        },
+        {
+          "index": 16,
+          "start": 1813,
+          "end": 1987,
+          "text": "Overall, our data provide further insights into understanding the interconnected pathological processes of amyloid, tau, and neurodegeneration underlying Alzheimer's disease.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "39757022",
+      "pmcid": "PMC11702489",
+      "doi": "10.1002/npr2.12525",
+      "title": "Alterations in the Processing of Platelet APP (Amyloid Beta Precursor Protein) in Alzheimer Disease: The Possible Nexus.",
+      "journal": "Neuropsychopharmacology reports",
+      "pub_year": 2025,
+      "is_open_access": true,
+      "abstract_text": "Alzheimer's disease (AD) is the most common neurodegenerative disease associated with the development of dementia. The hallmarks of AD neuropathology are accumulations of amyloid peptide (Aβ) and neurofibrillary tangles (NFTs). Aβ is derived from the processing of APP (amyloid beta precursor protein) by BACE1 (beta-secretase 1) and γ-secretase through an amyloidogenic pathway. However, processing of APP by ADAM10/α-secretase (ADAM metallopeptidase domain 10) enzymes through a non-amyloidogenic pathway produces soluble APP alpha (sAPPα), which has a neuroprotective effect. It has been shown that activated platelets are implicated in the pathogenesis of AD, which also increases platelet activation. Under physiological conditions, platelets regulate synaptic plasticity and increase neuronal differentiation by regulation of the inflammatory response. However, overactivated platelets contribute to the pathogenesis of AD. Activated platelets represent the main source of circulating APP and Aβ that may be involved in AD neuropathology. Therefore, there is a close relationship between AD neuropathology and activated platelets. This review discusses the potential role of platelets in the pathogenesis of AD, and how targeting of activated platelets may reduce AD neuropathology.",
+      "abstract_sha256": "a7491fe1e8430019e1101bfd9f4c135c29127cb9e3119715797d5532abe220bf",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 114,
+          "text": "Alzheimer's disease (AD) is the most common neurodegenerative disease associated with the development of dementia.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 115,
+          "end": 227,
+          "text": "The hallmarks of AD neuropathology are accumulations of amyloid peptide (Aβ) and neurofibrillary tangles (NFTs).",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 228,
+          "end": 379,
+          "text": "Aβ is derived from the processing of APP (amyloid beta precursor protein) by BACE1 (beta-secretase 1) and γ-secretase through an amyloidogenic pathway.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 380,
+          "end": 578,
+          "text": "However, processing of APP by ADAM10/α-secretase (ADAM metallopeptidase domain 10) enzymes through a non-amyloidogenic pathway produces soluble APP alpha (sAPPα), which has a neuroprotective effect.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 579,
+          "end": 705,
+          "text": "It has been shown that activated platelets are implicated in the pathogenesis of AD, which also increases platelet activation.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 706,
+          "end": 858,
+          "text": "Under physiological conditions, platelets regulate synaptic plasticity and increase neuronal differentiation by regulation of the inflammatory response.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 859,
+          "end": 929,
+          "text": "However, overactivated platelets contribute to the pathogenesis of AD.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 930,
+          "end": 1044,
+          "text": "Activated platelets represent the main source of circulating APP and Aβ that may be involved in AD neuropathology.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1045,
+          "end": 1136,
+          "text": "Therefore, there is a close relationship between AD neuropathology and activated platelets.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1137,
+          "end": 1288,
+          "text": "This review discusses the potential role of platelets in the pathogenesis of AD, and how targeting of activated platelets may reduce AD neuropathology.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "36750595",
+      "pmcid": "PMC9905473",
+      "doi": "10.1038/s41598-023-28846-z",
+      "title": "Mechanisms of amyloid-β34 generation indicate a pivotal role for BACE1 in amyloid homeostasis.",
+      "journal": "Scientific reports",
+      "pub_year": 2023,
+      "is_open_access": true,
+      "abstract_text": "The beta‑site amyloid precursor protein (APP) cleaving enzyme (BACE1) was discovered due to its \"amyloidogenic\" activity which contributes to the production of amyloid-beta (Aβ) peptides. However, BACE1 also possesses an \"amyloidolytic\" activity, whereby it degrades longer Aβ peptides into a non‑toxic Aβ34 intermediate. Here, we examine conditions that shift the equilibrium between BACE1 amyloidogenic and amyloidolytic activities by altering BACE1/APP ratios. In Alzheimer disease brain tissue, we found an association between elevated levels of BACE1 and Aβ34. In mice, the deletion of one BACE1 gene copy reduced BACE1 amyloidolytic activity by ~ 50%. In cells, a stepwise increase of BACE1 but not APP expression promoted amyloidolytic cleavage resulting in dose-dependently increased Aβ34 levels. At the cellular level, a mislocalization of surplus BACE1 caused a reduction in Aβ34 levels. To align the role of γ-secretase in this pathway, we silenced Presenilin (PS) expression and identified PS2-γ-secretase as the main γ-secretase that generates Aβ40 and Aβ42 peptides serving as substrates for BACE1's amyloidolytic cleavage to generate Aβ34.",
+      "abstract_sha256": "5c5007f0ce959f75f5d21fd59f583d4b9f8e4d471b17a645e1d04b9aa60ad50b",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 187,
+          "text": "The beta‑site amyloid precursor protein (APP) cleaving enzyme (BACE1) was discovered due to its \"amyloidogenic\" activity which contributes to the production of amyloid-beta (Aβ) peptides.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 188,
+          "end": 321,
+          "text": "However, BACE1 also possesses an \"amyloidolytic\" activity, whereby it degrades longer Aβ peptides into a non‑toxic Aβ34 intermediate.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 322,
+          "end": 463,
+          "text": "Here, we examine conditions that shift the equilibrium between BACE1 amyloidogenic and amyloidolytic activities by altering BACE1/APP ratios.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 464,
+          "end": 565,
+          "text": "In Alzheimer disease brain tissue, we found an association between elevated levels of BACE1 and Aβ34.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 566,
+          "end": 657,
+          "text": "In mice, the deletion of one BACE1 gene copy reduced BACE1 amyloidolytic activity by ~ 50%.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 658,
+          "end": 804,
+          "text": "In cells, a stepwise increase of BACE1 but not APP expression promoted amyloidolytic cleavage resulting in dose-dependently increased Aβ34 levels.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 805,
+          "end": 897,
+          "text": "At the cellular level, a mislocalization of surplus BACE1 caused a reduction in Aβ34 levels.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 898,
+          "end": 1154,
+          "text": "To align the role of γ-secretase in this pathway, we silenced Presenilin (PS) expression and identified PS2-γ-secretase as the main γ-secretase that generates Aβ40 and Aβ42 peptides serving as substrates for BACE1's amyloidolytic cleavage to generate Aβ34.",
+          "hazard_codes": []
+        }
+      ]
+    }
+  ],
+  "pack_sha256": "02f851ee2dfc4df79516d02186c32291b85559456d915a153a902e7c20a94e23"
+}

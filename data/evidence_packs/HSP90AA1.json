@@ -1,0 +1,1090 @@
+{
+  "symbol": "HSP90AA1",
+  "approved_name": "heat shock protein 90 alpha family class A member 1",
+  "ensembl_id": "ENSG00000080824",
+  "uniprot_id": "P07900",
+  "therapeutic_area": "Oncology",
+  "primary_disease_id": "MONDO_0005233",
+  "primary_disease_name": "non-small cell lung carcinoma",
+  "clinical_context": "Evaluate systemic HSP90AA1 chaperone inhibition in non-small cell lung carcinoma and solid tumors.",
+  "opentargets": {
+    "overall_association_score": 0.3935,
+    "genetic_association_score": 0.304,
+    "datatype_scores": {
+      "literature": 0.8222,
+      "somatic_mutation": 0.304,
+      "clinical": 0.553
+    },
+    "top_associated_diseases": [
+      {
+        "disease_id": "MONDO_0004992",
+        "disease_name": "cancer",
+        "score": 0.643
+      },
+      {
+        "disease_id": "MONDO_0009693",
+        "disease_name": "plasma cell myeloma",
+        "score": 0.4042
+      },
+      {
+        "disease_id": "MONDO_0005233",
+        "disease_name": "non-small cell lung carcinoma",
+        "score": 0.3935
+      },
+      {
+        "disease_id": "MONDO_0005502",
+        "disease_name": "dengue disease",
+        "score": 0.375
+      },
+      {
+        "disease_id": "EFO_0007411",
+        "disease_name": "Orthomyxoviridae infectious disease",
+        "score": 0.3747
+      }
+    ],
+    "tractability": {
+      "small_molecule": true,
+      "antibody": true,
+      "protac": true,
+      "other_modalities": true,
+      "active_labels": [
+        "SM:Advanced Clinical",
+        "SM:Structure with Ligand",
+        "SM:High-Quality Ligand",
+        "SM:High-Quality Pocket",
+        "SM:Druggable Family",
+        "AB:UniProt loc high conf",
+        "AB:GO CC high conf",
+        "PR:UniProt Ubiquitination",
+        "PR:Database Ubiquitination",
+        "PR:Half-life Data",
+        "PR:Small Molecule Binder",
+        "OC:Advanced Clinical"
+      ]
+    },
+    "safety_liabilities": [],
+    "drug_warnings": [],
+    "has_safety_signal": true,
+    "known_drugs_count": 10,
+    "max_clinical_phase": 3,
+    "raw_opentargets_max_phase": 3,
+    "clinical_candidates": [
+      {
+        "drug_name": "RETASPIMYCIN HYDROCHLORIDE",
+        "chembl_id": "CHEMBL377559",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "Based on Independent Data Monitoring Committee (IDMC) recommendation."
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Invalid_Reason"
+            ],
+            "why_stopped": "Study closed & recruitment will not recommence"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "Limited efficacy response observed during interim analysis."
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Company decision not to start the study"
+          }
+        ]
+      },
+      {
+        "drug_name": "GANETESPIB",
+        "chembl_id": "CHEMBL2103879",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "The study was stopped after the first Interim Analysis due to futility."
+          },
+          {
+            "stage": "PHASE_2_3",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "interim analysis found the study drug to be ineffective"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Loss of funding."
+          }
+        ]
+      },
+      {
+        "drug_name": "TANESPIMYCIN",
+        "chembl_id": "CHEMBL109480",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "Closed to accrual before all 12 planned patients were enrolled."
+          },
+          {
+            "stage": "PHASE_1",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          },
+          {
+            "stage": "PHASE_1",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          }
+        ]
+      },
+      {
+        "drug_name": "CD24FC",
+        "chembl_id": "CHEMBL4297717",
+        "drug_type": "Unknown",
+        "max_stage": "PHASE_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Business Reasons"
+          },
+          {
+            "stage": "PHASE_1_2",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Business Reasons"
+          },
+          {
+            "stage": "PHASE_1_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Terminated early by the Sponsor due to business reason."
+          }
+        ]
+      },
+      {
+        "drug_name": "SNX 5422",
+        "chembl_id": "CHEMBL1195136",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_2",
+        "phase_num": 2,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "Recruitment very slow - study could not be enrolled"
+          },
+          {
+            "stage": "PHASE_1_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Business reasons"
+          },
+          {
+            "stage": "PHASE_1",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "Lack of enrollment"
+          },
+          {
+            "stage": "PHASE_1",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "Low recruitment"
+          }
+        ]
+      },
+      {
+        "drug_name": "LUMINESPIB",
+        "chembl_id": "CHEMBL252164",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_2",
+        "phase_num": 2,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "Study halted early due to limited response."
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "An interim analysis was conducted in May-2014. Upon review of the data, the committee recommended study termination due to futility."
+          }
+        ]
+      },
+      {
+        "drug_name": "ONALESPIB",
+        "chembl_id": "CHEMBL1214827",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_2",
+        "phase_num": 2,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Logistics_Resources"
+            ],
+            "why_stopped": "Drug supply issues"
+          },
+          {
+            "stage": "PHASE_1",
+            "status": "TERMINATED",
+            "categories": [
+              "Logistics_Resources"
+            ],
+            "why_stopped": "Drug supply issues"
+          },
+          {
+            "stage": "PHASE_1",
+            "status": "TERMINATED",
+            "categories": [
+              "Logistics_Resources"
+            ],
+            "why_stopped": "Drug supply issues"
+          },
+          {
+            "stage": "PHASE_1",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Study_Design"
+            ],
+            "why_stopped": "Other - Protocol moved to Withdrawn"
+          }
+        ]
+      },
+      {
+        "drug_name": "RETASPIMYCIN",
+        "chembl_id": "CHEMBL1184904",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_2",
+        "phase_num": 2,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Company decision not to start the study"
+          }
+        ]
+      },
+      {
+        "drug_name": "BIIB021",
+        "chembl_id": "CHEMBL467399",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_2",
+        "phase_num": 2,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_1",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Sponsor's decision"
+          }
+        ]
+      },
+      {
+        "drug_name": "ALVESPIMYCIN",
+        "chembl_id": "CHEMBL383824",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_2",
+        "phase_num": 2,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          }
+        ]
+      }
+    ],
+    "clinical_trials": [],
+    "source_sha256": "98ba12c6924a5439afb5eefb30361a165c8ea363468d2706792120a06c6b8268"
+  },
+  "gnomad": {
+    "pli": 1.0,
+    "loeuf": 0.3641,
+    "missense_z": 2.4549,
+    "oe_lof": 0.2455,
+    "constraint_source": "gnomAD_v4",
+    "high_lof_intolerance": true,
+    "source_sha256": "9c84492aef7cf498b8780ef7b3935cec80f172146e97549c5e5323871febb724"
+  },
+  "expression": {
+    "rna_tissue_specificity": "Low tissue specificity",
+    "rna_tissue_distribution": "Detected in all",
+    "protein_classes": [
+      "Cancer-related genes",
+      "Enzymes",
+      "Housekeeping proteins",
+      "Plasma proteins",
+      "Predicted intracellular proteins"
+    ],
+    "subcellular_locations": [
+      "Nucleoplasm",
+      "Cytosol"
+    ],
+    "vital_organ_tpm": {
+      "liver": 191.75,
+      "small_intestine": 309.54,
+      "kidney": 375.33,
+      "brain": 758.11,
+      "bone_marrow_blood": 304.3,
+      "heart": 320.79,
+      "lung": 468.11
+    },
+    "vital_organ_proteomics": {},
+    "vital_organ_red_flags": [
+      "high_heart_rna_tpm:320.79",
+      "high_brain_rna_tpm:758.11",
+      "high_liver_rna_tpm:191.75",
+      "high_bone_marrow_blood_rna_tpm:304.3",
+      "high_small_intestine_rna_tpm:309.54",
+      "high_lung_rna_tpm:468.11",
+      "high_kidney_rna_tpm:375.33",
+      "ubiquitous_housekeeping_expression"
+    ],
+    "source_sha256": "6d7a1bf23f9ded3013958f469e7dd8a7ad9803332b9063394e45c8a67f2da733"
+  },
+  "mechanism": {
+    "function_summary": "Molecular chaperone that promotes the maturation, structural maintenance and proper regulation of specific target proteins involved for instance in cell cycle control and signal transduction. Undergoes a functional cycle that is linked to its ATPase activity which is essential for its chaperone activity. This cycle probably induces conformational changes in the client proteins, thereby causing their activation. Interacts dynamically with various co-chaperones that modulate its substrate recognition, ATPase cycle and chaperone function (PubMed:11274138, PubMed:12526792, PubMed:15577939, PubMed:15937123, PubMed:27353360, PubMed:29127155). Engag",
+    "reactome_pathways": [
+      {
+        "pathway_id": "R-HSA-9009391",
+        "name": "Extra-nuclear estrogen signaling",
+        "top_level": "Signal Transduction"
+      },
+      {
+        "pathway_id": "R-HSA-3371511",
+        "name": "HSF1 activation",
+        "top_level": "Cellular responses to stimuli"
+      },
+      {
+        "pathway_id": "R-HSA-380259",
+        "name": "Loss of Nlp from mitotic centrosomes",
+        "top_level": "Cell Cycle"
+      },
+      {
+        "pathway_id": "R-HSA-9665233",
+        "name": "Resistance of ERBB2 KD mutants to trastuzumab",
+        "top_level": "Disease"
+      },
+      {
+        "pathway_id": "R-HSA-4420097",
+        "name": "VEGFA-VEGFR2 Pathway",
+        "top_level": "Signal Transduction"
+      },
+      {
+        "pathway_id": "R-HSA-5637810",
+        "name": "Constitutive Signaling by EGFRvIII",
+        "top_level": "Disease"
+      },
+      {
+        "pathway_id": "R-HSA-9665737",
+        "name": "Drug resistance in ERBB2 TMD/JMD mutants",
+        "top_level": "Disease"
+      },
+      {
+        "pathway_id": "R-HSA-9652282",
+        "name": "Drug-mediated inhibition of ERBB2 signaling",
+        "top_level": "Signal Transduction"
+      }
+    ],
+    "string_interactors": [
+      {
+        "partner_symbol": "FKBP4",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "RPAP3",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "PPP5C",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "AHSA1",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "CSNK2A1",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "STUB1",
+        "score": 0.999
+      }
+    ],
+    "source_sha256": "54c86af6a509ae2aa01f14ba4357f6842328e974489846779fd8a239f4c5a82d"
+  },
+  "literature": [
+    {
+      "pmid": "42873573",
+      "pmcid": "PMC13728916",
+      "doi": "10.1093/oncolo/oyag414",
+      "title": "A randomized phase II study of fulvestrant with or without ganetespib in patients with endocrine-resistant metastatic breast cancer.",
+      "journal": "The oncologist",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Background Patients with endocrine-resistant hormone receptor-positive (HR+), human epidermal growth factor receptor 2-negative metastatic breast cancer (MBC) have limited effective treatment options. Heat shock protein 90 (HSP90) regulates estrogen receptor stability and function; its inhibition has been proposed as a strategy to overcome endocrine resistance. Ganetespib is a second-generation HSP90 inhibitor with demonstrated anti-tumor activity in preclinical breast cancer models. Methods In this randomized phase II study, 50 patients with HR+ MBC previously treated with endocrine therapy were randomized 1:2 to fulvestrant alone (n = 15) or fulvestrant with ganetespib (n = 35), respectively. Median age was 53 years. Fulvestrant was administered at standard dosing; ganetespib (200 mg/m2) was given intravenously on days 1, 8, and 15 of each 28-day cycle. The primary endpoint was progression-free survival (PFS). Secondary endpoints included overall survival and safety/tolerability. Results Median PFS was similar between arms (3.7 vs 3.6 months; log-rank P = .79). Toxicity was higher with ganetespib, with substantially increased diarrhea (97% vs 7%) and nausea (63% vs 40%). Exploratory genomic analysis of on-treatment biopsies (n = 13) showed ESR1 mutations were enriched among patients without clinical benefit, while all patients with clinical benefit exhibited a Luminal A transcriptional subtype. Tumors lacking clinical benefit showed enrichment of proliferative and cell cycle-associated transcriptional programs. Conclusions Adding ganetespib to fulvestrant did not improve clinical outcomes and increased toxicity in endocrine-resistant HR+ MBC. Our findings support the hypothesis that ESR1 alterations and proliferative transcriptional activity contribute to established endocrine resistance, limiting the therapeutic impact of HSP90 inhibition in this setting. Clinical trial registration number NCT01560416 (ClinicalTrials.gov).",
+      "abstract_sha256": "b83e7bc6a439e725c6fc715519f03bc11d20fc60cf418d9472daebe114a400d5",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 200,
+          "text": "Background Patients with endocrine-resistant hormone receptor-positive (HR+), human epidermal growth factor receptor 2-negative metastatic breast cancer (MBC) have limited effective treatment options.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 201,
+          "end": 363,
+          "text": "Heat shock protein 90 (HSP90) regulates estrogen receptor stability and function; its inhibition has been proposed as a strategy to overcome endocrine resistance.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 364,
+          "end": 488,
+          "text": "Ganetespib is a second-generation HSP90 inhibitor with demonstrated anti-tumor activity in preclinical breast cancer models.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 489,
+          "end": 703,
+          "text": "Methods In this randomized phase II study, 50 patients with HR+ MBC previously treated with endocrine therapy were randomized 1:2 to fulvestrant alone (n = 15) or fulvestrant with ganetespib (n = 35), respectively.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 704,
+          "end": 728,
+          "text": "Median age was 53 years.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 729,
+          "end": 867,
+          "text": "Fulvestrant was administered at standard dosing; ganetespib (200 mg/m2) was given intravenously on days 1, 8, and 15 of each 28-day cycle.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 868,
+          "end": 925,
+          "text": "The primary endpoint was progression-free survival (PFS).",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 926,
+          "end": 996,
+          "text": "Secondary endpoints included overall survival and safety/tolerability.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 997,
+          "end": 1079,
+          "text": "Results Median PFS was similar between arms (3.7 vs 3.6 months; log-rank P = .79).",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1080,
+          "end": 1191,
+          "text": "Toxicity was higher with ganetespib, with substantially increased diarrhea (97% vs 7%) and nausea (63% vs 40%).",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1192,
+          "end": 1419,
+          "text": "Exploratory genomic analysis of on-treatment biopsies (n = 13) showed ESR1 mutations were enriched among patients without clinical benefit, while all patients with clinical benefit exhibited a Luminal A transcriptional subtype.",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1420,
+          "end": 1538,
+          "text": "Tumors lacking clinical benefit showed enrichment of proliferative and cell cycle-associated transcriptional programs.",
+          "hazard_codes": []
+        },
+        {
+          "index": 13,
+          "start": 1539,
+          "end": 1672,
+          "text": "Conclusions Adding ganetespib to fulvestrant did not improve clinical outcomes and increased toxicity in endocrine-resistant HR+ MBC.",
+          "hazard_codes": []
+        },
+        {
+          "index": 14,
+          "start": 1673,
+          "end": 1890,
+          "text": "Our findings support the hypothesis that ESR1 alterations and proliferative transcriptional activity contribute to established endocrine resistance, limiting the therapeutic impact of HSP90 inhibition in this setting.",
+          "hazard_codes": []
+        },
+        {
+          "index": 15,
+          "start": 1891,
+          "end": 1959,
+          "text": "Clinical trial registration number NCT01560416 (ClinicalTrials.gov).",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "41896217",
+      "pmcid": "PMC13149855",
+      "doi": "10.1038/s41419-026-08533-3",
+      "title": "Dual inhibition of mTOR and HSP90 enhances cisplatin efficacy and overcomes resistance in ovarian cancer.",
+      "journal": "Cell death & disease",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Epithelial ovarian cancer (EOC) represents the most lethal gynecological disease, with a 5-year relative survival rate of 46% after the diagnosis. Standard treatment includes surgery followed by platinum (Pt)-based chemotherapy. However, Pt-resistance frequently occurs and strongly impact on the survival of EOC patients for whom we still do not have valid therapeutic options. By using a proteomic approach, we previously demonstrated a potential role of HSP90 in the mechanism of resistance in vitro, ex vivo e partially in vivo. To further investigate in depth the mechanism by which EOC cells acquired Pt-resistance, we used a quantitative phosphoproteomics approach followed by enrichment functional analysis. Here, we identified 542 differentially expressed phosphoproteins in Pt-resistant compared to parental cells identifying mTOR and HSF1 as the most enriched pathways. The up-regulation of the phosphorylated form of PDK1, AKT, mTOR, and RPS6 was observed in Pt-resistant compared to parental cells. Moreover, we also demonstrated the up-regulation of the activity of HSF1 along with the elevation crucial components of the chaperone complex machinery HSP90, HSP70 and HSP40. Since mTOR is an attractive target for therapeutic intervention because of its key role in the crosstalk of various signaling pathways, we propose a novel therapeutic strategy based on the pharmacologic inhibition of HSP90 and mTOR able to further potentiate the Pt-based chemotherapy. Accordingly, the combination of ganetespib (an HSP90 inhibitor) and temsirolimus (a FDA approved-mTOR inhibitor) with cisplatin synergistically reduced colony formation and microtissues cell growth in vitro by increasing DNA-damage and apoptosis and in vivo enhancing mouse survival. Mechanistically, the triple combination treatment, impaired the proteins involved in mTOR signaling and HSF1 transactivation. Notably, all these data were confirmed also in Pt-resistant Non Small Cell Lung Cancer models. Collectively, our findings identify a promising new antitumor strategy for the treatment of Pt-resistance in cancer patients.",
+      "abstract_sha256": "c7cfed5dde8db38368bba063ee6c62222696583d9ec17a4d9245b721fae90dff",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 146,
+          "text": "Epithelial ovarian cancer (EOC) represents the most lethal gynecological disease, with a 5-year relative survival rate of 46% after the diagnosis.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 147,
+          "end": 228,
+          "text": "Standard treatment includes surgery followed by platinum (Pt)-based chemotherapy.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 229,
+          "end": 378,
+          "text": "However, Pt-resistance frequently occurs and strongly impact on the survival of EOC patients for whom we still do not have valid therapeutic options.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 379,
+          "end": 532,
+          "text": "By using a proteomic approach, we previously demonstrated a potential role of HSP90 in the mechanism of resistance in vitro, ex vivo e partially in vivo.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 533,
+          "end": 715,
+          "text": "To further investigate in depth the mechanism by which EOC cells acquired Pt-resistance, we used a quantitative phosphoproteomics approach followed by enrichment functional analysis.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 716,
+          "end": 880,
+          "text": "Here, we identified 542 differentially expressed phosphoproteins in Pt-resistant compared to parental cells identifying mTOR and HSF1 as the most enriched pathways.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 881,
+          "end": 1011,
+          "text": "The up-regulation of the phosphorylated form of PDK1, AKT, mTOR, and RPS6 was observed in Pt-resistant compared to parental cells.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1012,
+          "end": 1187,
+          "text": "Moreover, we also demonstrated the up-regulation of the activity of HSF1 along with the elevation crucial components of the chaperone complex machinery HSP90, HSP70 and HSP40.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1188,
+          "end": 1473,
+          "text": "Since mTOR is an attractive target for therapeutic intervention because of its key role in the crosstalk of various signaling pathways, we propose a novel therapeutic strategy based on the pharmacologic inhibition of HSP90 and mTOR able to further potentiate the Pt-based chemotherapy.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1474,
+          "end": 1757,
+          "text": "Accordingly, the combination of ganetespib (an HSP90 inhibitor) and temsirolimus (a FDA approved-mTOR inhibitor) with cisplatin synergistically reduced colony formation and microtissues cell growth in vitro by increasing DNA-damage and apoptosis and in vivo enhancing mouse survival.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1758,
+          "end": 1883,
+          "text": "Mechanistically, the triple combination treatment, impaired the proteins involved in mTOR signaling and HSF1 transactivation.",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1884,
+          "end": 1978,
+          "text": "Notably, all these data were confirmed also in Pt-resistant Non Small Cell Lung Cancer models.",
+          "hazard_codes": []
+        },
+        {
+          "index": 13,
+          "start": 1979,
+          "end": 2104,
+          "text": "Collectively, our findings identify a promising new antitumor strategy for the treatment of Pt-resistance in cancer patients.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "41155259",
+      "pmcid": "PMC12563181",
+      "doi": "10.3390/ijms26209963",
+      "title": "HSP90 Inhibition Disrupts 27-Hydroxycholesterol-Induced Inflammatory Signaling in Monocytic Cells.",
+      "journal": "International journal of molecular sciences",
+      "pub_year": 2025,
+      "is_open_access": true,
+      "abstract_text": "27-Hydroxycholesterol (27OHChol), a cholesterol metabolite, induces inflammatory responses in monocytic cells and promotes their differentiation into mature dendritic cells. Here, we examined whether inhibition of heat shock protein 90 (HSP90) modulates these responses. Treatment with ganetespib, a selective HSP90 inhibitor, significantly reduced chemokine CCL2 expression, lowering monocytic cell migration. It also suppressed matrix metalloproteinase-9 (MMP-9) expression and attenuated the lipopolysaccharide (LPS) response otherwise amplified by 27OHChol. Furthermore, ganetespib decreased mature dendritic cell markers (CD80, CD83, CD88) and restored endocytic activity, indicating a less activated state. These changes suggest that HSP90 regulates 27OHChol-induced pro-inflammatory activation via its client proteins. To explore this mechanism, we examined the phosphorylation status of signaling proteins. 27OHChol enhanced phosphorylation of Akt and its downstream targets, S6 and 4E-BP1 within the Akt/mTORC1 pathway. Ganetespib reduced total and phosphorylated Akt and 4E-BP1, and selectively inhibited S6 phosphorylation without altering total protein level. Collectively, these findings demonstrate that HSP90 inhibition by ganetespib mitigates 27OHChol-driven monocytic cell activation through suppression of the HSP90-Akt/mTORC1 axis. Targeting this pathway may provide a promising therapeutic strategy for metabolic inflammation associated with oxysterols.",
+      "abstract_sha256": "8b849f27861c64a78d45f9d22edf317db16f1e5286ed10e06b11276f81b05c1c",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 173,
+          "text": "27-Hydroxycholesterol (27OHChol), a cholesterol metabolite, induces inflammatory responses in monocytic cells and promotes their differentiation into mature dendritic cells.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 174,
+          "end": 270,
+          "text": "Here, we examined whether inhibition of heat shock protein 90 (HSP90) modulates these responses.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 271,
+          "end": 410,
+          "text": "Treatment with ganetespib, a selective HSP90 inhibitor, significantly reduced chemokine CCL2 expression, lowering monocytic cell migration.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 411,
+          "end": 561,
+          "text": "It also suppressed matrix metalloproteinase-9 (MMP-9) expression and attenuated the lipopolysaccharide (LPS) response otherwise amplified by 27OHChol.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 562,
+          "end": 712,
+          "text": "Furthermore, ganetespib decreased mature dendritic cell markers (CD80, CD83, CD88) and restored endocytic activity, indicating a less activated state.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 713,
+          "end": 825,
+          "text": "These changes suggest that HSP90 regulates 27OHChol-induced pro-inflammatory activation via its client proteins.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 826,
+          "end": 1028,
+          "text": "To explore this mechanism, we examined the phosphorylation status of signaling proteins. 27OHChol enhanced phosphorylation of Akt and its downstream targets, S6 and 4E-BP1 within the Akt/mTORC1 pathway.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1029,
+          "end": 1171,
+          "text": "Ganetespib reduced total and phosphorylated Akt and 4E-BP1, and selectively inhibited S6 phosphorylation without altering total protein level.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1172,
+          "end": 1350,
+          "text": "Collectively, these findings demonstrate that HSP90 inhibition by ganetespib mitigates 27OHChol-driven monocytic cell activation through suppression of the HSP90-Akt/mTORC1 axis.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1351,
+          "end": 1473,
+          "text": "Targeting this pathway may provide a promising therapeutic strategy for metabolic inflammation associated with oxysterols.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "32796651",
+      "pmcid": "PMC7465148",
+      "doi": "10.3390/polym12081798",
+      "title": "Heat Shock Protein 90 (Hsp90)-Inhibitor-Luminespib-Loaded-Protein-Based Nanoformulation for Cancer Therapy.",
+      "journal": "Polymers",
+      "pub_year": 2020,
+      "is_open_access": true,
+      "abstract_text": "Drugs targeting heat shock protein 90 (Hsp90) have been extensively explored for their anticancer potential in advanced clinical trials. Nanoformulations have been an important drug delivery platform for the anticancer molecules like Hsp90 inhibitors. It has been reported that bovine serum albumin (BSA) nanoparticles (NPs) serve as carriers for anticancer drugs, which have been extensively explored for their therapeutic efficacy against cancers. Luminespib (also known as NVP-AUY922) is a new generation Hsp90 inhibitor that was introduced recently. It is one of the most studied Hsp90 inhibitors for a variety of cancers in Phase I and II clinical trials and is similar to its predecessors such as the ansamycin class of molecules. To our knowledge, nanoformulations for luminespib remain unexplored for their anticancer potential. In the present study, we developed aqueous dispensable BSA NPs for controlled delivery of luminespib. The luminespib-loaded BSA NPs were characterized by SEM, TEM, FTIR, XPS, UV-visible spectroscopy and fluorescence spectroscopy. The results suggest that luminespib interacts by non-covalent reversible interactions with BSA to form drug-loaded BSA NPs (DNPs). Our in vitro evaluations suggest that DNP-based aqueous nanoformulations can be used in both pancreatic (MIA PaCa-2) and breast (MCF-7) cancer therapy.",
+      "abstract_sha256": "a667fcf94c3af05733a9be31c3f98afe7298de89533924b6e60d630025effd30",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 136,
+          "text": "Drugs targeting heat shock protein 90 (Hsp90) have been extensively explored for their anticancer potential in advanced clinical trials.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 137,
+          "end": 251,
+          "text": "Nanoformulations have been an important drug delivery platform for the anticancer molecules like Hsp90 inhibitors.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 252,
+          "end": 449,
+          "text": "It has been reported that bovine serum albumin (BSA) nanoparticles (NPs) serve as carriers for anticancer drugs, which have been extensively explored for their therapeutic efficacy against cancers.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 450,
+          "end": 553,
+          "text": "Luminespib (also known as NVP-AUY922) is a new generation Hsp90 inhibitor that was introduced recently.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 554,
+          "end": 736,
+          "text": "It is one of the most studied Hsp90 inhibitors for a variety of cancers in Phase I and II clinical trials and is similar to its predecessors such as the ansamycin class of molecules.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 737,
+          "end": 836,
+          "text": "To our knowledge, nanoformulations for luminespib remain unexplored for their anticancer potential.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 837,
+          "end": 938,
+          "text": "In the present study, we developed aqueous dispensable BSA NPs for controlled delivery of luminespib.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 939,
+          "end": 1066,
+          "text": "The luminespib-loaded BSA NPs were characterized by SEM, TEM, FTIR, XPS, UV-visible spectroscopy and fluorescence spectroscopy.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1067,
+          "end": 1197,
+          "text": "The results suggest that luminespib interacts by non-covalent reversible interactions with BSA to form drug-loaded BSA NPs (DNPs).",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1198,
+          "end": 1349,
+          "text": "Our in vitro evaluations suggest that DNP-based aqueous nanoformulations can be used in both pancreatic (MIA PaCa-2) and breast (MCF-7) cancer therapy.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "23580070",
+      "pmcid": "PMC3646160",
+      "doi": "10.1007/s10549-013-2510-5",
+      "title": "A multicenter trial evaluating retaspimycin HCL (IPI-504) plus trastuzumab in patients with advanced or metastatic HER2-positive breast cancer.",
+      "journal": "Breast cancer research and treatment",
+      "pub_year": 2013,
+      "is_open_access": true,
+      "abstract_text": "Heat shock protein 90 (Hsp90) facilitates maturation and stability of HER2. Combining an Hsp90 inhibitor and trastuzumab has demonstrated anti-tumor effects in patients with HER2+ breast cancer. Adults with measurable, locally advanced or metastatic HER2+ breast cancer and prior trastuzumab treatment were enrolled in a phase 2 trial employing weekly 300 mg/m(2) retaspimycin HCl, a potent Hsp90 inhibitor, with 6 mg/kg trastuzumab every 3 weeks. A Simon's two-stage design determined trial expansion by dose-limiting toxicity (DLT) and response rates. Pharmacokinetics and electrocardiograms were evaluated. Twenty-six patients with median age 52.5 years (range 33-72) enrolled with a median of six prior chemotherapeutic regimens (range 2-20). On study, patients received a median of three treatment cycles (range 1-12). No DLTs were observed. Most adverse events (AEs) were grade 1 or 2; common treatment-related AEs included fatigue (46 %), nausea (31 %), and diarrhea (23 %). One patient had treatment-related serious AEs of grade 1 diarrhea and grade 3 hypokalemia. grade 3 transaminase elevation occurred in one patient (4 %) who also had metastatic liver disease. Sixteen patients (62 %) had stable disease, with a median on-study duration of 2.4 months (range 1.1-8.2). No confirmed responses were observed. Retaspimycin HCl at 300 mg/m² weekly in combination with trastuzumab was well tolerated and without significant toxicities. Modest clinical activity was observed, but did not meet criteria for trial expansion. The safety profile for patients on study raises the possibility of retaspimycin HCl underdosing that limited efficacy. Studies employing higher doses are ongoing.",
+      "abstract_sha256": "1dd7a9a5b024c3401803f9213d81010af3c373fd1bcd4765ca1a6b1121e79433",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 75,
+          "text": "Heat shock protein 90 (Hsp90) facilitates maturation and stability of HER2.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 76,
+          "end": 194,
+          "text": "Combining an Hsp90 inhibitor and trastuzumab has demonstrated anti-tumor effects in patients with HER2+ breast cancer.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 195,
+          "end": 447,
+          "text": "Adults with measurable, locally advanced or metastatic HER2+ breast cancer and prior trastuzumab treatment were enrolled in a phase 2 trial employing weekly 300 mg/m(2) retaspimycin HCl, a potent Hsp90 inhibitor, with 6 mg/kg trastuzumab every 3 weeks.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 448,
+          "end": 553,
+          "text": "A Simon's two-stage design determined trial expansion by dose-limiting toxicity (DLT) and response rates.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 554,
+          "end": 609,
+          "text": "Pharmacokinetics and electrocardiograms were evaluated.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 610,
+          "end": 746,
+          "text": "Twenty-six patients with median age 52.5 years (range 33-72) enrolled with a median of six prior chemotherapeutic regimens (range 2-20).",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 747,
+          "end": 823,
+          "text": "On study, patients received a median of three treatment cycles (range 1-12).",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 824,
+          "end": 846,
+          "text": "No DLTs were observed.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 847,
+          "end": 981,
+          "text": "Most adverse events (AEs) were grade 1 or 2; common treatment-related AEs included fatigue (46 %), nausea (31 %), and diarrhea (23 %).",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 982,
+          "end": 1172,
+          "text": "One patient had treatment-related serious AEs of grade 1 diarrhea and grade 3 hypokalemia. grade 3 transaminase elevation occurred in one patient (4 %) who also had metastatic liver disease.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1173,
+          "end": 1279,
+          "text": "Sixteen patients (62 %) had stable disease, with a median on-study duration of 2.4 months (range 1.1-8.2).",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1280,
+          "end": 1317,
+          "text": "No confirmed responses were observed.",
+          "hazard_codes": []
+        },
+        {
+          "index": 13,
+          "start": 1318,
+          "end": 1441,
+          "text": "Retaspimycin HCl at 300 mg/m² weekly in combination with trastuzumab was well tolerated and without significant toxicities.",
+          "hazard_codes": []
+        },
+        {
+          "index": 14,
+          "start": 1442,
+          "end": 1527,
+          "text": "Modest clinical activity was observed, but did not meet criteria for trial expansion.",
+          "hazard_codes": []
+        },
+        {
+          "index": 15,
+          "start": 1528,
+          "end": 1646,
+          "text": "The safety profile for patients on study raises the possibility of retaspimycin HCl underdosing that limited efficacy.",
+          "hazard_codes": []
+        },
+        {
+          "index": 16,
+          "start": 1647,
+          "end": 1690,
+          "text": "Studies employing higher doses are ongoing.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "24280702",
+      "pmcid": "PMC3816649",
+      "doi": "10.3390/ph5091008",
+      "title": "Heat shock protein 90 (hsp90) expression and breast cancer.",
+      "journal": "Pharmaceuticals (Basel, Switzerland)",
+      "pub_year": 2012,
+      "is_open_access": true,
+      "abstract_text": "Hsp90 is an abundant protein in mammalian cells. It forms several discrete complexes, each containing distinct groups of co-chaperones that assist protein folding and refolding during stress, protein transport and degradation. It interacts with a variety of proteins that play key roles in breast neoplasia including estrogen receptors, tumor suppressor p53 protein, angiogenesis transcription factor HIF-1alpha, antiapoptotic kinase Akt, Raf-1 MAP kinase and a variety of receptor tyrosine kinases of the erbB family. Elevated Hsp90 expression has been documented in breast ductal carcinomas contributing to the proliferative activity of breast cancer cells; whilst a significantly decreased Hsp90 expression has been shown in infiltrative lobular carcinomas and lobular neoplasia. Hsp90 overexpression has been proposed as a component of a mechanism through which breast cancer cells become resistant to various stress stimuli. Therefore, pharmacological inhibition of HSPs can provide therapeutic opportunities in the field of cancer treatment. 17-allylamino,17-demethoxygeldanamycin is the first Hsp90 inhibitor that has clinically been investigated in phase II trial, yielding promising results in patients with HER2-overexpressing metastatic breast cancer, whilst other Hsp90 inhibitors (retaspimycin HCL, NVP-AUY922, NVP-BEP800, CNF2024/BIIB021, SNX-5422, STA-9090, etc.) are currently under evaluation.",
+      "abstract_sha256": "ede5a1693ba1dfa9335032fa4308858da900e64198a4eeceacff5ba7eec610fe",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 48,
+          "text": "Hsp90 is an abundant protein in mammalian cells.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 49,
+          "end": 226,
+          "text": "It forms several discrete complexes, each containing distinct groups of co-chaperones that assist protein folding and refolding during stress, protein transport and degradation.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 227,
+          "end": 518,
+          "text": "It interacts with a variety of proteins that play key roles in breast neoplasia including estrogen receptors, tumor suppressor p53 protein, angiogenesis transcription factor HIF-1alpha, antiapoptotic kinase Akt, Raf-1 MAP kinase and a variety of receptor tyrosine kinases of the erbB family.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 519,
+          "end": 782,
+          "text": "Elevated Hsp90 expression has been documented in breast ductal carcinomas contributing to the proliferative activity of breast cancer cells; whilst a significantly decreased Hsp90 expression has been shown in infiltrative lobular carcinomas and lobular neoplasia.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 783,
+          "end": 929,
+          "text": "Hsp90 overexpression has been proposed as a component of a mechanism through which breast cancer cells become resistant to various stress stimuli.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 930,
+          "end": 1410,
+          "text": "Therefore, pharmacological inhibition of HSPs can provide therapeutic opportunities in the field of cancer treatment. 17-allylamino,17-demethoxygeldanamycin is the first Hsp90 inhibitor that has clinically been investigated in phase II trial, yielding promising results in patients with HER2-overexpressing metastatic breast cancer, whilst other Hsp90 inhibitors (retaspimycin HCL, NVP-AUY922, NVP-BEP800, CNF2024/BIIB021, SNX-5422, STA-9090, etc.) are currently under evaluation.",
+          "hazard_codes": []
+        }
+      ]
+    }
+  ],
+  "pack_sha256": "5154cb519513d4ff6be33a00b6d266be256010f094c284aba148bf4b3842b73f"
+}

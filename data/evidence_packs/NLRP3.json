@@ -1,0 +1,661 @@
+{
+  "symbol": "NLRP3",
+  "approved_name": "NLR family pyrin domain containing 3",
+  "ensembl_id": "ENSG00000162711",
+  "uniprot_id": "Q96P20",
+  "therapeutic_area": "Immunology",
+  "primary_disease_id": "MONDO_0011776",
+  "primary_disease_name": "CINCA syndrome",
+  "clinical_context": "Evaluate direct oral NLRP3 inflammasome inhibition across cryopyrin-associated periodic syndromes and systemic neuro/cardiometabolic inflammation.",
+  "opentargets": {
+    "overall_association_score": 0.8388,
+    "genetic_association_score": 0.9243,
+    "datatype_scores": {
+      "literature": 0.6113,
+      "animal_model": 0.2948,
+      "genetic_association": 0.9243,
+      "genetic_literature": 0.8365
+    },
+    "top_associated_diseases": [
+      {
+        "disease_id": "MONDO_0011776",
+        "disease_name": "CINCA syndrome",
+        "score": 0.8388
+      },
+      {
+        "disease_id": "MONDO_0008633",
+        "disease_name": "Muckle-Wells syndrome",
+        "score": 0.8007
+      },
+      {
+        "disease_id": "MONDO_0007349",
+        "disease_name": "familial cold autoinflammatory syndrome 1",
+        "score": 0.7949
+      },
+      {
+        "disease_id": "MONDO_0007849",
+        "disease_name": "keratitis fugax hereditaria",
+        "score": 0.6722
+      },
+      {
+        "disease_id": "MONDO_0019587",
+        "disease_name": "autosomal dominant nonsyndromic hearing loss",
+        "score": 0.6561
+      }
+    ],
+    "tractability": {
+      "small_molecule": false,
+      "antibody": false,
+      "protac": false,
+      "other_modalities": false,
+      "active_labels": []
+    },
+    "safety_liabilities": [],
+    "drug_warnings": [],
+    "has_safety_signal": false,
+    "known_drugs_count": 0,
+    "max_clinical_phase": 0,
+    "raw_opentargets_max_phase": 0,
+    "clinical_candidates": [],
+    "clinical_trials": [],
+    "source_sha256": "2cc5b89ea72c401265bc7f93ab03943854f500af2bda9e8736224f51b83f08de"
+  },
+  "gnomad": {
+    "pli": 0.0,
+    "loeuf": 0.6688,
+    "missense_z": 3.5194,
+    "oe_lof": 0.5258,
+    "constraint_source": "gnomAD_v4",
+    "high_lof_intolerance": false,
+    "source_sha256": "df96667d962ecdba4d36936414b7c9e8f42be9521282370b0992086cf31b38ce"
+  },
+  "expression": {
+    "rna_tissue_specificity": "Tissue enriched",
+    "rna_tissue_distribution": "Detected in many",
+    "protein_classes": [
+      "Cancer-related genes",
+      "Human disease related genes",
+      "Predicted intracellular proteins"
+    ],
+    "subcellular_locations": [],
+    "vital_organ_tpm": {
+      "bone_marrow_blood": 51.5,
+      "liver": 0.25,
+      "small_intestine": 2.19,
+      "kidney": 0.31,
+      "brain": 2.71,
+      "heart": 0.63,
+      "lung": 7.16
+    },
+    "vital_organ_proteomics": {},
+    "vital_organ_red_flags": [
+      "high_bone_marrow_blood_rna_tpm:51.5"
+    ],
+    "source_sha256": "ae1abfb550102fdb6ae6bb2598712aee3ecd0fba8db5f453fadf9bda5041b885"
+  },
+  "mechanism": {
+    "function_summary": "Sensor component of the NLRP3 inflammasome, which mediates inflammasome activation in response to defects in membrane integrity, leading to secretion of inflammatory cytokines IL1B and IL18 and pyroptosis (PubMed:16407889, PubMed:18403674, PubMed:18604214, PubMed:23582325, PubMed:25686105, PubMed:27929086, PubMed:28656979, PubMed:28847925, PubMed:30487600, PubMed:30612879, PubMed:31086327, PubMed:31086329, PubMed:31189953, PubMed:33231615, PubMed:34133077, PubMed:34341353, PubMed:34512673, PubMed:36442502, PubMed:40250624, PubMed:40450990). In response to pathogens and other damage-associated signals that affect the integrity of membranes, in",
+    "reactome_pathways": [
+      {
+        "pathway_id": "R-HSA-9692916",
+        "name": "SARS-CoV-1 activates/modulates innate immune responses",
+        "top_level": "Disease"
+      },
+      {
+        "pathway_id": "R-HSA-844456",
+        "name": "The NLRP3 inflammasome",
+        "top_level": "Immune System"
+      },
+      {
+        "pathway_id": "R-HSA-9860927",
+        "name": "Turbulent (oscillatory, disturbed) flow shear stress activates signaling by PIEZO1 and integrins in endothelial cells",
+        "top_level": "Cellular responses to stimuli"
+      },
+      {
+        "pathway_id": "R-HSA-9660826",
+        "name": "Purinergic signaling in leishmaniasis infection",
+        "top_level": "Disease"
+      },
+      {
+        "pathway_id": "R-HSA-5689901",
+        "name": "Metalloprotease DUBs",
+        "top_level": "Metabolism of proteins"
+      },
+      {
+        "pathway_id": "R-HSA-9707564",
+        "name": "Cytoprotection by HMOX1",
+        "top_level": "Cellular responses to stimuli"
+      },
+      {
+        "pathway_id": "R-HSA-9705671",
+        "name": "SARS-CoV-2 activates/modulates innate and adaptive immune responses",
+        "top_level": "Disease"
+      }
+    ],
+    "string_interactors": [
+      {
+        "partner_symbol": "PYCARD",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "NEK7",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "BRCC3",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "CASP1",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "TXNIP",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "MAVS",
+        "score": 0.998
+      }
+    ],
+    "source_sha256": "f3b89170baacf4ec04bcd4d94b1e95ebcf8ba4674fb3b8982d0b58233a6f1ec8"
+  },
+  "literature": [
+    {
+      "pmid": "42422090",
+      "pmcid": "PMC13341492",
+      "doi": "10.3389/fphar.2026.1861169",
+      "title": "Direct NLRP3 inflammasome inhibitors for cardiovascular therapeutics: a comparative review of synthetic and natural candidates.",
+      "journal": "Frontiers in pharmacology",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "The NOD-like receptor family pyrin domain-containing 3 (NLRP3) inflammasome has emerged as a critical mediator in cardiovascular diseases, connecting cholesterol crystals and metabolic danger signals to atherogenic inflammation, myocardial injury, and adverse remodeling. Using direct inhibitors that bind to NLRP3 has advantages over indirect strategies. These advantages include retaining the function of other inflammatory body sensors and the potential for oral treatment. Several synthetic compounds have progressed to clinical trials. Recently, NT-0796 demonstrated a significant reduction in C-reactive protein in obese patients with cardiovascular risk, and VTX2735 has entered Phase II trials for recurrent pericarditis. However, the clinical failure of MCC950 due to hepatotoxicity underscores persistent translational challenges in this field. Oridonin is the most rigorously validated natural product that covalently modifies NLRP3 at Cys279. However, most reported \"natural NLRP3 inhibitors\" did not bind biochemically. This review demonstrates a three-tier evidence classification that differentiates confirmed direct inhibitors from functional modulators. We critically explored the potential for cardiovascular applications and identified bioavailability limitations, biomarker gaps, and trial design challenges that require innovative solutions.",
+      "abstract_sha256": "4da4cf9556b7ea156a55c003e23e82daae23ae26945d3b176d5b801d95e863b9",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 271,
+          "text": "The NOD-like receptor family pyrin domain-containing 3 (NLRP3) inflammasome has emerged as a critical mediator in cardiovascular diseases, connecting cholesterol crystals and metabolic danger signals to atherogenic inflammation, myocardial injury, and adverse remodeling.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 272,
+          "end": 355,
+          "text": "Using direct inhibitors that bind to NLRP3 has advantages over indirect strategies.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 356,
+          "end": 476,
+          "text": "These advantages include retaining the function of other inflammatory body sensors and the potential for oral treatment.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 477,
+          "end": 540,
+          "text": "Several synthetic compounds have progressed to clinical trials.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 541,
+          "end": 729,
+          "text": "Recently, NT-0796 demonstrated a significant reduction in C-reactive protein in obese patients with cardiovascular risk, and VTX2735 has entered Phase II trials for recurrent pericarditis.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 730,
+          "end": 854,
+          "text": "However, the clinical failure of MCC950 due to hepatotoxicity underscores persistent translational challenges in this field.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 855,
+          "end": 954,
+          "text": "Oridonin is the most rigorously validated natural product that covalently modifies NLRP3 at Cys279.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 955,
+          "end": 1032,
+          "text": "However, most reported \"natural NLRP3 inhibitors\" did not bind biochemically.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1033,
+          "end": 1170,
+          "text": "This review demonstrates a three-tier evidence classification that differentiates confirmed direct inhibitors from functional modulators.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1171,
+          "end": 1362,
+          "text": "We critically explored the potential for cardiovascular applications and identified bioavailability limitations, biomarker gaps, and trial design challenges that require innovative solutions.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42699060",
+      "pmcid": "PMC13543794",
+      "doi": "10.1016/j.bonr.2026.101942",
+      "title": "Blockade of NLRP3 alleviates systemic lupus erythematosus-induced osteoporosis through dual modulation of osteogenesis and osteoclastogenesis.",
+      "journal": "Bone reports",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Systemic lupus erythematosus (SLE) is a chronic autoimmune disease frequently associated with accelerated bone loss and osteoporosis. Emerging evidence implicates the NLRP3 inflammasome as a pivotal mediator of inflammation-driven bone remodeling dysregulation in SLE. This study investigates the therapeutic potential of targeting NLRP3 inhibition for SLE treatment using both a synthetic NLRP3 inhibitor (MCC950) and a natural NLRP3 inhibitor-oridonin, for its potential clinical translation. Using a combination of in vitro and in vivo approaches, we demonstrate that NLRP3 activation by lipopolysaccharide (LPS) promotes osteoclast differentiation and inhibits osteogenic differentiation through distinct molecular mechanisms. In RAW264.7 macrophages, LPS-induced NLRP3 activation upregulates autophagy-related genes (LC3B, p62) and osteoclastogenesis- related genes (TRAF6, c-Jun, NFATc1), which are effectively suppressed by MCC950 intervention. In mesenchymal stem cells, LPS exposure impairs osteogenic differentiation by reducing Runx2 and OCN gene expression while increasing pyroptosis-related genes (GSDMD, Caspase-11), these effects that are significantly ameliorated by oridonin intervention. In an SLE murine model (MRL/lpr mice), 12 weeks of NLRP3 inhibition with either MCC950 or oridonin both restore bone microstructure, enhance trabecular bone density, improve biomechanical properties, and normalize serum biomarkers of bone turnover. This study provides compelling evidence that targeting NLRP3 signaling represents a promising therapeutic strategy for SLE-associated osteoporosis. The osteogenic effect of oridonin, a naturally occurring compound with established clinical safety, highlights its potential as a promising agent for treating bone loss in SLE patients. These findings underscore the importance of inflammasome targeting in managing SLE-induced bone remodeling disorders.",
+      "abstract_sha256": "0a9f589f673fede79c46f8be698563155f3bd16e41802345bdbcee0a69c674bd",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 133,
+          "text": "Systemic lupus erythematosus (SLE) is a chronic autoimmune disease frequently associated with accelerated bone loss and osteoporosis.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 134,
+          "end": 268,
+          "text": "Emerging evidence implicates the NLRP3 inflammasome as a pivotal mediator of inflammation-driven bone remodeling dysregulation in SLE.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 269,
+          "end": 494,
+          "text": "This study investigates the therapeutic potential of targeting NLRP3 inhibition for SLE treatment using both a synthetic NLRP3 inhibitor (MCC950) and a natural NLRP3 inhibitor-oridonin, for its potential clinical translation.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 495,
+          "end": 730,
+          "text": "Using a combination of in vitro and in vivo approaches, we demonstrate that NLRP3 activation by lipopolysaccharide (LPS) promotes osteoclast differentiation and inhibits osteogenic differentiation through distinct molecular mechanisms.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 731,
+          "end": 951,
+          "text": "In RAW264.7 macrophages, LPS-induced NLRP3 activation upregulates autophagy-related genes (LC3B, p62) and osteoclastogenesis- related genes (TRAF6, c-Jun, NFATc1), which are effectively suppressed by MCC950 intervention.",
+          "hazard_codes": [
+            "line_end_hyphenation"
+          ]
+        },
+        {
+          "index": 6,
+          "start": 952,
+          "end": 1206,
+          "text": "In mesenchymal stem cells, LPS exposure impairs osteogenic differentiation by reducing Runx2 and OCN gene expression while increasing pyroptosis-related genes (GSDMD, Caspase-11), these effects that are significantly ameliorated by oridonin intervention.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1207,
+          "end": 1455,
+          "text": "In an SLE murine model (MRL/lpr mice), 12 weeks of NLRP3 inhibition with either MCC950 or oridonin both restore bone microstructure, enhance trabecular bone density, improve biomechanical properties, and normalize serum biomarkers of bone turnover.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1456,
+          "end": 1603,
+          "text": "This study provides compelling evidence that targeting NLRP3 signaling represents a promising therapeutic strategy for SLE-associated osteoporosis.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1604,
+          "end": 1789,
+          "text": "The osteogenic effect of oridonin, a naturally occurring compound with established clinical safety, highlights its potential as a promising agent for treating bone loss in SLE patients.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1790,
+          "end": 1907,
+          "text": "These findings underscore the importance of inflammasome targeting in managing SLE-induced bone remodeling disorders.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42417589",
+      "pmcid": "PMC13355393",
+      "doi": "10.1167/iovs.67.8.27",
+      "title": "Ocular IL-1α/IFN-γ Delay the Corneal Wound Healing in Rheumatoid Arthritis Through Mitochondrial Dysfunction and NLRP3 Inflammasome Activation.",
+      "journal": "Investigative ophthalmology & visual science",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Purpose Rheumatoid arthritis (RA) is an autoimmune disease often associated with corneal ulceration and impaired corneal epithelial wound healing (CEWH), although the underlying cause remains unclear. This study aims to elucidate the pathogenic mechanism of RA-associated delayed CEWH. Methods We integrated analyses of human clinical samples, a murine collagen-induced arthritis (CIA) model, a human corneal epithelial cell (HCEC) culture platform, as well as Olink proteomic and transcriptomic analysis. We characterized RA-related ocular phenotypes, evaluated the effects of IL-1α/IFN-γ on HCECs, and validated interventions using the NLRP3 inflammasome inhibitor MCC950. Results RA patients exhibited delayed CEWH, reduced tear secretion, and heightened ocular surface inflammation characterized by elevated Oncostatin M (OSM), IL-1α and IFN-γ. OSM alone promoted the proliferation and migration of HCECs and enhanced mitochondrial respiratory capacity. However, these beneficial effects were markedly impaired when OSM-treated HCECs were co-exposed to IL-1α and IFN-γ, an effect accompanied by severe mitochondrial damage, compromised oxidative phosphorylation, and increased NLRP3 inflammasome activity. Notably, pharmacological blockade of NLRP3 inflammasome with MCC950 significantly restored HCEC functions compromised by IL-1α/IFN-γ exposure, with improved mitochondrial ultrastructure and function. Furthermore, topical MCC950 administration accelerated CEWH in the CIA model. Conclusions Ocular IL-1α/IFN-γ impairs corneal epithelial function by disrupting mitochondrial integrity and amplifying NLRP3-mediated inflammatory cascades, thereby contributing to delayed CEWH in RA patients.",
+      "abstract_sha256": "feae680f4a8818b594aad6583476fa15c1fa098d07ce9b01bd3a1fe1e97f7811",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 200,
+          "text": "Purpose Rheumatoid arthritis (RA) is an autoimmune disease often associated with corneal ulceration and impaired corneal epithelial wound healing (CEWH), although the underlying cause remains unclear.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 201,
+          "end": 285,
+          "text": "This study aims to elucidate the pathogenic mechanism of RA-associated delayed CEWH.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 286,
+          "end": 505,
+          "text": "Methods We integrated analyses of human clinical samples, a murine collagen-induced arthritis (CIA) model, a human corneal epithelial cell (HCEC) culture platform, as well as Olink proteomic and transcriptomic analysis.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 506,
+          "end": 674,
+          "text": "We characterized RA-related ocular phenotypes, evaluated the effects of IL-1α/IFN-γ on HCECs, and validated interventions using the NLRP3 inflammasome inhibitor MCC950.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 675,
+          "end": 848,
+          "text": "Results RA patients exhibited delayed CEWH, reduced tear secretion, and heightened ocular surface inflammation characterized by elevated Oncostatin M (OSM), IL-1α and IFN-γ.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 849,
+          "end": 957,
+          "text": "OSM alone promoted the proliferation and migration of HCECs and enhanced mitochondrial respiratory capacity.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 958,
+          "end": 1209,
+          "text": "However, these beneficial effects were markedly impaired when OSM-treated HCECs were co-exposed to IL-1α and IFN-γ, an effect accompanied by severe mitochondrial damage, compromised oxidative phosphorylation, and increased NLRP3 inflammasome activity.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1210,
+          "end": 1409,
+          "text": "Notably, pharmacological blockade of NLRP3 inflammasome with MCC950 significantly restored HCEC functions compromised by IL-1α/IFN-γ exposure, with improved mitochondrial ultrastructure and function.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1410,
+          "end": 1487,
+          "text": "Furthermore, topical MCC950 administration accelerated CEWH in the CIA model.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1488,
+          "end": 1698,
+          "text": "Conclusions Ocular IL-1α/IFN-γ impairs corneal epithelial function by disrupting mitochondrial integrity and amplifying NLRP3-mediated inflammatory cascades, thereby contributing to delayed CEWH in RA patients.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42939899",
+      "pmcid": "PMC13701810",
+      "doi": "10.3390/antiox15101325",
+      "title": "Ponicidin Inhibits NLRP3 Inflammasome Activation via Alleviating Mitochondrial Damage in LPS-Primed Macrophages.",
+      "journal": "Antioxidants (Basel, Switzerland)",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "The NLRP3 inflammasome is a cytosolic pattern-recognition complex that senses sterile and infectious insults and drives innate immune responses. Herein, we identify ponicidin (PON), a natural diterpenoid isolated from Rabdosia rubescens , as an inhibitor of NLRP3 inflammasome activation. In LPS-primed macrophages, PON suppressed IL-1β secretion by inhibiting caspase-1 activation and attenuated nigericin- or ATP-induced pyroptosis, as indicated by reduced LDH release and GSDMD cleavage. Meanwhile, AIM2 inflammasome-mediated IL-1β production was not affected by PON. Mechanistically, PON inhibited ASC oligomerization and speck formation, critical steps in NLRP3 inflammasome assembly. It could reduce mitochondria-derived danger signals related to NLRP3 activation, such as mtROS, mtDNA and ox-mtDNA, without affecting ion fluxes (e.g., K + , Ca 2+ , Cl - ). Consistently, PON preserved the mitochondrial membrane potential and intracellular ATP levels, indicating comprehensive protection of mitochondrial function. In vivo, PON markedly reduced IL-1β levels in peritoneal lavage fluid of MSU-induced peritonitis mice and lowered serum IL-1β, TNF-α, and MCP-1 levels in endotoxemia mice. Collectively, PON alleviates mitochondrial dysfunction to prevent ASC oligomerization and NLRP3 inflammasome assembly, thereby reducing the cleavage of pro-IL-1β and GSDMD. Our findings suggest that PON may be a potential candidate for treating NLRP3 inflammasomopathies.",
+      "abstract_sha256": "836e2eab02e34ac0a4515c0efeec9ce7ca523493b1ec4175993fb580741d690e",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 144,
+          "text": "The NLRP3 inflammasome is a cytosolic pattern-recognition complex that senses sterile and infectious insults and drives innate immune responses.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 145,
+          "end": 288,
+          "text": "Herein, we identify ponicidin (PON), a natural diterpenoid isolated from Rabdosia rubescens , as an inhibitor of NLRP3 inflammasome activation.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 289,
+          "end": 490,
+          "text": "In LPS-primed macrophages, PON suppressed IL-1β secretion by inhibiting caspase-1 activation and attenuated nigericin- or ATP-induced pyroptosis, as indicated by reduced LDH release and GSDMD cleavage.",
+          "hazard_codes": [
+            "line_end_hyphenation"
+          ]
+        },
+        {
+          "index": 4,
+          "start": 491,
+          "end": 570,
+          "text": "Meanwhile, AIM2 inflammasome-mediated IL-1β production was not affected by PON.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 571,
+          "end": 689,
+          "text": "Mechanistically, PON inhibited ASC oligomerization and speck formation, critical steps in NLRP3 inflammasome assembly.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 690,
+          "end": 863,
+          "text": "It could reduce mitochondria-derived danger signals related to NLRP3 activation, such as mtROS, mtDNA and ox-mtDNA, without affecting ion fluxes (e.g., K + , Ca 2+ , Cl - ).",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 864,
+          "end": 1021,
+          "text": "Consistently, PON preserved the mitochondrial membrane potential and intracellular ATP levels, indicating comprehensive protection of mitochondrial function.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1022,
+          "end": 1193,
+          "text": "In vivo, PON markedly reduced IL-1β levels in peritoneal lavage fluid of MSU-induced peritonitis mice and lowered serum IL-1β, TNF-α, and MCP-1 levels in endotoxemia mice.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1194,
+          "end": 1366,
+          "text": "Collectively, PON alleviates mitochondrial dysfunction to prevent ASC oligomerization and NLRP3 inflammasome assembly, thereby reducing the cleavage of pro-IL-1β and GSDMD.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1367,
+          "end": 1465,
+          "text": "Our findings suggest that PON may be a potential candidate for treating NLRP3 inflammasomopathies.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42700769",
+      "pmcid": "PMC13629504",
+      "doi": "10.1016/j.imbio.2026.153241",
+      "title": "The anti-leukemia drug ponatinib attenuates NLRP3 inflammasome activation in macrophages.",
+      "journal": "Immunobiology",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "The NOD-like receptor family pyrin domain containing 3 (NLRP3) inflammasome is an established driver of inflammation in diseases such as diabetes, Alzheimer's disease, and gout. Previously, we screened 875 FDA-approved drugs for NLRP3 inhibitors and identified ponatinib as one of the five candidates that reduced NLRP3 inflammasome activation without causing cytotoxic effects in bone marrow-derived macrophages (BMDMs). Therefore, we hypothesize that ponatinib may be an effective NLRP3 inflammasome inhibitor. We performed dose curves and cytotoxicity assays to determine an effective in vitro concentration of ponatinib in BMDMs (1 μM) and primary microglia (0.5 μM) that reduced IL-1β secretion without inducing cytotoxicity. In BMDMs, ponatinib inhibited Nlrp3- and Caspase-1-dependent IL-1β and IL-18 secretion and significantly reduced caspase-1 processing. Ponatinib also reduced IL-1β secretion by microglia, indicating possible NLRP3 inflammasome inhibition in this cell type, but further testing is required. Although ponatinib has previously been demonstrated to drive cardiotoxicity-mediated inflammation, these data suggest that at specific doses, in vitro ponatinib can be non-cytotoxic and effective in attenuating NLRP3 inflammasome activation in macrophages and microglia.",
+      "abstract_sha256": "8788be9f5c53e1abadb6b0e888191bbd38be6302d5ceac4f98c91ad26d86ce55",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 177,
+          "text": "The NOD-like receptor family pyrin domain containing 3 (NLRP3) inflammasome is an established driver of inflammation in diseases such as diabetes, Alzheimer's disease, and gout.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 178,
+          "end": 421,
+          "text": "Previously, we screened 875 FDA-approved drugs for NLRP3 inhibitors and identified ponatinib as one of the five candidates that reduced NLRP3 inflammasome activation without causing cytotoxic effects in bone marrow-derived macrophages (BMDMs).",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 422,
+          "end": 512,
+          "text": "Therefore, we hypothesize that ponatinib may be an effective NLRP3 inflammasome inhibitor.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 513,
+          "end": 730,
+          "text": "We performed dose curves and cytotoxicity assays to determine an effective in vitro concentration of ponatinib in BMDMs (1 μM) and primary microglia (0.5 μM) that reduced IL-1β secretion without inducing cytotoxicity.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 731,
+          "end": 865,
+          "text": "In BMDMs, ponatinib inhibited Nlrp3- and Caspase-1-dependent IL-1β and IL-18 secretion and significantly reduced caspase-1 processing.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 866,
+          "end": 1020,
+          "text": "Ponatinib also reduced IL-1β secretion by microglia, indicating possible NLRP3 inflammasome inhibition in this cell type, but further testing is required.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1021,
+          "end": 1291,
+          "text": "Although ponatinib has previously been demonstrated to drive cardiotoxicity-mediated inflammation, these data suggest that at specific doses, in vitro ponatinib can be non-cytotoxic and effective in attenuating NLRP3 inflammasome activation in macrophages and microglia.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42516686",
+      "pmcid": "PMC13404779",
+      "doi": "10.1002/pul2.70354",
+      "title": "The NLRP3 Inflammasome Increases Pulmonary Vascular Remodeling in Experimental Pulmonary Arterial Hypertension.",
+      "journal": "Pulmonary circulation",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Pulmonary arterial hypertension (PAH) is a progressive vasculopathy leading to right-sided heart failure. We have shown previously that the (NOD-like-receptor-3) NLRP3 inflammasome is activated in end-stage disease of the monocrotaline and aortocaval shunt (MCT/ACS) neointimal PAH rat model. The NLRP3 and absent-in-melanoma 2 (AIM2) inflammasomes mediate the secretion of interleukin (IL)-1β and IL-18. We investigated the role of the NLRP3 inflammasome in PAH rats and the presence of NLRP3 and AIM2 in PAH rat and pediatric patient lungs. For a natural history study, we assessed inflammasome activation by Western blot at different disease stages in the MCT/ACS neointimal PAH rat model. To assess the role of the inflammasome in PAH, we treated PAH rats with or without the NLRP3 inflammasome inhibitor MCC950 and assessed vascular remodeling employing hematoxylin and eosin staining on rat lungs. Lung sections from patients who had undergone lung transplantation were stained for NLRP3 and AIM2 using immunofluorescence. We found that inflammasome activation in lungs of PAH rats, reflected by cleaved caspase-1, IL-1β, and IL-18, increased over time, reaching significance for cleaved caspase-1 and IL-18 in end-stage PAH. The NLRP3 inflammasome inhibitor MCC950 suppressed vascular remodeling but not hemodynamic variables compared to control PAH rats. We detected NLRP3 + and AIM2 + cells in end-stage pediatric PAH lungs. In conclusion, inflammasome activation increases over time in the MCT/ACS neointimal PAH rat model, and NLRP3 inflammasome activation increases vascular remodeling. NLRP3 and AIM2 positive cells are present in end-stage pediatric patient PAH lungs, suggesting human relevance.",
+      "abstract_sha256": "77328fe4a9e9a1697af34a75bbfbf9c261ac1e5f9d1d0e866dc87229880bfdc4",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 105,
+          "text": "Pulmonary arterial hypertension (PAH) is a progressive vasculopathy leading to right-sided heart failure.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 106,
+          "end": 292,
+          "text": "We have shown previously that the (NOD-like-receptor-3) NLRP3 inflammasome is activated in end-stage disease of the monocrotaline and aortocaval shunt (MCT/ACS) neointimal PAH rat model.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 293,
+          "end": 404,
+          "text": "The NLRP3 and absent-in-melanoma 2 (AIM2) inflammasomes mediate the secretion of interleukin (IL)-1β and IL-18.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 405,
+          "end": 542,
+          "text": "We investigated the role of the NLRP3 inflammasome in PAH rats and the presence of NLRP3 and AIM2 in PAH rat and pediatric patient lungs.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 543,
+          "end": 692,
+          "text": "For a natural history study, we assessed inflammasome activation by Western blot at different disease stages in the MCT/ACS neointimal PAH rat model.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 693,
+          "end": 903,
+          "text": "To assess the role of the inflammasome in PAH, we treated PAH rats with or without the NLRP3 inflammasome inhibitor MCC950 and assessed vascular remodeling employing hematoxylin and eosin staining on rat lungs.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 904,
+          "end": 1028,
+          "text": "Lung sections from patients who had undergone lung transplantation were stained for NLRP3 and AIM2 using immunofluorescence.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1029,
+          "end": 1231,
+          "text": "We found that inflammasome activation in lungs of PAH rats, reflected by cleaved caspase-1, IL-1β, and IL-18, increased over time, reaching significance for cleaved caspase-1 and IL-18 in end-stage PAH.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1232,
+          "end": 1362,
+          "text": "The NLRP3 inflammasome inhibitor MCC950 suppressed vascular remodeling but not hemodynamic variables compared to control PAH rats.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1363,
+          "end": 1433,
+          "text": "We detected NLRP3 + and AIM2 + cells in end-stage pediatric PAH lungs.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1434,
+          "end": 1598,
+          "text": "In conclusion, inflammasome activation increases over time in the MCT/ACS neointimal PAH rat model, and NLRP3 inflammasome activation increases vascular remodeling.",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1599,
+          "end": 1710,
+          "text": "NLRP3 and AIM2 positive cells are present in end-stage pediatric patient PAH lungs, suggesting human relevance.",
+          "hazard_codes": []
+        }
+      ]
+    }
+  ],
+  "pack_sha256": "34a66507ff7a580660d65f9dfbf846d3c46341996da5e89c01dd6fdc66ce2d21"
+}

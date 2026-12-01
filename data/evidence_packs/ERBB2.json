@@ -1,0 +1,1180 @@
+{
+  "symbol": "ERBB2",
+  "approved_name": "erb-b2 receptor tyrosine kinase 2",
+  "ensembl_id": "ENSG00000141736",
+  "uniprot_id": "P04626",
+  "therapeutic_area": "Oncology",
+  "primary_disease_id": "MONDO_0007254",
+  "primary_disease_name": "breast cancer",
+  "clinical_context": "Evaluate HER2 (ERBB2)-targeted antibodies, ADCs, and TKIs in HER2-positive and HER2-low breast cancer.",
+  "opentargets": {
+    "overall_association_score": 0.635,
+    "genetic_association_score": 0.0,
+    "datatype_scores": {
+      "literature": 0.9998,
+      "clinical": 0.9945
+    },
+    "top_associated_diseases": [
+      {
+        "disease_id": "MONDO_0005233",
+        "disease_name": "non-small cell lung carcinoma",
+        "score": 0.7795
+      },
+      {
+        "disease_id": "MONDO_0004992",
+        "disease_name": "cancer",
+        "score": 0.7753
+      },
+      {
+        "disease_id": "MONDO_0001056",
+        "disease_name": "gastric cancer",
+        "score": 0.729
+      },
+      {
+        "disease_id": "MONDO_0004989",
+        "disease_name": "breast carcinoma",
+        "score": 0.6969
+      },
+      {
+        "disease_id": "MONDO_0005036",
+        "disease_name": "gastric adenocarcinoma",
+        "score": 0.6899
+      }
+    ],
+    "tractability": {
+      "small_molecule": true,
+      "antibody": true,
+      "protac": true,
+      "other_modalities": true,
+      "active_labels": [
+        "SM:Approved Drug",
+        "SM:Structure with Ligand",
+        "SM:High-Quality Ligand",
+        "SM:High-Quality Pocket",
+        "SM:Druggable Family",
+        "AB:Approved Drug",
+        "AB:UniProt loc high conf",
+        "AB:GO CC high conf",
+        "AB:UniProt SigP or TMHMM",
+        "AB:Human Protein Atlas loc",
+        "PR:Literature",
+        "PR:Database Ubiquitination"
+      ]
+    },
+    "safety_liabilities": [
+      {
+        "event": "cardiotoxicity",
+        "datasource": "ClinPGx",
+        "biosamples": [],
+        "effects": []
+      },
+      {
+        "event": "heart disease",
+        "datasource": "Force et al. (2011)",
+        "biosamples": [
+          "cardiovascular system"
+        ],
+        "effects": []
+      },
+      {
+        "event": "more sensitive to trastuzamab",
+        "datasource": "ClinPGx",
+        "biosamples": [],
+        "effects": []
+      }
+    ],
+    "drug_warnings": [
+      {
+        "drug_name": "LAPATINIB DITOSYLATE",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": "hepatotoxicity",
+        "description": null
+      },
+      {
+        "drug_name": "LAPATINIB DITOSYLATE",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": "hematological toxicity",
+        "description": null
+      },
+      {
+        "drug_name": "PERTUZUMAB",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": "teratogenicity",
+        "description": null
+      },
+      {
+        "drug_name": "PERTUZUMAB",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": "cardiotoxicity",
+        "description": null
+      },
+      {
+        "drug_name": "TRASTUZUMAB EMTANSINE",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": "hepatotoxicity",
+        "description": null
+      },
+      {
+        "drug_name": "TRASTUZUMAB EMTANSINE",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": "cardiotoxicity",
+        "description": null
+      },
+      {
+        "drug_name": "TRASTUZUMAB EMTANSINE",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": "teratogenicity",
+        "description": null
+      },
+      {
+        "drug_name": "LAPATINIB",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": "hepatotoxicity",
+        "description": null
+      },
+      {
+        "drug_name": "LAPATINIB",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": "hematological toxicity",
+        "description": null
+      },
+      {
+        "drug_name": "MARGETUXIMAB",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": "cardiotoxicity",
+        "description": null
+      }
+    ],
+    "has_safety_signal": true,
+    "known_drugs_count": 48,
+    "max_clinical_phase": 4,
+    "raw_opentargets_max_phase": 4,
+    "clinical_candidates": [
+      {
+        "drug_name": "PERTUZUMAB",
+        "chembl_id": "CHEMBL2007641",
+        "drug_type": "Antibody",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "Inadequate accrual rate"
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Study approved with treatment regimen based on current guidelines. However, reimbursement of IMP was not feasible."
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Study_Design"
+            ],
+            "why_stopped": "The new treatment plan for HER2 positive breast cancer has entered the diagnosis and treatment guide. The treatment plan ECHP-THP in this study is not the optimal treatment plan, t"
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Regulatory"
+            ],
+            "why_stopped": "US FDA is streamlining the Biosimilar development. Thus, Biocon decided to terminate the study."
+          }
+        ]
+      },
+      {
+        "drug_name": "TRASTUZUMAB EMTANSINE",
+        "chembl_id": "CHEMBL1743082",
+        "drug_type": "Antibody drug conjugate",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "Due to low enrollment, the Sponsor decided to prematurely terminate the study"
+          },
+          {
+            "stage": "PHASE_2_3",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "The sponsor decided to terminate study after 70% of participants had experienced a progression-free survival event."
+          }
+        ]
+      },
+      {
+        "drug_name": "TUCATINIB",
+        "chembl_id": "CHEMBL3989868",
+        "drug_type": "Small molecule",
+        "max_stage": "APPROVAL",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Safety_Sideeffects"
+            ],
+            "why_stopped": "Study accrual ended early due to the FDA approval of tucatinib in metastatic HER2+ breast cancer"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "Stopped on the recommendation of the BCT Independent Data and Monitoring Committee"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "SUSPENDED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "due to earlier termination of the agreement between the Sponsor and Central Laboratory for screening test. Enrollment will reopen as soon as a new laboratory is identified."
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Funder decided to not continue the study"
+          }
+        ]
+      },
+      {
+        "drug_name": "LAPATINIB",
+        "chembl_id": "CHEMBL554",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "Enrollment was closed after the open label stage due to poor recruitment rate (randomized stage never opened)."
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Invalid_Reason"
+            ],
+            "why_stopped": "Primary analysis was completed in 2015 and data collection post 1-Jul-2019 was not reportable due to local regulations in China."
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "Based on interim analysis at the end of Stage 1, and predefined stopping rules for futility, further enrollment was stopped due to lack of efficacy"
+          }
+        ]
+      },
+      {
+        "drug_name": "AFATINIB",
+        "chembl_id": "CHEMBL1173655",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_4",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          }
+        ]
+      },
+      {
+        "drug_name": "TRASTUZUMAB",
+        "chembl_id": "CHEMBL1201585",
+        "drug_type": "Antibody",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_4",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          },
+          {
+            "stage": "PHASE_4",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative",
+              "Logistics_Resources"
+            ],
+            "why_stopped": "Trial is Life long follow-up: to reduce ressources and costs - trial terminated prematurely."
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative",
+              "Invalid_Reason"
+            ],
+            "why_stopped": "Administratively complete."
+          }
+        ]
+      },
+      {
+        "drug_name": "NERATINIB",
+        "chembl_id": "CHEMBL180022",
+        "drug_type": "Small molecule",
+        "max_stage": "APPROVAL",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "The study was terminated to align with the sponsor's current development plans for neratinib. The decision was not based on any new efficacy or safety data for neratinib."
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "Slow accrual"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "premature termination due to lack of funding"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Withdrawal of funding"
+          }
+        ]
+      },
+      {
+        "drug_name": "TRASTUZUMAB DERUXTECAN",
+        "chembl_id": "CHEMBL4297844",
+        "drug_type": "Antibody drug conjugate",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Lack of funding"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Another_Study"
+            ],
+            "why_stopped": "The last participant was transitioned to alternative study."
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Another_Study"
+            ],
+            "why_stopped": "Last participant transitioned to alternative study."
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Business decision and enrollment difficulties"
+          }
+        ]
+      },
+      {
+        "drug_name": "VANDETANIB",
+        "chembl_id": "CHEMBL24828",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "Accrual was suboptimal and increasing the number of patients was not feasible."
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "Slow Accrual"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "The study closed because of inadequate early activity."
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          }
+        ]
+      },
+      {
+        "drug_name": "LAPATINIB DITOSYLATE",
+        "chembl_id": "CHEMBL1201179",
+        "drug_type": "Small molecule",
+        "max_stage": "APPROVAL",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Study_Design"
+            ],
+            "why_stopped": "Protocol modification"
+          },
+          {
+            "stage": "PHASE_1",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Lack of funding"
+          },
+          {
+            "stage": "PHASE_1",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          }
+        ]
+      }
+    ],
+    "clinical_trials": [],
+    "source_sha256": "692fe240ec5890e8368f9e8bd302e80b85f8f2e4f6245e01dd8dd94727da06a6"
+  },
+  "gnomad": {
+    "pli": 0.2452,
+    "loeuf": 0.5065,
+    "missense_z": 4.7181,
+    "oe_lof": 0.4093,
+    "constraint_source": "gnomAD_v4",
+    "high_lof_intolerance": false,
+    "source_sha256": "acb01eb1ed0ba8c96622b1a11e8d8ebf6417ff14975e947519a07f9503c1df2d"
+  },
+  "expression": {
+    "rna_tissue_specificity": "Low tissue specificity",
+    "rna_tissue_distribution": "Detected in all",
+    "protein_classes": [
+      "Biomarker genes",
+      "Cancer-related genes",
+      "CD markers",
+      "Disease related genes",
+      "Enzymes",
+      "FDA approved drug targets",
+      "Human disease related genes",
+      "Plasma proteins"
+    ],
+    "subcellular_locations": [
+      "Nucleoplasm",
+      "Plasma membrane",
+      "Cytosol"
+    ],
+    "vital_organ_tpm": {
+      "liver": 13.58,
+      "small_intestine": 51.86,
+      "kidney": 92.29,
+      "brain": 9.53,
+      "bone_marrow_blood": 9.21,
+      "heart": 38.15,
+      "lung": 48.88
+    },
+    "vital_organ_proteomics": {
+      "brain": 178.96,
+      "lung": 12358.34,
+      "bone_marrow_blood": 10032.83,
+      "liver": 10012.23
+    },
+    "vital_organ_red_flags": [
+      "high_heart_rna_tpm:38.15",
+      "high_small_intestine_rna_tpm:51.86",
+      "high_lung_rna_tpm:48.88",
+      "high_kidney_rna_tpm:92.29",
+      "ubiquitous_housekeeping_expression"
+    ],
+    "source_sha256": "af45cddcef46da6ebe900419c24c84404eb10a81825ee41362a371fbde5a9c5a"
+  },
+  "mechanism": {
+    "function_summary": "Protein tyrosine kinase that is part of several cell surface receptor complexes, but that apparently needs a coreceptor for ligand binding. Essential component of a neuregulin-receptor complex, although neuregulins do not interact with it alone. GP30 is a potential ligand for this receptor. Regulates outgrowth and stabilization of peripheral microtubules (MTs). Upon ERBB2 activation, the MEMO1-RHOA-DIAPH1 signaling pathway elicits the phosphorylation and thus the inhibition of GSK3B at cell membrane. This prevents the phosphorylation of APC and CLASP2, allowing its association with the cell membrane. In turn, membrane-bound APC allows the loc",
+    "reactome_pathways": [
+      {
+        "pathway_id": "R-HSA-6811558",
+        "name": "PI5P, PP2A and IER3 Regulate PI3K/AKT Signaling",
+        "top_level": "Signal Transduction"
+      },
+      {
+        "pathway_id": "R-HSA-9665233",
+        "name": "Resistance of ERBB2 KD mutants to trastuzumab",
+        "top_level": "Disease"
+      },
+      {
+        "pathway_id": "R-HSA-8847993",
+        "name": "ERBB2 Activates PTK6 Signaling",
+        "top_level": "Signal Transduction"
+      },
+      {
+        "pathway_id": "R-HSA-9665737",
+        "name": "Drug resistance in ERBB2 TMD/JMD mutants",
+        "top_level": "Disease"
+      },
+      {
+        "pathway_id": "R-HSA-9652282",
+        "name": "Drug-mediated inhibition of ERBB2 signaling",
+        "top_level": "Signal Transduction"
+      },
+      {
+        "pathway_id": "R-HSA-8863795",
+        "name": "Downregulation of ERBB2 signaling",
+        "top_level": "Signal Transduction"
+      },
+      {
+        "pathway_id": "R-HSA-9665251",
+        "name": "Resistance of ERBB2 KD mutants to lapatinib",
+        "top_level": "Disease"
+      },
+      {
+        "pathway_id": "R-HSA-9665245",
+        "name": "Resistance of ERBB2 KD mutants to tesevatinib",
+        "top_level": "Disease"
+      }
+    ],
+    "string_interactors": [
+      {
+        "partner_symbol": "STUB1",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "PIK3R2",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "PIK3CA",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "EGF",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "ERBB3",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "EGFR",
+        "score": 0.999
+      }
+    ],
+    "source_sha256": "c59e0a41db1115c7d4a06fc6330a30903c9ec14c885c725540e58f4c819cbab2"
+  },
+  "literature": [
+    {
+      "pmid": "42824666",
+      "pmcid": "PMC13627818",
+      "doi": "10.1016/j.gore.2026.102213",
+      "title": "Dramatic response to trastuzumab-deruxtecan in metastatic HER2-overexpressing vulvar extramammary Paget's disease: A case report.",
+      "journal": "Gynecologic oncology reports",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Background Extramammary Paget's disease (EMPD) is a rare cutaneous in situ adenocarcinoma sometimes associated with invasive malignancy that may evolve to metastatic disease. HER2 alterations have been reported in aggressive cases and may be targetable. Case presentation We report a patient with metastatic vulvar EMPD with HER2 3+ score by immunohistochemistry (IHC) and ERBB2 amplification who progressed after local therapies, surgery, radiotherapy and trastuzumab ± paclitaxel. Off-label trastuzumab-deruxtecan (T-DXd) was started as second-line systemic therapy with marked extracranial and intracranial responses and acceptable toxicity. Conclusion This case supports consideration of HER2-directed antibody-drug conjugates in HER2-positive EMPD when standard options are exhausted.",
+      "abstract_sha256": "bcc8752a3289b284cb51500a897e563183baa4dd2df1ad49a5d269c2c151a2cf",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 174,
+          "text": "Background Extramammary Paget's disease (EMPD) is a rare cutaneous in situ adenocarcinoma sometimes associated with invasive malignancy that may evolve to metastatic disease.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 175,
+          "end": 253,
+          "text": "HER2 alterations have been reported in aggressive cases and may be targetable.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 254,
+          "end": 482,
+          "text": "Case presentation We report a patient with metastatic vulvar EMPD with HER2 3+ score by immunohistochemistry (IHC) and ERBB2 amplification who progressed after local therapies, surgery, radiotherapy and trastuzumab ± paclitaxel.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 483,
+          "end": 644,
+          "text": "Off-label trastuzumab-deruxtecan (T-DXd) was started as second-line systemic therapy with marked extracranial and intracranial responses and acceptable toxicity.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 645,
+          "end": 789,
+          "text": "Conclusion This case supports consideration of HER2-directed antibody-drug conjugates in HER2-positive EMPD when standard options are exhausted.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42979592",
+      "pmcid": "PMC13730608",
+      "doi": "10.56305/001c.168604",
+      "title": "From Lethargy to Recovery: Central Diabetes Insipidus from Pituitary Metastasis in Recurrent HER2-Positive Breast Cancer Treated with Fam-Trastuzumab Deruxtecan-Nxki.",
+      "journal": "Journal of Brown hospital medicine",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "HER2-positive breast cancer is well known for its aggressive nature and high incidence of central nervous system (CNS) metastasis, often affecting the brain parenchyma or leptomeninges. However, metastasis to the pituitary gland is exceedingly rare. We report a case of ER/PR-negative, HER2-positive breast cancer recurrence presenting with panhypopituitarism (PH) and central diabetes insipidus (CDI), resulting in hypernatremia-induced altered mental status. The patient had completed prior treatment with neoadjuvant chemotherapy, lumpectomy, and trastuzumab. Imaging revealed a temporal lobe mass with suprasellar enhancement. Surgical resection confirmed breast carcinoma metastasis. Hormonal studies confirmed PH and CDI. Management involved DDAVP, corticosteroids, fluid correction, whole-brain radiation, and systemic therapy with fam-trastuzumab deruxtecan-nxki (ENHERTU), leading to significant neurological recovery. This case highlights a rare metastatic pattern and the need for high clinical suspicion and multidisciplinary intervention.",
+      "abstract_sha256": "8dc670fc09e308f840f4747ef0d326e4d4e18b27883de0a4cb5dd939a8286278",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 185,
+          "text": "HER2-positive breast cancer is well known for its aggressive nature and high incidence of central nervous system (CNS) metastasis, often affecting the brain parenchyma or leptomeninges.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 186,
+          "end": 249,
+          "text": "However, metastasis to the pituitary gland is exceedingly rare.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 250,
+          "end": 460,
+          "text": "We report a case of ER/PR-negative, HER2-positive breast cancer recurrence presenting with panhypopituitarism (PH) and central diabetes insipidus (CDI), resulting in hypernatremia-induced altered mental status.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 461,
+          "end": 562,
+          "text": "The patient had completed prior treatment with neoadjuvant chemotherapy, lumpectomy, and trastuzumab.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 563,
+          "end": 630,
+          "text": "Imaging revealed a temporal lobe mass with suprasellar enhancement.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 631,
+          "end": 688,
+          "text": "Surgical resection confirmed breast carcinoma metastasis.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 689,
+          "end": 727,
+          "text": "Hormonal studies confirmed PH and CDI.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 728,
+          "end": 927,
+          "text": "Management involved DDAVP, corticosteroids, fluid correction, whole-brain radiation, and systemic therapy with fam-trastuzumab deruxtecan-nxki (ENHERTU), leading to significant neurological recovery.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 928,
+          "end": 1051,
+          "text": "This case highlights a rare metastatic pattern and the need for high clinical suspicion and multidisciplinary intervention.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42842139",
+      "pmcid": "PMC13646213",
+      "doi": "10.1186/s40348-026-00263-y",
+      "title": "Durable treatment response to Trastuzumab deruxtecan in two patients with recurrent grade III anaplastic ependymoma.",
+      "journal": "Molecular and cellular pediatrics",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Background Anaplastic ependymoma is a rare and aggressive central nervous system malignancy for which effective systemic treatment options are limited. Trastuzumab deruxtecan (T-DXd), an antibody-drug conjugate targeting human epidermal growth factor receptor 2 (HER2), has demonstrated intracranial activity in patients with HER2-positive solid tumors. We report two patients with recurrent, heavily pretreated anaplastic ependymoma and molecular evidence of HER2 activation who received T-DXd as off-label therapy. Methods Both patients underwent comprehensive molecular profiling, including whole-genome and transcriptome sequencing and proteomic analyses. HER2 expression was subsequently assessed by immunohistochemistry. Treatment response was evaluated by serial magnetic resonance imaging (MRI), while clinical benefit and treatment-related toxicities were documented longitudinally. Results Both patients had multiply recurrent anaplastic ependymoma and had exhausted conventional local and systemic treatment options. Molecular profiling identified elevated ERBB2 expression at the transcriptomic and/or proteomic level, with HER2 immunohistochemical positivity in approximately 80% and 15% of tumor cells, respectively. The first patient received T-DXd and achieved sustained disease stabilization after an initial mixed radiographic response, with ongoing disease control for 26 months. The second patient initially received temozolomide plus lapatinib but experienced progressive disease. Following treatment with T-DXd disease stabilization was achieved and maintained for 14 months at the most recent follow-up. Treatment-related hematologic and hepatic toxicities were manageable with supportive measures, dose modification, and temporary treatment interruption. Conclusions These two cases demonstrate durable disease stabilization with T-DXd in heavily pretreated patients with recurrent anaplastic ependymoma and molecular evidence of HER2 activation. The clinical benefit observed, including after failure of lapatinib-based HER2-targeted therapy, supports further investigation of T-DXd in molecularly selected patients with recurrent ependymoma. Comprehensive molecular profiling may help identify patients who could benefit from HER2-directed treatment in this rare and therapeutically challenging disease.",
+      "abstract_sha256": "b85709dea28172fab9ba0a47fd3d462f31c039743be9d967a16e2814e2907734",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 151,
+          "text": "Background Anaplastic ependymoma is a rare and aggressive central nervous system malignancy for which effective systemic treatment options are limited.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 152,
+          "end": 353,
+          "text": "Trastuzumab deruxtecan (T-DXd), an antibody-drug conjugate targeting human epidermal growth factor receptor 2 (HER2), has demonstrated intracranial activity in patients with HER2-positive solid tumors.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 354,
+          "end": 516,
+          "text": "We report two patients with recurrent, heavily pretreated anaplastic ependymoma and molecular evidence of HER2 activation who received T-DXd as off-label therapy.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 517,
+          "end": 659,
+          "text": "Methods Both patients underwent comprehensive molecular profiling, including whole-genome and transcriptome sequencing and proteomic analyses.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 660,
+          "end": 726,
+          "text": "HER2 expression was subsequently assessed by immunohistochemistry.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 727,
+          "end": 891,
+          "text": "Treatment response was evaluated by serial magnetic resonance imaging (MRI), while clinical benefit and treatment-related toxicities were documented longitudinally.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 892,
+          "end": 1027,
+          "text": "Results Both patients had multiply recurrent anaplastic ependymoma and had exhausted conventional local and systemic treatment options.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1028,
+          "end": 1230,
+          "text": "Molecular profiling identified elevated ERBB2 expression at the transcriptomic and/or proteomic level, with HER2 immunohistochemical positivity in approximately 80% and 15% of tumor cells, respectively.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1231,
+          "end": 1398,
+          "text": "The first patient received T-DXd and achieved sustained disease stabilization after an initial mixed radiographic response, with ongoing disease control for 26 months.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1399,
+          "end": 1501,
+          "text": "The second patient initially received temozolomide plus lapatinib but experienced progressive disease.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1502,
+          "end": 1626,
+          "text": "Following treatment with T-DXd disease stabilization was achieved and maintained for 14 months at the most recent follow-up.",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1627,
+          "end": 1778,
+          "text": "Treatment-related hematologic and hepatic toxicities were manageable with supportive measures, dose modification, and temporary treatment interruption.",
+          "hazard_codes": []
+        },
+        {
+          "index": 13,
+          "start": 1779,
+          "end": 1970,
+          "text": "Conclusions These two cases demonstrate durable disease stabilization with T-DXd in heavily pretreated patients with recurrent anaplastic ependymoma and molecular evidence of HER2 activation.",
+          "hazard_codes": []
+        },
+        {
+          "index": 14,
+          "start": 1971,
+          "end": 2167,
+          "text": "The clinical benefit observed, including after failure of lapatinib-based HER2-targeted therapy, supports further investigation of T-DXd in molecularly selected patients with recurrent ependymoma.",
+          "hazard_codes": []
+        },
+        {
+          "index": 15,
+          "start": 2168,
+          "end": 2329,
+          "text": "Comprehensive molecular profiling may help identify patients who could benefit from HER2-directed treatment in this rare and therapeutically challenging disease.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42520572",
+      "pmcid": "PMC13446359",
+      "doi": "10.1016/j.breast.2026.104880",
+      "title": "Cardiotoxicity of newer HER2-Directed therapies in breast cancer: A systematic review and meta-analysis of incidence and comparative risk.",
+      "journal": "Breast (Edinburgh, Scotland)",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Purpose This systematic review and meta-analysis aimed to estimate the incidence and comparative risk of cardiotoxicity associated with newer HER2-targeted therapies compared with conventional trastuzumab-based regimens. It also evaluates the differences across drug classes, clinical subgroups, and monitoring strategies. Materials and methods PubMed, Embase, CENTRAL, and Scopus were searched (2005-2025) for randomized controlled trials (RCTs) and prospective studies reporting cardiac outcomes with HER2-directed therapies. Pooled cardiotoxicity incidence was calculated from single-arm studies and intervention arms of RCTs and risk ratios (RRs) from RCTs using random-effects models. Subgroup analyses were performed by drug class, anthracycline exposure, HER2 category, age, and cardiac monitoring frequency. Certainty of evidence was assessed using GRADE. Results Fifty-eight studies (35,984 patients) were included. Pooled cardiotoxicity incidence was 5.08% (95% CI, 3.37 to 7.58) with left ventricular ejection fraction (LVEF) decline in 4.68% patients, and other cardiac events were each reported in 0.05). Conclusion Newer HER2-directed therapies demonstrate low cardiotoxicity, with rare serious events and no evidence of excess risk compared with conventional trastuzumab-based regimens. These findings support cardiac safety but suggest the need for standardized monitoring and uniform cardiotoxicity definitions.",
+      "abstract_sha256": "d25e698908ddabc65c39eabbff98bdfdcc196f83d0db0357ecdc3be0b809e9aa",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 220,
+          "text": "Purpose This systematic review and meta-analysis aimed to estimate the incidence and comparative risk of cardiotoxicity associated with newer HER2-targeted therapies compared with conventional trastuzumab-based regimens.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 221,
+          "end": 322,
+          "text": "It also evaluates the differences across drug classes, clinical subgroups, and monitoring strategies.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 323,
+          "end": 527,
+          "text": "Materials and methods PubMed, Embase, CENTRAL, and Scopus were searched (2005-2025) for randomized controlled trials (RCTs) and prospective studies reporting cardiac outcomes with HER2-directed therapies.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 528,
+          "end": 689,
+          "text": "Pooled cardiotoxicity incidence was calculated from single-arm studies and intervention arms of RCTs and risk ratios (RRs) from RCTs using random-effects models.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 690,
+          "end": 815,
+          "text": "Subgroup analyses were performed by drug class, anthracycline exposure, HER2 category, age, and cardiac monitoring frequency.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 816,
+          "end": 863,
+          "text": "Certainty of evidence was assessed using GRADE.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 864,
+          "end": 924,
+          "text": "Results Fifty-eight studies (35,984 patients) were included.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 925,
+          "end": 1117,
+          "text": "Pooled cardiotoxicity incidence was 5.08% (95% CI, 3.37 to 7.58) with left ventricular ejection fraction (LVEF) decline in 4.68% patients, and other cardiac events were each reported in 0.05).",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1118,
+          "end": 1301,
+          "text": "Conclusion Newer HER2-directed therapies demonstrate low cardiotoxicity, with rare serious events and no evidence of excess risk compared with conventional trastuzumab-based regimens.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1302,
+          "end": 1428,
+          "text": "These findings support cardiac safety but suggest the need for standardized monitoring and uniform cardiotoxicity definitions.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42967914",
+      "pmcid": "PMC13724669",
+      "doi": "10.1038/s41392-026-02834-x",
+      "title": "Neoadjuvant concurrent or sequential anthracycline-containing chemotherapy and HER2-targeted agents for HER2-positive breast cancer: a randomized phase 2 study (METIS).",
+      "journal": "Signal transduction and targeted therapy",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "The integration of anthracyclines with HER2-targeted agents in neoadjuvant therapy for HER2-positive breast cancer has been limited by cardiotoxicity concerns. This randomized phase II METIS trial (NCT04172259) assessed whether concurrent pegylated liposomal doxorubicin (PLD)-containing chemotherapy plus dual HER2 blockade (trastuzumab/pertuzumab) could improve efficacy without increasing cardiac risk. A total of 156 patients with stage II-III HER2-positive breast cancer were randomized to a PLD-based concurrent regimen or an epirubicin and cyclophosphamide (EC)-based sequential regimen. The PLD-based concurrent group achieved a higher pathological complete response (pCR) rate (67.5% vs. 48.7%; difference, 18.8%; 95% confidence interval [CI], 3.6-34.0; P = 0.033) compared with the EC-based sequential group, with greater benefit in hormone receptor-positive disease (58.7% vs. 36.7%) and stage II tumors (82.1% vs. 48.0%). After a median follow-up of 37.5 months, fewer event-free survival (EFS) events occurred in the PLD-based concurrent group (3 vs. 8), yielding a hazard ratio (HR) of 0.35 (95% CI, 0.09-1.32; P = 0.105). The estimated 3-year EFS rates were 96.0% (95% CI, 88.1-98.7) versus 90.7% (95% CI, 81.5-95.6). Achieving pCR was significantly associated with improved EFS (HR = 0.15; 95% CI, 0.03-0.71; P = 0.006). Cardiac safety was comparable, with no symptomatic cardiac dysfunction and only one grade ≥3 cardiotoxicity in the EC-based sequential group. These findings support PLD-based concurrent therapy with trastuzumab and pertuzumab as an effective and safe neoadjuvant option for high-risk HER2-positive breast cancer, warranting further evaluation in phase III trials.",
+      "abstract_sha256": "69725f7b86ff1f501599e7d0a7be8366201176f89248b062a45331a5dc350c33",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 159,
+          "text": "The integration of anthracyclines with HER2-targeted agents in neoadjuvant therapy for HER2-positive breast cancer has been limited by cardiotoxicity concerns.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 160,
+          "end": 405,
+          "text": "This randomized phase II METIS trial (NCT04172259) assessed whether concurrent pegylated liposomal doxorubicin (PLD)-containing chemotherapy plus dual HER2 blockade (trastuzumab/pertuzumab) could improve efficacy without increasing cardiac risk.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 406,
+          "end": 594,
+          "text": "A total of 156 patients with stage II-III HER2-positive breast cancer were randomized to a PLD-based concurrent regimen or an epirubicin and cyclophosphamide (EC)-based sequential regimen.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 595,
+          "end": 933,
+          "text": "The PLD-based concurrent group achieved a higher pathological complete response (pCR) rate (67.5% vs. 48.7%; difference, 18.8%; 95% confidence interval [CI], 3.6-34.0; P = 0.033) compared with the EC-based sequential group, with greater benefit in hormone receptor-positive disease (58.7% vs. 36.7%) and stage II tumors (82.1% vs. 48.0%).",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 934,
+          "end": 1136,
+          "text": "After a median follow-up of 37.5 months, fewer event-free survival (EFS) events occurred in the PLD-based concurrent group (3 vs. 8), yielding a hazard ratio (HR) of 0.35 (95% CI, 0.09-1.32; P = 0.105).",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 1137,
+          "end": 1232,
+          "text": "The estimated 3-year EFS rates were 96.0% (95% CI, 88.1-98.7) versus 90.7% (95% CI, 81.5-95.6).",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1233,
+          "end": 1336,
+          "text": "Achieving pCR was significantly associated with improved EFS (HR = 0.15; 95% CI, 0.03-0.71; P = 0.006).",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1337,
+          "end": 1478,
+          "text": "Cardiac safety was comparable, with no symptomatic cardiac dysfunction and only one grade ≥3 cardiotoxicity in the EC-based sequential group.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1479,
+          "end": 1700,
+          "text": "These findings support PLD-based concurrent therapy with trastuzumab and pertuzumab as an effective and safe neoadjuvant option for high-risk HER2-positive breast cancer, warranting further evaluation in phase III trials.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42116119",
+      "pmcid": "PMC13334901",
+      "doi": "10.1186/s12906-026-05402-6",
+      "title": "Cardioprotective effects of platycodon grandiflorum granules in HER2-positive early breast cancer patients receiving trastuzumab plus pertuzumab: study protocol for a double blind randomized controlled trial.",
+      "journal": "BMC complementary medicine and therapies",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Background Human epidermal growth factor receptor 2 (HER2)-positive breast cancer is an aggressive subtype. While trastuzumab plus pertuzumab significantly improves outcomes, cardiotoxicity remains a major limitation. Traditional Chinese Medicine (TCM) posits that Platycodon grandiflorus A. DC. (PG) may offer cardioprotection by addressing \"Qi deficiency\" and \"blood stasis\". This study aims to investigate the efficacy and safety of PG granules (PGG) in preventing anti-HER2 therapy-associated cardiotoxicity. Method In this double-blind, randomized, placebo-controlled trial, approximately 120 patients with HER2-positive early breast cancer initiating trastuzumab and pertuzumab will be randomly assigned (1:1) to receive either PGG or placebo granules for 18 weeks (6 cycles of 3 weeks). The primary outcome is left ventricular ejection fraction (LVEF) measured within 3 days after completing anti-HER2 therapy. Secondary outcomes include: (1) incidence of cardiotoxicity (LVEF decline to 10% drop from baseline), (2) changes in left ventricular global longitudinal strain (GLS), (3) levels of B-type natriuretic peptide (BNP) and troponin I (TnI), (4) incidence of trastuzumab plus pertuzumab interruption due to cardiotoxicity, and (5) event-free survival (EFS) and overall survival (OS). Safety will be monitored according to NCI-CTCAE v4.03. Discussion This is the first clinical trial evaluating PG for preventing cardiotoxicity induced by trastuzumab plus pertuzumab in HER2-positive early breast cancer. Results will provide essential pilot data for future larger studies on integrative cardioprotective strategies. Trial registration Chinese Clinical Trial Registry (ChiCTR2200061011).",
+      "abstract_sha256": "4e3a653e457a52390bb6ba8358a0b8f7042641a6675511594a19842348e3d77c",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 107,
+          "text": "Background Human epidermal growth factor receptor 2 (HER2)-positive breast cancer is an aggressive subtype.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 108,
+          "end": 217,
+          "text": "While trastuzumab plus pertuzumab significantly improves outcomes, cardiotoxicity remains a major limitation.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 218,
+          "end": 291,
+          "text": "Traditional Chinese Medicine (TCM) posits that Platycodon grandiflorus A.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 292,
+          "end": 295,
+          "text": "DC.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 296,
+          "end": 377,
+          "text": "(PG) may offer cardioprotection by addressing \"Qi deficiency\" and \"blood stasis\".",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 378,
+          "end": 512,
+          "text": "This study aims to investigate the efficacy and safety of PG granules (PGG) in preventing anti-HER2 therapy-associated cardiotoxicity.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 513,
+          "end": 793,
+          "text": "Method In this double-blind, randomized, placebo-controlled trial, approximately 120 patients with HER2-positive early breast cancer initiating trastuzumab and pertuzumab will be randomly assigned (1:1) to receive either PGG or placebo granules for 18 weeks (6 cycles of 3 weeks).",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 794,
+          "end": 917,
+          "text": "The primary outcome is left ventricular ejection fraction (LVEF) measured within 3 days after completing anti-HER2 therapy.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 918,
+          "end": 1296,
+          "text": "Secondary outcomes include: (1) incidence of cardiotoxicity (LVEF decline to 10% drop from baseline), (2) changes in left ventricular global longitudinal strain (GLS), (3) levels of B-type natriuretic peptide (BNP) and troponin I (TnI), (4) incidence of trastuzumab plus pertuzumab interruption due to cardiotoxicity, and (5) event-free survival (EFS) and overall survival (OS).",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1297,
+          "end": 1351,
+          "text": "Safety will be monitored according to NCI-CTCAE v4.03.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1352,
+          "end": 1516,
+          "text": "Discussion This is the first clinical trial evaluating PG for preventing cardiotoxicity induced by trastuzumab plus pertuzumab in HER2-positive early breast cancer.",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1517,
+          "end": 1628,
+          "text": "Results will provide essential pilot data for future larger studies on integrative cardioprotective strategies.",
+          "hazard_codes": []
+        },
+        {
+          "index": 13,
+          "start": 1629,
+          "end": 1699,
+          "text": "Trial registration Chinese Clinical Trial Registry (ChiCTR2200061011).",
+          "hazard_codes": []
+        }
+      ]
+    }
+  ],
+  "pack_sha256": "7c9badf4430dba01a4207da9b06d69536fb9ffe33f7e6ee97095ba1baf93c727"
+}

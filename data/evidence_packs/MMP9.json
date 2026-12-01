@@ -1,0 +1,831 @@
+{
+  "symbol": "MMP9",
+  "approved_name": "matrix metallopeptidase 9",
+  "ensembl_id": "ENSG00000100985",
+  "uniprot_id": "P14780",
+  "therapeutic_area": "Oncology",
+  "primary_disease_id": "MONDO_0005036",
+  "primary_disease_name": "gastric adenocarcinoma",
+  "clinical_context": "Evaluate MMP9 inhibition via selective antibody or small molecule in gastric adenocarcinoma and solid tumors.",
+  "opentargets": {
+    "overall_association_score": 0.3692,
+    "genetic_association_score": 0.0,
+    "datatype_scores": {
+      "literature": 0.3623,
+      "clinical": 0.5893
+    },
+    "top_associated_diseases": [
+      {
+        "disease_id": "MONDO_0015177",
+        "disease_name": "metaphyseal anadysplasia",
+        "score": 0.6744
+      },
+      {
+        "disease_id": "MONDO_0005502",
+        "disease_name": "dengue disease",
+        "score": 0.4777
+      },
+      {
+        "disease_id": "MONDO_0005011",
+        "disease_name": "Crohn disease",
+        "score": 0.4377
+      },
+      {
+        "disease_id": "MONDO_0011385",
+        "disease_name": "intervertebral disk degenerative disorder",
+        "score": 0.3801
+      },
+      {
+        "disease_id": "MONDO_0005233",
+        "disease_name": "non-small cell lung carcinoma",
+        "score": 0.3754
+      }
+    ],
+    "tractability": {
+      "small_molecule": true,
+      "antibody": true,
+      "protac": true,
+      "other_modalities": false,
+      "active_labels": [
+        "SM:Advanced Clinical",
+        "SM:Structure with Ligand",
+        "SM:High-Quality Ligand",
+        "SM:High-Quality Pocket",
+        "SM:Druggable Family",
+        "AB:Advanced Clinical",
+        "AB:UniProt loc high conf",
+        "AB:GO CC high conf",
+        "AB:UniProt SigP or TMHMM",
+        "PR:Half-life Data",
+        "PR:Small Molecule Binder"
+      ]
+    },
+    "safety_liabilities": [
+      {
+        "event": "regulation of catalytic activity",
+        "datasource": "ToxCast",
+        "biosamples": [],
+        "effects": []
+      },
+      {
+        "event": "regulation of gene expression",
+        "datasource": "ToxCast",
+        "biosamples": [
+          "keratinocytes and foreskin fibroblasts"
+        ],
+        "effects": []
+      }
+    ],
+    "drug_warnings": [],
+    "has_safety_signal": true,
+    "known_drugs_count": 5,
+    "max_clinical_phase": 3,
+    "raw_opentargets_max_phase": 3,
+    "clinical_candidates": [
+      {
+        "drug_name": "ANDECALIXIMAB",
+        "chembl_id": "CHEMBL3833374",
+        "drug_type": "Antibody",
+        "max_stage": "PHASE_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2_3",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Discontinuation of development for this indication"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Study was terminated by sponsor and decision was not due to any safety signals."
+          }
+        ]
+      },
+      {
+        "drug_name": "REBIMASTAT",
+        "chembl_id": "CHEMBL76222",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          }
+        ]
+      },
+      {
+        "drug_name": "MARIMASTAT",
+        "chembl_id": "CHEMBL279785",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": []
+      },
+      {
+        "drug_name": "AZD-1236",
+        "chembl_id": "CHEMBL4297352",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_2",
+        "phase_num": 2,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2",
+            "status": "WITHDRAWN",
+            "categories": [],
+            "why_stopped": ""
+          }
+        ]
+      },
+      {
+        "drug_name": "CTS-1027",
+        "chembl_id": "CHEMBL440498",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_2",
+        "phase_num": 2,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Safety_Sideeffects"
+            ],
+            "why_stopped": "Risk-benefit ratio"
+          }
+        ]
+      }
+    ],
+    "clinical_trials": [],
+    "source_sha256": "02df10882d185ce32f7aa12a20f0d0ef1ddda84982ef7196b80b1f1cf2743e53"
+  },
+  "gnomad": {
+    "pli": 0.0,
+    "loeuf": 1.1613,
+    "missense_z": 0.4098,
+    "oe_lof": 0.9558,
+    "constraint_source": "gnomAD_v4",
+    "high_lof_intolerance": false,
+    "source_sha256": "648d269f9ebc23a0317f6495eec71a0e10f94b1d5633c716677f559834a52dcb"
+  },
+  "expression": {
+    "rna_tissue_specificity": "Group enriched",
+    "rna_tissue_distribution": "Detected in many",
+    "protein_classes": [
+      "Cancer-related genes",
+      "Candidate cardiovascular disease genes",
+      "Disease related genes",
+      "Enzymes",
+      "Human disease related genes",
+      "Plasma proteins",
+      "Potential drug targets",
+      "Predicted secreted proteins"
+    ],
+    "subcellular_locations": [
+      "Cytosol"
+    ],
+    "vital_organ_tpm": {
+      "bone_marrow_blood": 597.8,
+      "liver": 1.08,
+      "small_intestine": 4.56,
+      "kidney": 0.96,
+      "brain": 0.33,
+      "heart": 0.74,
+      "lung": 20.26
+    },
+    "vital_organ_proteomics": {
+      "heart": 2495.87,
+      "brain": 17499.0,
+      "lung": 218364.38,
+      "bone_marrow_blood": 1287025.33,
+      "liver": 29427.88,
+      "kidney": 426.84
+    },
+    "vital_organ_red_flags": [
+      "high_bone_marrow_blood_rna_tpm:597.8"
+    ],
+    "source_sha256": "1af83554847be01a730b04956cc1a5c4d95fdc1acc1755eee82fddb8ecb54558"
+  },
+  "mechanism": {
+    "function_summary": "Matrix metalloproteinase that plays an essential role in local proteolysis of the extracellular matrix and in leukocyte migration (PubMed:12879005, PubMed:1480034, PubMed:2551898). Could play a role in bone osteoclastic resorption (By similarity). Cleaves KiSS1 at a Gly-|-Leu bond (PubMed:12879005). Cleaves NINJ1 to generate the Secreted ninjurin-1 form (PubMed:32883094). Cleaves type IV and type V collagen into large C-terminal three quarter fragments and shorter N-terminal one quarter fragments (PubMed:1480034). Degrades fibronectin but not laminin or Pz-peptide",
+    "reactome_pathways": [
+      {
+        "pathway_id": "R-HSA-2022090",
+        "name": "Assembly of collagen fibrils and other multimeric structures",
+        "top_level": "Extracellular matrix organization"
+      },
+      {
+        "pathway_id": "R-HSA-1433557",
+        "name": "Signaling by SCF-KIT",
+        "top_level": "Signal Transduction"
+      },
+      {
+        "pathway_id": "R-HSA-9009391",
+        "name": "Extra-nuclear estrogen signaling",
+        "top_level": "Signal Transduction"
+      },
+      {
+        "pathway_id": "R-HSA-6798695",
+        "name": "Neutrophil degranulation",
+        "top_level": "Immune System"
+      },
+      {
+        "pathway_id": "R-HSA-1592389",
+        "name": "Activation of Matrix Metalloproteinases",
+        "top_level": "Extracellular matrix organization"
+      },
+      {
+        "pathway_id": "R-HSA-9918481",
+        "name": "Dengue Virus-Host Interactions",
+        "top_level": "Disease"
+      },
+      {
+        "pathway_id": "R-HSA-6785807",
+        "name": "Interleukin-4 and Interleukin-13 signaling",
+        "top_level": "Immune System"
+      },
+      {
+        "pathway_id": "R-HSA-1474228",
+        "name": "Degradation of the extracellular matrix",
+        "top_level": "Extracellular matrix organization"
+      }
+    ],
+    "string_interactors": [
+      {
+        "partner_symbol": "TIMP1",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "NFKB1",
+        "score": 0.995
+      },
+      {
+        "partner_symbol": "TGFB1",
+        "score": 0.991
+      },
+      {
+        "partner_symbol": "MMP3",
+        "score": 0.99
+      },
+      {
+        "partner_symbol": "MMP2",
+        "score": 0.989
+      },
+      {
+        "partner_symbol": "RELA",
+        "score": 0.989
+      }
+    ],
+    "source_sha256": "1c5c8052b2e3b5301051360de823cec275be6ee716ab41746a9bc4099dfa03ce"
+  },
+  "literature": [
+    {
+      "pmid": "42706318",
+      "pmcid": "PMC13550496",
+      "doi": "10.1038/s41598-026-65091-6",
+      "title": "A protein-small molecule conjugate as a bispecific inhibitor of proteases implicated in cancer metastasis.",
+      "journal": "Scientific reports",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Matrix metalloproteinase-9 (MMP-9) and kallikrein 6 (KLK6) are key extracellular proteases implicated in metastatic progression. In colorectal and pancreatic cancers, their overexpression correlates with aggressive disease and poor prognosis, making them attractive therapeutic targets. While monospecific inhibition of either protease shows limited efficacy, simultaneous dual inhibition has not yet been explored as a strategy to block metastasis. To address the lack of an efficient inhibitor of the above metastatic cancers, we prepared a bispecific inhibitor by the site-specific conjugation, via click chemistry, of a selective inhibitor of MMP-9 to a small molecule specifically inhibiting KLK6; the inhibitor comprised the N-terminal domain of tissue inhibitor of metalloproteinases 2 (N-TIMP2), bearing the non-canonical amino acid propargyl lysine (PrK), conjugated to a small molecule known as DKFZ-938. The bispecific inhibitor, thus designated N-TIMP2 PrK -DKFZ-938, exhibited inhibitory activity against purified KLK6 and both purified and cellular MMP9 in the absence and presence of KLK6. Functional assays of the bispecific inhibitor in HCT-116, PANC-1, and CAPAN-2 cancer cell lines expressing both MMP-9 and KLK6 demonstrated dose-dependent inhibition of migration and invasion that outperformed the respective monospecific inhibitors, alone or in admixture, without affecting cell viability. These results thus show N-TIMP2 PrK -DKFZ-938 to be a promising dual-targeting therapeutic prototype, providing simultaneous inhibition of two proteases that cooperatively drive metastasis.",
+      "abstract_sha256": "326cad5e114adfd83727784c2a52b2acb930d0fa6c018b768c77fca412c17d62",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 128,
+          "text": "Matrix metalloproteinase-9 (MMP-9) and kallikrein 6 (KLK6) are key extracellular proteases implicated in metastatic progression.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 129,
+          "end": 286,
+          "text": "In colorectal and pancreatic cancers, their overexpression correlates with aggressive disease and poor prognosis, making them attractive therapeutic targets.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 287,
+          "end": 449,
+          "text": "While monospecific inhibition of either protease shows limited efficacy, simultaneous dual inhibition has not yet been explored as a strategy to block metastasis.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 450,
+          "end": 914,
+          "text": "To address the lack of an efficient inhibitor of the above metastatic cancers, we prepared a bispecific inhibitor by the site-specific conjugation, via click chemistry, of a selective inhibitor of MMP-9 to a small molecule specifically inhibiting KLK6; the inhibitor comprised the N-terminal domain of tissue inhibitor of metalloproteinases 2 (N-TIMP2), bearing the non-canonical amino acid propargyl lysine (PrK), conjugated to a small molecule known as DKFZ-938.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 915,
+          "end": 1104,
+          "text": "The bispecific inhibitor, thus designated N-TIMP2 PrK -DKFZ-938, exhibited inhibitory activity against purified KLK6 and both purified and cellular MMP9 in the absence and presence of KLK6.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 1105,
+          "end": 1411,
+          "text": "Functional assays of the bispecific inhibitor in HCT-116, PANC-1, and CAPAN-2 cancer cell lines expressing both MMP-9 and KLK6 demonstrated dose-dependent inhibition of migration and invasion that outperformed the respective monospecific inhibitors, alone or in admixture, without affecting cell viability.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1412,
+          "end": 1601,
+          "text": "These results thus show N-TIMP2 PrK -DKFZ-938 to be a promising dual-targeting therapeutic prototype, providing simultaneous inhibition of two proteases that cooperatively drive metastasis.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "40409544",
+      "pmcid": "PMC12206030",
+      "doi": "10.1016/j.jbc.2025.110258",
+      "title": "Directed evolution of metalloproteinase inhibitor TIMP-1 for selective inhibition of MMP-9 exploits catalytic and fibronectin domain interactions.",
+      "journal": "The Journal of biological chemistry",
+      "pub_year": 2025,
+      "is_open_access": true,
+      "abstract_text": "Matrix metalloproteinase-9 (MMP-9) is a critical enzyme involved in extracellular matrix degradation and is strongly implicated in many diseases, including triple-negative breast cancer and other poor prognosis cancers. Selective inhibition of MMP-9 is therefore a promising therapeutic strategy. However, development of MMP inhibitors has been hindered by challenges in achieving specificity, with past efforts failing in clinical trials due to off-target effects and associated toxicity. Here, we present a novel approach to overcoming these challenges by engineering tissue inhibitor of metalloproteinases-1 (TIMP-1), a natural broad-spectrum MMP inhibitor, to achieve enhanced specificity and affinity for MMP-9. We demonstrate that TIMP-1 can be strategically engineered to selectively inhibit MMP-9 through modulating interactions not only with the catalytic domain but also with the unique fibronectin (FN) domains. By leveraging yeast surface display with strategic library design, we identified TIMP-1 variants that exploit multiple surface epitopes to optimize interactions with both the catalytic and FN domains of MMP-9. Molecular dynamics simulations further suggest how modifications in the N-terminal and C-terminal domains of TIMP-1 drive these selective interactions. The top engineered TIMP-1 variant exhibited significantly improved selectivity for MMP-9 in a manner dependent upon novel interactions with the FN domains, as validated through inhibition kinetics. This variant also demonstrated potent inhibition of MMP-9-driven triple-negative breast cancer cell invasiveness, underscoring the therapeutic potential of this approach. Our study highlights the versatility of TIMP-1 as a scaffold that can be optimized for highly selective MMP inhibition, providing new avenues for the development of targeted therapies.",
+      "abstract_sha256": "499c8c0a1a5065fd923a1c08e33df8ce1ba421b9104e62c92e41d5c06f093570",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 219,
+          "text": "Matrix metalloproteinase-9 (MMP-9) is a critical enzyme involved in extracellular matrix degradation and is strongly implicated in many diseases, including triple-negative breast cancer and other poor prognosis cancers.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 220,
+          "end": 296,
+          "text": "Selective inhibition of MMP-9 is therefore a promising therapeutic strategy.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 297,
+          "end": 489,
+          "text": "However, development of MMP inhibitors has been hindered by challenges in achieving specificity, with past efforts failing in clinical trials due to off-target effects and associated toxicity.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 490,
+          "end": 716,
+          "text": "Here, we present a novel approach to overcoming these challenges by engineering tissue inhibitor of metalloproteinases-1 (TIMP-1), a natural broad-spectrum MMP inhibitor, to achieve enhanced specificity and affinity for MMP-9.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 717,
+          "end": 922,
+          "text": "We demonstrate that TIMP-1 can be strategically engineered to selectively inhibit MMP-9 through modulating interactions not only with the catalytic domain but also with the unique fibronectin (FN) domains.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 923,
+          "end": 1132,
+          "text": "By leveraging yeast surface display with strategic library design, we identified TIMP-1 variants that exploit multiple surface epitopes to optimize interactions with both the catalytic and FN domains of MMP-9.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1133,
+          "end": 1284,
+          "text": "Molecular dynamics simulations further suggest how modifications in the N-terminal and C-terminal domains of TIMP-1 drive these selective interactions.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1285,
+          "end": 1482,
+          "text": "The top engineered TIMP-1 variant exhibited significantly improved selectivity for MMP-9 in a manner dependent upon novel interactions with the FN domains, as validated through inhibition kinetics.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1483,
+          "end": 1653,
+          "text": "This variant also demonstrated potent inhibition of MMP-9-driven triple-negative breast cancer cell invasiveness, underscoring the therapeutic potential of this approach.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1654,
+          "end": 1838,
+          "text": "Our study highlights the versatility of TIMP-1 as a scaffold that can be optimized for highly selective MMP inhibition, providing new avenues for the development of targeted therapies.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42157512",
+      "pmcid": "PMC13326535",
+      "doi": "10.1111/febs.70585",
+      "title": "When proteases reshape barriers: Basement membrane remodelling in development, wound healing and tumour progression.",
+      "journal": "The FEBS journal",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Basement membranes (BMs) are dynamic extracellular matrices whose remodelling controls tissue morphogenesis, regeneration and malignant progression. This review examines how a shared protease- and extracellular matrix (ECM)-based machinery reshapes laminin- and collagen IV-rich BMs during development and wound repair, and how the altered levels, localisation and regulation of these components drive cancer invasion. In development, patterned BM thinning, perforation and stiffening driven by MMPs, MT-MMPs, ADAMTS proteases and nonproteolytic regulators generate gradients that guide branching, tissue elongation and axis formation. In cutaneous wound healing, many of the same proteases (including MMP-1, MMP-9, MT1-MMP, stromelysins, serine proteases and cathepsins) act in transient, spatially restricted patterns so that keratinocytes remodel a provisional matrix at the wound edge and then rebuild a mature dermal-epidermal BM. By contrast, in carcinomas, invadopodia enriched in MT1-MMP, MMP-2, MMP-9 and related proteases concentrate pericellular proteolysis to perforate BMs, while collagen IV 'escape tracks' and laminin-derived cryptic fragments promote proliferation, survival, epithelial-mesenchymal transition and angiogenesis. Finally, we highlight emerging therapeutic strategies, including isoform- and site-selective protease inhibitors and protease-responsive or protease-modulating biomaterials, that seek to locally rebalance this protease-ECM programme to restore BM integrity in chronic wounds and limit invasive growth in cancer.",
+      "abstract_sha256": "047ed5292b62157d59581dc7e5fc748780da7e5f55cc60b395a683e698af0920",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 148,
+          "text": "Basement membranes (BMs) are dynamic extracellular matrices whose remodelling controls tissue morphogenesis, regeneration and malignant progression.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 149,
+          "end": 418,
+          "text": "This review examines how a shared protease- and extracellular matrix (ECM)-based machinery reshapes laminin- and collagen IV-rich BMs during development and wound repair, and how the altered levels, localisation and regulation of these components drive cancer invasion.",
+          "hazard_codes": [
+            "line_end_hyphenation"
+          ]
+        },
+        {
+          "index": 3,
+          "start": 419,
+          "end": 635,
+          "text": "In development, patterned BM thinning, perforation and stiffening driven by MMPs, MT-MMPs, ADAMTS proteases and nonproteolytic regulators generate gradients that guide branching, tissue elongation and axis formation.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 636,
+          "end": 935,
+          "text": "In cutaneous wound healing, many of the same proteases (including MMP-1, MMP-9, MT1-MMP, stromelysins, serine proteases and cathepsins) act in transient, spatially restricted patterns so that keratinocytes remodel a provisional matrix at the wound edge and then rebuild a mature dermal-epidermal BM.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 936,
+          "end": 1243,
+          "text": "By contrast, in carcinomas, invadopodia enriched in MT1-MMP, MMP-2, MMP-9 and related proteases concentrate pericellular proteolysis to perforate BMs, while collagen IV 'escape tracks' and laminin-derived cryptic fragments promote proliferation, survival, epithelial-mesenchymal transition and angiogenesis.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 1244,
+          "end": 1555,
+          "text": "Finally, we highlight emerging therapeutic strategies, including isoform- and site-selective protease inhibitors and protease-responsive or protease-modulating biomaterials, that seek to locally rebalance this protease-ECM programme to restore BM integrity in chronic wounds and limit invasive growth in cancer.",
+          "hazard_codes": [
+            "line_end_hyphenation"
+          ]
+        }
+      ]
+    },
+    {
+      "pmid": "14970856",
+      "pmcid": "PMC2410175",
+      "doi": "10.1038/sj.bjc.6601594",
+      "title": "A phase I and pharmacological study of the matrix metalloproteinase inhibitor BB-3644 in patients with solid tumours.",
+      "journal": "British journal of cancer",
+      "pub_year": 2004,
+      "is_open_access": true,
+      "abstract_text": "BB-3644 is an oral, broad-spectrum matrix metalloproteinase inhibitor (MMPI) structurally related to marimastat and BB-94. It is also >10-fold more active than marimastat in inhibiting the processing of cell-bound TNF-alpha. Preclinical studies suggested a favourable toxicity profile when compared to marimastat, and therefore it was selected for clinical evaluation. Patients with advanced solid tumours against which established treatments had failed, or for which no satisfactory treatment exists and of good performance status, were eligible. Treatment consisted of twice daily (bd) oral BB-3644 for 84 days. The initial dose was 5 mg bd, and subsequent cohorts were treated with 10, 20 and 30 mg bd. In all, 22 patients were enrolled. The dose-limiting toxicity (DLT) was musculoskeletal pain. For 28 days of treatment with BB-3644, 20 mg bd was the maximum tolerated dose (MTD), as at 30 mg bd, six of nine patients developed significant musculoskeletal toxicity by day 28. Following chronic oral dosing (>28 days) with BB-3644, three of five patients treated at 10 mg bd developed musculoskeletal DLT by day 84, defining the MTD as 5 mg bd. As dose-limiting musculoskeletal toxicity was encountered at doses of BB-3644 unlikely to provide an advantage over currently available MMPIs, further evaluation is not recommended.",
+      "abstract_sha256": "542e6d6dc45438ed331ccf15262a0d6d8621007c1709a76a264ab08e91a875a6",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 122,
+          "text": "BB-3644 is an oral, broad-spectrum matrix metalloproteinase inhibitor (MMPI) structurally related to marimastat and BB-94.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 123,
+          "end": 224,
+          "text": "It is also >10-fold more active than marimastat in inhibiting the processing of cell-bound TNF-alpha.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 225,
+          "end": 368,
+          "text": "Preclinical studies suggested a favourable toxicity profile when compared to marimastat, and therefore it was selected for clinical evaluation.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 369,
+          "end": 547,
+          "text": "Patients with advanced solid tumours against which established treatments had failed, or for which no satisfactory treatment exists and of good performance status, were eligible.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 548,
+          "end": 613,
+          "text": "Treatment consisted of twice daily (bd) oral BB-3644 for 84 days.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 614,
+          "end": 705,
+          "text": "The initial dose was 5 mg bd, and subsequent cohorts were treated with 10, 20 and 30 mg bd.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 706,
+          "end": 740,
+          "text": "In all, 22 patients were enrolled.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 741,
+          "end": 799,
+          "text": "The dose-limiting toxicity (DLT) was musculoskeletal pain.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 800,
+          "end": 980,
+          "text": "For 28 days of treatment with BB-3644, 20 mg bd was the maximum tolerated dose (MTD), as at 30 mg bd, six of nine patients developed significant musculoskeletal toxicity by day 28.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 981,
+          "end": 1148,
+          "text": "Following chronic oral dosing (>28 days) with BB-3644, three of five patients treated at 10 mg bd developed musculoskeletal DLT by day 84, defining the MTD as 5 mg bd.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1149,
+          "end": 1330,
+          "text": "As dose-limiting musculoskeletal toxicity was encountered at doses of BB-3644 unlikely to provide an advantage over currently available MMPIs, further evaluation is not recommended.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "12107836",
+      "pmcid": "PMC2376102",
+      "doi": "10.1038/sj.bjc.6600446",
+      "title": "A double-blind placebo-controlled, randomised study comparing gemcitabine and marimastat with gemcitabine and placebo as first line therapy in patients with advanced pancreatic cancer.",
+      "journal": "British journal of cancer",
+      "pub_year": 2002,
+      "is_open_access": true,
+      "abstract_text": "Pancreatic cancer is the fifth most common cause of cancer death in the western world and the prognosis for unresectable disease remains poor. Recent advances in conventional chemotherapy and the development of novel 'molecular' treatment strategies with different toxicity profiles warrant investigation as combination treatment strategies. This randomised study in pancreatic cancer compares marimastat (orally administered matrix metalloproteinase inhibitor) in combination with gemcitabine to gemcitabine alone. Two hundred and thirty-nine patients with unresectable pancreatic cancer were randomised to receive gemcitabine (1000 mg m(-2)) in combination with either marimastat or placebo. The primary end-point was survival. Objective tumour response and duration of response, time to treatment failure and disease progression, quality of life and safety were also assessed. There was no significant difference in survival between gemcitabine and marimastat and gemcitabine and placebo (P=0.95 log-rank test). Median survival times were 165.5 and 164 days and 1-year survival was 18% and 17% respectively. There were no significant differences in overall response rates (11 and 16% respectively), progression-free survival (P=0.68 log-rank test) or time to treatment failure (P=0.70 log-rank test) between the treatment arms. The gemcitabine and marimastat combination was well tolerated with only 2.5% of patients withdrawn due to presumed marimastat toxicity. Grade 3 or 4 musculoskeletal toxicities were reported in only 4% of the marimastat treated patients, although 59% of marimastat treated patients reported some musculoskeletal events. The results of this study provide no evidence to support a combination of marimastat with gemcitabine in patients with advanced pancreatic cancer. The combination of marimastat with gemcitabine was well tolerated. Further studies of marimastat as a maintenance treatment following a response or stable disease on gemcitabine may be justified.",
+      "abstract_sha256": "fe785871bf68968ed23b475adc577f44623bfee4b4de05380a8e04731406a4e2",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 142,
+          "text": "Pancreatic cancer is the fifth most common cause of cancer death in the western world and the prognosis for unresectable disease remains poor.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 143,
+          "end": 341,
+          "text": "Recent advances in conventional chemotherapy and the development of novel 'molecular' treatment strategies with different toxicity profiles warrant investigation as combination treatment strategies.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 342,
+          "end": 515,
+          "text": "This randomised study in pancreatic cancer compares marimastat (orally administered matrix metalloproteinase inhibitor) in combination with gemcitabine to gemcitabine alone.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 516,
+          "end": 693,
+          "text": "Two hundred and thirty-nine patients with unresectable pancreatic cancer were randomised to receive gemcitabine (1000 mg m(-2)) in combination with either marimastat or placebo.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 694,
+          "end": 729,
+          "text": "The primary end-point was survival.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 730,
+          "end": 879,
+          "text": "Objective tumour response and duration of response, time to treatment failure and disease progression, quality of life and safety were also assessed.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 880,
+          "end": 1014,
+          "text": "There was no significant difference in survival between gemcitabine and marimastat and gemcitabine and placebo (P=0.95 log-rank test).",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1015,
+          "end": 1110,
+          "text": "Median survival times were 165.5 and 164 days and 1-year survival was 18% and 17% respectively.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1111,
+          "end": 1330,
+          "text": "There were no significant differences in overall response rates (11 and 16% respectively), progression-free survival (P=0.68 log-rank test) or time to treatment failure (P=0.70 log-rank test) between the treatment arms.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1331,
+          "end": 1466,
+          "text": "The gemcitabine and marimastat combination was well tolerated with only 2.5% of patients withdrawn due to presumed marimastat toxicity.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1467,
+          "end": 1649,
+          "text": "Grade 3 or 4 musculoskeletal toxicities were reported in only 4% of the marimastat treated patients, although 59% of marimastat treated patients reported some musculoskeletal events.",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1650,
+          "end": 1796,
+          "text": "The results of this study provide no evidence to support a combination of marimastat with gemcitabine in patients with advanced pancreatic cancer.",
+          "hazard_codes": []
+        },
+        {
+          "index": 13,
+          "start": 1797,
+          "end": 1863,
+          "text": "The combination of marimastat with gemcitabine was well tolerated.",
+          "hazard_codes": []
+        },
+        {
+          "index": 14,
+          "start": 1864,
+          "end": 1992,
+          "text": "Further studies of marimastat as a maintenance treatment following a response or stable disease on gemcitabine may be justified.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "12085177",
+      "pmcid": "PMC2375430",
+      "doi": "10.1038/sj.bjc.6600310",
+      "title": "Marimastat as maintenance therapy for patients with advanced gastric cancer: a randomised trial.",
+      "journal": "British journal of cancer",
+      "pub_year": 2002,
+      "is_open_access": true,
+      "abstract_text": "This randomised, double-blind, placebo-controlled study was designed to evaluate the ability of the orally administered matrix metalloproteinase inhibitor, marimastat, to prolong survival in patients with non-resectable gastric and gastro-oesophageal adenocarcinoma. Three hundred and sixty-nine patients with histological proof of adenocarcinoma, who had received no more than a single regimen of 5-fluorouracil-based chemotherapy, were randomised to receive either marimastat (10 mg b.d.) or placebo. Patients were treated for as long as was tolerable. The primary endpoint was overall survival with secondary endpoints of time to disease progression and quality of life. At the point of protocol-defined study completion (85% mortality in the placebo arm) there was a modest difference in survival in the intention-to-treat population in favour of marimastat (P=0.07 log-rank test, hazard ratio=1.23 (95% confidence interval 0.98-1.55)). This survival benefit was maintained over a further 2 years of follow-up (P=0.024, hazard ratio=1.27 (1.03-1.57)). The median survival was 138 days for placebo and 160 days for marimastat, with 2-year survival of 3% and 9% respectively. A significant survival benefit was identified at study completion in the pre-defined sub-group of 123 patients who had received prior chemotherapy (P=0.045, hazard ratio=1.53 (1.00-2.34)). This benefit increased with 2 years additional follow-up (P=0.006, hazard ratio=1.68 (1.16-2.44)), with 2-year survival of 5% and 18% respectively. Progression-free survival was also significantly longer for patients receiving marimastat compared to placebo (P=0.009, hazard ratio=1.32 (1.07-1.63)). Marimastat treatment was associated with the development of musculoskeletal pain and inflammation. Events of anaemia, abdominal pain, jaundice and weight loss were more common in the placebo arm. This is one of the first demonstrations of a therapeutic benefit for a matrix metalloproteinase inhibitor in cancer patients. The greatest benefit was observed in patients who had previously received chemotherapy. A further randomised study of marimastat in these patients is warranted.",
+      "abstract_sha256": "85c3d9c3fa5055f893084bb1a4713a9cf9ac5b4318d24253bf7f41895b4d07d2",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 266,
+          "text": "This randomised, double-blind, placebo-controlled study was designed to evaluate the ability of the orally administered matrix metalloproteinase inhibitor, marimastat, to prolong survival in patients with non-resectable gastric and gastro-oesophageal adenocarcinoma.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 267,
+          "end": 502,
+          "text": "Three hundred and sixty-nine patients with histological proof of adenocarcinoma, who had received no more than a single regimen of 5-fluorouracil-based chemotherapy, were randomised to receive either marimastat (10 mg b.d.) or placebo.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 503,
+          "end": 554,
+          "text": "Patients were treated for as long as was tolerable.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 555,
+          "end": 673,
+          "text": "The primary endpoint was overall survival with secondary endpoints of time to disease progression and quality of life.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 674,
+          "end": 940,
+          "text": "At the point of protocol-defined study completion (85% mortality in the placebo arm) there was a modest difference in survival in the intention-to-treat population in favour of marimastat (P=0.07 log-rank test, hazard ratio=1.23 (95% confidence interval 0.98-1.55)).",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 941,
+          "end": 1055,
+          "text": "This survival benefit was maintained over a further 2 years of follow-up (P=0.024, hazard ratio=1.27 (1.03-1.57)).",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1056,
+          "end": 1177,
+          "text": "The median survival was 138 days for placebo and 160 days for marimastat, with 2-year survival of 3% and 9% respectively.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1178,
+          "end": 1366,
+          "text": "A significant survival benefit was identified at study completion in the pre-defined sub-group of 123 patients who had received prior chemotherapy (P=0.045, hazard ratio=1.53 (1.00-2.34)).",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1367,
+          "end": 1514,
+          "text": "This benefit increased with 2 years additional follow-up (P=0.006, hazard ratio=1.68 (1.16-2.44)), with 2-year survival of 5% and 18% respectively.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1515,
+          "end": 1666,
+          "text": "Progression-free survival was also significantly longer for patients receiving marimastat compared to placebo (P=0.009, hazard ratio=1.32 (1.07-1.63)).",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1667,
+          "end": 1765,
+          "text": "Marimastat treatment was associated with the development of musculoskeletal pain and inflammation.",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1766,
+          "end": 1862,
+          "text": "Events of anaemia, abdominal pain, jaundice and weight loss were more common in the placebo arm.",
+          "hazard_codes": []
+        },
+        {
+          "index": 13,
+          "start": 1863,
+          "end": 1988,
+          "text": "This is one of the first demonstrations of a therapeutic benefit for a matrix metalloproteinase inhibitor in cancer patients.",
+          "hazard_codes": []
+        },
+        {
+          "index": 14,
+          "start": 1989,
+          "end": 2076,
+          "text": "The greatest benefit was observed in patients who had previously received chemotherapy.",
+          "hazard_codes": []
+        },
+        {
+          "index": 15,
+          "start": 2077,
+          "end": 2149,
+          "text": "A further randomised study of marimastat in these patients is warranted.",
+          "hazard_codes": []
+        }
+      ]
+    }
+  ],
+  "pack_sha256": "46439370c91f75b5552aaf4b531cb9223bfdfc1aec17db63458fb58d5bf8aa7b"
+}

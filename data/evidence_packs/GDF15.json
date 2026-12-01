@@ -1,0 +1,644 @@
+{
+  "symbol": "GDF15",
+  "approved_name": "growth differentiation factor 15",
+  "ensembl_id": "ENSG00000130513",
+  "uniprot_id": "Q99988",
+  "therapeutic_area": "Cardiometabolic",
+  "primary_disease_id": "MONDO_0011122",
+  "primary_disease_name": "obesity disorder",
+  "clinical_context": "Evaluate GDF15-GFRAL pathway modulation (neutralization in cachexia vs agonism in obesity and cardiometabolic disease).",
+  "opentargets": {
+    "overall_association_score": 0.1288,
+    "genetic_association_score": 0.0509,
+    "datatype_scores": {
+      "literature": 0.9617,
+      "animal_model": 0.2762,
+      "genetic_association": 0.0509
+    },
+    "top_associated_diseases": [
+      {
+        "disease_id": "MONDO_0006791",
+        "disease_name": "hyperemesis gravidarum",
+        "score": 0.6017
+      },
+      {
+        "disease_id": "EFO_0004330",
+        "disease_name": "coffee consumption",
+        "score": 0.3839
+      },
+      {
+        "disease_id": "HP_0000924",
+        "disease_name": "Abnormality of the skeletal system",
+        "score": 0.3444
+      },
+      {
+        "disease_id": "EFO_0008561",
+        "disease_name": "diaphragmatic hernia",
+        "score": 0.1504
+      },
+      {
+        "disease_id": "MONDO_0011122",
+        "disease_name": "obesity disorder",
+        "score": 0.1288
+      }
+    ],
+    "tractability": {
+      "small_molecule": false,
+      "antibody": true,
+      "protac": true,
+      "other_modalities": false,
+      "active_labels": [
+        "AB:UniProt loc high conf",
+        "AB:GO CC high conf",
+        "AB:UniProt SigP or TMHMM",
+        "PR:Database Ubiquitination",
+        "PR:Half-life Data"
+      ]
+    },
+    "safety_liabilities": [],
+    "drug_warnings": [],
+    "has_safety_signal": false,
+    "known_drugs_count": 0,
+    "max_clinical_phase": 0,
+    "raw_opentargets_max_phase": 0,
+    "clinical_candidates": [],
+    "clinical_trials": [],
+    "source_sha256": "338430f0117e5b0b1ac0a99e3970dd182f9cd6e0ef72256fefdaf7a23ab318a7"
+  },
+  "gnomad": {
+    "pli": 0.0001,
+    "loeuf": 1.8993,
+    "missense_z": -0.3641,
+    "oe_lof": 1.1197,
+    "constraint_source": "gnomAD_v4",
+    "high_lof_intolerance": false,
+    "source_sha256": "6878b1f652b673443ff8d6940f1078290de8a425aebbe9cbfa782c474a13bb4b"
+  },
+  "expression": {
+    "rna_tissue_specificity": "Tissue enhanced",
+    "rna_tissue_distribution": "Detected in many",
+    "protein_classes": [
+      "Cancer-related genes",
+      "Disease related genes",
+      "Plasma proteins",
+      "Predicted secreted proteins"
+    ],
+    "subcellular_locations": [
+      "Golgi apparatus"
+    ],
+    "vital_organ_tpm": {
+      "kidney": 328.4,
+      "liver": 7.58,
+      "small_intestine": 10.85,
+      "brain": 1.25,
+      "bone_marrow_blood": 4.55,
+      "heart": 0.77,
+      "lung": 30.99
+    },
+    "vital_organ_proteomics": {},
+    "vital_organ_red_flags": [
+      "high_lung_rna_tpm:30.99",
+      "high_kidney_rna_tpm:328.4"
+    ],
+    "source_sha256": "9f1c1fa5d9361cb4b4a77499d0d5fffa7a085ea972e3cfe37eae22497874bf0e"
+  },
+  "mechanism": {
+    "function_summary": "Hormone produced in response to various stresses to confer information about those stresses to the brain, and trigger an aversive response, characterized by nausea, vomiting, and/or loss of appetite (PubMed:23468844, PubMed:24971956, PubMed:28846097, PubMed:28846098, PubMed:28846099, PubMed:28953886, PubMed:29046435, PubMed:30639358, PubMed:31875646, PubMed:33589633, PubMed:38092039). The aversive response is both required to reduce continuing exposure to those stresses at the time of exposure and to promote avoidance behavior in the future (PubMed:30639358, PubMed:33589633, PubMed:38092039). Acts by binding to its receptor, GFRAL, activating",
+    "reactome_pathways": [],
+    "string_interactors": [
+      {
+        "partner_symbol": "GFRAL",
+        "score": 0.985
+      },
+      {
+        "partner_symbol": "RET",
+        "score": 0.936
+      },
+      {
+        "partner_symbol": "TGFBR2",
+        "score": 0.932
+      },
+      {
+        "partner_symbol": "HAMP",
+        "score": 0.872
+      },
+      {
+        "partner_symbol": "TP53",
+        "score": 0.816
+      },
+      {
+        "partner_symbol": "TSPAN4",
+        "score": 0.795
+      }
+    ],
+    "source_sha256": "e085e3c01f6fdc03fd0e496354d202766602743baab81637755738c06a84dc21"
+  },
+  "literature": [
+    {
+      "pmid": "42104019",
+      "pmcid": "PMC13234300",
+      "doi": "10.1038/s12276-026-01727-x",
+      "title": "De novo and scaffold-based design of GDF15 binders for cancer cachexia diagnostics and therapeutics.",
+      "journal": "Experimental & molecular medicine",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Growth differentiation factor-15 (GDF15), a stress-responsive cytokine of the transforming growth factor-β superfamily, is elevated in cancer cachexia, chemotherapy-induced nausea, and hyperemesis gravidarum, making it both a biomarker and a therapeutic target. Here, we developed high-affinity GDF15 binders using an artificial intelligence-driven protein design framework. To achieve this, we systematically explored three complementary scaffold-generation strategies: scaffold grafting, diffusion-based de novo design, and scaffold-search and grafting, identifying distinct advantages - scaffold grafting rapidly optimized receptor-derived motifs to sub-nanomolar affinity; de novo diffusion produced topologically novel binders; and scaffold-search and grafting enabled access to concave site B of GDF15 by repurposing evolutionary structural analogs from natural complexes. The designed GDF15 binders were translated into two functional modalities. First, a one-step, wash-free luminescent biosensor was created by coupling a de novo binder to split-luciferase fragments, enabling the rapid and sensitive quantification of GDF15. Second, the highest-affinity binder was engineered as an Fc-fusion decoy receptor, thereby effectively neutralizing GDF15 signaling in cell-based assays (IC 50 = 7.2 nM), demonstrating comparable in vitro potency to ponsegromab, a monoclonal antibody currently undergoing phase II clinical trials. Together, this work establishes a versatile artificial intelligence-driven binder design pipeline with broad potential for next-generation diagnostics and therapeutics in cancer cachexia and other GDF15-mediated diseases.",
+      "abstract_sha256": "154b17902a826fb2344de7e4e121888bb95694ffaede57b9362cc33b579cf215",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 261,
+          "text": "Growth differentiation factor-15 (GDF15), a stress-responsive cytokine of the transforming growth factor-β superfamily, is elevated in cancer cachexia, chemotherapy-induced nausea, and hyperemesis gravidarum, making it both a biomarker and a therapeutic target.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 262,
+          "end": 374,
+          "text": "Here, we developed high-affinity GDF15 binders using an artificial intelligence-driven protein design framework.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 375,
+          "end": 878,
+          "text": "To achieve this, we systematically explored three complementary scaffold-generation strategies: scaffold grafting, diffusion-based de novo design, and scaffold-search and grafting, identifying distinct advantages - scaffold grafting rapidly optimized receptor-derived motifs to sub-nanomolar affinity; de novo diffusion produced topologically novel binders; and scaffold-search and grafting enabled access to concave site B of GDF15 by repurposing evolutionary structural analogs from natural complexes.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 879,
+          "end": 953,
+          "text": "The designed GDF15 binders were translated into two functional modalities.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 954,
+          "end": 1134,
+          "text": "First, a one-step, wash-free luminescent biosensor was created by coupling a de novo binder to split-luciferase fragments, enabling the rapid and sensitive quantification of GDF15.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 1135,
+          "end": 1432,
+          "text": "Second, the highest-affinity binder was engineered as an Fc-fusion decoy receptor, thereby effectively neutralizing GDF15 signaling in cell-based assays (IC 50 = 7.2 nM), demonstrating comparable in vitro potency to ponsegromab, a monoclonal antibody currently undergoing phase II clinical trials.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1433,
+          "end": 1654,
+          "text": "Together, this work establishes a versatile artificial intelligence-driven binder design pipeline with broad potential for next-generation diagnostics and therapeutics in cancer cachexia and other GDF15-mediated diseases.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "40868185",
+      "pmcid": "PMC12383714",
+      "doi": "10.3390/biomedicines13081931",
+      "title": "The Multifaceted Role of Growth Differentiation Factor 15 (GDF15): A Narrative Review from Cancer Cachexia to Target Therapy.",
+      "journal": "Biomedicines",
+      "pub_year": 2025,
+      "is_open_access": true,
+      "abstract_text": "Background: Growth Differentiation Factor 15 (GDF15) has emerged as a key biomarker and therapeutic target in oncology, with roles extending beyond cancer cachexia. Elevated GDF15 levels correlate with poor prognosis across several solid tumors, including colorectal, gastric, pancreatic, breast, lung, prostate, and head and neck cancers. GDF15 modulates tumor progression through PI3K/AKT, MAPK/ERK, and SMAD2/3 signaling, thereby promoting epithelial-to-mesenchymal transition, metastasis, immune evasion, and chemoresistance via Nrf2 stabilization and oxidative stress regulation. Methods: We performed a narrative review of the literature focusing on the role of GDF15 in solid tumors, with a particular emphasis on head and neck cancers. Results: In head and neck squamous cell carcinoma (HNSCC), GDF15 overexpression is linked to aggressive phenotypes, radioresistance, poor response to induction chemotherapy, and failure of immune checkpoint inhibitors (ICIs). Similar associations are observed in colorectal, pancreatic, and prostate cancer, where GDF15 contributes to metastasis and therapy resistance. Targeting the GDF15-GFRAL axis appears therapeutically promising: the monoclonal antibody ponsegromab improved cachexia-related outcomes in the PROACC-1 trial, while visugromab combined with nivolumab enhanced immune response in ICI-refractory tumors. Conclusions: Further investigation is warranted to delineate the role of GDF15 across malignancies, refine patient selection, and evaluate combinatorial approaches with existing treatments.",
+      "abstract_sha256": "eae42eaabba615f9f2837eafd19085181ff1041aeb4f61195ffe42aca9e86c6d",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 164,
+          "text": "Background: Growth Differentiation Factor 15 (GDF15) has emerged as a key biomarker and therapeutic target in oncology, with roles extending beyond cancer cachexia.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 165,
+          "end": 339,
+          "text": "Elevated GDF15 levels correlate with poor prognosis across several solid tumors, including colorectal, gastric, pancreatic, breast, lung, prostate, and head and neck cancers.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 340,
+          "end": 584,
+          "text": "GDF15 modulates tumor progression through PI3K/AKT, MAPK/ERK, and SMAD2/3 signaling, thereby promoting epithelial-to-mesenchymal transition, metastasis, immune evasion, and chemoresistance via Nrf2 stabilization and oxidative stress regulation.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 585,
+          "end": 743,
+          "text": "Methods: We performed a narrative review of the literature focusing on the role of GDF15 in solid tumors, with a particular emphasis on head and neck cancers.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 744,
+          "end": 969,
+          "text": "Results: In head and neck squamous cell carcinoma (HNSCC), GDF15 overexpression is linked to aggressive phenotypes, radioresistance, poor response to induction chemotherapy, and failure of immune checkpoint inhibitors (ICIs).",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 970,
+          "end": 1113,
+          "text": "Similar associations are observed in colorectal, pancreatic, and prostate cancer, where GDF15 contributes to metastasis and therapy resistance.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1114,
+          "end": 1365,
+          "text": "Targeting the GDF15-GFRAL axis appears therapeutically promising: the monoclonal antibody ponsegromab improved cachexia-related outcomes in the PROACC-1 trial, while visugromab combined with nivolumab enhanced immune response in ICI-refractory tumors.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1366,
+          "end": 1555,
+          "text": "Conclusions: Further investigation is warranted to delineate the role of GDF15 across malignancies, refine patient selection, and evaluate combinatorial approaches with existing treatments.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "41974995",
+      "pmcid": "PMC13076437",
+      "doi": "10.1007/s00109-026-02671-z",
+      "title": "GFRAL is required to mediate changes in systemic metabolism in response to mitochondrial stress in brown adipose tissue.",
+      "journal": "Journal of molecular medicine (Berlin, Germany)",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Growth differentiation factor 15 (GDF15) is a cytokine induced in several tissues in response to stress. GDF15 suppresses food intake and increases energy expenditure via its actions on the glial-derived neurotrophic factor receptor α family-like specific receptor (GFRAL), located in the hindbrain. We recently showed that selective deletion of the mitochondrial fusion protein optic atrophy 1 (OPA1) in brown adipocytes (OPA1 BKO) leads to GDF15 secretion, partially mediating resistance to diet-induced obesity (DIO), and improving thermoregulation. To investigate whether GDF15 signaling through GFRAL is necessary to mediate these metabolic effects, we crossed OPA1 BKO mice with GFRAL global knockout mice (DKO). Under isocaloric conditions, DKO mice had similar body weight as control and OPA1 BKO mice. Upon high-fat diet feeding, DKO mice were partially resistant to DIO, but lacked the improvement in glucose homeostasis and insulin sensitivity observed in OPA1 BKO mice. Finally, DKO mice were susceptible to cold-induced hypothermia, suggesting a role for GFRAL in core body temperature regulation in the OPA1 BKO mice. Our data reveals a novel BAT-GDF15-GFRAL axis that modulates resistance to DIO and improves thermoregulation in mice in the context of mitochondrial stress. KEY MESSAGES: OPA1 deletion induces a BAT-GDF15-GFRAL axis to regulate systemic metabolic homeostasis. GDF15-signaling through GFRAL partially mediates resistance to DIO in mice lacking OPA1 in BAT. GFRAL mediates GDF15's effects on energy homeostasis in DIO OPA1 BKO mice. GDF15-GFRAL signaling is required to maintain core body temperature in cold-exposed OPA1 BKO mice.",
+      "abstract_sha256": "8dec400ac3198ae7cbf70cfa1daf661aa89f83c6e58b44d3d395b9e2715d737a",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 104,
+          "text": "Growth differentiation factor 15 (GDF15) is a cytokine induced in several tissues in response to stress.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 105,
+          "end": 299,
+          "text": "GDF15 suppresses food intake and increases energy expenditure via its actions on the glial-derived neurotrophic factor receptor α family-like specific receptor (GFRAL), located in the hindbrain.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 300,
+          "end": 552,
+          "text": "We recently showed that selective deletion of the mitochondrial fusion protein optic atrophy 1 (OPA1) in brown adipocytes (OPA1 BKO) leads to GDF15 secretion, partially mediating resistance to diet-induced obesity (DIO), and improving thermoregulation.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 553,
+          "end": 718,
+          "text": "To investigate whether GDF15 signaling through GFRAL is necessary to mediate these metabolic effects, we crossed OPA1 BKO mice with GFRAL global knockout mice (DKO).",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 719,
+          "end": 810,
+          "text": "Under isocaloric conditions, DKO mice had similar body weight as control and OPA1 BKO mice.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 811,
+          "end": 981,
+          "text": "Upon high-fat diet feeding, DKO mice were partially resistant to DIO, but lacked the improvement in glucose homeostasis and insulin sensitivity observed in OPA1 BKO mice.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 982,
+          "end": 1131,
+          "text": "Finally, DKO mice were susceptible to cold-induced hypothermia, suggesting a role for GFRAL in core body temperature regulation in the OPA1 BKO mice.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1132,
+          "end": 1288,
+          "text": "Our data reveals a novel BAT-GDF15-GFRAL axis that modulates resistance to DIO and improves thermoregulation in mice in the context of mitochondrial stress.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1289,
+          "end": 1391,
+          "text": "KEY MESSAGES: OPA1 deletion induces a BAT-GDF15-GFRAL axis to regulate systemic metabolic homeostasis.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1392,
+          "end": 1487,
+          "text": "GDF15-signaling through GFRAL partially mediates resistance to DIO in mice lacking OPA1 in BAT.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1488,
+          "end": 1562,
+          "text": "GFRAL mediates GDF15's effects on energy homeostasis in DIO OPA1 BKO mice.",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1563,
+          "end": 1661,
+          "text": "GDF15-GFRAL signaling is required to maintain core body temperature in cold-exposed OPA1 BKO mice.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42188045",
+      "pmcid": "PMC13208453",
+      "doi": "10.3390/metabo16050336",
+      "title": "GDF15 Improves Renal Injury Induced by Ectopic Lipid Deposition via AMPK/SIRT1 Pathway-Mediated Autophagy.",
+      "journal": "Metabolites",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Objectives Obesity precipitates excessive lipid accumulation within the kidney, culminating in ectopic lipid deposition that compromises target organ function through lipotoxicity. Given the pivotal role of GDF15 in lipid metabolism, this study aims to determine whether GDF15 can ameliorate ectopic lipid deposition and mitigate the resulting renal injury. Methods C57BL/6J mice were used to establish a high-fat diet-induced obesity model. Based on Lee's index, the mice were categorized into a diet-induced obesity group and an obesity-resistant group. Subsequently, the diet-induced obesity group received an injection of AAV-shGFRAL to knock down the GFRAL receptor. Results In obesity resistant mice, ectopic lipid deposition in the kidneys was markedly reduced, accompanied by decreased expression of the renal injury marker KIM-1 and significantly elevated levels of GDF15. Modulation of the GDF15-GFRAL axis demonstrated that reduced autophagy levels led to increased lipid accumulation and exacerbated renal injury. Conversely, GDF15 activates the AMPK/SIRT1 signaling pathway to promote cellular autophagy, thereby mitigating renal damage induced by ectopic lipid deposition. Consistent with this mechanism, the suppression of autophagy results in the aggravation of renal injury caused by ectopic lipid accumulation. Conclusions GDF15 ameliorates renal injury induced by ectopic lipid deposition in the kidney primarily through activation of autophagy via the AMPK/SIRT1 signaling pathway.",
+      "abstract_sha256": "1cb8e58e263cf79f6236ca5c089865c7e20fcdc094cf2082e05528ef92fca837",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 180,
+          "text": "Objectives Obesity precipitates excessive lipid accumulation within the kidney, culminating in ectopic lipid deposition that compromises target organ function through lipotoxicity.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 181,
+          "end": 357,
+          "text": "Given the pivotal role of GDF15 in lipid metabolism, this study aims to determine whether GDF15 can ameliorate ectopic lipid deposition and mitigate the resulting renal injury.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 358,
+          "end": 441,
+          "text": "Methods C57BL/6J mice were used to establish a high-fat diet-induced obesity model.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 442,
+          "end": 555,
+          "text": "Based on Lee's index, the mice were categorized into a diet-induced obesity group and an obesity-resistant group.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 556,
+          "end": 671,
+          "text": "Subsequently, the diet-induced obesity group received an injection of AAV-shGFRAL to knock down the GFRAL receptor.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 672,
+          "end": 881,
+          "text": "Results In obesity resistant mice, ectopic lipid deposition in the kidneys was markedly reduced, accompanied by decreased expression of the renal injury marker KIM-1 and significantly elevated levels of GDF15.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 882,
+          "end": 1025,
+          "text": "Modulation of the GDF15-GFRAL axis demonstrated that reduced autophagy levels led to increased lipid accumulation and exacerbated renal injury.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1026,
+          "end": 1186,
+          "text": "Conversely, GDF15 activates the AMPK/SIRT1 signaling pathway to promote cellular autophagy, thereby mitigating renal damage induced by ectopic lipid deposition.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1187,
+          "end": 1328,
+          "text": "Consistent with this mechanism, the suppression of autophagy results in the aggravation of renal injury caused by ectopic lipid accumulation.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1329,
+          "end": 1501,
+          "text": "Conclusions GDF15 ameliorates renal injury induced by ectopic lipid deposition in the kidney primarily through activation of autophagy via the AMPK/SIRT1 signaling pathway.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42819803",
+      "pmcid": "PMC13625052",
+      "doi": "10.3389/fendo.2026.1885104",
+      "title": "GDF15 as a sentinel of metabolic integrity: a narrative review of stress signaling, multisystem pathophysiology, and therapeutic potential.",
+      "journal": "Frontiers in endocrinology",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Growth differentiation factor 15 (GDF15) is a stress responsive cytokine belonging to the transforming growth factor-β (TGF-β) superfamily, serving as a sentinel of metabolic integrity. Its expression is induced by multiple convergent stress pathways, including the integrated stress response (ISR), endoplasmic reticulum (ER) stress, oxidative stress, inflammation, and hypoxia. GDF15 is secreted by a wide range of organs, such as adipose tissue, skeletal muscle, liver, heart, kidney, immune cells, and the central nervous system, with the relative contribution of each tissue varying across different physiological and pathological states. Through the hindbrain GFRAL-RET axis, GDF15 suppresses appetite and regulates energy balance, while also exerting peripheral effects on mitochondrial function, insulin sensitivity, and inflammatory responses. Transient GDF15 elevation in response to acute stressors supports adaptive metabolic resilience and tissue protection. In contrast, chronic and sustained elevation signals progressive metabolic dysfunction, organ impairment, and poor prognosis in conditions including obesity, metabolic dysfunction associated steatotic liver disease (MASLD), diabetes, and cardiovascular disease. Importantly, the biological impact of GDF15 is modified by factors such as age and metabolic context, which may shift the balance between adaptive and maladaptive outcomes and account for much of the predictive signal in clinical studies. Although GDF15 holds promise as a prognostic biomarker and a therapeutic target, its clinical translation is hindered by two major challenges: its dual protective and pathological roles, and an incomplete understanding of non-GFRAL signaling pathways. This narrative review summarizes the regulatory networks, tissue sources, and context-dependent functions of GDF15, with an emphasis on its roles in cardiometabolic homeostasis and the potential for future precision therapeutic strategies. We present the sentinel model as a working hypothesis that generates testable predictions, rather than as a proven biological mechanism. The acute-adaptive versus chronic-maladaptive distinction, while conceptually useful, requires validation through measurable parameters including concentration thresholds, temporal dynamics, and tissue specific contributions.",
+      "abstract_sha256": "e0ec5bb84227f71bc97f48f09166f8c816e9798ba434f9275725f31ba035d341",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 185,
+          "text": "Growth differentiation factor 15 (GDF15) is a stress responsive cytokine belonging to the transforming growth factor-β (TGF-β) superfamily, serving as a sentinel of metabolic integrity.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 186,
+          "end": 379,
+          "text": "Its expression is induced by multiple convergent stress pathways, including the integrated stress response (ISR), endoplasmic reticulum (ER) stress, oxidative stress, inflammation, and hypoxia.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 380,
+          "end": 643,
+          "text": "GDF15 is secreted by a wide range of organs, such as adipose tissue, skeletal muscle, liver, heart, kidney, immune cells, and the central nervous system, with the relative contribution of each tissue varying across different physiological and pathological states.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 644,
+          "end": 852,
+          "text": "Through the hindbrain GFRAL-RET axis, GDF15 suppresses appetite and regulates energy balance, while also exerting peripheral effects on mitochondrial function, insulin sensitivity, and inflammatory responses.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 853,
+          "end": 971,
+          "text": "Transient GDF15 elevation in response to acute stressors supports adaptive metabolic resilience and tissue protection.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 972,
+          "end": 1233,
+          "text": "In contrast, chronic and sustained elevation signals progressive metabolic dysfunction, organ impairment, and poor prognosis in conditions including obesity, metabolic dysfunction associated steatotic liver disease (MASLD), diabetes, and cardiovascular disease.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1234,
+          "end": 1472,
+          "text": "Importantly, the biological impact of GDF15 is modified by factors such as age and metabolic context, which may shift the balance between adaptive and maladaptive outcomes and account for much of the predictive signal in clinical studies.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1473,
+          "end": 1724,
+          "text": "Although GDF15 holds promise as a prognostic biomarker and a therapeutic target, its clinical translation is hindered by two major challenges: its dual protective and pathological roles, and an incomplete understanding of non-GFRAL signaling pathways.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1725,
+          "end": 1964,
+          "text": "This narrative review summarizes the regulatory networks, tissue sources, and context-dependent functions of GDF15, with an emphasis on its roles in cardiometabolic homeostasis and the potential for future precision therapeutic strategies.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1965,
+          "end": 2101,
+          "text": "We present the sentinel model as a working hypothesis that generates testable predictions, rather than as a proven biological mechanism.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 2102,
+          "end": 2327,
+          "text": "The acute-adaptive versus chronic-maladaptive distinction, while conceptually useful, requires validation through measurable parameters including concentration thresholds, temporal dynamics, and tissue specific contributions.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "43015850",
+      "pmcid": "PMC13757164",
+      "doi": "10.1186/s13578-026-01633-9",
+      "title": "Recombinant GDF15 prophylaxis attenuates cardiorenal toxicity and fibrosis induced by doxorubicin and angiotensin II.",
+      "journal": "Cell & bioscience",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Background Anthracycline chemotherapy induces cardiotoxicity through mitochondrial damage and cell apoptosis that are exacerbated in vivo by angiotensin II (Ang II). Growth differentiation factor 15 (GDF15) is a stress-responsive cytokine with protective functions but its capacity to mitigate doxorubicin (Dox)-induced cardiotoxicity and Ang II-associated cardiorenal stress remains unclear. Methods Human embryonic stem cell-derived cardiomyocytes were used to evaluate Dox toxicity and to benchmark recombinant GDF15 against conventional dexrazoxane pretreatment. Cardiomyocyte viability, mitochondrial integrity and function, apoptosis, and transcriptome profiles by RNA sequencing were evaluated. To determine in vivo efficacy, C57BL/6 J mice were administered GDF15 (0.5 mg/kg, intraperitoneal) 24 h before once weekly Dox (5 mg/kg). Ang II was infused subcutaneously via surgically implanted osmotic pump. Mice were sacrificed for histopathologic analysis 1 week after the fourth cycle of Dox. Results In vitro, Dox-induced mitochondrial fragmentation, loss of membrane potential, transcriptional dysregulation, and apoptosis were significantly attenuated by recombinant GDF15 pretreatment, with efficacy comparable to dexrazoxane. Cytotoxic effects of daunorubicin on cardiomyocytes were also attenuated by GDF15. In vivo, Ang II, Dox, and Dox + Ang II induced cardiorenal injury characterized by hypertension, sarcomere disarray, myocardial and renal fibrosis, and glomerular, tubular, and perivascular abnormalities. GDF15 prophylaxis mitigated these pathologic changes, preserved myocardial and renal tissue architecture, and reduced cardiorenal fibrosis. Conclusions Recombinant GDF15 pretreatment can protect the heart and kidneys from Dox-induced cardiorenal toxicity and Ang II-exacerbated injury. These findings encourage further investigation into GDF15 as a potential prophylaxis against cardiorenal toxicity associated with anthracycline chemotherapy and renin-angiotensin system activation.",
+      "abstract_sha256": "15c646ba290fa3d5ad5d15e37f928c30a6bdecb842d59faa1b48953c5c3fd0a8",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 165,
+          "text": "Background Anthracycline chemotherapy induces cardiotoxicity through mitochondrial damage and cell apoptosis that are exacerbated in vivo by angiotensin II (Ang II).",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 166,
+          "end": 392,
+          "text": "Growth differentiation factor 15 (GDF15) is a stress-responsive cytokine with protective functions but its capacity to mitigate doxorubicin (Dox)-induced cardiotoxicity and Ang II-associated cardiorenal stress remains unclear.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 393,
+          "end": 566,
+          "text": "Methods Human embryonic stem cell-derived cardiomyocytes were used to evaluate Dox toxicity and to benchmark recombinant GDF15 against conventional dexrazoxane pretreatment.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 567,
+          "end": 701,
+          "text": "Cardiomyocyte viability, mitochondrial integrity and function, apoptosis, and transcriptome profiles by RNA sequencing were evaluated.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 702,
+          "end": 839,
+          "text": "To determine in vivo efficacy, C57BL/6 J mice were administered GDF15 (0.5 mg/kg, intraperitoneal) 24 h before once weekly Dox (5 mg/kg).",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 840,
+          "end": 912,
+          "text": "Ang II was infused subcutaneously via surgically implanted osmotic pump.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 913,
+          "end": 1000,
+          "text": "Mice were sacrificed for histopathologic analysis 1 week after the fourth cycle of Dox.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1001,
+          "end": 1238,
+          "text": "Results In vitro, Dox-induced mitochondrial fragmentation, loss of membrane potential, transcriptional dysregulation, and apoptosis were significantly attenuated by recombinant GDF15 pretreatment, with efficacy comparable to dexrazoxane.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1239,
+          "end": 1321,
+          "text": "Cytotoxic effects of daunorubicin on cardiomyocytes were also attenuated by GDF15.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1322,
+          "end": 1526,
+          "text": "In vivo, Ang II, Dox, and Dox + Ang II induced cardiorenal injury characterized by hypertension, sarcomere disarray, myocardial and renal fibrosis, and glomerular, tubular, and perivascular abnormalities.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1527,
+          "end": 1666,
+          "text": "GDF15 prophylaxis mitigated these pathologic changes, preserved myocardial and renal tissue architecture, and reduced cardiorenal fibrosis.",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1667,
+          "end": 1812,
+          "text": "Conclusions Recombinant GDF15 pretreatment can protect the heart and kidneys from Dox-induced cardiorenal toxicity and Ang II-exacerbated injury.",
+          "hazard_codes": []
+        },
+        {
+          "index": 13,
+          "start": 1813,
+          "end": 2010,
+          "text": "These findings encourage further investigation into GDF15 as a potential prophylaxis against cardiorenal toxicity associated with anthracycline chemotherapy and renin-angiotensin system activation.",
+          "hazard_codes": []
+        }
+      ]
+    }
+  ],
+  "pack_sha256": "cee29b34e1d2be9489df9153b8d2b794f7b5d650b0d649e08cb261e8829b518a"
+}

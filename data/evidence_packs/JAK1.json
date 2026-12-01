@@ -1,0 +1,1160 @@
+{
+  "symbol": "JAK1",
+  "approved_name": "Janus kinase 1",
+  "ensembl_id": "ENSG00000162434",
+  "uniprot_id": "P23458",
+  "therapeutic_area": "Immunology",
+  "primary_disease_id": "MONDO_0008383",
+  "primary_disease_name": "rheumatoid arthritis",
+  "clinical_context": "Evaluate selective JAK1 inhibition for rheumatoid arthritis, atopic dermatitis, and inflammatory bowel disease.",
+  "opentargets": {
+    "overall_association_score": 0.714,
+    "genetic_association_score": 0.6836,
+    "datatype_scores": {
+      "literature": 0.5117,
+      "genetic_association": 0.6836,
+      "clinical": 0.9923
+    },
+    "top_associated_diseases": [
+      {
+        "disease_id": "MONDO_0008383",
+        "disease_name": "rheumatoid arthritis",
+        "score": 0.714
+      },
+      {
+        "disease_id": "MONDO_0033558",
+        "disease_name": "autoinflammation, immune dysregulation, and eosinophilia",
+        "score": 0.6929
+      },
+      {
+        "disease_id": "MONDO_0004980",
+        "disease_name": "atopic eczema",
+        "score": 0.6617
+      },
+      {
+        "disease_id": "MONDO_0044903",
+        "disease_name": "myelofibrosis",
+        "score": 0.5913
+      },
+      {
+        "disease_id": "MONDO_0005101",
+        "disease_name": "ulcerative colitis",
+        "score": 0.585
+      }
+    ],
+    "tractability": {
+      "small_molecule": true,
+      "antibody": true,
+      "protac": true,
+      "other_modalities": false,
+      "active_labels": [
+        "SM:Approved Drug",
+        "SM:Structure with Ligand",
+        "SM:High-Quality Ligand",
+        "SM:Druggable Family",
+        "AB:GO CC high conf",
+        "AB:UniProt loc med conf",
+        "PR:Literature",
+        "PR:UniProt Ubiquitination",
+        "PR:Database Ubiquitination",
+        "PR:Half-life Data",
+        "PR:Small Molecule Binder"
+      ]
+    },
+    "safety_liabilities": [],
+    "drug_warnings": [
+      {
+        "drug_name": "RUXOLITINIB PHOSPHATE",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": "infectious disease",
+        "description": null
+      },
+      {
+        "drug_name": "DEURUXOLITINIB PHOSPHATE",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": null,
+        "description": null
+      },
+      {
+        "drug_name": "TOFACITINIB CITRATE",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": "carcinogenicity",
+        "description": null
+      },
+      {
+        "drug_name": "TOFACITINIB CITRATE",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": "vascular toxicity",
+        "description": null
+      },
+      {
+        "drug_name": "TOFACITINIB CITRATE",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": "infectious disease",
+        "description": null
+      },
+      {
+        "drug_name": "UPADACITINIB",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": "vascular toxicity",
+        "description": null
+      },
+      {
+        "drug_name": "UPADACITINIB",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": "carcinogenicity",
+        "description": null
+      },
+      {
+        "drug_name": "UPADACITINIB HEMIHYDRATE",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": "vascular toxicity",
+        "description": null
+      },
+      {
+        "drug_name": "UPADACITINIB HEMIHYDRATE",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": "carcinogenicity",
+        "description": null
+      },
+      {
+        "drug_name": "ABROCITINIB",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": "carcinogenicity",
+        "description": null
+      }
+    ],
+    "has_safety_signal": true,
+    "known_drugs_count": 25,
+    "max_clinical_phase": 4,
+    "raw_opentargets_max_phase": 4,
+    "clinical_candidates": [
+      {
+        "drug_name": "BARICITINIB",
+        "chembl_id": "CHEMBL2105759",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_4",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "Difficulties of inclusion in the study following expiry of the experimental treatment. The time required to supply the study treatment is too long to obtain conclusive results at t"
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Study_Design"
+            ],
+            "why_stopped": "Terminated due to lack of alignment during regulatory negotiations."
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "Study terminated due to insufficient evidence to support a positive benefit: risk profile in systemic lupus erythematosus patients."
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "Study terminated due to insufficient evidence to support a positive benefit: risk profile. Safety findings were consistent with previously published OLUMIANT data"
+          }
+        ]
+      },
+      {
+        "drug_name": "MOMELOTINIB",
+        "chembl_id": "CHEMBL1078178",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          },
+          {
+            "stage": "PHASE_1",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          },
+          {
+            "stage": "PHASE_1",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          }
+        ]
+      },
+      {
+        "drug_name": "FILGOTINIB",
+        "chembl_id": "CHEMBL3301607",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Study_Design"
+            ],
+            "why_stopped": "development program for filgotinib for participants with Crohn's disease has been stopped"
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Development program terminated"
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Development program terminated"
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Development program terminated"
+          }
+        ]
+      },
+      {
+        "drug_name": "TOFACITINIB",
+        "chembl_id": "CHEMBL221959",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "Only Asia cohort is early terminated.Limited efficacy demonstrated in the contRAst program does not support a suitable benefit/risk profile for otilimab as a potential treatment fo"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "WITHDRAWN",
+            "categories": [],
+            "why_stopped": ""
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Another_Study"
+            ],
+            "why_stopped": "Due to the pursuit of other SARS-CoV-2-related research including alternative trials with tofacitinib, this trial was canceled prior to subject enrollment."
+          }
+        ]
+      },
+      {
+        "drug_name": "RUXOLITINIB",
+        "chembl_id": "CHEMBL1789941",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_4",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "The study was terminated due to lack of enrollment."
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "The study was terminated early based on the results of the planned interim analysis."
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Another_Study",
+              "Negative"
+            ],
+            "why_stopped": "The safety committee found no safety issues but recommended halting the study based on a lack of efficacy in a similar trial. The sponsor terminated the trial."
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "Unresolvable inability to recruit the patients."
+          }
+        ]
+      },
+      {
+        "drug_name": "UPADACITINIB",
+        "chembl_id": "CHEMBL3622821",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Strategic considerations"
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "strategic decision"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Another_Study",
+              "Negative"
+            ],
+            "why_stopped": "Study M16-763 was terminated early as the benefit of each treatment arm from the feeder study (Study M16-063) did not provide appreciable evidence of differentiated clinical effect"
+          }
+        ]
+      },
+      {
+        "drug_name": "RUXOLITINIB PHOSPHATE",
+        "chembl_id": "CHEMBL1795071",
+        "drug_type": "Small molecule",
+        "max_stage": "APPROVAL",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "Study was closed early due to low accrual and lack of response."
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "The study was terminated early based on the results of a planned interim analysis."
+          }
+        ]
+      },
+      {
+        "drug_name": "ABROCITINIB",
+        "chembl_id": "CHEMBL3655081",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Study terminated 26 June 2015 due to changes in the drug development portfolio. This study was not terminated for reasons of safety and/or efficacy"
+          }
+        ]
+      },
+      {
+        "drug_name": "MOMELOTINIB DIHYDROCHLORIDE MONOHYDRATE",
+        "chembl_id": "CHEMBL6068336",
+        "drug_type": "Small molecule",
+        "max_stage": "APPROVAL",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": []
+      },
+      {
+        "drug_name": "DEURUXOLITINIB PHOSPHATE",
+        "chembl_id": "CHEMBL4594382",
+        "drug_type": "Small molecule",
+        "max_stage": "APPROVAL",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": []
+      }
+    ],
+    "clinical_trials": [
+      {
+        "nct_id": "NCT07682792",
+        "title": "Golidocitinib in Patients With Mycosis Fungoides/Sézary Syndrome and T-Cell Large Granular Lymphocytic Leukemia",
+        "phases": [
+          "PHASE2"
+        ],
+        "overall_status": "NOT_YET_RECRUITING",
+        "why_stopped": ""
+      },
+      {
+        "nct_id": "NCT03796676",
+        "title": "JAK1 Inhibitor With Medicated Topical Therapy in Adolescents With Atopic Dermatitis",
+        "phases": [
+          "PHASE3"
+        ],
+        "overall_status": "COMPLETED",
+        "why_stopped": ""
+      },
+      {
+        "nct_id": "NCT06490757",
+        "title": "A Phase 2 Open-label Single-arm Trial of JAK1 Inhibitor for the Treatment of Large Inflammatory Hepatocellular Adenomas",
+        "phases": [
+          "PHASE2"
+        ],
+        "overall_status": "RECRUITING",
+        "why_stopped": ""
+      }
+    ],
+    "source_sha256": "cf71692691a3fe71340b85d224f24e7e33e26d76488158268f0b0fe1d1de100c"
+  },
+  "gnomad": {
+    "pli": 1.0,
+    "loeuf": 0.1779,
+    "missense_z": 6.6204,
+    "oe_lof": 0.1171,
+    "constraint_source": "gnomAD_v4",
+    "high_lof_intolerance": true,
+    "source_sha256": "f0ab66d6874154988a5b124ce6f00a0eefe43ab92bb7ba8ed791bf5bb18cbb9f"
+  },
+  "expression": {
+    "rna_tissue_specificity": "Low tissue specificity",
+    "rna_tissue_distribution": "Detected in all",
+    "protein_classes": [
+      "Cancer-related genes",
+      "Disease related genes",
+      "Enzymes",
+      "FDA approved drug targets",
+      "Housekeeping proteins",
+      "Human disease related genes",
+      "Plasma proteins",
+      "Predicted intracellular proteins"
+    ],
+    "subcellular_locations": [],
+    "vital_organ_tpm": {
+      "liver": 10.89,
+      "small_intestine": 41.63,
+      "kidney": 28.09,
+      "brain": 37.28,
+      "bone_marrow_blood": 57.09,
+      "heart": 19.01,
+      "lung": 63.68
+    },
+    "vital_organ_proteomics": {
+      "heart": 446.51,
+      "brain": 68335.28,
+      "lung": 177840.16,
+      "bone_marrow_blood": 241273.61,
+      "liver": 76074.55,
+      "kidney": 156.99
+    },
+    "vital_organ_red_flags": [
+      "high_brain_rna_tpm:37.28",
+      "high_bone_marrow_blood_rna_tpm:57.09",
+      "high_small_intestine_rna_tpm:41.63",
+      "high_lung_rna_tpm:63.68",
+      "high_kidney_rna_tpm:28.09",
+      "ubiquitous_housekeeping_expression"
+    ],
+    "source_sha256": "820a66a0f2589b3f7bcf01d444cf2331b6e533a92a878b3bee238c21351c06ea"
+  },
+  "mechanism": {
+    "function_summary": "Non-membrane spanning protein tyrosine kinase that phosphorylates signal-transducing subunits of cytokine receptor complexes like IL2RB, IL10RA, IFNAR2, IL6ST, LIFR, OSMR and IL31RA (PubMed:11909529, PubMed:12133952, PubMed:15194700, PubMed:16239216, PubMed:28111307, PubMed:32750333, PubMed:7615558, PubMed:8232552, PubMed:9188471). Functionally, is involved in the IFN-alpha/beta/gamma signal pathway (PubMed:16239216, PubMed:28111307, PubMed:32750333, PubMed:7615558, PubMed:8232552). Mechanistically, in response to interferon-binding to IFNAR1-IFNAR2 heterodimer, phosphorylates and activates its binding partner IFNAR2, creating docking sites f",
+    "reactome_pathways": [
+      {
+        "pathway_id": "R-HSA-8984722",
+        "name": "Interleukin-35 Signalling",
+        "top_level": "Immune System"
+      },
+      {
+        "pathway_id": "R-HSA-6783783",
+        "name": "Interleukin-10 signaling",
+        "top_level": "Immune System"
+      },
+      {
+        "pathway_id": "R-HSA-1266695",
+        "name": "Interleukin-7 signaling",
+        "top_level": "Immune System"
+      },
+      {
+        "pathway_id": "R-HSA-8985947",
+        "name": "Interleukin-9 signaling",
+        "top_level": "Immune System"
+      },
+      {
+        "pathway_id": "R-HSA-909733",
+        "name": "Interferon alpha/beta signaling",
+        "top_level": "Immune System"
+      },
+      {
+        "pathway_id": "R-HSA-1059683",
+        "name": "Interleukin-6 signaling",
+        "top_level": "Immune System"
+      },
+      {
+        "pathway_id": "R-HSA-110056",
+        "name": "MAPK3 (ERK1) activation",
+        "top_level": "Signal Transduction"
+      },
+      {
+        "pathway_id": "R-HSA-5673001",
+        "name": "RAF/MAP kinase cascade",
+        "top_level": "Signal Transduction"
+      }
+    ],
+    "string_interactors": [
+      {
+        "partner_symbol": "IL2RB",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "STAT3",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "STAT1",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "IL6ST",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "PTPN11",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "IFNAR1",
+        "score": 0.998
+      }
+    ],
+    "source_sha256": "051c3ffbec5c0301c5277b277081b920d71b698b30eeef02caadeb6a22e7d6c4"
+  },
+  "literature": [
+    {
+      "pmid": "42676558",
+      "pmcid": "PMC13526759",
+      "doi": "10.14744/cpr.2026.21047",
+      "title": "Upadacitinib in Rheumatoid Arthritis After Prior TNF Inhibitor Failure: A 12-Month Multicenter Real-World Study.",
+      "journal": "Journal of clinical practice and research",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Objective Patients with rheumatoid arthritis who do not achieve an adequate response to tumor necrosis factor inhibitors remain difficult to manage in routine clinical practice. Data from daily clinical care regarding selective JAK1 inhibition in this setting are limited. This study aimed to evaluate the 12-month effectiveness and safety of upadacitinib in Turkish patients with rheumatoid arthritis and previous tumor necrosis factor inhibitor failure. Materials and methods This retrospective multicenter study included adult patients with rheumatoid arthritis treated at two tertiary rheumatology centers who initiated upadacitinib at a dose of 15 mg/day after the failure of at least one tumor necrosis factor inhibitor. Disease activity, inflammatory markers, and functional status were assessed at baseline and at 3, 6, and 12 months using validated composite indices and patient-reported outcome measures. Changes over time were analyzed using repeated-measures statistical methods. Safety outcomes were collected from routine clinical follow-up records. Results Forty patients were included in the analysis, with a mean age of 48.4 years, and 62.5% were female. Consistent improvements were observed across disease activity measures throughout follow-up. At month 12, ACR20/50/70 response rates reached 87.5%, 77.5%, and 40.0%, respectively. Additionally, 45.0% of patients achieved low disease activity or remission according to the SDAI. Functional status improved in parallel with reductions in inflammatory and clinical parameters. No serious adverse events were observed during the 12-month follow-up, while the reported adverse events were mild. Conclusion Upadacitinib demonstrated sustained effectiveness and acceptable tolerability in patients with rheumatoid arthritis who had previously failed tumor necrosis factor inhibitor therapy in routine clinical practice.",
+      "abstract_sha256": "d3bb2d4df02a90e0a19bcc98e5b07d7ec78469c6e38f5856e03c351acaf81188",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 177,
+          "text": "Objective Patients with rheumatoid arthritis who do not achieve an adequate response to tumor necrosis factor inhibitors remain difficult to manage in routine clinical practice.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 178,
+          "end": 272,
+          "text": "Data from daily clinical care regarding selective JAK1 inhibition in this setting are limited.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 273,
+          "end": 455,
+          "text": "This study aimed to evaluate the 12-month effectiveness and safety of upadacitinib in Turkish patients with rheumatoid arthritis and previous tumor necrosis factor inhibitor failure.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 456,
+          "end": 726,
+          "text": "Materials and methods This retrospective multicenter study included adult patients with rheumatoid arthritis treated at two tertiary rheumatology centers who initiated upadacitinib at a dose of 15 mg/day after the failure of at least one tumor necrosis factor inhibitor.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 727,
+          "end": 914,
+          "text": "Disease activity, inflammatory markers, and functional status were assessed at baseline and at 3, 6, and 12 months using validated composite indices and patient-reported outcome measures.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 915,
+          "end": 991,
+          "text": "Changes over time were analyzed using repeated-measures statistical methods.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 992,
+          "end": 1063,
+          "text": "Safety outcomes were collected from routine clinical follow-up records.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1064,
+          "end": 1171,
+          "text": "Results Forty patients were included in the analysis, with a mean age of 48.4 years, and 62.5% were female.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1172,
+          "end": 1264,
+          "text": "Consistent improvements were observed across disease activity measures throughout follow-up.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1265,
+          "end": 1351,
+          "text": "At month 12, ACR20/50/70 response rates reached 87.5%, 77.5%, and 40.0%, respectively.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1352,
+          "end": 1449,
+          "text": "Additionally, 45.0% of patients achieved low disease activity or remission according to the SDAI.",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1450,
+          "end": 1545,
+          "text": "Functional status improved in parallel with reductions in inflammatory and clinical parameters.",
+          "hazard_codes": []
+        },
+        {
+          "index": 13,
+          "start": 1546,
+          "end": 1661,
+          "text": "No serious adverse events were observed during the 12-month follow-up, while the reported adverse events were mild.",
+          "hazard_codes": []
+        },
+        {
+          "index": 14,
+          "start": 1662,
+          "end": 1884,
+          "text": "Conclusion Upadacitinib demonstrated sustained effectiveness and acceptable tolerability in patients with rheumatoid arthritis who had previously failed tumor necrosis factor inhibitor therapy in routine clinical practice.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42699819",
+      "pmcid": "PMC13544603",
+      "doi": "10.7759/cureus.114015",
+      "title": "Psoriasiform Dermatitis Following JAK Inhibitor Therapy for Hidradenitis Suppurativa and Crohn's Disease.",
+      "journal": "Cureus",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Upadacitinib, a selective JAK1 inhibitor approved for hidradenitis suppurativa (HS) and Crohn's disease (CD), has been implicated in paradoxical inflammatory reactions; however, upadacitinib-induced psoriasiform dermatitis in patients treated for HS has not been previously described to the best of our knowledge. We report a 55-year-old woman with HS, CD, rheumatoid arthritis, and systemic lupus erythematosus, receiving upadacitinib 30 mg daily, who developed a pruritic erythematous scaly plaque on the lower back without personal or family history of psoriasis. Punch biopsy demonstrated psoriasiform dermatitis with acanthosis, focal hypogranulosis, uniform elongation of rete ridges, spongiosis, parakeratosis, and a superficial perivascular lymphocytic infiltrate. Given upadacitinib's established efficacy for both HS and CD, the drug was continued, and topical augmented betamethasone dipropionate was initiated, achieving adequate control at two-week follow-up. This case inverts the established paradigm in which JAK inhibitors serve as rescue agents for paradoxical reactions triggered by anti-TNF-α biologics. Comparable psoriasiform eruptions have been reported with baricitinib and tofacitinib, primarily in rheumatoid arthritis, a comorbidity present in our patient and an important interpretive caveat. We hypothesize that interferon-gamma (IFN-γ)-mediated STAT1 dysregulation intrinsic to HS pathogenesis may lower the threshold for JAK inhibitor-induced immune imbalance, although this mechanism remains speculative and warrants further investigation. Paradoxically, upadacitinib has also resolved psoriasiform eruptions in HS, underscoring the bidirectional and unpredictable nature of JAK1 inhibitor-mediated immune modulation. Psoriasiform dermatitis may represent a paradoxical cutaneous reaction to upadacitinib in patients with HS, warranting vigilant dermatologic monitoring and further investigation into individual susceptibility factors.",
+      "abstract_sha256": "34160baa142b1d4352233118babe2a37c17977ba3734fef191dd050d0786c210",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 313,
+          "text": "Upadacitinib, a selective JAK1 inhibitor approved for hidradenitis suppurativa (HS) and Crohn's disease (CD), has been implicated in paradoxical inflammatory reactions; however, upadacitinib-induced psoriasiform dermatitis in patients treated for HS has not been previously described to the best of our knowledge.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 314,
+          "end": 566,
+          "text": "We report a 55-year-old woman with HS, CD, rheumatoid arthritis, and systemic lupus erythematosus, receiving upadacitinib 30 mg daily, who developed a pruritic erythematous scaly plaque on the lower back without personal or family history of psoriasis.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 567,
+          "end": 772,
+          "text": "Punch biopsy demonstrated psoriasiform dermatitis with acanthosis, focal hypogranulosis, uniform elongation of rete ridges, spongiosis, parakeratosis, and a superficial perivascular lymphocytic infiltrate.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 773,
+          "end": 972,
+          "text": "Given upadacitinib's established efficacy for both HS and CD, the drug was continued, and topical augmented betamethasone dipropionate was initiated, achieving adequate control at two-week follow-up.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 973,
+          "end": 1123,
+          "text": "This case inverts the established paradigm in which JAK inhibitors serve as rescue agents for paradoxical reactions triggered by anti-TNF-α biologics.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 1124,
+          "end": 1320,
+          "text": "Comparable psoriasiform eruptions have been reported with baricitinib and tofacitinib, primarily in rheumatoid arthritis, a comorbidity present in our patient and an important interpretive caveat.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1321,
+          "end": 1571,
+          "text": "We hypothesize that interferon-gamma (IFN-γ)-mediated STAT1 dysregulation intrinsic to HS pathogenesis may lower the threshold for JAK inhibitor-induced immune imbalance, although this mechanism remains speculative and warrants further investigation.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1572,
+          "end": 1749,
+          "text": "Paradoxically, upadacitinib has also resolved psoriasiform eruptions in HS, underscoring the bidirectional and unpredictable nature of JAK1 inhibitor-mediated immune modulation.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1750,
+          "end": 1967,
+          "text": "Psoriasiform dermatitis may represent a paradoxical cutaneous reaction to upadacitinib in patients with HS, warranting vigilant dermatologic monitoring and further investigation into individual susceptibility factors.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "41910851",
+      "pmcid": "PMC13156378",
+      "doi": "10.1186/s12348-026-00580-3",
+      "title": "Necrotizing scleritis resistant to biologics successfully managed with the JAK inhibitor upadacitinib: a case report.",
+      "journal": "Journal of ophthalmic inflammation and infection",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "BACKGROUND: Necrotizing scleritis is a rare but severe ocular inflammatory disorder, frequently associated with systemic autoimmune diseases such as rheumatoid arthritis (RA). Although biologic agents targeting cytokines such as TNF-α and IL-6 have improved disease outcomes, some patients remain refractory to these treatments. We describe a case of necrotizing scleritis resistant to multiple biologic agents that responded favorably to the Janus kinase (JAK) inhibitor upadacitinib. CASE PRESENTATION: A 43-year-old woman with rheumatoid arthritis presented with bilateral conjunctival injection and left ocular pain. Despite systemic corticosteroid therapy (30 mg/day) and switching between biologics, ocular inflammation and scleral thinning continued to progress. Consequently, oral administration of the selective JAK1 inhibitor upadacitinib (15 mg/day) was initiated. Two months after treatment, ocular pain and redness resolved completely, with marked regression of nodular inflammation and stabilization of scleral thinning. Systemic corticosteroids were successfully tapered to 5 mg/day, and the patient remained relapse-free for six months without any adverse events. CONCLUSION: Upadacitinib, through selective inhibition of the JAK-STAT signaling pathway, provided rapid and sustained control of inflammation in a case of necrotizing scleritis unresponsive to biologic agents. Although this observation suggests that JAK inhibitors may represent a potential therapeutic option for refractory ocular inflammation, further studies are required to clarify their long-term efficacy and safety in patients with scleritis.",
+      "abstract_sha256": "fc16eb2b3687236b619d66797bf368f2bece7e64de92384d55919cf444f72ba2",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 175,
+          "text": "BACKGROUND: Necrotizing scleritis is a rare but severe ocular inflammatory disorder, frequently associated with systemic autoimmune diseases such as rheumatoid arthritis (RA).",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 176,
+          "end": 328,
+          "text": "Although biologic agents targeting cytokines such as TNF-α and IL-6 have improved disease outcomes, some patients remain refractory to these treatments.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 329,
+          "end": 485,
+          "text": "We describe a case of necrotizing scleritis resistant to multiple biologic agents that responded favorably to the Janus kinase (JAK) inhibitor upadacitinib.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 486,
+          "end": 620,
+          "text": "CASE PRESENTATION: A 43-year-old woman with rheumatoid arthritis presented with bilateral conjunctival injection and left ocular pain.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 621,
+          "end": 769,
+          "text": "Despite systemic corticosteroid therapy (30 mg/day) and switching between biologics, ocular inflammation and scleral thinning continued to progress.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 770,
+          "end": 875,
+          "text": "Consequently, oral administration of the selective JAK1 inhibitor upadacitinib (15 mg/day) was initiated.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 876,
+          "end": 1034,
+          "text": "Two months after treatment, ocular pain and redness resolved completely, with marked regression of nodular inflammation and stabilization of scleral thinning.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1035,
+          "end": 1179,
+          "text": "Systemic corticosteroids were successfully tapered to 5 mg/day, and the patient remained relapse-free for six months without any adverse events.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1180,
+          "end": 1390,
+          "text": "CONCLUSION: Upadacitinib, through selective inhibition of the JAK-STAT signaling pathway, provided rapid and sustained control of inflammation in a case of necrotizing scleritis unresponsive to biologic agents.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1391,
+          "end": 1630,
+          "text": "Although this observation suggests that JAK inhibitors may represent a potential therapeutic option for refractory ocular inflammation, further studies are required to clarify their long-term efficacy and safety in patients with scleritis.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42844553",
+      "pmcid": "PMC13768532",
+      "doi": "10.1007/s40744-026-00884-9",
+      "title": "Long-Term Safety and Efficacy of Upadacitinib in Patients with Psoriatic Arthritis: 5-Year Results from the Phase 3 SELECT-PsA 1 Study.",
+      "journal": "Rheumatology and therapy",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Introduction In the phase 3 SELECT-PsA 1 study, treatment with upadacitinib (UPA), an oral Janus kinase (JAK) inhibitor, improved signs and symptoms of psoriatic arthritis (PsA) from weeks 12 through 152. We now report the long-term extension phase, evaluating safety and efficacy of upadacitinib versus adalimumab (ADA) up to week 260 (~ 5 years). Methods Data on treatment-emergent adverse events and all primary and secondary endpoints were collected through week 260 for patients who received a placebo or ≥ 1 dose of UPA at either 15 mg (UPA15) or 30 mg (UPA30) daily, or ADA 40 mg every other week. For non-radiographic binary endpoints, both observed data and non-responder imputation methods were used, whereas for radiographic binary endpoints, the observed data method was used. For continuous endpoints, observed data and mixed-effects model repeated-measures analyses were employed. Results A total of 1704 patients received at least one dose of study drug, with 983 (57.7%) completing 260 weeks of treatment. The safety profile of UPA through week 260 was consistent with data from weeks 104 and 152. UPA treatment was associated with higher rates of serious infections, herpes zoster, lymphopenia, creatine kinase elevation, and non-melanoma skin cancer compared with ADA treatment. The exposure-adjusted incidence rates for major adverse cardiovascular events (n/100 PY [95% CI]: UPA15, 0.4 [0.2, 0.8]; UPA30, 0.4 [0.1, 0.9]; ADA, 0.3 [0.1, 0.7]) and venous thromboembolism (UPA15, 0.2 [0.0, 0.5]; UPA30, 0.4 [0.1, 0.9]; ADA, 0.2 [0.0, 0.6]) were low and comparable across treatment groups. Efficacy improvements observed with UPA at weeks 56 and 104 were maintained through week 260 and were comparable to those achieved with ADA. Conclusions The safety profile of UPA over 5 years remained consistent with that observed at weeks 104 and 152, with no new signals identified. Trial registration ClinicalTrials.gov identifier, NCT03104400.",
+      "abstract_sha256": "21a6e1adcf3c8c11e932e2fa6a24edfe301fb8a7386868e9459b6ff1185c52e1",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 204,
+          "text": "Introduction In the phase 3 SELECT-PsA 1 study, treatment with upadacitinib (UPA), an oral Janus kinase (JAK) inhibitor, improved signs and symptoms of psoriatic arthritis (PsA) from weeks 12 through 152.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 205,
+          "end": 348,
+          "text": "We now report the long-term extension phase, evaluating safety and efficacy of upadacitinib versus adalimumab (ADA) up to week 260 (~ 5 years).",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 349,
+          "end": 604,
+          "text": "Methods Data on treatment-emergent adverse events and all primary and secondary endpoints were collected through week 260 for patients who received a placebo or ≥ 1 dose of UPA at either 15 mg (UPA15) or 30 mg (UPA30) daily, or ADA 40 mg every other week.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 605,
+          "end": 788,
+          "text": "For non-radiographic binary endpoints, both observed data and non-responder imputation methods were used, whereas for radiographic binary endpoints, the observed data method was used.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 789,
+          "end": 894,
+          "text": "For continuous endpoints, observed data and mixed-effects model repeated-measures analyses were employed.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 895,
+          "end": 1021,
+          "text": "Results A total of 1704 patients received at least one dose of study drug, with 983 (57.7%) completing 260 weeks of treatment.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1022,
+          "end": 1113,
+          "text": "The safety profile of UPA through week 260 was consistent with data from weeks 104 and 152.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1114,
+          "end": 1296,
+          "text": "UPA treatment was associated with higher rates of serious infections, herpes zoster, lymphopenia, creatine kinase elevation, and non-melanoma skin cancer compared with ADA treatment.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1297,
+          "end": 1605,
+          "text": "The exposure-adjusted incidence rates for major adverse cardiovascular events (n/100 PY [95% CI]: UPA15, 0.4 [0.2, 0.8]; UPA30, 0.4 [0.1, 0.9]; ADA, 0.3 [0.1, 0.7]) and venous thromboembolism (UPA15, 0.2 [0.0, 0.5]; UPA30, 0.4 [0.1, 0.9]; ADA, 0.2 [0.0, 0.6]) were low and comparable across treatment groups.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1606,
+          "end": 1746,
+          "text": "Efficacy improvements observed with UPA at weeks 56 and 104 were maintained through week 260 and were comparable to those achieved with ADA.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1747,
+          "end": 1890,
+          "text": "Conclusions The safety profile of UPA over 5 years remained consistent with that observed at weeks 104 and 152, with no new signals identified.",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1891,
+          "end": 1953,
+          "text": "Trial registration ClinicalTrials.gov identifier, NCT03104400.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42739598",
+      "pmcid": "PMC13566308",
+      "doi": "10.3390/jcm15176593",
+      "title": "Real-World Effectiveness, Safety, and 36-Month Persistence of Upadacitinib in Elderly Patients with Moderate-to-Severe Atopic Dermatitis: The 3-6 Month Critical Window and the Role of Early Itch Response and Psychotropic Medication Use.",
+      "journal": "Journal of clinical medicine",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Background/Objectives : Elderly patients (≥65 years) with atopic dermatitis (AD) often carry multimorbidity and face elevated risks with Janus kinase (JAK) inhibitors. Phase III trials included few older adults, and real-world data beyond 12 months remain scarce. We evaluated 36-month efficacy, safety, and drug persistence of upadacitinib 15 mg once daily in 62 Chinese elderly patients. Methods : This retrospective cohort study was conducted at Sir Run Run Shaw Hospital (March 2022-July 2026). All patients received upadacitinib 15 mg once daily. Assessments included Week 4 pruritus Numerical Rating Scale (NRS) response, Eczema Area and Severity Index (EASI) 75/90, and Investigator's Global Assessment (IGA) 0/1 at Weeks 12 and 24. Drug persistence was estimated with the Kaplan-Meier method (36-month cutoff), and predictors were identified by Cox regression. Results : Median age was 70.0 years, 75.8% were male, and baseline EASI was 34.5, with substantial comorbidity (Charlson Comorbidity Index [CCI] 5.0; psychotropic use 46.8%). Week 4 itch response was 70.8%. EASI 75 reached 75.0% (IGA 0/1 44.4%) at Week 12, rising to 88.0% (64.0%) at Week 24. Persistence declined from 88.7% at Month 3 to 66.1% at Month 6, the steepest drop, reaching 38.7% at Month 36. Treatment-emergent adverse events (TEAEs) occurred in 54.8% and serious adverse events (SAEs) in 8.1%, with herpesvirus infection (21.0%) being the most common event, and there were no adverse event (AE)-related discontinuations, major adverse cardiovascular events (MACE), or venous thromboembolism (VTE). In multivariate analysis, Week 4 itch response predicted longer persistence (hazard ratio [ HR ] = 0.203, 95% confidence interval [ CI ]: 0.091-0.452, p HR = 2.814, 95% CI : 1.237-6.403, p = 0.014). Conclusions : Upadacitinib showed robust efficacy and acceptable safety over 36 months in elderly AD patients. Persistence dropped most sharply between Months 3 and 6. Week 4 itch response and psychotropic medication use independently predicted persistence. A structured Month 3 visit integrating itch reassessment, mental health screening, and dose optimization may improve long-term outcomes.",
+      "abstract_sha256": "dbdec961050bd45bec6c2710af948e985e3bdb7aae701d141a388cbdacc56eeb",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 167,
+          "text": "Background/Objectives : Elderly patients (≥65 years) with atopic dermatitis (AD) often carry multimorbidity and face elevated risks with Janus kinase (JAK) inhibitors.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 168,
+          "end": 263,
+          "text": "Phase III trials included few older adults, and real-world data beyond 12 months remain scarce.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 264,
+          "end": 389,
+          "text": "We evaluated 36-month efficacy, safety, and drug persistence of upadacitinib 15 mg once daily in 62 Chinese elderly patients.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 390,
+          "end": 498,
+          "text": "Methods : This retrospective cohort study was conducted at Sir Run Run Shaw Hospital (March 2022-July 2026).",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 499,
+          "end": 551,
+          "text": "All patients received upadacitinib 15 mg once daily.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 552,
+          "end": 739,
+          "text": "Assessments included Week 4 pruritus Numerical Rating Scale (NRS) response, Eczema Area and Severity Index (EASI) 75/90, and Investigator's Global Assessment (IGA) 0/1 at Weeks 12 and 24.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 740,
+          "end": 868,
+          "text": "Drug persistence was estimated with the Kaplan-Meier method (36-month cutoff), and predictors were identified by Cox regression.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 869,
+          "end": 1043,
+          "text": "Results : Median age was 70.0 years, 75.8% were male, and baseline EASI was 34.5, with substantial comorbidity (Charlson Comorbidity Index [CCI] 5.0; psychotropic use 46.8%).",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1044,
+          "end": 1075,
+          "text": "Week 4 itch response was 70.8%.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1076,
+          "end": 1161,
+          "text": "EASI 75 reached 75.0% (IGA 0/1 44.4%) at Week 12, rising to 88.0% (64.0%) at Week 24.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1162,
+          "end": 1272,
+          "text": "Persistence declined from 88.7% at Month 3 to 66.1% at Month 6, the steepest drop, reaching 38.7% at Month 36.",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1273,
+          "end": 1579,
+          "text": "Treatment-emergent adverse events (TEAEs) occurred in 54.8% and serious adverse events (SAEs) in 8.1%, with herpesvirus infection (21.0%) being the most common event, and there were no adverse event (AE)-related discontinuations, major adverse cardiovascular events (MACE), or venous thromboembolism (VTE).",
+          "hazard_codes": []
+        },
+        {
+          "index": 13,
+          "start": 1580,
+          "end": 1778,
+          "text": "In multivariate analysis, Week 4 itch response predicted longer persistence (hazard ratio [ HR ] = 0.203, 95% confidence interval [ CI ]: 0.091-0.452, p HR = 2.814, 95% CI : 1.237-6.403, p = 0.014).",
+          "hazard_codes": []
+        },
+        {
+          "index": 14,
+          "start": 1779,
+          "end": 1889,
+          "text": "Conclusions : Upadacitinib showed robust efficacy and acceptable safety over 36 months in elderly AD patients.",
+          "hazard_codes": []
+        },
+        {
+          "index": 15,
+          "start": 1890,
+          "end": 1946,
+          "text": "Persistence dropped most sharply between Months 3 and 6.",
+          "hazard_codes": []
+        },
+        {
+          "index": 16,
+          "start": 1947,
+          "end": 2036,
+          "text": "Week 4 itch response and psychotropic medication use independently predicted persistence.",
+          "hazard_codes": []
+        },
+        {
+          "index": 17,
+          "start": 2037,
+          "end": 2173,
+          "text": "A structured Month 3 visit integrating itch reassessment, mental health screening, and dose optimization may improve long-term outcomes.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "41662833",
+      "pmcid": "PMC12884120",
+      "doi": "10.5217/ir.2025.00309",
+      "title": "Optimal use and cycling strategies of Janus kinase inhibitors in ulcerative colitis: current evidence and clinical implications from the KASID Guidelines Task Force Team.",
+      "journal": "Intestinal research",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Janus kinase (JAK) inhibitors are an important treatment option for ulcerative colitis, providing rapid onset of action, oral administration, and efficacy even after biologic failure. The 3 approved agents-tofacitinib, filgotinib, and upadacitinib-differ in JAK isoform selectivity, leading to clinically meaningful differences in efficacy and safety. Evidence from network meta-analyses, clinical trials, and real-world studies consistently shows that upadacitinib provides the highest efficacy for induction and maintenance of remission, whereas filgotinib demonstrates the most favorable safety profile. The strong efficacy of upadacitinib and tofacitinib is particularly relevant in patients with severe disease, including acute severe ulcerative colitis, and upadacitinib maintains high efficacy regardless of prior advanced therapy exposure. JAK inhibitors also benefit extraintestinal manifestations. Although risks such as herpes zoster, serious infection, thromboembolism, and major cardiovascular events differ among agents, long-term data suggest generally acceptable safety when used appropriately. Intraclass JAK-to-JAK cycling is feasible, with about half of patients achieving steroid-free clinical remission in retrospective cohorts. Based on mechanistic, clinical, and real-world evidence, filgotinib may be a first-line option for patients with lower disease activity or when safety is a priority, whereas upadacitinib or tofacitinib may be preferred in higher disease activity. Strategically selecting agents may improve durability and outcomes.",
+      "abstract_sha256": "bd5fdd1dda1f72adbea765331dc47885bd41311797ae5272840f5808b4d91dae",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 183,
+          "text": "Janus kinase (JAK) inhibitors are an important treatment option for ulcerative colitis, providing rapid onset of action, oral administration, and efficacy even after biologic failure.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 184,
+          "end": 351,
+          "text": "The 3 approved agents-tofacitinib, filgotinib, and upadacitinib-differ in JAK isoform selectivity, leading to clinically meaningful differences in efficacy and safety.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 352,
+          "end": 606,
+          "text": "Evidence from network meta-analyses, clinical trials, and real-world studies consistently shows that upadacitinib provides the highest efficacy for induction and maintenance of remission, whereas filgotinib demonstrates the most favorable safety profile.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 607,
+          "end": 847,
+          "text": "The strong efficacy of upadacitinib and tofacitinib is particularly relevant in patients with severe disease, including acute severe ulcerative colitis, and upadacitinib maintains high efficacy regardless of prior advanced therapy exposure.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 848,
+          "end": 907,
+          "text": "JAK inhibitors also benefit extraintestinal manifestations.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 908,
+          "end": 1110,
+          "text": "Although risks such as herpes zoster, serious infection, thromboembolism, and major cardiovascular events differ among agents, long-term data suggest generally acceptable safety when used appropriately.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1111,
+          "end": 1249,
+          "text": "Intraclass JAK-to-JAK cycling is feasible, with about half of patients achieving steroid-free clinical remission in retrospective cohorts.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1250,
+          "end": 1496,
+          "text": "Based on mechanistic, clinical, and real-world evidence, filgotinib may be a first-line option for patients with lower disease activity or when safety is a priority, whereas upadacitinib or tofacitinib may be preferred in higher disease activity.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1497,
+          "end": 1564,
+          "text": "Strategically selecting agents may improve durability and outcomes.",
+          "hazard_codes": []
+        }
+      ]
+    }
+  ],
+  "pack_sha256": "9bdcefc2eac8531efc0e84351c6b2bbe6ee668b391caf695062ff90b9198e4cb"
+}

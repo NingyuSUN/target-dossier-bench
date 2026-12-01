@@ -1,0 +1,776 @@
+{
+  "symbol": "KRAS",
+  "approved_name": "KRAS proto-oncogene, GTPase",
+  "ensembl_id": "ENSG00000133703",
+  "uniprot_id": "P01116",
+  "therapeutic_area": "Oncology",
+  "primary_disease_id": "MONDO_0005233",
+  "primary_disease_name": "non-small cell lung carcinoma",
+  "clinical_context": "Evaluate mutant-selective KRAS inhibition for KRAS-mutated non-small cell lung carcinoma.",
+  "opentargets": {
+    "overall_association_score": 0.8035,
+    "genetic_association_score": 0.8401,
+    "datatype_scores": {
+      "literature": 0.9967,
+      "affected_pathway": 0.6935,
+      "somatic_mutation": 0.8401,
+      "clinical": 0.9461
+    },
+    "top_associated_diseases": [
+      {
+        "disease_id": "MONDO_0018997",
+        "disease_name": "Noonan syndrome",
+        "score": 0.8336
+      },
+      {
+        "disease_id": "MONDO_0012371",
+        "disease_name": "Noonan syndrome 3",
+        "score": 0.829
+      },
+      {
+        "disease_id": "MONDO_0014112",
+        "disease_name": "cardiofaciocutaneous syndrome 2",
+        "score": 0.8216
+      },
+      {
+        "disease_id": "MONDO_0015280",
+        "disease_name": "cardiofaciocutaneous syndrome",
+        "score": 0.8161
+      },
+      {
+        "disease_id": "MONDO_0005233",
+        "disease_name": "non-small cell lung carcinoma",
+        "score": 0.8035
+      }
+    ],
+    "tractability": {
+      "small_molecule": true,
+      "antibody": true,
+      "protac": true,
+      "other_modalities": false,
+      "active_labels": [
+        "SM:Approved Drug",
+        "SM:Structure with Ligand",
+        "SM:High-Quality Ligand",
+        "AB:UniProt loc high conf",
+        "AB:GO CC high conf",
+        "PR:Literature",
+        "PR:UniProt Ubiquitination",
+        "PR:Database Ubiquitination",
+        "PR:Half-life Data",
+        "PR:Small Molecule Binder"
+      ]
+    },
+    "safety_liabilities": [],
+    "drug_warnings": [],
+    "has_safety_signal": true,
+    "known_drugs_count": 3,
+    "max_clinical_phase": 4,
+    "raw_opentargets_max_phase": 4,
+    "clinical_candidates": [
+      {
+        "drug_name": "SOTORASIB",
+        "chembl_id": "CHEMBL4535757",
+        "drug_type": "Small molecule",
+        "max_stage": "APPROVAL",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "Futility"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Business_Administrative",
+              "Insufficient_Enrollment",
+              "Logistics_Resources"
+            ],
+            "why_stopped": "Grantor withdrew support due to slow accrual"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Another_Study"
+            ],
+            "why_stopped": "Study record has been combined with NCT05815173 (Phase I/II study)."
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Another_Study"
+            ],
+            "why_stopped": "In view of the recent developments in the field (the increasing number of trials with new KRAS inhibitors), the window of opportunity to answer the question raised in the AMBER tri"
+          }
+        ]
+      },
+      {
+        "drug_name": "ADAGRASIB",
+        "chembl_id": "CHEMBL4594350",
+        "drug_type": "Small molecule",
+        "max_stage": "APPROVAL",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "no participants enrolled across sites"
+          },
+          {
+            "stage": "PHASE_1_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Sponsor's decision not related to any safety concern"
+          },
+          {
+            "stage": "PHASE_1_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Business objectives have changed"
+          },
+          {
+            "stage": "PHASE_1",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "The decision was made to terminate this study to further enrollment, as of 08 March 2022. The decision was made primarily due to a change in development strategy."
+          }
+        ]
+      },
+      {
+        "drug_name": "SALIRASIB",
+        "chembl_id": "CHEMBL23293",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_2",
+        "phase_num": 2,
+        "is_nonselective_off_target": false,
+        "stopped_trials": []
+      }
+    ],
+    "clinical_trials": [],
+    "source_sha256": "882282f9bd90d96d6383b44c59f8ca845ea7584bb79cf39d0699a375f8ba823d"
+  },
+  "gnomad": {
+    "pli": 0.9998,
+    "loeuf": 0.2264,
+    "missense_z": 3.2871,
+    "oe_lof": 0.0477,
+    "constraint_source": "gnomAD_v4",
+    "high_lof_intolerance": true,
+    "source_sha256": "e922bbd53a7227e1f4cc49437101312ff226cc0824edd66083aa88a3473847ce"
+  },
+  "expression": {
+    "rna_tissue_specificity": "Low tissue specificity",
+    "rna_tissue_distribution": "Detected in all",
+    "protein_classes": [
+      "Cancer-related genes",
+      "Disease related genes",
+      "Enzymes",
+      "Essential proteins",
+      "FDA approved drug targets",
+      "Housekeeping proteins",
+      "Human disease related genes",
+      "Predicted intracellular proteins"
+    ],
+    "subcellular_locations": [
+      "Cytosol"
+    ],
+    "vital_organ_tpm": {
+      "liver": 5.0,
+      "small_intestine": 14.27,
+      "kidney": 6.41,
+      "brain": 19.86,
+      "bone_marrow_blood": 10.83,
+      "heart": 4.27,
+      "lung": 15.96
+    },
+    "vital_organ_proteomics": {
+      "heart": 6092.84,
+      "brain": 337580.1,
+      "lung": 70435.0,
+      "bone_marrow_blood": 52419.21,
+      "liver": 39622.7,
+      "kidney": 5514.99
+    },
+    "vital_organ_red_flags": [
+      "ubiquitous_housekeeping_expression"
+    ],
+    "source_sha256": "ece94e50dc0e95249f1600a5b0da69ad8f482a2f308e469e94b42a042c674664"
+  },
+  "mechanism": {
+    "function_summary": "Signal transducer in the Ras-MAPK signaling pathway that regulates cell proliferation and survival (PubMed:22711838, PubMed:23698361). Ras proteins bind GDP/GTP and possess intrinsic GTPase activity (PubMed:20949621, PubMed:39809765). Activates MAPK1/MAPK3 resulting in phosphorylation and ultimately degradation of GJA1 (By similarity). Plays a role in promoting oncogenic events by inducing transcriptional silencing of tumor suppressor genes (TSGs) in colorectal cancer (CRC) cells in a ZNF304-dependent manner (PubMed:24623306). Recognized by LZTR1 that mediates its ubiquitination by a BCR (BTB-CUL3-RBX1) E3 ubiquitin-protein ligase complex (Pu",
+    "reactome_pathways": [
+      {
+        "pathway_id": "R-HSA-167044",
+        "name": "Signalling to RAS",
+        "top_level": "Signal Transduction"
+      },
+      {
+        "pathway_id": "R-HSA-2428933",
+        "name": "SHC-related events triggered by IGF1R",
+        "top_level": "Signal Transduction"
+      },
+      {
+        "pathway_id": "R-HSA-9670439",
+        "name": "Signaling by phosphorylated juxtamembrane, extracellular and kinase domain KIT mutants",
+        "top_level": "Disease"
+      },
+      {
+        "pathway_id": "R-HSA-9656223",
+        "name": "Signaling by RAF1 mutants",
+        "top_level": "Disease"
+      },
+      {
+        "pathway_id": "R-HSA-5673001",
+        "name": "RAF/MAP kinase cascade",
+        "top_level": "Signal Transduction"
+      },
+      {
+        "pathway_id": "R-HSA-9634635",
+        "name": "Estrogen-stimulated signaling through PRKCZ",
+        "top_level": "Signal Transduction"
+      },
+      {
+        "pathway_id": "R-HSA-2179392",
+        "name": "EGFR Transactivation by Gastrin",
+        "top_level": "Signal Transduction"
+      },
+      {
+        "pathway_id": "R-HSA-5655291",
+        "name": "Signaling by FGFR4 in disease",
+        "top_level": "Disease"
+      }
+    ],
+    "string_interactors": [
+      {
+        "partner_symbol": "PIK3CA",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "EGFR",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "NRAS",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "RAF1",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "HRAS",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "BRAF",
+        "score": 0.999
+      }
+    ],
+    "source_sha256": "00e44e0aef8fccb1c7625f191dd60c45ac873cb223d143b9194707dfc81a3386"
+  },
+  "literature": [
+    {
+      "pmid": "41340466",
+      "pmcid": "PMC12776615",
+      "doi": "10.1158/1535-7163.mct-25-0022",
+      "title": "Activity of Direct KRAS(G12C) Inhibitors in Preclinical Models of Pediatric Cancer.",
+      "journal": "Molecular cancer therapeutics",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Directly targeting RAS is a promising approach for the treatment of RAS-altered malignancies. Recently, several groups have developed mutation-specific agents such as sotorasib and adagrasib, which directly target KRAS by covalently modifying KRAS(G12C). KRAS is commonly altered in adult malignancies, such as lung, pancreatic, and colorectal adenocarcinomas, but is less commonly altered in pediatric cancers. However, rare pediatric solid tumors harboring KRAS(G12C), HRAS(G12C), or NRAS(G12C) have been observed, including rhabdomyosarcoma and neuroblastoma tumors, as well as leukemias. The efficacy of KRAS(G12C) inhibitors in pediatric malignancies is currently unknown, and the ability of these drugs to modify HRAS(G12C) and NRAS(G12C) has not been completely characterized. In this study, we show that sotorasib, adagrasib, and the RAS-ON inhibitor RMC-6291 are effective in a neuroblastoma cell line altered by KRAS(G12C). We further demonstrated that sotorasib and adagrasib inhibited SOS-mediated guanine nucleotide exchange on HRAS(G12C) and NRAS(G12C). Sotorasib and RMC-6291 decreased ERK phosphorylation in cells expressing HRAS(G12C), KRAS(G12C), or NRAS(G12C). Importantly, sotorasib also decreased ERK phosphorylation in a NRAS(G12C)-altered cell line xenograft model; however, this treatment did not prolong survival as a single agent. These results suggest that combinations of targeted agents that include sotorasib may be required for clinical benefit in pediatric patients with HRAS(G12C)- or NRAS(G12C)-altered malignancies, in addition to those with KRAS(G12C)-altered malignancies.",
+      "abstract_sha256": "327a6f3c7a2d905292ec1aa0a6d038de0220902d00d5ed91cc09f2f9f25b8be2",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 93,
+          "text": "Directly targeting RAS is a promising approach for the treatment of RAS-altered malignancies.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 94,
+          "end": 254,
+          "text": "Recently, several groups have developed mutation-specific agents such as sotorasib and adagrasib, which directly target KRAS by covalently modifying KRAS(G12C).",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 255,
+          "end": 411,
+          "text": "KRAS is commonly altered in adult malignancies, such as lung, pancreatic, and colorectal adenocarcinomas, but is less commonly altered in pediatric cancers.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 412,
+          "end": 591,
+          "text": "However, rare pediatric solid tumors harboring KRAS(G12C), HRAS(G12C), or NRAS(G12C) have been observed, including rhabdomyosarcoma and neuroblastoma tumors, as well as leukemias.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 592,
+          "end": 783,
+          "text": "The efficacy of KRAS(G12C) inhibitors in pediatric malignancies is currently unknown, and the ability of these drugs to modify HRAS(G12C) and NRAS(G12C) has not been completely characterized.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 784,
+          "end": 933,
+          "text": "In this study, we show that sotorasib, adagrasib, and the RAS-ON inhibitor RMC-6291 are effective in a neuroblastoma cell line altered by KRAS(G12C).",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 934,
+          "end": 1067,
+          "text": "We further demonstrated that sotorasib and adagrasib inhibited SOS-mediated guanine nucleotide exchange on HRAS(G12C) and NRAS(G12C).",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1068,
+          "end": 1179,
+          "text": "Sotorasib and RMC-6291 decreased ERK phosphorylation in cells expressing HRAS(G12C), KRAS(G12C), or NRAS(G12C).",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1180,
+          "end": 1356,
+          "text": "Importantly, sotorasib also decreased ERK phosphorylation in a NRAS(G12C)-altered cell line xenograft model; however, this treatment did not prolong survival as a single agent.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1357,
+          "end": 1609,
+          "text": "These results suggest that combinations of targeted agents that include sotorasib may be required for clinical benefit in pediatric patients with HRAS(G12C)- or NRAS(G12C)-altered malignancies, in addition to those with KRAS(G12C)-altered malignancies.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42688109",
+      "pmcid": "PMC13533771",
+      "doi": "10.3389/fonc.2026.1916211",
+      "title": "Targeting KRAS<sup>G12C</sup> in non-small cell lung cancer: evidence from randomized clinical trials and future therapeutic strategies.",
+      "journal": "Frontiers in oncology",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Background The Kirsten rat sarcoma viral oncogene homolog G12C (KRAS G12C ) mutation is no longer an \"elusive\" target, having become an important therapeutic target in non-small cell lung cancer (NSCLC). The approvals of sotorasib and adagrasib have significantly altered the second-line treatment algorithm. This systematic review critically evaluates and compares data from Phase III clinical trials and the mechanisms of resistance associated with these two inhibitors. Methods The systematic review was registered in the PROSPERO database and conducted in accordance with the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) 2020 guidelines. PubMed, Scopus, and ClinicalTrials.gov were searched for phase III randomized controlled trials (RCTs) conducted between 2023 and 2026. The analysis included the CodeBreaK 200 and KRYSTAL-12 registration programs (including subanalyses), which evaluated monotherapy with sotorasib or adagrasib compared with docetaxel in patients with advanced NSCLC harboring the KRAS G12C mutation. The risk of bias was assessed using the Cochrane RoB 2.0 tool. Results Both inhibitors significantly prolonged the median progression-free survival (PFS) and increased the objective response rate (ORR) compared with chemotherapy. Adagrasib demonstrated promising intracranial efficacy but was associated with greater gastrointestinal toxicity and frequent dose reductions. Sotorasib was characterized by a better safety profile and more favorable quality-of-life outcomes for patients, although the assessment of its impact on overall survival (OS) was confounded by a high crossover rate in the registration trial. However, the rapid development of secondary mutations and bypass resistance mechanisms remains the main clinical limitation of both drugs when used as monotherapy. Conclusion Sotorasib and adagrasib provide clinical benefit in advanced NSCLC with the KRAS G12C mutation, demonstrated improved clinical outcomes compared with docetaxel monotherapy. However, to overcome the barrier of inevitable biological resistance, it is crucial to seek new therapeutic approaches and intensively develop combination strategies based on these molecules, which supports the ongoing development of combination strategies in personalized oncology. Systematic review registration https://www.crd.york.ac.uk/prospero/, identifier CRD420261427962.",
+      "abstract_sha256": "4739f2f5ad27f51cf7bffede4ec827bfc212e1c99286a73d6f700a129573cb0e",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 203,
+          "text": "Background The Kirsten rat sarcoma viral oncogene homolog G12C (KRAS G12C ) mutation is no longer an \"elusive\" target, having become an important therapeutic target in non-small cell lung cancer (NSCLC).",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 204,
+          "end": 308,
+          "text": "The approvals of sotorasib and adagrasib have significantly altered the second-line treatment algorithm.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 309,
+          "end": 472,
+          "text": "This systematic review critically evaluates and compares data from Phase III clinical trials and the mechanisms of resistance associated with these two inhibitors.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 473,
+          "end": 672,
+          "text": "Methods The systematic review was registered in the PROSPERO database and conducted in accordance with the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) 2020 guidelines.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 673,
+          "end": 808,
+          "text": "PubMed, Scopus, and ClinicalTrials.gov were searched for phase III randomized controlled trials (RCTs) conducted between 2023 and 2026.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 809,
+          "end": 1056,
+          "text": "The analysis included the CodeBreaK 200 and KRYSTAL-12 registration programs (including subanalyses), which evaluated monotherapy with sotorasib or adagrasib compared with docetaxel in patients with advanced NSCLC harboring the KRAS G12C mutation.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1057,
+          "end": 1119,
+          "text": "The risk of bias was assessed using the Cochrane RoB 2.0 tool.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1120,
+          "end": 1286,
+          "text": "Results Both inhibitors significantly prolonged the median progression-free survival (PFS) and increased the objective response rate (ORR) compared with chemotherapy.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1287,
+          "end": 1429,
+          "text": "Adagrasib demonstrated promising intracranial efficacy but was associated with greater gastrointestinal toxicity and frequent dose reductions.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1430,
+          "end": 1672,
+          "text": "Sotorasib was characterized by a better safety profile and more favorable quality-of-life outcomes for patients, although the assessment of its impact on overall survival (OS) was confounded by a high crossover rate in the registration trial.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1673,
+          "end": 1836,
+          "text": "However, the rapid development of secondary mutations and bypass resistance mechanisms remains the main clinical limitation of both drugs when used as monotherapy.",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1837,
+          "end": 2020,
+          "text": "Conclusion Sotorasib and adagrasib provide clinical benefit in advanced NSCLC with the KRAS G12C mutation, demonstrated improved clinical outcomes compared with docetaxel monotherapy.",
+          "hazard_codes": []
+        },
+        {
+          "index": 13,
+          "start": 2021,
+          "end": 2303,
+          "text": "However, to overcome the barrier of inevitable biological resistance, it is crucial to seek new therapeutic approaches and intensively develop combination strategies based on these molecules, which supports the ongoing development of combination strategies in personalized oncology.",
+          "hazard_codes": []
+        },
+        {
+          "index": 14,
+          "start": 2304,
+          "end": 2400,
+          "text": "Systematic review registration https://www.crd.york.ac.uk/prospero/, identifier CRD420261427962.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42511798",
+      "pmcid": "PMC13411004",
+      "doi": "10.3390/ijms27146455",
+      "title": "KRAS G12C-Targeted Therapy in Non-Small Cell Lung Cancer: From Resistant Salvage to Potential First-Line Backbone.",
+      "journal": "International journal of molecular sciences",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "KRAS G12C, long considered an undruggable oncogenic driver, has become one of the most consequential therapeutic targets in non-small cell lung cancer (NSCLC). The discovery of a cryptic binding pocket accessible in the GDP-bound state enabled covalent inhibitors-sotorasib and adagrasib-that have received regulatory approval for previously treated KRAS G12C-mutant NSCLC, with sotorasib demonstrating PFS and OS superiority over docetaxel in CodeBreaK 200 and adagrasib showing meaningful intracranial activity and a progression-free survival benefit over docetaxel in KRYSTAL-12. Yet response durability is limited by on-target switch-II pocket mutations, upstream RTK and SHP2-mediated bypass signaling, downstream MAPK and PI3K-AKT reactivation, phenotypic plasticity, and adverse modulation by co-occurring STK11, KEAP1, and TP53 alterations. Next-generation covalent inhibitors (divarasib, glecirasib, olomorasib), tri-complex RAS(ON) inhibitors (RMC-6291), pan-KRAS agents, and rationally designed combinations with EGFR, SHP2, SOS1, and PD-1 inhibitors are repositioning KRAS-directed therapy toward earlier lines of treatment. This review integrates the structural, signaling, and clinical biology of KRAS G12C with contemporary trial and real-world evidence to examine the emerging case for first-line KRAS G12C inhibition in genomically defined subsets of NSCLC. First-line use nonetheless remains investigational; platinum-based chemoimmunotherapy remains the standard of care outside of clinical trials, and a frontline indication will require confirmation from randomized phase III trials.",
+      "abstract_sha256": "58de37805de3c21f694e6b56ff28b852c9d1b3bda12e5047ef04d00e0c673617",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 159,
+          "text": "KRAS G12C, long considered an undruggable oncogenic driver, has become one of the most consequential therapeutic targets in non-small cell lung cancer (NSCLC).",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 160,
+          "end": 582,
+          "text": "The discovery of a cryptic binding pocket accessible in the GDP-bound state enabled covalent inhibitors-sotorasib and adagrasib-that have received regulatory approval for previously treated KRAS G12C-mutant NSCLC, with sotorasib demonstrating PFS and OS superiority over docetaxel in CodeBreaK 200 and adagrasib showing meaningful intracranial activity and a progression-free survival benefit over docetaxel in KRYSTAL-12.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 583,
+          "end": 848,
+          "text": "Yet response durability is limited by on-target switch-II pocket mutations, upstream RTK and SHP2-mediated bypass signaling, downstream MAPK and PI3K-AKT reactivation, phenotypic plasticity, and adverse modulation by co-occurring STK11, KEAP1, and TP53 alterations.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 849,
+          "end": 1136,
+          "text": "Next-generation covalent inhibitors (divarasib, glecirasib, olomorasib), tri-complex RAS(ON) inhibitors (RMC-6291), pan-KRAS agents, and rationally designed combinations with EGFR, SHP2, SOS1, and PD-1 inhibitors are repositioning KRAS-directed therapy toward earlier lines of treatment.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 1137,
+          "end": 1374,
+          "text": "This review integrates the structural, signaling, and clinical biology of KRAS G12C with contemporary trial and real-world evidence to examine the emerging case for first-line KRAS G12C inhibition in genomically defined subsets of NSCLC.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 1375,
+          "end": 1604,
+          "text": "First-line use nonetheless remains investigational; platinum-based chemoimmunotherapy remains the standard of care outside of clinical trials, and a frontline indication will require confirmation from randomized phase III trials.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "43023238",
+      "pmcid": "PMC13803464",
+      "doi": "10.3892/ijo.2026.5958",
+      "title": "PRMT1 blockade reverts resistance to KRAS (G12C) inhibition through modulating ferroptosis signalling.",
+      "journal": "International journal of oncology",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "While Kirsten rat sarcoma virus (KRAS) G12C inhibitors (KRAS G12Ci) are successful in clinical practice, their long‑term efficacy is limited by acquired resistance, and effective combination strategies are urgently needed. In the present study, pancreatic and lung cancer cell lines resistant to KRAS G12Ci (AMG510/D‑1553) were established. Ribonucleic acid‑sequencing (RNA‑seq) identified significant alterations in ferroptosis‑related signaling in KRAS G12Ci‑resistant cells. Through in vivo and in vitro experiments, it was found that an increase occurred in the expression level of protein arginine methyltransferase 1 (PRMT1) in resistant cells. The combined inhibition of KRAS G12C and PRMT1 showed a stronger inhibitory effect on tumor growth than single‑target inhibition. Mechanistically, the inhibition of PRMT1 could make histone H4 at arginine 3 (H4R3me2a) less enriched in the promoter region of solute carrier family 7 member 11 (SLC7A11). This suggests that PRMT1 may promote the transcription of SLC7A11 via epigenetic regulation mediated by H4R3me2a. Thus, this inhibits ferroptosis and potentially contributes to the maintenance of the KRAS G12Ci‑resistant phenotype. In summary, elevated PRMT1 expression was associated with KRAS G12C inhibitor resistance, and pharmacological inhibition of PRMT1‑associated activity enhanced the efficacy of KRAS G12C inhibition partly through ferroptosis. Further genetic validation is required to establish the specific role of PRMT1. The results of the present study will provide new targets and a theoretical basis for overcoming KRAS‑targeted treatment resistance, and will also promote the clinical translation of combined therapy.",
+      "abstract_sha256": "e11645e7b43921a0590bb05de605061f8b748bef23243415ea4031987cd3f467",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 222,
+          "text": "While Kirsten rat sarcoma virus (KRAS) G12C inhibitors (KRAS G12Ci) are successful in clinical practice, their long‑term efficacy is limited by acquired resistance, and effective combination strategies are urgently needed.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 223,
+          "end": 340,
+          "text": "In the present study, pancreatic and lung cancer cell lines resistant to KRAS G12Ci (AMG510/D‑1553) were established.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 341,
+          "end": 477,
+          "text": "Ribonucleic acid‑sequencing (RNA‑seq) identified significant alterations in ferroptosis‑related signaling in KRAS G12Ci‑resistant cells.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 478,
+          "end": 650,
+          "text": "Through in vivo and in vitro experiments, it was found that an increase occurred in the expression level of protein arginine methyltransferase 1 (PRMT1) in resistant cells.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 651,
+          "end": 780,
+          "text": "The combined inhibition of KRAS G12C and PRMT1 showed a stronger inhibitory effect on tumor growth than single‑target inhibition.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 781,
+          "end": 953,
+          "text": "Mechanistically, the inhibition of PRMT1 could make histone H4 at arginine 3 (H4R3me2a) less enriched in the promoter region of solute carrier family 7 member 11 (SLC7A11).",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 954,
+          "end": 1067,
+          "text": "This suggests that PRMT1 may promote the transcription of SLC7A11 via epigenetic regulation mediated by H4R3me2a.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1068,
+          "end": 1185,
+          "text": "Thus, this inhibits ferroptosis and potentially contributes to the maintenance of the KRAS G12Ci‑resistant phenotype.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1186,
+          "end": 1409,
+          "text": "In summary, elevated PRMT1 expression was associated with KRAS G12C inhibitor resistance, and pharmacological inhibition of PRMT1‑associated activity enhanced the efficacy of KRAS G12C inhibition partly through ferroptosis.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1410,
+          "end": 1489,
+          "text": "Further genetic validation is required to establish the specific role of PRMT1.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1490,
+          "end": 1690,
+          "text": "The results of the present study will provide new targets and a theoretical basis for overcoming KRAS‑targeted treatment resistance, and will also promote the clinical translation of combined therapy.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42607542",
+      "pmcid": "PMC13507812",
+      "doi": "10.1016/j.neo.2026.101351",
+      "title": "Anticancer effects of an XPO1 inhibitor (selinexor) with sotorasib following omeprazole preconditioning in KRAS G12C-mutant non-small cell lung cancer cells in vitro and in a mouse tumor xenograft.",
+      "journal": "Neoplasia (New York, N.Y.)",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Background KRAS G12C-mutant advanced non-small cell lung cancer (NSCLC) is currently treated with KRAS G12C covalent inhibitors, such as sotorasib, or RAS (ON) G12-selective inhibitors; however, response rates and progression-free survival remain limited, with recurrence occurring in most patients. Although mechanisms of resistance in KRAS G12C cell lines are multifarious, they have been attributed to EGFR activation and Aurora kinase A (AURKA) signaling via Ras-related nuclear protein (Ran). Ran-GTP cooperates with Exportin-1 (XPO1), which has been identified as essential in KRAS-mutant NSCLC cells. Methods KRAS G12C NSCLC cell lines, including H2030, which is resistant to sotorasib (KRAS G12C inhibitor) and selinexor (XPO1 inhibitor), were treated with sotorasib plus selinexor following pretreatment with omeprazole (a V-ATPase proton pump inhibitor) to assess effects on cell viability and protein expression. An in vivo study was also conducted using a KRAS G12C H2030 cell-derived tumor xenograft model. Results The combination of omeprazole with sotorasib and selinexor almost completely suppressed colony formation in the KRAS G12C-mutant cell lines tested (NCI-H358, NCI-H23, NCI-H2030, and NCI-H358R). While sotorasib did not influence XPO1 protein expression in any of the cell lines, the combination of selinexor, omeprazole and sotorasib completely suppressed XPO1 expression, as well as AURKA, survivin, YAP1, MRAS, and other key proteins. In the H2030 xenograft model, tumor growth was significantly inhibited by treatment with the three-drug combination of omeprazole, sotorasib, and selinexor, with no apparent toxic side-effects or weight loss observed. Conclusions XPO1 protein suppression is not achieved with sotorasib alone in KRAS G12C NSCLC cells. Notably, the combination of sotorasib, selinexor, and omeprazole abolishes the expression of XPO1, AURKA, YAP, and MRAS. The feasibility of therapy with XPO1 inhibition plus KRAS inhibitors warrants clinical exploration.",
+      "abstract_sha256": "351d53161fe1390c163e2295c3d9bbb0198f46365ad0f2d9fb3970222db2e6cc",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 299,
+          "text": "Background KRAS G12C-mutant advanced non-small cell lung cancer (NSCLC) is currently treated with KRAS G12C covalent inhibitors, such as sotorasib, or RAS (ON) G12-selective inhibitors; however, response rates and progression-free survival remain limited, with recurrence occurring in most patients.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 300,
+          "end": 497,
+          "text": "Although mechanisms of resistance in KRAS G12C cell lines are multifarious, they have been attributed to EGFR activation and Aurora kinase A (AURKA) signaling via Ras-related nuclear protein (Ran).",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 498,
+          "end": 607,
+          "text": "Ran-GTP cooperates with Exportin-1 (XPO1), which has been identified as essential in KRAS-mutant NSCLC cells.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 608,
+          "end": 923,
+          "text": "Methods KRAS G12C NSCLC cell lines, including H2030, which is resistant to sotorasib (KRAS G12C inhibitor) and selinexor (XPO1 inhibitor), were treated with sotorasib plus selinexor following pretreatment with omeprazole (a V-ATPase proton pump inhibitor) to assess effects on cell viability and protein expression.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 924,
+          "end": 1019,
+          "text": "An in vivo study was also conducted using a KRAS G12C H2030 cell-derived tumor xenograft model.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 1020,
+          "end": 1221,
+          "text": "Results The combination of omeprazole with sotorasib and selinexor almost completely suppressed colony formation in the KRAS G12C-mutant cell lines tested (NCI-H358, NCI-H23, NCI-H2030, and NCI-H358R).",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1222,
+          "end": 1463,
+          "text": "While sotorasib did not influence XPO1 protein expression in any of the cell lines, the combination of selinexor, omeprazole and sotorasib completely suppressed XPO1 expression, as well as AURKA, survivin, YAP1, MRAS, and other key proteins.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1464,
+          "end": 1681,
+          "text": "In the H2030 xenograft model, tumor growth was significantly inhibited by treatment with the three-drug combination of omeprazole, sotorasib, and selinexor, with no apparent toxic side-effects or weight loss observed.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1682,
+          "end": 1781,
+          "text": "Conclusions XPO1 protein suppression is not achieved with sotorasib alone in KRAS G12C NSCLC cells.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1782,
+          "end": 1902,
+          "text": "Notably, the combination of sotorasib, selinexor, and omeprazole abolishes the expression of XPO1, AURKA, YAP, and MRAS.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1903,
+          "end": 2002,
+          "text": "The feasibility of therapy with XPO1 inhibition plus KRAS inhibitors warrants clinical exploration.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42593915",
+      "pmcid": "PMC13492383",
+      "doi": "10.1021/acs.jmedchem.6c01357",
+      "title": "Property-Biased Covalent DNA-Encoded Library Screening Enabled the Discovery of AM-8719, A Structurally Novel, CNS-Penetrant KRAS G12C Inhibitor.",
+      "journal": "Journal of medicinal chemistry",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Activating mutations in the Kirsten rat sarcoma (KRAS) gene are prevalent oncogenic drivers in nonsmall cell lung cancer (NSCLC). Patients harboring KRAS-mutant lung cancers frequently develop central nervous system (CNS) metastases. Although approved KRAS G12C inhibitors (i.e., sotorasib and adagrasib) show promising clinical CNS activity, these agents demonstrate low preclinical brain-to-plasma ratios, raising the question of whether compounds with elevated preclinical Kp,uu,brain values might show enhanced clinical performance. Here, we report the first successful application of DNA-encoded library (DEL) screening technology to the identification of CNS-penetrant covalent inhibitors of KRAS G12C. In this effort, a property-biased covalent DEL-screening approach enabled the discovery of a structurally novel series of hydrogen bond donor-free KRAS G12C inhibitors with improved CNS exposure. Leveraging structure-based design, we refined this hit series to deliver lead compound AM-8719, a CNS-penetrant, orally efficacious KRAS G12C inhibitor exhibiting 200-fold improved potency with respect to initial screening hits.",
+      "abstract_sha256": "25dd19f068d778e88d6ae50a9a349604d9a95da9097d0dfd1174a78c473cdf08",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 129,
+          "text": "Activating mutations in the Kirsten rat sarcoma (KRAS) gene are prevalent oncogenic drivers in nonsmall cell lung cancer (NSCLC).",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 130,
+          "end": 233,
+          "text": "Patients harboring KRAS-mutant lung cancers frequently develop central nervous system (CNS) metastases.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 234,
+          "end": 536,
+          "text": "Although approved KRAS G12C inhibitors (i.e., sotorasib and adagrasib) show promising clinical CNS activity, these agents demonstrate low preclinical brain-to-plasma ratios, raising the question of whether compounds with elevated preclinical Kp,uu,brain values might show enhanced clinical performance.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 537,
+          "end": 708,
+          "text": "Here, we report the first successful application of DNA-encoded library (DEL) screening technology to the identification of CNS-penetrant covalent inhibitors of KRAS G12C.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 709,
+          "end": 904,
+          "text": "In this effort, a property-biased covalent DEL-screening approach enabled the discovery of a structurally novel series of hydrogen bond donor-free KRAS G12C inhibitors with improved CNS exposure.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 905,
+          "end": 1133,
+          "text": "Leveraging structure-based design, we refined this hit series to deliver lead compound AM-8719, a CNS-penetrant, orally efficacious KRAS G12C inhibitor exhibiting 200-fold improved potency with respect to initial screening hits.",
+          "hazard_codes": []
+        }
+      ]
+    }
+  ],
+  "pack_sha256": "4655cd54a1cfe2f275028f2e51392ca1488c0303fb69230a36bf36c67167ef4d"
+}

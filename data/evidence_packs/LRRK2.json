@@ -1,0 +1,766 @@
+{
+  "symbol": "LRRK2",
+  "approved_name": "leucine rich repeat kinase 2",
+  "ensembl_id": "ENSG00000188906",
+  "uniprot_id": "Q5S007",
+  "therapeutic_area": "Neurodegeneration",
+  "primary_disease_id": "MONDO_0005180",
+  "primary_disease_name": "Parkinson disease",
+  "clinical_context": "Evaluate brain-penetrant LRRK2 kinase inhibition for genetic and sporadic Parkinson disease.",
+  "opentargets": {
+    "overall_association_score": 0.7617,
+    "genetic_association_score": 0.8203,
+    "datatype_scores": {
+      "literature": 0.9987,
+      "affected_pathway": 0.5555,
+      "genetic_association": 0.8203,
+      "genetic_literature": 0.7295
+    },
+    "top_associated_diseases": [
+      {
+        "disease_id": "MONDO_0008199",
+        "disease_name": "late-onset Parkinson disease",
+        "score": 0.8372
+      },
+      {
+        "disease_id": "MONDO_0005180",
+        "disease_name": "Parkinson disease",
+        "score": 0.7617
+      },
+      {
+        "disease_id": "MONDO_0017279",
+        "disease_name": "young-onset Parkinson disease",
+        "score": 0.5895
+      },
+      {
+        "disease_id": "MONDO_0005559",
+        "disease_name": "neurodegenerative disease",
+        "score": 0.4397
+      },
+      {
+        "disease_id": "MONDO_0003847",
+        "disease_name": "hereditary disease",
+        "score": 0.4205
+      }
+    ],
+    "tractability": {
+      "small_molecule": true,
+      "antibody": true,
+      "protac": true,
+      "other_modalities": false,
+      "active_labels": [
+        "SM:Structure with Ligand",
+        "SM:High-Quality Ligand",
+        "SM:Druggable Family",
+        "AB:UniProt loc high conf",
+        "AB:GO CC high conf",
+        "PR:Literature",
+        "PR:UniProt Ubiquitination",
+        "PR:Database Ubiquitination",
+        "PR:Half-life Data",
+        "PR:Small Molecule Binder"
+      ]
+    },
+    "safety_liabilities": [],
+    "drug_warnings": [],
+    "has_safety_signal": false,
+    "known_drugs_count": 0,
+    "max_clinical_phase": 0,
+    "raw_opentargets_max_phase": 0,
+    "clinical_candidates": [],
+    "clinical_trials": [],
+    "source_sha256": "5904fc1c2f84ba5b7895a6f2a259e27f84a90c3b66b04c04d1ff633734d27444"
+  },
+  "gnomad": {
+    "pli": 0.0,
+    "loeuf": 0.7537,
+    "missense_z": 0.9499,
+    "oe_lof": 0.6709,
+    "constraint_source": "gnomAD_v4",
+    "high_lof_intolerance": false,
+    "source_sha256": "d77c6e7b131f85f6f2eac67087b127024a0894f96b629c7a35a37806603995c0"
+  },
+  "expression": {
+    "rna_tissue_specificity": "Tissue enriched",
+    "rna_tissue_distribution": "Detected in many",
+    "protein_classes": [
+      "Cancer-related genes",
+      "Disease related genes",
+      "Enzymes",
+      "Human disease related genes",
+      "Potential drug targets",
+      "Predicted intracellular proteins",
+      "Transporters"
+    ],
+    "subcellular_locations": [
+      "Nucleoplasm",
+      "Nuclear membrane",
+      "Vesicles",
+      "Basal body",
+      "Cytosol"
+    ],
+    "vital_organ_tpm": {
+      "lung": 49.4,
+      "liver": 1.09,
+      "small_intestine": 4.69,
+      "kidney": 9.45,
+      "brain": 3.51,
+      "bone_marrow_blood": 17.95,
+      "heart": 2.61
+    },
+    "vital_organ_proteomics": {
+      "brain": 7881.63,
+      "lung": 46576.79,
+      "bone_marrow_blood": 14688.46,
+      "liver": 4923.34,
+      "kidney": 996.7
+    },
+    "vital_organ_red_flags": [
+      "high_lung_rna_tpm:49.4"
+    ],
+    "source_sha256": "65ff38121d2e66d57fe4aec616aee8f704ea1ccad9d650487436ab2ba2a7681d"
+  },
+  "mechanism": {
+    "function_summary": "Serine/threonine-protein kinase which phosphorylates a broad range of proteins involved in multiple processes such as neuronal plasticity, innate immunity, autophagy, and vesicle trafficking (PubMed:17114044, PubMed:20949042, PubMed:21850687, PubMed:22012985, PubMed:23395371, PubMed:24687852, PubMed:25201882, PubMed:26014385, PubMed:26824392, PubMed:27830463, PubMed:28720718, PubMed:29125462, PubMed:29127255, PubMed:29212815, PubMed:30398148, PubMed:30635421). Is a key regulator of RAB GTPases by regulating the GTP/GDP exchange and interaction partners of RABs through phosphorylation (PubMed:26824392, PubMed:28720718, PubMed:29125462, PubMed:",
+    "reactome_pathways": [
+      {
+        "pathway_id": "R-HSA-8857538",
+        "name": "PTK6 promotes HIF1A stabilization",
+        "top_level": "Signal Transduction"
+      }
+    ],
+    "string_interactors": [
+      {
+        "partner_symbol": "STUB1",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "CDC37",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "YWHAE",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "HSP90AA1",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "MSN",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "HSP90AB1",
+        "score": 0.999
+      }
+    ],
+    "source_sha256": "6ccdc4ad0fe448016bccad2a955e0dce8a876ac685ba4d8a4926e4368b19035b"
+  },
+  "literature": [
+    {
+      "pmid": "20301387",
+      "pmcid": null,
+      "doi": null,
+      "title": "LRRK2-Related Parkinson Disease",
+      "journal": "PubMed",
+      "pub_year": 1993,
+      "is_open_access": true,
+      "abstract_text": "Clinical characteristics LRRK2-related Parkinson disease (PARK-LRRK2) is characterized by initial motor features of bradykinesia and asymmetric tremor at rest or rigidity. Dystonia and gait abnormalities that may include freezing and postural instability may also be present. Onset is generally after age 50 years, although early onset (in the 20s) and late onset (in the 90s) have been described. PARK-LRRK2 is indistinguishable from Parkinson disease of unknown cause representing a simplex case (also referred to as \"sporadic\" Parkinson disease) on an individual basis. However, on average individuals with PARK-LRRK2 have slightly slower motor progression and better survival. Overall, nonmotor symptoms in PARK-LRRK2, especially REM sleep behavior disorder and cognitive decline, may occur at reduced frequency and the latter may progress more slowly compared to Parkinson disease of unknown cause. Melanoma is more common in individuals with Parkinson disease, including those with PARK-LRRK2. Diagnosis/testing The diagnosis of PARK-LRRK2 is established in a proband with Parkinson disease and a heterozygous LRRK2 pathogenic variant identified by molecular genetic testing. Management Treatment of manifestations: Symptomatic treatment of the motor features of parkinsonism is the same as for other known causes of Parkinson disease: pharmacologic replacement of dopamine, most commonly accomplished with the precursor of dopamine, levodopa, combined with carbidopa. Dopamine receptor agonists may also be used, as well as monoamine oxidase type B inhibitors, amantadine, adenosine receptor A2A antagonists, and/or anticholinergics. Dyskinesias may occur with therapy at similar or increased rates compared with Parkinson disease of unknown cause. Exercise is usually recommended. Physical, occupational, and voice therapy may be beneficial. Treatment of nonmotor manifestations – such as cognitive changes, constipation, depression, anxiety, urinary issues, sleep disorders, and orthostatic hypotension – should be addressed based on an individual basis; standard treatment of melanoma per dermatologist and oncologist. Surveillance: At least annual evaluation (typically every three months) for both motor and nonmotor symptoms. Motor evaluation focuses on gait and frequency of falls, slowness of movement and dexterity, tremor, and rigidity. Evaluation for nonmotor signs and symptoms includes assessment of constipation, cognitive changes, mood disorder, impulse control disorders, other psychiatric disorders, urinary frequency, sexual dysfunction, sleep disturbance, and orthostatic hypotension. At least annual dermatologic evaluation for melanoma. Agents/circumstances to avoid: Dopamine-blocking therapies may exacerbate parkinsonism. Pregnancy management: While data is limited, most support treatment with levodopa and dopa decarboxylase inhibitors during pregnancy. Genetic counseling PARK-LRRK2 is inherited in an autosomal dominant manner with reduced penetrance. To date, all individuals with PARK-LRRK2 whose parents have undergone molecular genetic testing have the disorder as the result of an LRRK2 pathogenic variant inherited from a parent. However, because the penetrance of PARK-LRRK2 is reduced, a high percentage of probands report unaffected parents. Each child of an individual with a heterozygous LRRK2 pathogenic variant has a 50% chance of inheriting the LRRK2 pathogenic variant. Once the causative LRRK2 pathogenic variant(s) has been identified in an affected family member, predictive testing for at-risk relatives and prenatal/preimplantation genetic testing are possible.",
+      "abstract_sha256": "e817e59959614ecc6235b3370bdd0c00a28e3720e2ca4539c74fffd8e90cca37",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 171,
+          "text": "Clinical characteristics LRRK2-related Parkinson disease (PARK-LRRK2) is characterized by initial motor features of bradykinesia and asymmetric tremor at rest or rigidity.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 172,
+          "end": 275,
+          "text": "Dystonia and gait abnormalities that may include freezing and postural instability may also be present.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 276,
+          "end": 397,
+          "text": "Onset is generally after age 50 years, although early onset (in the 20s) and late onset (in the 90s) have been described.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 398,
+          "end": 572,
+          "text": "PARK-LRRK2 is indistinguishable from Parkinson disease of unknown cause representing a simplex case (also referred to as \"sporadic\" Parkinson disease) on an individual basis.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 573,
+          "end": 680,
+          "text": "However, on average individuals with PARK-LRRK2 have slightly slower motor progression and better survival.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 681,
+          "end": 903,
+          "text": "Overall, nonmotor symptoms in PARK-LRRK2, especially REM sleep behavior disorder and cognitive decline, may occur at reduced frequency and the latter may progress more slowly compared to Parkinson disease of unknown cause.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 904,
+          "end": 999,
+          "text": "Melanoma is more common in individuals with Parkinson disease, including those with PARK-LRRK2.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1000,
+          "end": 1181,
+          "text": "Diagnosis/testing The diagnosis of PARK-LRRK2 is established in a proband with Parkinson disease and a heterozygous LRRK2 pathogenic variant identified by molecular genetic testing.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1182,
+          "end": 1474,
+          "text": "Management Treatment of manifestations: Symptomatic treatment of the motor features of parkinsonism is the same as for other known causes of Parkinson disease: pharmacologic replacement of dopamine, most commonly accomplished with the precursor of dopamine, levodopa, combined with carbidopa.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1475,
+          "end": 1640,
+          "text": "Dopamine receptor agonists may also be used, as well as monoamine oxidase type B inhibitors, amantadine, adenosine receptor A2A antagonists, and/or anticholinergics.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1641,
+          "end": 1755,
+          "text": "Dyskinesias may occur with therapy at similar or increased rates compared with Parkinson disease of unknown cause.",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1756,
+          "end": 1788,
+          "text": "Exercise is usually recommended.",
+          "hazard_codes": []
+        },
+        {
+          "index": 13,
+          "start": 1789,
+          "end": 1849,
+          "text": "Physical, occupational, and voice therapy may be beneficial.",
+          "hazard_codes": []
+        },
+        {
+          "index": 14,
+          "start": 1850,
+          "end": 2128,
+          "text": "Treatment of nonmotor manifestations – such as cognitive changes, constipation, depression, anxiety, urinary issues, sleep disorders, and orthostatic hypotension – should be addressed based on an individual basis; standard treatment of melanoma per dermatologist and oncologist.",
+          "hazard_codes": []
+        },
+        {
+          "index": 15,
+          "start": 2129,
+          "end": 2238,
+          "text": "Surveillance: At least annual evaluation (typically every three months) for both motor and nonmotor symptoms.",
+          "hazard_codes": []
+        },
+        {
+          "index": 16,
+          "start": 2239,
+          "end": 2353,
+          "text": "Motor evaluation focuses on gait and frequency of falls, slowness of movement and dexterity, tremor, and rigidity.",
+          "hazard_codes": []
+        },
+        {
+          "index": 17,
+          "start": 2354,
+          "end": 2610,
+          "text": "Evaluation for nonmotor signs and symptoms includes assessment of constipation, cognitive changes, mood disorder, impulse control disorders, other psychiatric disorders, urinary frequency, sexual dysfunction, sleep disturbance, and orthostatic hypotension.",
+          "hazard_codes": []
+        },
+        {
+          "index": 18,
+          "start": 2611,
+          "end": 2664,
+          "text": "At least annual dermatologic evaluation for melanoma.",
+          "hazard_codes": []
+        },
+        {
+          "index": 19,
+          "start": 2665,
+          "end": 2752,
+          "text": "Agents/circumstances to avoid: Dopamine-blocking therapies may exacerbate parkinsonism.",
+          "hazard_codes": []
+        },
+        {
+          "index": 20,
+          "start": 2753,
+          "end": 2886,
+          "text": "Pregnancy management: While data is limited, most support treatment with levodopa and dopa decarboxylase inhibitors during pregnancy.",
+          "hazard_codes": []
+        },
+        {
+          "index": 21,
+          "start": 2887,
+          "end": 2986,
+          "text": "Genetic counseling PARK-LRRK2 is inherited in an autosomal dominant manner with reduced penetrance.",
+          "hazard_codes": []
+        },
+        {
+          "index": 22,
+          "start": 2987,
+          "end": 3170,
+          "text": "To date, all individuals with PARK-LRRK2 whose parents have undergone molecular genetic testing have the disorder as the result of an LRRK2 pathogenic variant inherited from a parent.",
+          "hazard_codes": []
+        },
+        {
+          "index": 23,
+          "start": 3171,
+          "end": 3285,
+          "text": "However, because the penetrance of PARK-LRRK2 is reduced, a high percentage of probands report unaffected parents.",
+          "hazard_codes": []
+        },
+        {
+          "index": 24,
+          "start": 3286,
+          "end": 3419,
+          "text": "Each child of an individual with a heterozygous LRRK2 pathogenic variant has a 50% chance of inheriting the LRRK2 pathogenic variant.",
+          "hazard_codes": []
+        },
+        {
+          "index": 25,
+          "start": 3420,
+          "end": 3616,
+          "text": "Once the causative LRRK2 pathogenic variant(s) has been identified in an affected family member, predictive testing for at-risk relatives and prenatal/preimplantation genetic testing are possible.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42258190",
+      "pmcid": "PMC13247843",
+      "doi": "10.1001/jamaneurol.2026.1634",
+      "title": "Pathology and Genetics in a Global Cohort of Parkinsonian Disorders.",
+      "journal": "JAMA neurology",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Importance Accurate diagnosis of neurodegenerative movement disorders is challenging because of a lack of in vivo biomarkers, overlapping clinical features, and a delay in the emergence of pathognomonic features. Objective To evaluate clinicopathological correlation, diagnostic accuracy, genetic association with pathology, and ancestry-related differences in a multiancestry brain bank cohort. Design, setting, and participants This was a multicenter, retrospective, autopsy-confirmed cross-sectional brain bank study on donors enrolled between 1985 and 2024. Included were donors from 11 academic brain banks in the UK, US, and Australia. Among brain donors with available genetic data from participating brain banks, included were individuals with clinical diagnoses of Parkinson disease, Parkinson disease dementia, dementia with Lewy bodies (DLB), progressive supranuclear palsy, corticobasal syndrome, multiple system atrophy, or neurologically normal controls. Exposures Genetic variant carrier status and clinical diagnostic category. Main outcomes and measures Outcomes included clinical diagnostic accuracy, Lewy body and Alzheimer disease pathology burden, survival, association with genetic variants, and genetically inferred ancestry. Results Among 5648 brain donors with available genetic data, a total of 3353 eligible donors (mean [SD] age at death, 76.8 [10.6] years; 2072 male [61.8%]) were included. Misdiagnosis rates for movement disorders ranged approximately from 10% to 20%. Clinical diagnoses of dementia with parkinsonism (ie, Parkinson disease dementia and DLB) were more strongly associated with Lewy body pathology than Parkinson disease without dementia (odds ratio [OR], 1.96; 95% CI, 1.30-3.04; P = 7.2 × 10-4). Lewy pathology was identified in 33 of 745 of neurologically normal controls (4.4%). Alzheimer disease copathology was present in 426 of 1064 cases (40.0%) with Lewy body disease. Carriers of the GBA1 variant exhibited greater Lewy body burden compared with noncarriers (OR, 1.94; 95% CI, 1.24-3.03; P = .01) or carriers of the LRRK2 variant (OR, 7.44; 95% CI, 2.16-25.64; P = .01). Pathological diagnoses differed by ancestry, with South Asian donors more likely to have progressive supranuclear palsy pathology and Ashkenazi Jewish donors more likely to have Lewy body disease (χ22 = 35.5; P Conclusions and relevance Findings of this cross-sectional brain bank study highlight the value of integrating genetic and pathological data to improve diagnostic accuracy. The high prevalence of Alzheimer disease copathology and ancestry-associated differences in pathology point to the need for biologically informed diagnostic tools. These results suggest supporting the integration of genetically and pathologically stratified approaches, correlating pathology with in vivo biomarkers, for future therapeutic trials.",
+      "abstract_sha256": "e249c2936f970e8d3344b189e305ae7ec1e46608d383dae2558896a493149a4d",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 212,
+          "text": "Importance Accurate diagnosis of neurodegenerative movement disorders is challenging because of a lack of in vivo biomarkers, overlapping clinical features, and a delay in the emergence of pathognomonic features.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 213,
+          "end": 395,
+          "text": "Objective To evaluate clinicopathological correlation, diagnostic accuracy, genetic association with pathology, and ancestry-related differences in a multiancestry brain bank cohort.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 396,
+          "end": 561,
+          "text": "Design, setting, and participants This was a multicenter, retrospective, autopsy-confirmed cross-sectional brain bank study on donors enrolled between 1985 and 2024.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 562,
+          "end": 641,
+          "text": "Included were donors from 11 academic brain banks in the UK, US, and Australia.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 642,
+          "end": 968,
+          "text": "Among brain donors with available genetic data from participating brain banks, included were individuals with clinical diagnoses of Parkinson disease, Parkinson disease dementia, dementia with Lewy bodies (DLB), progressive supranuclear palsy, corticobasal syndrome, multiple system atrophy, or neurologically normal controls.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 969,
+          "end": 1043,
+          "text": "Exposures Genetic variant carrier status and clinical diagnostic category.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1044,
+          "end": 1248,
+          "text": "Main outcomes and measures Outcomes included clinical diagnostic accuracy, Lewy body and Alzheimer disease pathology burden, survival, association with genetic variants, and genetically inferred ancestry.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1249,
+          "end": 1419,
+          "text": "Results Among 5648 brain donors with available genetic data, a total of 3353 eligible donors (mean [SD] age at death, 76.8 [10.6] years; 2072 male [61.8%]) were included.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1420,
+          "end": 1499,
+          "text": "Misdiagnosis rates for movement disorders ranged approximately from 10% to 20%.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1500,
+          "end": 1744,
+          "text": "Clinical diagnoses of dementia with parkinsonism (ie, Parkinson disease dementia and DLB) were more strongly associated with Lewy body pathology than Parkinson disease without dementia (odds ratio [OR], 1.96; 95% CI, 1.30-3.04; P = 7.2 × 10-4).",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1745,
+          "end": 1829,
+          "text": "Lewy pathology was identified in 33 of 745 of neurologically normal controls (4.4%).",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1830,
+          "end": 1924,
+          "text": "Alzheimer disease copathology was present in 426 of 1064 cases (40.0%) with Lewy body disease.",
+          "hazard_codes": []
+        },
+        {
+          "index": 13,
+          "start": 1925,
+          "end": 2127,
+          "text": "Carriers of the GBA1 variant exhibited greater Lewy body burden compared with noncarriers (OR, 1.94; 95% CI, 1.24-3.03; P = .01) or carriers of the LRRK2 variant (OR, 7.44; 95% CI, 2.16-25.64; P = .01).",
+          "hazard_codes": []
+        },
+        {
+          "index": 14,
+          "start": 2128,
+          "end": 2511,
+          "text": "Pathological diagnoses differed by ancestry, with South Asian donors more likely to have progressive supranuclear palsy pathology and Ashkenazi Jewish donors more likely to have Lewy body disease (χ22 = 35.5; P Conclusions and relevance Findings of this cross-sectional brain bank study highlight the value of integrating genetic and pathological data to improve diagnostic accuracy.",
+          "hazard_codes": []
+        },
+        {
+          "index": 15,
+          "start": 2512,
+          "end": 2675,
+          "text": "The high prevalence of Alzheimer disease copathology and ancestry-associated differences in pathology point to the need for biologically informed diagnostic tools.",
+          "hazard_codes": []
+        },
+        {
+          "index": 16,
+          "start": 2676,
+          "end": 2859,
+          "text": "These results suggest supporting the integration of genetically and pathologically stratified approaches, correlating pathology with in vivo biomarkers, for future therapeutic trials.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42897176",
+      "pmcid": "PMC13680355",
+      "doi": "10.1038/s41531-026-01458-w",
+      "title": "Machine learning image analysis predicts Parkinson disease genotype and mitochondrial lysosomal abnormalities in iPS neurons.",
+      "journal": "NPJ Parkinson's disease",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Mitochondrial and lysosomal dysfunction are central features of Parkinson's disease (PD) across major genetic forms including PRKN, SNCA, and LRRK2. We applied cell morphomics, a machine-learning-based framework combining high-content imaging with quantitative feature extraction, to analyse mitochondrial and lysosomal morphology at single-cell resolution in iPS cell-derived cortical neurons from PD patients and healthy controls (13 lines total). Supervised machine-learning models distinguished PD neurons from controls with high accuracy (AUC = 0.87) and reliably separated individual genotypes. Feature importance and attribution analysis revealed genotype-specific organelle biases in the relative contribution of mitochondrial and lysosomal features, with mitochondrial features dominating classification in PRKN neurons, balanced mitochondrial and lysosomal contributions in SNCA neurons, and a greater lysosomal contribution in LRRK2 neurons. Multi-class models retained strong performance, and findings were reproduced across two independent laboratories using different dyes and imaging conditions. These results demonstrate that morphomics provides a robust and scalable framework to quantify genotype-specific organelle abnormalities in PD neurons and supports its application for cellular stratification and biomarker discovery.",
+      "abstract_sha256": "9d41f64ab23560324bc624e1688fbc45bfe2ace41f339f2110249b403bf436fc",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 148,
+          "text": "Mitochondrial and lysosomal dysfunction are central features of Parkinson's disease (PD) across major genetic forms including PRKN, SNCA, and LRRK2.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 149,
+          "end": 449,
+          "text": "We applied cell morphomics, a machine-learning-based framework combining high-content imaging with quantitative feature extraction, to analyse mitochondrial and lysosomal morphology at single-cell resolution in iPS cell-derived cortical neurons from PD patients and healthy controls (13 lines total).",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 450,
+          "end": 600,
+          "text": "Supervised machine-learning models distinguished PD neurons from controls with high accuracy (AUC = 0.87) and reliably separated individual genotypes.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 601,
+          "end": 952,
+          "text": "Feature importance and attribution analysis revealed genotype-specific organelle biases in the relative contribution of mitochondrial and lysosomal features, with mitochondrial features dominating classification in PRKN neurons, balanced mitochondrial and lysosomal contributions in SNCA neurons, and a greater lysosomal contribution in LRRK2 neurons.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 953,
+          "end": 1110,
+          "text": "Multi-class models retained strong performance, and findings were reproduced across two independent laboratories using different dyes and imaging conditions.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 1111,
+          "end": 1343,
+          "text": "These results demonstrate that morphomics provides a robust and scalable framework to quantify genotype-specific organelle abnormalities in PD neurons and supports its application for cellular stratification and biomarker discovery.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "40315377",
+      "pmcid": "PMC12228092",
+      "doi": "10.1093/hmg/ddaf062",
+      "title": "The modifying effect of mutant LRRK2 on mutant GBA1-associated Parkinson disease.",
+      "journal": "Human molecular genetics",
+      "pub_year": 2025,
+      "is_open_access": true,
+      "abstract_text": "Parkinson disease (PD) is the second most common neurodegenerative disease. While most cases are sporadic, in ~ 5%-10% of PD patients the disease is caused by mutations in several genes, among them GBA1 (glucocerebrosidase beta 1) and LRRK2 (leucine-rich repeat kinase 2), both prevalent among the Ashkenazi Jewish population. LRRK2-associated PD tends to be milder than GBA1-associated PD. Several recent clinical studies have suggested that carriers of both GBA1 and LRRK2 mutations develop milder PD compared to that observed among GBA1 carriers. These findings strongly suggested an interplay between the two genes in the development and progression of PD. In the present study Drosophila was employed as a model to investigate the impact of mutations in the LRRK2 gene on mutant GBA1-associated PD. Our results strongly indicated that flies expressing both mutant genes exhibited milder parkinsonian signs compared to the disease developed in flies expressing only a GBA1 mutation. This was corroborated by a decrease in the ER stress response, increase in the number of dopaminergic cells, elevated levels of tyrosine hydroxylase, reduced neuroinflammation, improved locomotion and extended survival. Furthermore, a significant decrease in the steady-state levels of mutant GBA1-encoded GCase was observed in the presence of mutant LRRK2, strongly implying a role for mutant LRRK2 in degradation of mutant GCase.",
+      "abstract_sha256": "619b1cb12b047469ed53d2f0ec0228e699b4c0ecb708c434f7b0e69151ec5fbc",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 75,
+          "text": "Parkinson disease (PD) is the second most common neurodegenerative disease.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 76,
+          "end": 326,
+          "text": "While most cases are sporadic, in ~ 5%-10% of PD patients the disease is caused by mutations in several genes, among them GBA1 (glucocerebrosidase beta 1) and LRRK2 (leucine-rich repeat kinase 2), both prevalent among the Ashkenazi Jewish population.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 327,
+          "end": 390,
+          "text": "LRRK2-associated PD tends to be milder than GBA1-associated PD.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 391,
+          "end": 549,
+          "text": "Several recent clinical studies have suggested that carriers of both GBA1 and LRRK2 mutations develop milder PD compared to that observed among GBA1 carriers.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 550,
+          "end": 660,
+          "text": "These findings strongly suggested an interplay between the two genes in the development and progression of PD.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 661,
+          "end": 803,
+          "text": "In the present study Drosophila was employed as a model to investigate the impact of mutations in the LRRK2 gene on mutant GBA1-associated PD.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 804,
+          "end": 986,
+          "text": "Our results strongly indicated that flies expressing both mutant genes exhibited milder parkinsonian signs compared to the disease developed in flies expressing only a GBA1 mutation.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 987,
+          "end": 1206,
+          "text": "This was corroborated by a decrease in the ER stress response, increase in the number of dopaminergic cells, elevated levels of tyrosine hydroxylase, reduced neuroinflammation, improved locomotion and extended survival.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1207,
+          "end": 1418,
+          "text": "Furthermore, a significant decrease in the steady-state levels of mutant GBA1-encoded GCase was observed in the presence of mutant LRRK2, strongly implying a role for mutant LRRK2 in degradation of mutant GCase.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "41981587",
+      "pmcid": "PMC13217690",
+      "doi": "10.1186/s12967-026-08102-4",
+      "title": "Peripheral immunochemical considerations in Parkinson disease: sources, targets and crosstalk mechanisms.",
+      "journal": "Journal of translational medicine",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "BACKGROUND: Parkinson disease is a progressive neurodegenerative disorder characterized by the degeneration of dopamine neurons in the substantia nigra pars compacta, leading to a broad spectrum of motor and non-motor symptoms. Increasing evidence indicates that chronic inflammation and immune dysregulation are central to its pathogenesis. The activation of microglia, astrocytes, and circulating monocytes establishes a self-perpetuating cycle of inflammation and neuronal injury, positioning monocytes as a key interface between systemic and central immune responses. MAIN TEXT: The discovery of misfolded alpha-synuclein in peripheral tissues, such as the gut, olfactory mucosa and skin, supports a multisystem view of the disease, suggesting that peripheral pathology may precede and drive neurodegeneration through neuroanatomical and microbiota-mediated routes. Monocytes exhibit altered subset composition, impaired phagocytic capacity, and metabolic reprogramming involving mitochondrial and lysosomal dysfunction, partly linked to mutations in the LRRK2 and GBA1 genes, which further sustain inflammation and alpha-synuclein aggregation. In parallel, the disruption of the blood-brain and meningeal barriers facilitates immune cell infiltration and amplifies neuroinflammatory signalling within the brain. Elevated circulating cytokines, chemokines, and inflammasome activation reflect a primed immune state correlated with disease progression, whereas metabolic disturbances in tryptophan, purine, lipid, and microbiota-derived pathways connect peripheral metabolic imbalance to neuronal vulnerability. Finally, exosomes act as critical mediators of communication between the periphery and the brain. Owing to their ability to cross the blood-brain barrier bidirectionally, they contribute to the dissemination of alpha-synuclein and transport miRNAs that promote oxidative stress, two key mechanisms underlying Parkinson disease pathology. These features position exosomes as both promising targets for biomarker discovery and effective vehicles for the targeted delivery of therapeutic agents to the central nervous system. CONCLUSIONS: Together, this review highlights peripheral inflammation and misfolded alpha-synuclein as pivotal contributors to neuroinflammatory mechanisms in Parkinson disease, emphasizing monocyte-related pathways as promising targets for disease monitoring and intervention.",
+      "abstract_sha256": "49a0a0e6a35baa620b7f8ddc574f5c9ad2c091f307c3d5c89f5f2d05d86b8d42",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 227,
+          "text": "BACKGROUND: Parkinson disease is a progressive neurodegenerative disorder characterized by the degeneration of dopamine neurons in the substantia nigra pars compacta, leading to a broad spectrum of motor and non-motor symptoms.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 228,
+          "end": 341,
+          "text": "Increasing evidence indicates that chronic inflammation and immune dysregulation are central to its pathogenesis.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 342,
+          "end": 571,
+          "text": "The activation of microglia, astrocytes, and circulating monocytes establishes a self-perpetuating cycle of inflammation and neuronal injury, positioning monocytes as a key interface between systemic and central immune responses.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 572,
+          "end": 869,
+          "text": "MAIN TEXT: The discovery of misfolded alpha-synuclein in peripheral tissues, such as the gut, olfactory mucosa and skin, supports a multisystem view of the disease, suggesting that peripheral pathology may precede and drive neurodegeneration through neuroanatomical and microbiota-mediated routes.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 870,
+          "end": 1148,
+          "text": "Monocytes exhibit altered subset composition, impaired phagocytic capacity, and metabolic reprogramming involving mitochondrial and lysosomal dysfunction, partly linked to mutations in the LRRK2 and GBA1 genes, which further sustain inflammation and alpha-synuclein aggregation.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 1149,
+          "end": 1316,
+          "text": "In parallel, the disruption of the blood-brain and meningeal barriers facilitates immune cell infiltration and amplifies neuroinflammatory signalling within the brain.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1317,
+          "end": 1614,
+          "text": "Elevated circulating cytokines, chemokines, and inflammasome activation reflect a primed immune state correlated with disease progression, whereas metabolic disturbances in tryptophan, purine, lipid, and microbiota-derived pathways connect peripheral metabolic imbalance to neuronal vulnerability.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1615,
+          "end": 1712,
+          "text": "Finally, exosomes act as critical mediators of communication between the periphery and the brain.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1713,
+          "end": 1952,
+          "text": "Owing to their ability to cross the blood-brain barrier bidirectionally, they contribute to the dissemination of alpha-synuclein and transport miRNAs that promote oxidative stress, two key mechanisms underlying Parkinson disease pathology.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1953,
+          "end": 2137,
+          "text": "These features position exosomes as both promising targets for biomarker discovery and effective vehicles for the targeted delivery of therapeutic agents to the central nervous system.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 2138,
+          "end": 2415,
+          "text": "CONCLUSIONS: Together, this review highlights peripheral inflammation and misfolded alpha-synuclein as pivotal contributors to neuroinflammatory mechanisms in Parkinson disease, emphasizing monocyte-related pathways as promising targets for disease monitoring and intervention.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42639394",
+      "pmcid": "PMC13501451",
+      "doi": "10.1212/nxg.0000000000200415",
+      "title": "Population Attributable Risk in Alzheimer and Parkinson Diseases.",
+      "journal": "Neurology. Genetics",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Objectives Emerging evidence suggests that the genetic architecture of Alzheimer disease (AD) and Parkinson disease (PD) risk varies across ancestries. This study seeks to explore distinct and universal genetic targets across individuals of Latino, African/African-admixed, East Asian, and European populations by implementing population attributable risk (PAR) comparisons using summary statistics from genome-wide association studies (GWASs). Methods PAR was calculated for the most significant disease variants using summary statistics derived from select multi-ancestry GWAS meta-analyses, followed by fine-mapping analysis to validate genetic contribution of disease variants to European, African/African-admixed, East Asian, and Latino individuals. Results For AD, APOE4 PAR estimates were universally high across all ancestries, with TSPAN14 and PICALM emerging as other common targets. Attributable risk varied across PD-related major risk loci, including variation nearby GBA1 and LRRK2 . By contrast, SNCA , MCCC1 , VPS13C , and MAPT loci demonstrated comparable attributable risk across ancestries. Discussion This cross-ancestry evaluation of PAR reinforces the genetic heterogeneity of AD and PD. In consideration of the complex etiology of these diseases, these findings may inform the strategic prioritization of therapeutic targets and improve global health outcomes.",
+      "abstract_sha256": "a96aab0ab2a10d38aa18be2f2c216a1a8b95810971bc3411daeda0434c4845d2",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 151,
+          "text": "Objectives Emerging evidence suggests that the genetic architecture of Alzheimer disease (AD) and Parkinson disease (PD) risk varies across ancestries.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 152,
+          "end": 444,
+          "text": "This study seeks to explore distinct and universal genetic targets across individuals of Latino, African/African-admixed, East Asian, and European populations by implementing population attributable risk (PAR) comparisons using summary statistics from genome-wide association studies (GWASs).",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 445,
+          "end": 754,
+          "text": "Methods PAR was calculated for the most significant disease variants using summary statistics derived from select multi-ancestry GWAS meta-analyses, followed by fine-mapping analysis to validate genetic contribution of disease variants to European, African/African-admixed, East Asian, and Latino individuals.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 755,
+          "end": 893,
+          "text": "Results For AD, APOE4 PAR estimates were universally high across all ancestries, with TSPAN14 and PICALM emerging as other common targets.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 894,
+          "end": 997,
+          "text": "Attributable risk varied across PD-related major risk loci, including variation nearby GBA1 and LRRK2 .",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 998,
+          "end": 1109,
+          "text": "By contrast, SNCA , MCCC1 , VPS13C , and MAPT loci demonstrated comparable attributable risk across ancestries.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1110,
+          "end": 1209,
+          "text": "Discussion This cross-ancestry evaluation of PAR reinforces the genetic heterogeneity of AD and PD.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1210,
+          "end": 1383,
+          "text": "In consideration of the complex etiology of these diseases, these findings may inform the strategic prioritization of therapeutic targets and improve global health outcomes.",
+          "hazard_codes": []
+        }
+      ]
+    }
+  ],
+  "pack_sha256": "ae93966f5efec0977f5c5e88a20e18aff00137b2e07fa11d59e59c412b40add1"
+}

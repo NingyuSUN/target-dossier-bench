@@ -1,0 +1,659 @@
+{
+  "symbol": "TREM2",
+  "approved_name": "triggering receptor expressed on myeloid cells 2",
+  "ensembl_id": "ENSG00000095970",
+  "uniprot_id": "Q9NZC2",
+  "therapeutic_area": "Neurodegeneration",
+  "primary_disease_id": "MONDO_0004975",
+  "primary_disease_name": "Alzheimer disease",
+  "clinical_context": "Evaluate agonistic TREM2 monoclonal antibody therapy to enhance microglial clearance in early Alzheimer disease.",
+  "opentargets": {
+    "overall_association_score": 0.5877,
+    "genetic_association_score": 0.917,
+    "datatype_scores": {
+      "literature": 0.9939,
+      "genetic_association": 0.917
+    },
+    "top_associated_diseases": [
+      {
+        "disease_id": "MONDO_0009092",
+        "disease_name": "polycystic lipomembranous osteodysplasia with sclerosing leukoencephaly",
+        "score": 0.7986
+      },
+      {
+        "disease_id": "MONDO_0004975",
+        "disease_name": "Alzheimer disease",
+        "score": 0.5877
+      },
+      {
+        "disease_id": "MONDO_0001627",
+        "disease_name": "dementia",
+        "score": 0.5349
+      },
+      {
+        "disease_id": "MONDO_0008947",
+        "disease_name": "bilateral striopallidodentate calcinosis",
+        "score": 0.4635
+      },
+      {
+        "disease_id": "MONDO_0017276",
+        "disease_name": "frontotemporal dementia",
+        "score": 0.4279
+      }
+    ],
+    "tractability": {
+      "small_molecule": true,
+      "antibody": true,
+      "protac": false,
+      "other_modalities": false,
+      "active_labels": [
+        "SM:Structure with Ligand",
+        "AB:UniProt loc high conf",
+        "AB:GO CC high conf",
+        "AB:UniProt SigP or TMHMM"
+      ]
+    },
+    "safety_liabilities": [],
+    "drug_warnings": [],
+    "has_safety_signal": false,
+    "known_drugs_count": 0,
+    "max_clinical_phase": 0,
+    "raw_opentargets_max_phase": 0,
+    "clinical_candidates": [],
+    "clinical_trials": [],
+    "source_sha256": "b1e3066c22bf4a2135fdaaaf9cbb4734d8e192d6c9fdc52ced1c071ce513e90d"
+  },
+  "gnomad": {
+    "pli": 0.0,
+    "loeuf": 1.268,
+    "missense_z": 0.5524,
+    "oe_lof": 0.8726,
+    "constraint_source": "gnomAD_v4",
+    "high_lof_intolerance": false,
+    "source_sha256": "47507c8c417205fce46b884ca054b9dd990b1ad96cc1663638dc723b860f5bc6"
+  },
+  "expression": {
+    "rna_tissue_specificity": "Tissue enhanced",
+    "rna_tissue_distribution": "Detected in many",
+    "protein_classes": [
+      "Disease related genes",
+      "Human disease related genes",
+      "Potential drug targets",
+      "Predicted membrane proteins",
+      "Predicted secreted proteins",
+      "Transporters"
+    ],
+    "subcellular_locations": [
+      "Vesicles"
+    ],
+    "vital_organ_tpm": {
+      "brain": 58.6,
+      "liver": 0.22,
+      "small_intestine": 1.04,
+      "kidney": 1.07,
+      "bone_marrow_blood": 0.55,
+      "heart": 1.11,
+      "lung": 18.61
+    },
+    "vital_organ_proteomics": {},
+    "vital_organ_red_flags": [
+      "high_brain_rna_tpm:58.6"
+    ],
+    "source_sha256": "ba93b6a36829c0983a00a85958e7ffe2c4dced5d724dde94d7c71d962bc12aa7"
+  },
+  "mechanism": {
+    "function_summary": "Forms a receptor signaling complex with TYROBP which mediates signaling and cell activation following ligand binding (PubMed:10799849). Acts as a receptor for amyloid-beta protein 42, a cleavage product of the amyloid-beta precursor protein APP, and mediates its uptake and degradation by microglia (PubMed:27477018, PubMed:29518356). Binding to amyloid-beta 42 mediates microglial activation, proliferation, migration, apoptosis and expression of pro-inflammatory cytokines, such as IL6R and CCL3, and the anti-inflammatory cytokine ARG1 (By similarity). Acts as a receptor for lipoprotein particles such as LDL, VLDL, and HDL and for apolipoprotein",
+    "reactome_pathways": [
+      {
+        "pathway_id": "R-HSA-2172127",
+        "name": "DAP12 interactions",
+        "top_level": "Immune System"
+      },
+      {
+        "pathway_id": "R-HSA-198933",
+        "name": "Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell",
+        "top_level": "Immune System"
+      },
+      {
+        "pathway_id": "R-HSA-416700",
+        "name": "Other semaphorin interactions",
+        "top_level": "Developmental Biology"
+      },
+      {
+        "pathway_id": "R-HSA-2424491",
+        "name": "DAP12 signaling",
+        "top_level": "Immune System"
+      }
+    ],
+    "string_interactors": [
+      {
+        "partner_symbol": "TYROBP",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "APOE",
+        "score": 0.982
+      },
+      {
+        "partner_symbol": "TREM1",
+        "score": 0.977
+      },
+      {
+        "partner_symbol": "CX3CR1",
+        "score": 0.976
+      },
+      {
+        "partner_symbol": "TREML1",
+        "score": 0.973
+      },
+      {
+        "partner_symbol": "SYK",
+        "score": 0.972
+      }
+    ],
+    "source_sha256": "14382db37615e6e3458967e31938c6e3ef757af968c69a12fe665dd40c6c1d7f"
+  },
+  "literature": [
+    {
+      "pmid": "42439628",
+      "pmcid": "PMC13359575",
+      "doi": "10.3390/cells15131151",
+      "title": "Lymphoid-like Suppressive Microglia in Alzheimer's Disease: A New Neuroimmune Regulatory Axis?",
+      "journal": "Cells",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Microglia are central regulators of Alzheimer's disease pathogenesis, but their roles cannot be reduced to a simple protective-versus-harmful dichotomy. Genetic, single-cell, and spatial studies have shown that Alzheimer 's-associated microglia occupy diverse disease-linked states shaped by amyloid plaques, tau pathology, lipid stress, complement activation, astrocyte signaling, aging, and immune genetic risk. Among the regulatory nodes controlling these states, SPI1, which encodes the myeloid transcription factor PU.1, has emerged as a key determinant of microglial identity and disease responsiveness. Human genetic studies suggest that reduced SPI1 expression may be protective, whereas experimental data indicate that excessive PU.1 suppression can impair essential microglial functions. This review examines the emerging concept that partial, plaque-associated reduction in PU.1 may enable a distinct lymphoid-like immunoregulatory microglial program marked by CD28 expression. Recent evidence suggests that PU.1-low CD28-positive microglia may restrain neuroinflammation and amyloid pathology, raising the possibility that Alzheimer's plaques induce not only inflammatory and phagocytic microglial responses, but also endogenous suppressive programs that limit tissue damage. We discuss this proposed PU.1/CD28 regulatory axis in relation to disease-associated microglia, TREM2-APOE signaling, complement-mediated synapse loss, antigen-presentation pathways, plaque-niche biology, and therapeutic microglial reprogramming. We also highlight major unresolved questions, including whether PU.1-low CD28-positive microglia are present and functional in human Alzheimer's disease, whether they are specific to amyloid-rich niches or extend to tau and mixed pathologies, and how such states could be safely manipulated without disrupting essential immune surveillance. We propose that lymphoid-like suppressive microglia represent a promising but still unproven framework for understanding protective neuroimmune regulation in Alzheimer's disease and for developing state-specific microglial therapies.",
+      "abstract_sha256": "420b13e009fb509ed3c91ab298f1722143db018f276ebaeb8ee6ac6c7fa44702",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 152,
+          "text": "Microglia are central regulators of Alzheimer's disease pathogenesis, but their roles cannot be reduced to a simple protective-versus-harmful dichotomy.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 153,
+          "end": 413,
+          "text": "Genetic, single-cell, and spatial studies have shown that Alzheimer 's-associated microglia occupy diverse disease-linked states shaped by amyloid plaques, tau pathology, lipid stress, complement activation, astrocyte signaling, aging, and immune genetic risk.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 414,
+          "end": 609,
+          "text": "Among the regulatory nodes controlling these states, SPI1, which encodes the myeloid transcription factor PU.1, has emerged as a key determinant of microglial identity and disease responsiveness.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 610,
+          "end": 797,
+          "text": "Human genetic studies suggest that reduced SPI1 expression may be protective, whereas experimental data indicate that excessive PU.1 suppression can impair essential microglial functions.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 798,
+          "end": 988,
+          "text": "This review examines the emerging concept that partial, plaque-associated reduction in PU.1 may enable a distinct lymphoid-like immunoregulatory microglial program marked by CD28 expression.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 989,
+          "end": 1287,
+          "text": "Recent evidence suggests that PU.1-low CD28-positive microglia may restrain neuroinflammation and amyloid pathology, raising the possibility that Alzheimer's plaques induce not only inflammatory and phagocytic microglial responses, but also endogenous suppressive programs that limit tissue damage.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1288,
+          "end": 1534,
+          "text": "We discuss this proposed PU.1/CD28 regulatory axis in relation to disease-associated microglia, TREM2-APOE signaling, complement-mediated synapse loss, antigen-presentation pathways, plaque-niche biology, and therapeutic microglial reprogramming.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1535,
+          "end": 1875,
+          "text": "We also highlight major unresolved questions, including whether PU.1-low CD28-positive microglia are present and functional in human Alzheimer's disease, whether they are specific to amyloid-rich niches or extend to tau and mixed pathologies, and how such states could be safely manipulated without disrupting essential immune surveillance.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1876,
+          "end": 2109,
+          "text": "We propose that lymphoid-like suppressive microglia represent a promising but still unproven framework for understanding protective neuroimmune regulation in Alzheimer's disease and for developing state-specific microglial therapies.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "41512220",
+      "pmcid": "PMC12794546",
+      "doi": "10.1212/nxi.0000000000200527",
+      "title": "Decoding TREM2 Signaling Pathways: Linking Macrophage Glycolysis to Inflammatory Diseases in the CNS.",
+      "journal": "Neurology(R) neuroimmunology & neuroinflammation",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Triggering receptor expressed on myeloid cells 2 (TREM2) is a key immunomodulatory receptor broadly expressed on myeloid cells such as macrophages and microglia. It plays versatile roles in neurodegenerative diseases, tissue repair, and tumor immunity by orchestrating glucose metabolism and inflammatory responses. This review systematically summarizes the structural characteristics of TREM2, its ligand-binding mechanisms, and downstream signaling pathways-including the phosphoinositide 3-kinase/protein kinase B(PI3K/Akt), mitogen-activated protein kinase (MAPK), nuclear factor kappa-light-chain-enhancer of activated B cells (NF-κB), and signal transducer and activator of transcription 3 (STAT3) cascades-with a particular focus on its central role in macrophage metabolic reprogramming.In neurodegenerative diseases such as Alzheimer disease, TREM2 contributes to the attenuation of neuroinflammation and slows disease progression by promoting β-amyloid (Aβ) clearance, inhibiting tau hyperphosphorylation, and modulating microglial polarization. Loss-of-function sequence variants, such as R47H, disrupt lipid metabolism, impair phagocytic activity, and destabilize immune homeostasis, thereby significantly increasing disease susceptibility. Furthermore, by enhancing glycolysis and suppressing fatty acid oxidation, TREM2 facilitates macrophage polarization toward a reparative M2 phenotype, promoting neuroregeneration and remyelination in conditions such as spinal cord injury and multiple sclerosis.Within the tumor microenvironment, TREM2 influences tumor progression and therapeutic resistance by modulating the metabolic reprogramming of tumor-associated macrophages (TAMs)-notably through activation of pyruvate kinase muscle isozyme M2 (PKM2)-dependent glycolysis-and promoting an immunosuppressive phenotype. In metabolic disorders such as diabetes and obesity, TREM2 exerts protective effects by inhibiting NLRP3 inflammasome activation and maintaining lipid homeostasis, highlighting its therapeutic potential.This review also outlines the translational prospects of TREM2 as a therapeutic target, including the development of agonists, gene regulatory strategies, and its potential use as a biomarker. Future studies should aim to elucidate the ligand-specific biased signaling and dynamic regulatory networks of TREM2 within tissue microenvironments to advance precision interventions in neuroimmunometabolic diseases.",
+      "abstract_sha256": "f67b63121015e863f28c532f0449545c26c2fce28654d07e323321ada2c654a4",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 161,
+          "text": "Triggering receptor expressed on myeloid cells 2 (TREM2) is a key immunomodulatory receptor broadly expressed on myeloid cells such as macrophages and microglia.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 162,
+          "end": 315,
+          "text": "It plays versatile roles in neurodegenerative diseases, tissue repair, and tumor immunity by orchestrating glucose metabolism and inflammatory responses.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 316,
+          "end": 1055,
+          "text": "This review systematically summarizes the structural characteristics of TREM2, its ligand-binding mechanisms, and downstream signaling pathways-including the phosphoinositide 3-kinase/protein kinase B(PI3K/Akt), mitogen-activated protein kinase (MAPK), nuclear factor kappa-light-chain-enhancer of activated B cells (NF-κB), and signal transducer and activator of transcription 3 (STAT3) cascades-with a particular focus on its central role in macrophage metabolic reprogramming.In neurodegenerative diseases such as Alzheimer disease, TREM2 contributes to the attenuation of neuroinflammation and slows disease progression by promoting β-amyloid (Aβ) clearance, inhibiting tau hyperphosphorylation, and modulating microglial polarization.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 1056,
+          "end": 1252,
+          "text": "Loss-of-function sequence variants, such as R47H, disrupt lipid metabolism, impair phagocytic activity, and destabilize immune homeostasis, thereby significantly increasing disease susceptibility.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 1253,
+          "end": 1829,
+          "text": "Furthermore, by enhancing glycolysis and suppressing fatty acid oxidation, TREM2 facilitates macrophage polarization toward a reparative M2 phenotype, promoting neuroregeneration and remyelination in conditions such as spinal cord injury and multiple sclerosis.Within the tumor microenvironment, TREM2 influences tumor progression and therapeutic resistance by modulating the metabolic reprogramming of tumor-associated macrophages (TAMs)-notably through activation of pyruvate kinase muscle isozyme M2 (PKM2)-dependent glycolysis-and promoting an immunosuppressive phenotype.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 1830,
+          "end": 2225,
+          "text": "In metabolic disorders such as diabetes and obesity, TREM2 exerts protective effects by inhibiting NLRP3 inflammasome activation and maintaining lipid homeostasis, highlighting its therapeutic potential.This review also outlines the translational prospects of TREM2 as a therapeutic target, including the development of agonists, gene regulatory strategies, and its potential use as a biomarker.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 2226,
+          "end": 2443,
+          "text": "Future studies should aim to elucidate the ligand-specific biased signaling and dynamic regulatory networks of TREM2 within tissue microenvironments to advance precision interventions in neuroimmunometabolic diseases.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "39817909",
+      "pmcid": "PMC11874873",
+      "doi": "10.1016/j.celrep.2024.115204",
+      "title": "Neuraminidase 1 regulates neuropathogenesis by governing the cellular state of microglia via modulation of Trem2 sialylation.",
+      "journal": "Cell reports",
+      "pub_year": 2025,
+      "is_open_access": true,
+      "abstract_text": "Neuraminidase 1 (NEU1) cleaves terminal sialic acids from sialoglycoproteins in endolysosomes and at the plasma membrane. As such, NEU1 regulates immune cells, primarily those of the monocytic lineage. Here, we examine how Neu1 influences microglia by modulating the sialylation of full-length Trem2 (Trem2-FL), a multifunctional receptor that regulates microglial survival, phagocytosis, and cytokine production. When Neu1 is deficient/downregulated, Trem2-FL remains sialylated, accumulates intracellularly, and is excessively cleaved into a C-terminal fragment (Trem2-CTF) and an extracellular soluble domain (sTrem2), enhancing their signaling capacities. Sialylated Trem2-FL (Sia-Trem2-FL) does not hinder Trem2-FL-DAP12-Syk complex assembly but impairs signal transduction through Syk, ultimately abolishing Trem2-dependent phagocytosis. Concurrently, Trem2-CTF-DAP12 complexes dampen NF-κB signaling, while sTrem2 propagates Akt-dependent cell survival and NFAT1-mediated production of TNF-α and CCL3. Because NEU1 and Trem2 are implicated in neurodegenerative/neuroinflammatory diseases, including Alzheimer disease and sialidosis, modulating NEU1 activity represents a therapeutic approach to broadly regulate microglia-mediated neuroinflammation.",
+      "abstract_sha256": "91a71e303912011d03ee10402e29ef3c0e4faf4fe95cbdd760a5f3bd2461318e",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 121,
+          "text": "Neuraminidase 1 (NEU1) cleaves terminal sialic acids from sialoglycoproteins in endolysosomes and at the plasma membrane.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 122,
+          "end": 201,
+          "text": "As such, NEU1 regulates immune cells, primarily those of the monocytic lineage.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 202,
+          "end": 413,
+          "text": "Here, we examine how Neu1 influences microglia by modulating the sialylation of full-length Trem2 (Trem2-FL), a multifunctional receptor that regulates microglial survival, phagocytosis, and cytokine production.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 414,
+          "end": 659,
+          "text": "When Neu1 is deficient/downregulated, Trem2-FL remains sialylated, accumulates intracellularly, and is excessively cleaved into a C-terminal fragment (Trem2-CTF) and an extracellular soluble domain (sTrem2), enhancing their signaling capacities.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 660,
+          "end": 843,
+          "text": "Sialylated Trem2-FL (Sia-Trem2-FL) does not hinder Trem2-FL-DAP12-Syk complex assembly but impairs signal transduction through Syk, ultimately abolishing Trem2-dependent phagocytosis.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 844,
+          "end": 1008,
+          "text": "Concurrently, Trem2-CTF-DAP12 complexes dampen NF-κB signaling, while sTrem2 propagates Akt-dependent cell survival and NFAT1-mediated production of TNF-α and CCL3.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1009,
+          "end": 1256,
+          "text": "Because NEU1 and Trem2 are implicated in neurodegenerative/neuroinflammatory diseases, including Alzheimer disease and sialidosis, modulating NEU1 activity represents a therapeutic approach to broadly regulate microglia-mediated neuroinflammation.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "40405265",
+      "pmcid": "PMC12096560",
+      "doi": "10.1186/s13195-025-01759-x",
+      "title": "Novel fully human high-affinity anti-TREM2 antibody shows efficacy in clinically relevant Alzheimer´s mouse model.",
+      "journal": "Alzheimer's research & therapy",
+      "pub_year": 2025,
+      "is_open_access": true,
+      "abstract_text": "Background New drugs to treat Alzheimer´s disease (AD) are urgently needed. Human triggering receptor expressed on myeloid cells 2 (hTREM2) is a validated drug target which is genetically associated with AD. Existing anti-hTREM2 antibodies were raised in animal immune systems, and subsequently humanized, which may incur immunological complications upon repeated preventive or therapeutic applications in vivo in AD patients. In addition, anti-hTREM2 antibodies should be optimized for both, efficacy and safety. Methods A novel fully human monoclonal brain-targeting anti-hTREM2 antibody M07-TFN was created. Binding affinities, cell viabilities, and agonist potencies were investigated on rhTREM2 and in human microglia. Transcytosis assays modeled blood-brain barrier translocation (BBB). Behavior tests were carried out in 5 × familiar AD (5xFAD) mice of both genders, to test for brain function and cognition as well as hippocampus-dependent spatial memory using the Barnes maze. In addition, amyloid plaque formation was determined on brain sections at the end of the study. Results M07-TFN showed higher binding affinities and stronger activation of hTREM2 signaling than all previously described anti-hTREM2 antibodies. p-Syk activation was increased 30-fold in hTREM2-overexpressing HEK293 cells and fourfold in human microglia cells compared to baseline. Human microglia viability significantly improved after stress testing. M07-TFN showed strong BBB translocation in a human BBB model, and exerted cross-reactivity to the mouse TREM2 stalk region, which allowed us to investigate M07-TFN directly in an AD mouse model. In 5xFAD mice, M07-TFN resulted in improved novel object location and better spatial orientation and memory, and significantly reduced plaque load. Additional safety investigations in mice showed no negative effects on blood cells or major organs. Conclusion Compared to existing humanized anti-hTREM2 antibodies that have been investigated in clinical trials, M07-TFN showed best-in-class affinities and agonist potencies. Being a fully human anti-hTREM2 antibody, M07-TFN holds the promise of reduced immunogenicity for use in human patients.",
+      "abstract_sha256": "347641786bf52b336d2b8376e7f569fc2ab94280adf385dd65bc5e9a8d1ad9e1",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 75,
+          "text": "Background New drugs to treat Alzheimer´s disease (AD) are urgently needed.",
+          "hazard_codes": [
+            "detached_diacritic"
+          ]
+        },
+        {
+          "index": 2,
+          "start": 76,
+          "end": 207,
+          "text": "Human triggering receptor expressed on myeloid cells 2 (hTREM2) is a validated drug target which is genetically associated with AD.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 208,
+          "end": 426,
+          "text": "Existing anti-hTREM2 antibodies were raised in animal immune systems, and subsequently humanized, which may incur immunological complications upon repeated preventive or therapeutic applications in vivo in AD patients.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 427,
+          "end": 513,
+          "text": "In addition, anti-hTREM2 antibodies should be optimized for both, efficacy and safety.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 514,
+          "end": 610,
+          "text": "Methods A novel fully human monoclonal brain-targeting anti-hTREM2 antibody M07-TFN was created.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 611,
+          "end": 723,
+          "text": "Binding affinities, cell viabilities, and agonist potencies were investigated on rhTREM2 and in human microglia.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 724,
+          "end": 792,
+          "text": "Transcytosis assays modeled blood-brain barrier translocation (BBB).",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 793,
+          "end": 985,
+          "text": "Behavior tests were carried out in 5 × familiar AD (5xFAD) mice of both genders, to test for brain function and cognition as well as hippocampus-dependent spatial memory using the Barnes maze.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 986,
+          "end": 1081,
+          "text": "In addition, amyloid plaque formation was determined on brain sections at the end of the study.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1082,
+          "end": 1365,
+          "text": "Results M07-TFN showed higher binding affinities and stronger activation of hTREM2 signaling than all previously described anti-hTREM2 antibodies. p-Syk activation was increased 30-fold in hTREM2-overexpressing HEK293 cells and fourfold in human microglia cells compared to baseline.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1366,
+          "end": 1436,
+          "text": "Human microglia viability significantly improved after stress testing.",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1437,
+          "end": 1631,
+          "text": "M07-TFN showed strong BBB translocation in a human BBB model, and exerted cross-reactivity to the mouse TREM2 stalk region, which allowed us to investigate M07-TFN directly in an AD mouse model.",
+          "hazard_codes": []
+        },
+        {
+          "index": 13,
+          "start": 1632,
+          "end": 1779,
+          "text": "In 5xFAD mice, M07-TFN resulted in improved novel object location and better spatial orientation and memory, and significantly reduced plaque load.",
+          "hazard_codes": []
+        },
+        {
+          "index": 14,
+          "start": 1780,
+          "end": 1879,
+          "text": "Additional safety investigations in mice showed no negative effects on blood cells or major organs.",
+          "hazard_codes": []
+        },
+        {
+          "index": 15,
+          "start": 1880,
+          "end": 2055,
+          "text": "Conclusion Compared to existing humanized anti-hTREM2 antibodies that have been investigated in clinical trials, M07-TFN showed best-in-class affinities and agonist potencies.",
+          "hazard_codes": []
+        },
+        {
+          "index": 16,
+          "start": 2056,
+          "end": 2176,
+          "text": "Being a fully human anti-hTREM2 antibody, M07-TFN holds the promise of reduced immunogenicity for use in human patients.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "40143815",
+      "pmcid": "PMC12017599",
+      "doi": "10.1161/atvbaha.124.321809",
+      "title": "Choroidal Neovascularization Is Suppressed With Activation of TREM2 in Mononuclear Phagocytes-Brief Report.",
+      "journal": "Arteriosclerosis, thrombosis, and vascular biology",
+      "pub_year": 2025,
+      "is_open_access": true,
+      "abstract_text": "Background Mononuclear phagocytes contribute to pathological angiogenesis in age-related macular degeneration, a leading worldwide cause of visual impairment. However, the mechanisms that orchestrate the functions of mononuclear phagocytes remain poorly understood. TREM2 (triggering receptor on myeloid cells 2) has been shown to be crucial for the activation of mononuclear phagocytes in atherosclerosis, fatty liver disease, and Alzheimer disease. The objective of this study was to investigate the role of TREM2 in pathological angiogenesis in age-related macular degeneration. Methods C57BL/6J and Trem2 knockout mice were subjected to laser-induced choroidal neovascularization, a model of choroidal neovascular age-related macular degeneration. Purified bovine sulfatide and agonist anti-TREM2 antibody was used to activate TREM2 signaling. The expression of TREM2 or downstream signals were assessed with immunohistochemistry or real-time quantitative PCR. In vitro murine macrophage RAW264.7 cells were used to investigate the direct impact of sulfatide on inflammatory and phagocytic responses. Results We found that pharmacological activation of TREM2 suppressed laser-induced choroidal neovessel formation. The activation of TREM2 in mononuclear phagocytes suppressed TNF (tumor necrosis factor) and subsequently promoted phagocytosis. Conclusions These findings demonstrate that activation of TREM2 in mononuclear phagocytes suppresses the proinflammatory response, promotes phagocytosis, and impedes choroidal neovessel formation. Our study provides insight into the critical role of TREM2 in pathological angiogenesis.",
+      "abstract_sha256": "3ce6ffb4bd68e90434550d40df00825ac06ba82cc9e75dfeef34b1bf429d346a",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 158,
+          "text": "Background Mononuclear phagocytes contribute to pathological angiogenesis in age-related macular degeneration, a leading worldwide cause of visual impairment.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 159,
+          "end": 265,
+          "text": "However, the mechanisms that orchestrate the functions of mononuclear phagocytes remain poorly understood.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 266,
+          "end": 450,
+          "text": "TREM2 (triggering receptor on myeloid cells 2) has been shown to be crucial for the activation of mononuclear phagocytes in atherosclerosis, fatty liver disease, and Alzheimer disease.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 451,
+          "end": 581,
+          "text": "The objective of this study was to investigate the role of TREM2 in pathological angiogenesis in age-related macular degeneration.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 582,
+          "end": 751,
+          "text": "Methods C57BL/6J and Trem2 knockout mice were subjected to laser-induced choroidal neovascularization, a model of choroidal neovascular age-related macular degeneration.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 752,
+          "end": 847,
+          "text": "Purified bovine sulfatide and agonist anti-TREM2 antibody was used to activate TREM2 signaling.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 848,
+          "end": 964,
+          "text": "The expression of TREM2 or downstream signals were assessed with immunohistochemistry or real-time quantitative PCR.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 965,
+          "end": 1104,
+          "text": "In vitro murine macrophage RAW264.7 cells were used to investigate the direct impact of sulfatide on inflammatory and phagocytic responses.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1105,
+          "end": 1218,
+          "text": "Results We found that pharmacological activation of TREM2 suppressed laser-induced choroidal neovessel formation.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1219,
+          "end": 1347,
+          "text": "The activation of TREM2 in mononuclear phagocytes suppressed TNF (tumor necrosis factor) and subsequently promoted phagocytosis.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1348,
+          "end": 1544,
+          "text": "Conclusions These findings demonstrate that activation of TREM2 in mononuclear phagocytes suppresses the proinflammatory response, promotes phagocytosis, and impedes choroidal neovessel formation.",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1545,
+          "end": 1633,
+          "text": "Our study provides insight into the critical role of TREM2 in pathological angiogenesis.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42084750",
+      "pmcid": "PMC13144244",
+      "doi": "10.1007/s00415-026-13829-7",
+      "title": "A new era in neuropharmacology: assessing the efficacy and safety of novel anti-amyloid and non-amyloid drug targets for Alzheimer's disease.",
+      "journal": "Journal of neurology",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Background Alzheimer disease (AD) is the most common cause of dementia in the world with the prevalence expected to increase threefold to 152.8 million people by 2050. The current medications provide a short-term ameliorative effect, and this requires development of disease-modifying treatments, which address the biological pathogenesis. Methods This review assesses the changing neuropharmacological environment offering a critical analysis of anti-amyloid monoclonal antibodies and investigates the so-called expanding frontier of non-amyloid targets. It also examines the approaches of clinical trials and the trend of biomarker-based patient selection and precision medicine. Results Although β-site APP-cleaving enzyme 1 (BACE1) and secretase inhibitors did not achieve success in clinical trials because of mechanism-based toxicity and cognitive impairment, new monoclonal antibodies such as lecanemab and donanemab have shown high amyloid plaque clearance and reduced cognitive deterioration. Nevertheless, the treatments are associated with amyloid-related imaging abnormalities (ARIA). In addition to amyloid, studies are focusing on tau hyperphosphorylation, neuroinflammation through triggering receptor on myeloid cells 2 (TREM2) and NLR family pyrin domain containing 3 (NLRP3) and growth factor-mediated synaptic plasticity through brain-derived neurotrophic factor (BDNF). Conclusions AD treatment has entered the new era that demands a paradigm shift from monotherapies to multi-target cocktails. The future lies in precision neuropharmacology, where genetic stratification and individual biomarker analysis are used to provide the correct treatment at the most appropriate biological stage.",
+      "abstract_sha256": "228ad5fb57be8e5b4a55ad0ddea84589cb0ef963a4d3d5a6ea3a798f7f7afd7c",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 167,
+          "text": "Background Alzheimer disease (AD) is the most common cause of dementia in the world with the prevalence expected to increase threefold to 152.8 million people by 2050.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 168,
+          "end": 339,
+          "text": "The current medications provide a short-term ameliorative effect, and this requires development of disease-modifying treatments, which address the biological pathogenesis.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 340,
+          "end": 555,
+          "text": "Methods This review assesses the changing neuropharmacological environment offering a critical analysis of anti-amyloid monoclonal antibodies and investigates the so-called expanding frontier of non-amyloid targets.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 556,
+          "end": 681,
+          "text": "It also examines the approaches of clinical trials and the trend of biomarker-based patient selection and precision medicine.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 682,
+          "end": 1001,
+          "text": "Results Although β-site APP-cleaving enzyme 1 (BACE1) and secretase inhibitors did not achieve success in clinical trials because of mechanism-based toxicity and cognitive impairment, new monoclonal antibodies such as lecanemab and donanemab have shown high amyloid plaque clearance and reduced cognitive deterioration.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 1002,
+          "end": 1096,
+          "text": "Nevertheless, the treatments are associated with amyloid-related imaging abnormalities (ARIA).",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1097,
+          "end": 1389,
+          "text": "In addition to amyloid, studies are focusing on tau hyperphosphorylation, neuroinflammation through triggering receptor on myeloid cells 2 (TREM2) and NLR family pyrin domain containing 3 (NLRP3) and growth factor-mediated synaptic plasticity through brain-derived neurotrophic factor (BDNF).",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1390,
+          "end": 1514,
+          "text": "Conclusions AD treatment has entered the new era that demands a paradigm shift from monotherapies to multi-target cocktails.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1515,
+          "end": 1709,
+          "text": "The future lies in precision neuropharmacology, where genetic stratification and individual biomarker analysis are used to provide the correct treatment at the most appropriate biological stage.",
+          "hazard_codes": []
+        }
+      ]
+    }
+  ],
+  "pack_sha256": "8dfc9cba828f2692eebf0e68a3612415d0b8af5ee9eb4054087c7de98209fc7b"
+}

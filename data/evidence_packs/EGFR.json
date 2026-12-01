@@ -1,0 +1,1300 @@
+{
+  "symbol": "EGFR",
+  "approved_name": "epidermal growth factor receptor",
+  "ensembl_id": "ENSG00000146648",
+  "uniprot_id": "P00533",
+  "therapeutic_area": "Oncology",
+  "primary_disease_id": "MONDO_0005233",
+  "primary_disease_name": "non-small cell lung carcinoma",
+  "clinical_context": "Evaluate mutant-selective EGFR tyrosine kinase inhibition in EGFR-mutated non-small cell lung carcinoma.",
+  "opentargets": {
+    "overall_association_score": 0.8503,
+    "genetic_association_score": 0.8316,
+    "datatype_scores": {
+      "clinical": 0.9959,
+      "genetic_literature": 0.6079,
+      "affected_pathway": 0.821,
+      "literature": 0.9997,
+      "genetic_association": 0.6991,
+      "somatic_mutation": 0.8316
+    },
+    "top_associated_diseases": [
+      {
+        "disease_id": "MONDO_0005233",
+        "disease_name": "non-small cell lung carcinoma",
+        "score": 0.8503
+      },
+      {
+        "disease_id": "MONDO_0005061",
+        "disease_name": "lung adenocarcinoma",
+        "score": 0.7745
+      },
+      {
+        "disease_id": "MONDO_0004992",
+        "disease_name": "cancer",
+        "score": 0.7369
+      },
+      {
+        "disease_id": "MONDO_0010150",
+        "disease_name": "head and neck squamous cell carcinoma",
+        "score": 0.7252
+      },
+      {
+        "disease_id": "MONDO_0008903",
+        "disease_name": "lung cancer",
+        "score": 0.7173
+      }
+    ],
+    "tractability": {
+      "small_molecule": true,
+      "antibody": true,
+      "protac": true,
+      "other_modalities": true,
+      "active_labels": [
+        "SM:Approved Drug",
+        "SM:Structure with Ligand",
+        "SM:High-Quality Ligand",
+        "SM:High-Quality Pocket",
+        "SM:Druggable Family",
+        "AB:Approved Drug",
+        "AB:UniProt loc high conf",
+        "AB:GO CC high conf",
+        "AB:UniProt loc med conf",
+        "AB:UniProt SigP or TMHMM",
+        "AB:Human Protein Atlas loc",
+        "PR:Literature"
+      ]
+    },
+    "safety_liabilities": [
+      {
+        "event": "ALT increase",
+        "datasource": "Brennan et al. (2024)",
+        "biosamples": [
+          "liver"
+        ],
+        "effects": [
+          "Inhibition/Decrease/Downregulation:None"
+        ]
+      },
+      {
+        "event": "AST increase",
+        "datasource": "Brennan et al. (2024)",
+        "biosamples": [
+          "liver"
+        ],
+        "effects": [
+          "Inhibition/Decrease/Downregulation:None"
+        ]
+      },
+      {
+        "event": "Diarrhea",
+        "datasource": "ClinPGx",
+        "biosamples": [],
+        "effects": []
+      },
+      {
+        "event": "Hepatotoxicity",
+        "datasource": "Brennan et al. (2024)",
+        "biosamples": [
+          "liver"
+        ],
+        "effects": [
+          "Activation/Increase/Upregulation:None"
+        ]
+      },
+      {
+        "event": "Skin rash",
+        "datasource": "Brennan et al. (2024)",
+        "biosamples": [
+          "skin"
+        ],
+        "effects": [
+          "Inhibition/Decrease/Downregulation:None"
+        ]
+      },
+      {
+        "event": "alopecia",
+        "datasource": "Brennan et al. (2024)",
+        "biosamples": [],
+        "effects": [
+          "Inhibition/Decrease/Downregulation:None"
+        ]
+      },
+      {
+        "event": "cardiomyopathy",
+        "datasource": "Brennan et al. (2024)",
+        "biosamples": [
+          "CV"
+        ],
+        "effects": [
+          "Inhibition/Decrease/Downregulation:None"
+        ]
+      },
+      {
+        "event": "conjunctival hemorrhage",
+        "datasource": "ClinPGx",
+        "biosamples": [],
+        "effects": []
+      },
+      {
+        "event": "decreased appetite",
+        "datasource": "Brennan et al. (2024)",
+        "biosamples": [],
+        "effects": [
+          "Inhibition/Decrease/Downregulation:None"
+        ]
+      },
+      {
+        "event": "diarrhea",
+        "datasource": "ClinPGx",
+        "biosamples": [],
+        "effects": []
+      }
+    ],
+    "drug_warnings": [
+      {
+        "drug_name": "PANITUMUMAB",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": "dermatological toxicity",
+        "description": null
+      },
+      {
+        "drug_name": "LAPATINIB",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": "hepatotoxicity",
+        "description": null
+      },
+      {
+        "drug_name": "LAPATINIB",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": "hematological toxicity",
+        "description": null
+      },
+      {
+        "drug_name": "LAPATINIB DITOSYLATE",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": "hepatotoxicity",
+        "description": null
+      },
+      {
+        "drug_name": "LAPATINIB DITOSYLATE",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": "hematological toxicity",
+        "description": null
+      },
+      {
+        "drug_name": "NECITUMUMAB",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": "cardiotoxicity",
+        "description": null
+      },
+      {
+        "drug_name": "NECITUMUMAB",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": "metabolic toxicity",
+        "description": null
+      },
+      {
+        "drug_name": "MOBOCERTINIB",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": null,
+        "description": null
+      },
+      {
+        "drug_name": "MOBOCERTINIB",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": "cardiotoxicity",
+        "description": null
+      },
+      {
+        "drug_name": "CETUXIMAB",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": "cardiotoxicity",
+        "description": null
+      }
+    ],
+    "has_safety_signal": true,
+    "known_drugs_count": 82,
+    "max_clinical_phase": 4,
+    "raw_opentargets_max_phase": 4,
+    "clinical_candidates": [
+      {
+        "drug_name": "AFATINIB",
+        "chembl_id": "CHEMBL1173655",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_4",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          }
+        ]
+      },
+      {
+        "drug_name": "BRIGATINIB",
+        "chembl_id": "CHEMBL3545311",
+        "drug_type": "Small molecule",
+        "max_stage": "APPROVAL",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "Did not meet enrollment objectives."
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "Slow accrual"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "Inadequate accrual rate"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "PI decision"
+          }
+        ]
+      },
+      {
+        "drug_name": "PANITUMUMAB",
+        "chembl_id": "CHEMBL1201827",
+        "drug_type": "Antibody",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "Lack of efficacy"
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "WITHDRAWN",
+            "categories": [],
+            "why_stopped": ""
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Sponsor decision due to recommendation of the IDMC."
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "Insufficient Accrual"
+          }
+        ]
+      },
+      {
+        "drug_name": "LAPATINIB",
+        "chembl_id": "CHEMBL554",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "Enrollment was closed after the open label stage due to poor recruitment rate (randomized stage never opened)."
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Invalid_Reason"
+            ],
+            "why_stopped": "Primary analysis was completed in 2015 and data collection post 1-Jul-2019 was not reportable due to local regulations in China."
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "Based on interim analysis at the end of Stage 1, and predefined stopping rules for futility, further enrollment was stopped due to lack of efficacy"
+          }
+        ]
+      },
+      {
+        "drug_name": "NERATINIB",
+        "chembl_id": "CHEMBL180022",
+        "drug_type": "Small molecule",
+        "max_stage": "APPROVAL",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "The study was terminated to align with the sponsor's current development plans for neratinib. The decision was not based on any new efficacy or safety data for neratinib."
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "Slow accrual"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "premature termination due to lack of funding"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Withdrawal of funding"
+          }
+        ]
+      },
+      {
+        "drug_name": "ERLOTINIB",
+        "chembl_id": "CHEMBL553",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_4",
+            "status": "SUSPENDED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "Difficulty in enrolling patients"
+          },
+          {
+            "stage": "PHASE_4",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "Difficulty recruiting"
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "The study was terminated because recruitment was too slow."
+          }
+        ]
+      },
+      {
+        "drug_name": "ERLOTINIB HYDROCHLORIDE",
+        "chembl_id": "CHEMBL1079742",
+        "drug_type": "Small molecule",
+        "max_stage": "APPROVAL",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "Slow accrual"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Business_Administrative",
+              "Logistics_Resources"
+            ],
+            "why_stopped": "lack of funding and drug supply"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "Insufficient accrual of population likely to benefit; progression in 6 patients"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Another_Study"
+            ],
+            "why_stopped": "This study was terminated earlier due to a phase III study that showed this drug inferior to sorafenib"
+          }
+        ]
+      },
+      {
+        "drug_name": "CETUXIMAB",
+        "chembl_id": "CHEMBL1201577",
+        "drug_type": "Antibody",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_4",
+            "status": "TERMINATED",
+            "categories": [
+              "Uncategorised"
+            ],
+            "why_stopped": "The scientific commitee decided to stop the inclusions and exploit the results."
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "Poor accrual"
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "Due to inadequate accrual, study was terminated and limited outcome data was reported."
+          }
+        ]
+      },
+      {
+        "drug_name": "OSIMERTINIB",
+        "chembl_id": "CHEMBL3353410",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Novartis decided to terminate the study based on a business consideration and not related with any safety concerns. Randomized part was not initiated"
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "The study is being closed based on corporate changes at EQRx and is not related to any efficacy or safety issues with aumolertinib."
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Strategic considerations"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "insufficient effectiveness"
+          }
+        ]
+      },
+      {
+        "drug_name": "VANDETANIB",
+        "chembl_id": "CHEMBL24828",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "Accrual was suboptimal and increasing the number of patients was not feasible."
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "Slow Accrual"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "The study closed because of inadequate early activity."
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          }
+        ]
+      }
+    ],
+    "clinical_trials": [
+      {
+        "nct_id": "NCT06314997",
+        "title": "Dynamic Changes in Circulating Tumour Cells Protein Expression",
+        "phases": [
+          "PHASE2"
+        ],
+        "overall_status": "RECRUITING",
+        "why_stopped": ""
+      },
+      {
+        "nct_id": "NCT04824079",
+        "title": "Keynatinib in Treated Patients With NSCLC and Brain Metastases",
+        "phases": [
+          "PHASE2"
+        ],
+        "overall_status": "COMPLETED",
+        "why_stopped": ""
+      }
+    ],
+    "source_sha256": "7931f72218ca01a300cf50406774af4207547343d6922b1c931242f977b55848"
+  },
+  "gnomad": {
+    "pli": 0.3891,
+    "loeuf": 0.5047,
+    "missense_z": 2.9194,
+    "oe_lof": 0.4056,
+    "constraint_source": "gnomAD_v4",
+    "high_lof_intolerance": false,
+    "source_sha256": "f8df91be57c8dfc0ee74383f6d306ccbac2358a5a4ddc3b22e1ef22752792548"
+  },
+  "expression": {
+    "rna_tissue_specificity": "Low tissue specificity",
+    "rna_tissue_distribution": "Detected in many",
+    "protein_classes": [
+      "Cancer-related genes",
+      "Disease related genes",
+      "Enzymes",
+      "FDA approved drug targets",
+      "Human disease related genes",
+      "Plasma proteins",
+      "Predicted membrane proteins",
+      "Predicted secreted proteins"
+    ],
+    "subcellular_locations": [
+      "Golgi apparatus",
+      "Plasma membrane",
+      "Cell Junctions",
+      "Primary cilium",
+      "Basal body",
+      "Mid piece"
+    ],
+    "vital_organ_tpm": {
+      "liver": 17.06,
+      "small_intestine": 15.49,
+      "kidney": 11.58,
+      "brain": 7.98,
+      "bone_marrow_blood": 6.67,
+      "heart": 5.03,
+      "lung": 22.65
+    },
+    "vital_organ_proteomics": {
+      "heart": 534.43,
+      "brain": 16978.11,
+      "lung": 2690.95,
+      "bone_marrow_blood": 1017.34,
+      "liver": 10872.69,
+      "kidney": 600.31
+    },
+    "vital_organ_red_flags": [
+      "ubiquitous_housekeeping_expression"
+    ],
+    "source_sha256": "d8d3b2a8c6e5bbc85cd40ed3a45b66f0ed8dcff012e61ddec9d492f3b7c2ff83"
+  },
+  "mechanism": {
+    "function_summary": "Receptor tyrosine kinase binding ligands of the EGF family and activating several signaling cascades to convert extracellular cues into appropriate cellular responses (PubMed:10805725, PubMed:12297050, PubMed:12620237, PubMed:12873986, PubMed:15374980, PubMed:15590694, PubMed:17115032, PubMed:19560417, PubMed:21258366, PubMed:27153536, PubMed:2790960, PubMed:35538033, PubMed:9488479). Known ligands include EGF, TGFA/TGF-alpha, AREG, epigen/EPGN, BTC/betacellulin, epiregulin/EREG and HBEGF/heparin-binding EGF (PubMed:12297049, PubMed:15611079, PubMed:17909029, PubMed:20837704, PubMed:27153536, PubMed:2790960, PubMed:7679104, PubMed:8144591, Pu",
+    "reactome_pathways": [
+      {
+        "pathway_id": "R-HSA-9009391",
+        "name": "Extra-nuclear estrogen signaling",
+        "top_level": "Signal Transduction"
+      },
+      {
+        "pathway_id": "R-HSA-6811558",
+        "name": "PI5P, PP2A and IER3 Regulate PI3K/AKT Signaling",
+        "top_level": "Signal Transduction"
+      },
+      {
+        "pathway_id": "R-HSA-180336",
+        "name": "SHC1 events in EGFR signaling",
+        "top_level": "Signal Transduction"
+      },
+      {
+        "pathway_id": "R-HSA-8847993",
+        "name": "ERBB2 Activates PTK6 Signaling",
+        "top_level": "Signal Transduction"
+      },
+      {
+        "pathway_id": "R-HSA-177929",
+        "name": "Signaling by EGFR",
+        "top_level": "Signal Transduction"
+      },
+      {
+        "pathway_id": "R-HSA-5637810",
+        "name": "Constitutive Signaling by EGFRvIII",
+        "top_level": "Disease"
+      },
+      {
+        "pathway_id": "R-HSA-182971",
+        "name": "EGFR downregulation",
+        "top_level": "Signal Transduction"
+      },
+      {
+        "pathway_id": "R-HSA-8863795",
+        "name": "Downregulation of ERBB2 signaling",
+        "top_level": "Signal Transduction"
+      }
+    ],
+    "string_interactors": [
+      {
+        "partner_symbol": "SOS2",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "STUB1",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "CSK",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "PIK3R2",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "HBEGF",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "NCK2",
+        "score": 0.999
+      }
+    ],
+    "source_sha256": "33d27892abd59f7c1a4167e21944b11c36e2c727b855c0c9a55bbff7390418d7"
+  },
+  "literature": [
+    {
+      "pmid": "43036259",
+      "pmcid": "PMC13771592",
+      "doi": "10.1002/1878-0261.70360",
+      "title": "Osimertinib resistance in non-small cell lung cancer is mediated by sustained AKT activation through lipid raft-dependent insulin signaling.",
+      "journal": "Molecular oncology",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Acquired resistance to osimertinib remains a major challenge in EGFR-mutant non-small cell lung cancer (NSCLC). Using an osimertinib-resistant (AR) cell model lacking the on-target EGFR C797S mutation, we uncover sustained AKT phosphorylation under osimertinib treatment driven by insulin receptor (INSR) signaling. Notably, INSR-AKT activation is observed exclusively in AR cells, whereas parental H1975 cells fail to activate AKT even following INSR overexpression or exogenous insulin stimulation. Cholesterol depletion abolishes the INSR-AKT response in AR cells, indicating a lipid raft-dependent mechanism. Consistently, INSR localizes within lipid rafts in AR but not in parental H1975 cells. Proteomic profiling reveals the enrichment of lipid raft-associated proteins in AR cells. Among them, flotillin-1 (FLOT1) is identified as a key raft scaffold mediating INSR-AKT signaling and osimertinib resistance through functional shRNA screening. Co-immunoprecipitation and proximity ligation assay confirm a cholesterol-dependent interaction between FLOT1 and INSR. Functionally, FLOT1 knockdown disrupts raft-associated INSR localization, attenuates AKT activation, and reduces the IC 50 of osimertinib in AR cells. Collectively, these findings demonstrate that lipid raft-dependent INSR-AKT signaling contributes to osimertinib resistance in NSCLC.",
+      "abstract_sha256": "c72f9e905ad60f4202aa7cfd68625eadb2960df2b67d5ca5764db4c8a4383344",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 111,
+          "text": "Acquired resistance to osimertinib remains a major challenge in EGFR-mutant non-small cell lung cancer (NSCLC).",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 112,
+          "end": 315,
+          "text": "Using an osimertinib-resistant (AR) cell model lacking the on-target EGFR C797S mutation, we uncover sustained AKT phosphorylation under osimertinib treatment driven by insulin receptor (INSR) signaling.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 316,
+          "end": 500,
+          "text": "Notably, INSR-AKT activation is observed exclusively in AR cells, whereas parental H1975 cells fail to activate AKT even following INSR overexpression or exogenous insulin stimulation.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 501,
+          "end": 612,
+          "text": "Cholesterol depletion abolishes the INSR-AKT response in AR cells, indicating a lipid raft-dependent mechanism.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 613,
+          "end": 699,
+          "text": "Consistently, INSR localizes within lipid rafts in AR but not in parental H1975 cells.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 700,
+          "end": 789,
+          "text": "Proteomic profiling reveals the enrichment of lipid raft-associated proteins in AR cells.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 790,
+          "end": 950,
+          "text": "Among them, flotillin-1 (FLOT1) is identified as a key raft scaffold mediating INSR-AKT signaling and osimertinib resistance through functional shRNA screening.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 951,
+          "end": 1070,
+          "text": "Co-immunoprecipitation and proximity ligation assay confirm a cholesterol-dependent interaction between FLOT1 and INSR.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1071,
+          "end": 1221,
+          "text": "Functionally, FLOT1 knockdown disrupts raft-associated INSR localization, attenuates AKT activation, and reduces the IC 50 of osimertinib in AR cells.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1222,
+          "end": 1355,
+          "text": "Collectively, these findings demonstrate that lipid raft-dependent INSR-AKT signaling contributes to osimertinib resistance in NSCLC.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42440354",
+      "pmcid": "PMC13628098",
+      "doi": "10.1158/1078-0432.ccr-26-0704",
+      "title": "Osimertinib plus Gefitinib in Patients with EGFR-Mutated Advanced Non-Small Cell Lung Cancer and EGFR (C797X) Mutation Following First-Line Osimertinib: ORCHARD.",
+      "journal": "Clinical cancer research : an official journal of the American Association for Cancer Research",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Purpose ORCHARD (NCT03944772) was a phase II, open-label study evaluating resistance mechanisms and postprogression therapies in patients with epidermal growth factor receptor (EGFR)-mutated advanced non-small cell lung cancer (NSCLC) with progressive disease (PD) on first-line osimertinib. We report final data from the osimertinib plus gefitinib module in patients with EGFR C797X, a known resistance mechanism to osimertinib. Patients and methods Patients received once-daily osimertinib 80 mg plus gefitinib 250 mg until PD, unacceptable toxicity, or another discontinuation criterion. The primary endpoint was objective response rate (ORR) by investigator per Response Evaluation Criteria in Solid Tumors 1.1. Results Thirty-one patients were treated and evaluable for response/safety (data cutoff: May 10, 2024). Eight patients had a partial response, for a confirmed ORR of 26% [80% confidence interval (CI), 16-39]; the median duration of response was 4.2 months (95% CI, 2.8-5.5). Thirty patients (97%) experienced a progression-free survival (PFS) event, and 19 patients (61%) died. Median PFS was 5.1 months (95% CI, 3.9-6.8), and median overall survival was 19 months (95% CI, 14.6-25). Eleven patients (35%) had grade ≥3 adverse events. Safety was consistent with the known adverse event profiles of the individual drugs, with no new safety signals. Several resistance mechanisms (EGFR T790M, BRAF, and PIK3CA mutations) were identified following PD on osimertinib-gefitinib. Conclusions Osimertinib-gefitinib demonstrated modest clinical benefit in patients with EGFR-mutated advanced NSCLC harboring an EGFR C797X mutation identified following PD on first-line osimertinib. The risk-benefit profile indicates that further evaluation of this regimen is not warranted in this population.",
+      "abstract_sha256": "fee61c09afc0a1dc8a1cb14811ac4252be27fa498e9a7650d262bd276890b91b",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 291,
+          "text": "Purpose ORCHARD (NCT03944772) was a phase II, open-label study evaluating resistance mechanisms and postprogression therapies in patients with epidermal growth factor receptor (EGFR)-mutated advanced non-small cell lung cancer (NSCLC) with progressive disease (PD) on first-line osimertinib.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 292,
+          "end": 429,
+          "text": "We report final data from the osimertinib plus gefitinib module in patients with EGFR C797X, a known resistance mechanism to osimertinib.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 430,
+          "end": 590,
+          "text": "Patients and methods Patients received once-daily osimertinib 80 mg plus gefitinib 250 mg until PD, unacceptable toxicity, or another discontinuation criterion.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 591,
+          "end": 715,
+          "text": "The primary endpoint was objective response rate (ORR) by investigator per Response Evaluation Criteria in Solid Tumors 1.1.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 716,
+          "end": 819,
+          "text": "Results Thirty-one patients were treated and evaluable for response/safety (data cutoff: May 10, 2024).",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 820,
+          "end": 990,
+          "text": "Eight patients had a partial response, for a confirmed ORR of 26% [80% confidence interval (CI), 16-39]; the median duration of response was 4.2 months (95% CI, 2.8-5.5).",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 991,
+          "end": 1093,
+          "text": "Thirty patients (97%) experienced a progression-free survival (PFS) event, and 19 patients (61%) died.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1094,
+          "end": 1199,
+          "text": "Median PFS was 5.1 months (95% CI, 3.9-6.8), and median overall survival was 19 months (95% CI, 14.6-25).",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1200,
+          "end": 1250,
+          "text": "Eleven patients (35%) had grade ≥3 adverse events.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1251,
+          "end": 1363,
+          "text": "Safety was consistent with the known adverse event profiles of the individual drugs, with no new safety signals.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1364,
+          "end": 1489,
+          "text": "Several resistance mechanisms (EGFR T790M, BRAF, and PIK3CA mutations) were identified following PD on osimertinib-gefitinib.",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1490,
+          "end": 1689,
+          "text": "Conclusions Osimertinib-gefitinib demonstrated modest clinical benefit in patients with EGFR-mutated advanced NSCLC harboring an EGFR C797X mutation identified following PD on first-line osimertinib.",
+          "hazard_codes": []
+        },
+        {
+          "index": 13,
+          "start": 1690,
+          "end": 1801,
+          "text": "The risk-benefit profile indicates that further evaluation of this regimen is not warranted in this population.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42840441",
+      "pmcid": "PMC13639783",
+      "doi": "10.3892/etm.2026.13293",
+      "title": "Reversible osimertinib-associated heart failure mimicking cancer recurrence in <i>EGFR</i>-mutated non-small cell lung cancer after pneumonectomy: A case report.",
+      "journal": "Experimental and therapeutic medicine",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Osimertinib is a third-generation epidermal growth factor receptor (EGFR) tyrosine kinase inhibitor widely used in patients with EGFR mutation-positive non-small cell lung cancer (NSCLC). Although generally well tolerated, clinically notable cardiovascular toxicities, including heart failure, have been recognized. The present study describes the case of a 77-year-old man who developed symptomatic heart failure 5 months after initiating osimertinib treatment for postoperative recurrence of NSCLC. The patient presented with dyspnea and right-sided pleural effusion, which was initially suspected to represent tumor progression. However, the pleural effusion was transudative and echocardiography revealed a marked reduction in left ventricular ejection fraction from 69 to 27%. Discontinuation of osimertinib and treatment for heart failure resulted in resolution of the pleural effusion and recovery of cardiac function. The present case highlights the importance of differentiating heart failure-related pleural effusion from tumor recurrence and indicates the need for careful monitoring of cardiac function during osimertinib therapy, particularly in patients with conditions that may compromise cardiopulmonary reserve, such as prior pneumonectomy or aortic stenosis.",
+      "abstract_sha256": "cb5983e51f8fb6a1ffdd1847bee19ec965aea679c819486b92d72974773972e3",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 187,
+          "text": "Osimertinib is a third-generation epidermal growth factor receptor (EGFR) tyrosine kinase inhibitor widely used in patients with EGFR mutation-positive non-small cell lung cancer (NSCLC).",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 188,
+          "end": 315,
+          "text": "Although generally well tolerated, clinically notable cardiovascular toxicities, including heart failure, have been recognized.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 316,
+          "end": 500,
+          "text": "The present study describes the case of a 77-year-old man who developed symptomatic heart failure 5 months after initiating osimertinib treatment for postoperative recurrence of NSCLC.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 501,
+          "end": 631,
+          "text": "The patient presented with dyspnea and right-sided pleural effusion, which was initially suspected to represent tumor progression.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 632,
+          "end": 781,
+          "text": "However, the pleural effusion was transudative and echocardiography revealed a marked reduction in left ventricular ejection fraction from 69 to 27%.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 782,
+          "end": 925,
+          "text": "Discontinuation of osimertinib and treatment for heart failure resulted in resolution of the pleural effusion and recovery of cardiac function.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 926,
+          "end": 1276,
+          "text": "The present case highlights the importance of differentiating heart failure-related pleural effusion from tumor recurrence and indicates the need for careful monitoring of cardiac function during osimertinib therapy, particularly in patients with conditions that may compromise cardiopulmonary reserve, such as prior pneumonectomy or aortic stenosis.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "43026801",
+      "pmcid": "PMC13761898",
+      "doi": "10.3390/cancers18213480",
+      "title": "Real-World Eligibility for FLAURA, FLAURA2, and MARIPOSA in Patients with EGFR-Mutated Advanced NSCLC: A Retrospective Single-Center Study.",
+      "journal": "Cancers",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Introduction First-line treatment options for EGFR -mutated NSCLC have expanded beyond osimertinib monotherapy following the FLAURA2 and MARIPOSA trials, which demonstrated improved long-term outcomes with combination strategies, albeit with increased toxicities. Given that randomized controlled trials (RCTs) typically enroll highly selected patients (pts), evaluating the representativeness of these cohorts in real-world (RW) practice is essential to inform RCT applicability. Methods We retrospectively identified patients with EGFR-mutated advanced NSCLC treated with first-line osimertinib at Fondazione IRCCS Istituto Nazionale dei Tumori, Milan, between January 2019 and August 2025. Clinical characteristics were collected, and eligibility for FLAURA, FLAURA2, and MARIPOSA was assessed according to the respective trial criteria. For survival analyses, patients were classified as trial-eligible or trial-ineligible according to FLAURA eligibility criteria, as all patients received first-line osimertinib. Results Overall, 135 pts were included in the analysis; median age was 67 years (IQR 57-76), 17% had ECOG PS 2, and 11% harbored uncommon EGFR mutations. Only 31 patients (23%) met eligibility criteria for all three trials, whereas 91 (67%) were ineligible for all. The most frequent exclusion criteria included symptomatic CNS disease or spinal cord compression, ECOG PS 2, and EGFR mutation assessment by cytology or liquid biopsy. Both real-world progression free survival (rwPFS) and overall survival (OS) were numerically longer in trial-eligible than trial-ineligible patients (20.1 vs. 18.2 months and 29.9 vs. 22.3 months, respectively). Patients with negative prognostic characteristics such as ECOG PS ≥ 2, uncommon EGFR mutations, and liver metastases had significantly shorter OS, while other predefined risk factors showed only numerical trends. Conclusions A substantial proportion of patients treated with first-line osimertinib in routine practice would not have met the eligibility criteria of pivotal EGFR-mutated NSCLC trials. Trial-ineligible patients had numerically shorter survival, likely reflecting adverse baseline characteristics. These findings highlight the limitations of direct extrapolation of RCT results to real-world populations.",
+      "abstract_sha256": "2022f5c9c446f45e20db96385093f2e5ab0031d2f42b9d4354ef7209e0bd101e",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 263,
+          "text": "Introduction First-line treatment options for EGFR -mutated NSCLC have expanded beyond osimertinib monotherapy following the FLAURA2 and MARIPOSA trials, which demonstrated improved long-term outcomes with combination strategies, albeit with increased toxicities.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 264,
+          "end": 480,
+          "text": "Given that randomized controlled trials (RCTs) typically enroll highly selected patients (pts), evaluating the representativeness of these cohorts in real-world (RW) practice is essential to inform RCT applicability.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 481,
+          "end": 692,
+          "text": "Methods We retrospectively identified patients with EGFR-mutated advanced NSCLC treated with first-line osimertinib at Fondazione IRCCS Istituto Nazionale dei Tumori, Milan, between January 2019 and August 2025.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 693,
+          "end": 840,
+          "text": "Clinical characteristics were collected, and eligibility for FLAURA, FLAURA2, and MARIPOSA was assessed according to the respective trial criteria.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 841,
+          "end": 1017,
+          "text": "For survival analyses, patients were classified as trial-eligible or trial-ineligible according to FLAURA eligibility criteria, as all patients received first-line osimertinib.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 1018,
+          "end": 1171,
+          "text": "Results Overall, 135 pts were included in the analysis; median age was 67 years (IQR 57-76), 17% had ECOG PS 2, and 11% harbored uncommon EGFR mutations.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1172,
+          "end": 1283,
+          "text": "Only 31 patients (23%) met eligibility criteria for all three trials, whereas 91 (67%) were ineligible for all.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1284,
+          "end": 1451,
+          "text": "The most frequent exclusion criteria included symptomatic CNS disease or spinal cord compression, ECOG PS 2, and EGFR mutation assessment by cytology or liquid biopsy.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1452,
+          "end": 1663,
+          "text": "Both real-world progression free survival (rwPFS) and overall survival (OS) were numerically longer in trial-eligible than trial-ineligible patients (20.1 vs. 18.2 months and 29.9 vs. 22.3 months, respectively).",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1664,
+          "end": 1876,
+          "text": "Patients with negative prognostic characteristics such as ECOG PS ≥ 2, uncommon EGFR mutations, and liver metastases had significantly shorter OS, while other predefined risk factors showed only numerical trends.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1877,
+          "end": 2063,
+          "text": "Conclusions A substantial proportion of patients treated with first-line osimertinib in routine practice would not have met the eligibility criteria of pivotal EGFR-mutated NSCLC trials.",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 2064,
+          "end": 2175,
+          "text": "Trial-ineligible patients had numerically shorter survival, likely reflecting adverse baseline characteristics.",
+          "hazard_codes": []
+        },
+        {
+          "index": 13,
+          "start": 2176,
+          "end": 2282,
+          "text": "These findings highlight the limitations of direct extrapolation of RCT results to real-world populations.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "43105508",
+      "pmcid": "PMC13813931",
+      "doi": "10.1016/j.jtocrr.2026.101062",
+      "title": "Osimertinib After Amivantamab-Lazertinib-Associated Pneumonitis in <i>EGFR</i>-Mutant NSCLC: A Two-Case Report.",
+      "journal": "JTO clinical and research reports",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "The combination of amivantamab (an EGFR/MET bispecific antibody) and lazertinib (a third-generation EGFR tyrosine kinase inhibitor) has emerged as a first-line option for EGFR-mutant NSCLC, demonstrating superior progression-free survival and overall survival versus osimertinib in the MARIPOSA trial. Pneumonitis/interstitial lung disease occurs in approximately 3% of patients receiving this combination. After treatment discontinuation and corticosteroid therapy, the optimal subsequent systemic treatment strategy-particularly the feasibility of switching to another EGFR-targeted agent-remains undefined. We report two patients with advanced EGFR-mutant NSCLC who developed grade 2 pneumonitis during first-line amivantamab-lazertinib therapy. After corticosteroid-induced resolution, both patients were successfully transitioned to osimertinib at 80 mg/dl. Neither patient experienced pneumonitis recurrence during follow-up periods of 14 and 12 months, respectively. To our knowledge, these are among the first reported cases describing the initiation of osimertinib after the resolution of amivantamab-lazertinib-associated pneumonitis. These cases suggest that sequential EGFR-targeted therapy with osimertinib after amivantamab-lazertinib-associated interstitial lung disease may be feasible and warrants prospective evaluation.",
+      "abstract_sha256": "7728e4d9c45d624bc5d622f2641d1e0ceaa7d1bb45de34a0f70abeb803a1aaa9",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 301,
+          "text": "The combination of amivantamab (an EGFR/MET bispecific antibody) and lazertinib (a third-generation EGFR tyrosine kinase inhibitor) has emerged as a first-line option for EGFR-mutant NSCLC, demonstrating superior progression-free survival and overall survival versus osimertinib in the MARIPOSA trial.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 302,
+          "end": 406,
+          "text": "Pneumonitis/interstitial lung disease occurs in approximately 3% of patients receiving this combination.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 407,
+          "end": 609,
+          "text": "After treatment discontinuation and corticosteroid therapy, the optimal subsequent systemic treatment strategy-particularly the feasibility of switching to another EGFR-targeted agent-remains undefined.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 610,
+          "end": 748,
+          "text": "We report two patients with advanced EGFR-mutant NSCLC who developed grade 2 pneumonitis during first-line amivantamab-lazertinib therapy.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 749,
+          "end": 862,
+          "text": "After corticosteroid-induced resolution, both patients were successfully transitioned to osimertinib at 80 mg/dl.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 863,
+          "end": 973,
+          "text": "Neither patient experienced pneumonitis recurrence during follow-up periods of 14 and 12 months, respectively.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 974,
+          "end": 1144,
+          "text": "To our knowledge, these are among the first reported cases describing the initiation of osimertinib after the resolution of amivantamab-lazertinib-associated pneumonitis.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1145,
+          "end": 1338,
+          "text": "These cases suggest that sequential EGFR-targeted therapy with osimertinib after amivantamab-lazertinib-associated interstitial lung disease may be feasible and warrants prospective evaluation.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42577127",
+      "pmcid": "PMC13453692",
+      "doi": "10.3389/fonc.2026.1860840",
+      "title": "Case Report: Fatal osimertinib-related interstitial lung disease during adjuvant therapy after left pneumonectomy in a patient with lung adenocarcinoma undergoing maintenance hemodialysis.",
+      "journal": "Frontiers in oncology",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Osimertinib is recommended not only for advanced EGFR-mutated non-small cell lung cancer (NSCLC) but also as adjuvant therapy after complete resection, leading to increasing opportunities for its clinical use. However, interstitial lung disease (ILD) is a serious adverse event, and its incidence and severity have been reported to be higher in Japanese patients. We report a fatal case of osimertinib-related ILD that developed during adjuvant therapy in a patient undergoing maintenance hemodialysis after left pneumonectomy. A 71-year-old man was found to have a left upper lobe mass on chest computed tomography (CT) performed at the initiation of maintenance hemodialysis for nephrosclerosis. Transbronchial biopsy was nondiagnostic; however, lung cancer was strongly suspected clinically, and video-assisted thoracoscopic left pneumonectomy with mediastinal lymph node dissection was performed. Pathological examination revealed lung adenocarcinoma harboring an EGFR exon 19 deletion, pT2aN2bM0 (stage IIIB). Adjuvant osimertinib (80 mg/day) was initiated. Exertional dyspnea developed 37 days after treatment initiation, and chest CT on day 40 revealed peripheral ground-glass opacities in the remaining right lung. Osimertinib was discontinued, and empirical antibiotic therapy was initiated because both osimertinib-related ILD and infection were considered in the differential diagnosis. Shortly after admission, the patient developed rapidly progressive respiratory failure. Although steroid pulse therapy led to temporary improvement, the respiratory status deteriorated again, and the patient died on day 57 after osimertinib initiation despite an additional course of steroid pulse therapy. This case highlights that osimertinib-related ILD can become fatal not only in advanced or recurrent disease but also during curative-intent adjuvant therapy. Careful monitoring and prompt evaluation and intervention are particularly important in patients with poor respiratory reserve.",
+      "abstract_sha256": "d7eb8ed65bcb7a75483b946be6440292d9246bb0bbd0037b3b9ae932df169b45",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 209,
+          "text": "Osimertinib is recommended not only for advanced EGFR-mutated non-small cell lung cancer (NSCLC) but also as adjuvant therapy after complete resection, leading to increasing opportunities for its clinical use.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 210,
+          "end": 363,
+          "text": "However, interstitial lung disease (ILD) is a serious adverse event, and its incidence and severity have been reported to be higher in Japanese patients.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 364,
+          "end": 527,
+          "text": "We report a fatal case of osimertinib-related ILD that developed during adjuvant therapy in a patient undergoing maintenance hemodialysis after left pneumonectomy.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 528,
+          "end": 697,
+          "text": "A 71-year-old man was found to have a left upper lobe mass on chest computed tomography (CT) performed at the initiation of maintenance hemodialysis for nephrosclerosis.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 698,
+          "end": 900,
+          "text": "Transbronchial biopsy was nondiagnostic; however, lung cancer was strongly suspected clinically, and video-assisted thoracoscopic left pneumonectomy with mediastinal lymph node dissection was performed.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 901,
+          "end": 1014,
+          "text": "Pathological examination revealed lung adenocarcinoma harboring an EGFR exon 19 deletion, pT2aN2bM0 (stage IIIB).",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1015,
+          "end": 1062,
+          "text": "Adjuvant osimertinib (80 mg/day) was initiated.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1063,
+          "end": 1222,
+          "text": "Exertional dyspnea developed 37 days after treatment initiation, and chest CT on day 40 revealed peripheral ground-glass opacities in the remaining right lung.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1223,
+          "end": 1397,
+          "text": "Osimertinib was discontinued, and empirical antibiotic therapy was initiated because both osimertinib-related ILD and infection were considered in the differential diagnosis.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1398,
+          "end": 1485,
+          "text": "Shortly after admission, the patient developed rapidly progressive respiratory failure.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1486,
+          "end": 1704,
+          "text": "Although steroid pulse therapy led to temporary improvement, the respiratory status deteriorated again, and the patient died on day 57 after osimertinib initiation despite an additional course of steroid pulse therapy.",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1705,
+          "end": 1863,
+          "text": "This case highlights that osimertinib-related ILD can become fatal not only in advanced or recurrent disease but also during curative-intent adjuvant therapy.",
+          "hazard_codes": []
+        },
+        {
+          "index": 13,
+          "start": 1864,
+          "end": 1991,
+          "text": "Careful monitoring and prompt evaluation and intervention are particularly important in patients with poor respiratory reserve.",
+          "hazard_codes": []
+        }
+      ]
+    }
+  ],
+  "pack_sha256": "4e5f3ded2b80052b547da3b709d1dd67c84823bf8181b8aa082bda3e3e30b489"
+}

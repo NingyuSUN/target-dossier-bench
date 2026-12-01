@@ -1,0 +1,1042 @@
+{
+  "symbol": "TYK2",
+  "approved_name": "tyrosine kinase 2",
+  "ensembl_id": "ENSG00000105397",
+  "uniprot_id": "P29597",
+  "therapeutic_area": "Immunology",
+  "primary_disease_id": "MONDO_0005083",
+  "primary_disease_name": "psoriasis",
+  "clinical_context": "Evaluate selective allosteric TYK2 inhibition for moderate-to-severe plaque psoriasis and autoimmune disease.",
+  "opentargets": {
+    "overall_association_score": 0.7397,
+    "genetic_association_score": 0.9661,
+    "datatype_scores": {
+      "literature": 0.7055,
+      "genetic_association": 0.9661,
+      "clinical": 0.9399
+    },
+    "top_associated_diseases": [
+      {
+        "disease_id": "MONDO_0008383",
+        "disease_name": "rheumatoid arthritis",
+        "score": 0.7597
+      },
+      {
+        "disease_id": "MONDO_0012682",
+        "disease_name": "immunodeficiency 35",
+        "score": 0.7468
+      },
+      {
+        "disease_id": "MONDO_0005083",
+        "disease_name": "psoriasis",
+        "score": 0.7397
+      },
+      {
+        "disease_id": "EFO_1001494",
+        "disease_name": "psoriasis vulgaris",
+        "score": 0.7202
+      },
+      {
+        "disease_id": "MONDO_0005011",
+        "disease_name": "Crohn disease",
+        "score": 0.6906
+      }
+    ],
+    "tractability": {
+      "small_molecule": true,
+      "antibody": true,
+      "protac": true,
+      "other_modalities": false,
+      "active_labels": [
+        "SM:Approved Drug",
+        "SM:Structure with Ligand",
+        "SM:High-Quality Ligand",
+        "SM:Med-Quality Pocket",
+        "SM:Druggable Family",
+        "AB:GO CC high conf",
+        "PR:Literature",
+        "PR:Database Ubiquitination",
+        "PR:Half-life Data",
+        "PR:Small Molecule Binder"
+      ]
+    },
+    "safety_liabilities": [],
+    "drug_warnings": [
+      {
+        "drug_name": "TOFACITINIB CITRATE",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": "carcinogenicity",
+        "description": null
+      },
+      {
+        "drug_name": "TOFACITINIB CITRATE",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": "vascular toxicity",
+        "description": null
+      },
+      {
+        "drug_name": "TOFACITINIB CITRATE",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": "infectious disease",
+        "description": null
+      },
+      {
+        "drug_name": "UPADACITINIB HEMIHYDRATE",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": "vascular toxicity",
+        "description": null
+      },
+      {
+        "drug_name": "UPADACITINIB HEMIHYDRATE",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": "carcinogenicity",
+        "description": null
+      },
+      {
+        "drug_name": "RUXOLITINIB",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": null,
+        "description": null
+      },
+      {
+        "drug_name": "RUXOLITINIB",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": "infectious disease",
+        "description": null
+      },
+      {
+        "drug_name": "DEURUXOLITINIB PHOSPHATE",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": null,
+        "description": null
+      },
+      {
+        "drug_name": "TOFACITINIB",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": "carcinogenicity",
+        "description": null
+      },
+      {
+        "drug_name": "TOFACITINIB",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": "vascular toxicity",
+        "description": null
+      }
+    ],
+    "has_safety_signal": true,
+    "known_drugs_count": 17,
+    "max_clinical_phase": 4,
+    "raw_opentargets_max_phase": 4,
+    "clinical_candidates": [
+      {
+        "drug_name": "DEUCRAVACITINIB",
+        "chembl_id": "CHEMBL4435170",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_4",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Business objectives have changed"
+          },
+          {
+            "stage": "PHASE_2_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "External research funds were canceled, so study could unforunately not be continued"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "Trial terminated because of lack of efficacy in the short term acute phase"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "Insufficient enrollment"
+          }
+        ]
+      },
+      {
+        "drug_name": "RUXOLITINIB",
+        "chembl_id": "CHEMBL1789941",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_4",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "The study was terminated due to lack of enrollment."
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "The study was terminated early based on the results of the planned interim analysis."
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Another_Study",
+              "Negative"
+            ],
+            "why_stopped": "The safety committee found no safety issues but recommended halting the study based on a lack of efficacy in a similar trial. The sponsor terminated the trial."
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "Unresolvable inability to recruit the patients."
+          }
+        ]
+      },
+      {
+        "drug_name": "FILGOTINIB",
+        "chembl_id": "CHEMBL3301607",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Study_Design"
+            ],
+            "why_stopped": "development program for filgotinib for participants with Crohn's disease has been stopped"
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Development program terminated"
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Development program terminated"
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Development program terminated"
+          }
+        ]
+      },
+      {
+        "drug_name": "TOFACITINIB",
+        "chembl_id": "CHEMBL221959",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "Only Asia cohort is early terminated.Limited efficacy demonstrated in the contRAst program does not support a suitable benefit/risk profile for otilimab as a potential treatment fo"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "WITHDRAWN",
+            "categories": [],
+            "why_stopped": ""
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Another_Study"
+            ],
+            "why_stopped": "Due to the pursuit of other SARS-CoV-2-related research including alternative trials with tofacitinib, this trial was canceled prior to subject enrollment."
+          }
+        ]
+      },
+      {
+        "drug_name": "UPADACITINIB",
+        "chembl_id": "CHEMBL3622821",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Strategic considerations"
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "strategic decision"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Another_Study",
+              "Negative"
+            ],
+            "why_stopped": "Study M16-763 was terminated early as the benefit of each treatment arm from the feeder study (Study M16-063) did not provide appreciable evidence of differentiated clinical effect"
+          }
+        ]
+      },
+      {
+        "drug_name": "TOFACITINIB CITRATE",
+        "chembl_id": "CHEMBL2103743",
+        "drug_type": "Small molecule",
+        "max_stage": "APPROVAL",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": []
+      },
+      {
+        "drug_name": "FILGOTINIB MALEATE",
+        "chembl_id": "CHEMBL4298167",
+        "drug_type": "Small molecule",
+        "max_stage": "APPROVAL",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": []
+      },
+      {
+        "drug_name": "UPADACITINIB HEMIHYDRATE",
+        "chembl_id": "CHEMBL5315119",
+        "drug_type": "Small molecule",
+        "max_stage": "APPROVAL",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": []
+      },
+      {
+        "drug_name": "DEURUXOLITINIB PHOSPHATE",
+        "chembl_id": "CHEMBL4594382",
+        "drug_type": "Small molecule",
+        "max_stage": "APPROVAL",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": []
+      },
+      {
+        "drug_name": "IZENCITINIB",
+        "chembl_id": "CHEMBL4650343",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_2_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Stopped early due to company decision. Company decision based on interim analysis results in TD-1473-0157."
+          },
+          {
+            "stage": "PHASE_2_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Stopped early due to company decision. Company decision based on interim analysis results in TD-1473-0157."
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Uncategorised"
+            ],
+            "why_stopped": "The study was terminated by the sponsor on 16 November 2021 after a planned review by the Independent Data Monitoring Committee."
+          }
+        ]
+      }
+    ],
+    "clinical_trials": [
+      {
+        "nct_id": "NCT05076006",
+        "title": "Dual JAK1/TYK2 Inhibitor for Cicatricial Alopecia",
+        "phases": [
+          "PHASE2"
+        ],
+        "overall_status": "COMPLETED",
+        "why_stopped": ""
+      },
+      {
+        "nct_id": "NCT07234591",
+        "title": "A Study to Evaluate Effectiveness and Safety of a TYK2 Inhibitor in Subjects With Moderate to Severe Plaque Psoriasis",
+        "phases": [],
+        "overall_status": "RECRUITING",
+        "why_stopped": ""
+      }
+    ],
+    "source_sha256": "26dc13e33d7f20a6075728f4d9be3eb9d537b785948fdd52557398714ce0af76"
+  },
+  "gnomad": {
+    "pli": 0.0,
+    "loeuf": 0.6105,
+    "missense_z": 2.4726,
+    "oe_lof": 0.4966,
+    "constraint_source": "gnomAD_v4",
+    "high_lof_intolerance": false,
+    "source_sha256": "d81fe80a1e90fbf00839fb775593a8f04facc38db742d71a6eeef4650d415426"
+  },
+  "expression": {
+    "rna_tissue_specificity": "Low tissue specificity",
+    "rna_tissue_distribution": "Detected in many",
+    "protein_classes": [
+      "Disease related genes",
+      "Enzymes",
+      "FDA approved drug targets",
+      "Housekeeping proteins",
+      "Human disease related genes",
+      "Predicted intracellular proteins"
+    ],
+    "subcellular_locations": [
+      "Nucleoplasm",
+      "Vesicles",
+      "Primary cilium",
+      "Cytosol"
+    ],
+    "vital_organ_tpm": {
+      "liver": 26.54,
+      "small_intestine": 51.42,
+      "kidney": 43.99,
+      "brain": 56.38,
+      "bone_marrow_blood": 103.98,
+      "heart": 18.38,
+      "lung": 69.32
+    },
+    "vital_organ_proteomics": {
+      "brain": 25195.35,
+      "lung": 10652.01,
+      "bone_marrow_blood": 11074.71,
+      "liver": 8870.39
+    },
+    "vital_organ_red_flags": [
+      "high_brain_rna_tpm:56.38",
+      "high_liver_rna_tpm:26.54",
+      "high_bone_marrow_blood_rna_tpm:103.98",
+      "high_small_intestine_rna_tpm:51.42",
+      "high_lung_rna_tpm:69.32",
+      "high_kidney_rna_tpm:43.99",
+      "ubiquitous_housekeeping_expression"
+    ],
+    "source_sha256": "8cb7d561a58cfdeda8d3cc34b5a3ce3b1c642402afe116195722b4ca5b1bfa19"
+  },
+  "mechanism": {
+    "function_summary": "Non-membrane spanning protein tyrosine kinase involved in numerous cytokines and interferons signaling, which regulates cell growth, development, cell migration, innate and adaptive immunity (PubMed:10542297, PubMed:10995743, PubMed:7657660, PubMed:7813427, PubMed:8232552). Plays both structural and catalytic roles in numerous interleukins and interferons (IFN-alpha/beta) signaling (PubMed:10542297). Associates with heterodimeric cytokine receptor complexes and activates STAT family members including STAT1, STAT3, STAT4 or STAT6 (PubMed:10542297, PubMed:7638186). The heterodimeric cytokine receptor complexes are composed of (1) a TYK2-associa",
+    "reactome_pathways": [
+      {
+        "pathway_id": "R-HSA-8984722",
+        "name": "Interleukin-35 Signalling",
+        "top_level": "Immune System"
+      },
+      {
+        "pathway_id": "R-HSA-6783783",
+        "name": "Interleukin-10 signaling",
+        "top_level": "Immune System"
+      },
+      {
+        "pathway_id": "R-HSA-9833109",
+        "name": "Evasion by RSV of host interferon responses",
+        "top_level": "Disease"
+      },
+      {
+        "pathway_id": "R-HSA-9725370",
+        "name": "Signaling by ALK fusions and activated point mutants",
+        "top_level": "Disease"
+      },
+      {
+        "pathway_id": "R-HSA-9679191",
+        "name": "Potential therapeutics for SARS",
+        "top_level": "Disease"
+      },
+      {
+        "pathway_id": "R-HSA-110056",
+        "name": "MAPK3 (ERK1) activation",
+        "top_level": "Signal Transduction"
+      },
+      {
+        "pathway_id": "R-HSA-909733",
+        "name": "Interferon alpha/beta signaling",
+        "top_level": "Immune System"
+      },
+      {
+        "pathway_id": "R-HSA-1059683",
+        "name": "Interleukin-6 signaling",
+        "top_level": "Immune System"
+      }
+    ],
+    "string_interactors": [
+      {
+        "partner_symbol": "IFNAR1",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "STAT2",
+        "score": 0.998
+      },
+      {
+        "partner_symbol": "IFNAR2",
+        "score": 0.998
+      },
+      {
+        "partner_symbol": "STAT1",
+        "score": 0.997
+      },
+      {
+        "partner_symbol": "STAT3",
+        "score": 0.995
+      },
+      {
+        "partner_symbol": "STAT4",
+        "score": 0.995
+      }
+    ],
+    "source_sha256": "a899eef98eb00dd598cb2f1c34bb3324393a14f1ae10c940d9b95a2702f30873"
+  },
+  "literature": [
+    {
+      "pmid": "42228090",
+      "pmcid": "PMC13736333",
+      "doi": "10.1007/s00105-026-05713-2",
+      "title": "[Successful treatment of lupus erythematosus tumidus (LET) with deucravacitinib in a patient with concomitant plaque psoriasis].",
+      "journal": "Dermatologie (Heidelberg, Germany)",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "We present a 48-year-old woman with moderate refractory plaque psoriasis and lupus erythematosus tumidus (LET) who experienced rapid LET improvement and significant psoriasis response under deucravacitinib 6 mg/day. This case highlights the possible role of tyrosine kinase 2 (TYK2) inhibition with deucravacitinib in the treatment of LET.",
+      "abstract_sha256": "1e4227acd9d6d76eea3b3cbba34ffdad6ebc86f320f1d1e897daf5194030ead5",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 215,
+          "text": "We present a 48-year-old woman with moderate refractory plaque psoriasis and lupus erythematosus tumidus (LET) who experienced rapid LET improvement and significant psoriasis response under deucravacitinib 6 mg/day.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 216,
+          "end": 339,
+          "text": "This case highlights the possible role of tyrosine kinase 2 (TYK2) inhibition with deucravacitinib in the treatment of LET.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42367726",
+      "pmcid": "PMC13299356",
+      "doi": "10.7573/dic.2026-4-1",
+      "title": "Deucravacitinib in dermatology: current indication and existing off-label data.",
+      "journal": "Drugs in context",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Tyrosine kinase 2 (TYK2) inhibition has recently emerged as a novel therapeutic strategy in dermatology, targeting key cytokine pathways involved in immune-mediated inflammatory diseases. Deucravacitinib, an oral, selective TYK2 inhibitor that binds the regulatory pseudokinase domain, modulates signalling mediated by IL-12, IL-23 and type I interferons whilst sparing the broader JAK family, thereby providing targeted immunomodulation with a potentially improved safety profile compared with conventional JAK inhibitors. Pivotal randomized clinical trials have demonstrated robust efficacy and sustained responses in moderate-to-severe plaque psoriasis and psoriatic arthritis, establishing deucravacitinib as an effective systemic therapeutic option. However, clinical trials only partially capture the complexity of cases encountered in routine dermatological practice. In this context, this narrative review summarizes the current clinical evidence on deucravacitinib in dermatology, with a particular focus on real-world data and emerging off-label applications. Real-world studies in psoriasis consistently confirm rapid clinical improvement, durable responses and favourable tolerability across heterogeneous patient populations, including individuals with prior biologic exposure and those with involvement of difficult-to-treat areas such as the scalp, nails, palms and soles. Beyond psoriasis, an expanding body of evidence from case series and observational reports suggests potential therapeutic benefits of TYK2 inhibition in several inflammatory and autoimmune dermatological conditions, including cutaneous lupus erythematosus, dermatomyositis, alopecia areata, lichen planus, granuloma annulare, pityriasis rubra pilaris, overlapping psoriasis/eczema and cutaneous sarcoidosis. These observations highlight the broad immunomodulatory potential of TYK2 inhibition across diverse cytokine-driven pathways implicated in dermatological diseases. Although current evidence outside psoriasis remains limited and largely derived from small case series, the accumulating clinical experience suggests that deucravacitinib may represent a versatile therapeutic option in patients with refractory or complex disease phenotypes. Ongoing clinical trials and future real- world studies will be crucial to better define the long-term efficacy, safety and optimal therapeutic positioning of deucravacitinib across the spectrum of dermatological disorders.",
+      "abstract_sha256": "cf2dc44c0dc9cb5bc4cba27f60fdcc10ba0ebc5c536c2abdc8057b006ff56ae1",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 187,
+          "text": "Tyrosine kinase 2 (TYK2) inhibition has recently emerged as a novel therapeutic strategy in dermatology, targeting key cytokine pathways involved in immune-mediated inflammatory diseases.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 188,
+          "end": 523,
+          "text": "Deucravacitinib, an oral, selective TYK2 inhibitor that binds the regulatory pseudokinase domain, modulates signalling mediated by IL-12, IL-23 and type I interferons whilst sparing the broader JAK family, thereby providing targeted immunomodulation with a potentially improved safety profile compared with conventional JAK inhibitors.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 524,
+          "end": 754,
+          "text": "Pivotal randomized clinical trials have demonstrated robust efficacy and sustained responses in moderate-to-severe plaque psoriasis and psoriatic arthritis, establishing deucravacitinib as an effective systemic therapeutic option.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 755,
+          "end": 874,
+          "text": "However, clinical trials only partially capture the complexity of cases encountered in routine dermatological practice.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 875,
+          "end": 1069,
+          "text": "In this context, this narrative review summarizes the current clinical evidence on deucravacitinib in dermatology, with a particular focus on real-world data and emerging off-label applications.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 1070,
+          "end": 1387,
+          "text": "Real-world studies in psoriasis consistently confirm rapid clinical improvement, durable responses and favourable tolerability across heterogeneous patient populations, including individuals with prior biologic exposure and those with involvement of difficult-to-treat areas such as the scalp, nails, palms and soles.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1388,
+          "end": 1795,
+          "text": "Beyond psoriasis, an expanding body of evidence from case series and observational reports suggests potential therapeutic benefits of TYK2 inhibition in several inflammatory and autoimmune dermatological conditions, including cutaneous lupus erythematosus, dermatomyositis, alopecia areata, lichen planus, granuloma annulare, pityriasis rubra pilaris, overlapping psoriasis/eczema and cutaneous sarcoidosis.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1796,
+          "end": 1959,
+          "text": "These observations highlight the broad immunomodulatory potential of TYK2 inhibition across diverse cytokine-driven pathways implicated in dermatological diseases.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1960,
+          "end": 2234,
+          "text": "Although current evidence outside psoriasis remains limited and largely derived from small case series, the accumulating clinical experience suggests that deucravacitinib may represent a versatile therapeutic option in patients with refractory or complex disease phenotypes.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 2235,
+          "end": 2457,
+          "text": "Ongoing clinical trials and future real- world studies will be crucial to better define the long-term efficacy, safety and optimal therapeutic positioning of deucravacitinib across the spectrum of dermatological disorders.",
+          "hazard_codes": [
+            "line_end_hyphenation"
+          ]
+        }
+      ]
+    },
+    {
+      "pmid": "41957317",
+      "pmcid": "PMC13237309",
+      "doi": "10.1007/s13555-026-01742-w",
+      "title": "Targeting TYK2 in Cutaneous Autoimmunity: Deucravacitinib-Induced Remission of Discoid Lupus and Psoriasis with Supportive Confocal Microscopy Findings.",
+      "journal": "Dermatology and therapy",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Introduction Cutaneous lupus erythematosus (CLE), particularly discoid lupus erythematosus (DLE), is a chronic autoimmune condition driven in part by type I interferon signaling. No systemic therapies are specifically approved for CLE, and management is often extrapolated from systemic lupus erythematosus. Deucravacitinib, a selective oral tyrosine kinase 2 (TYK2) inhibitor targeting the Janus kinase (JAK)-signal transducer and activator of transcription (STAT) pathway, has shown efficacy in psoriasis and emerging promise in lupus. Case report We describe a 29-year-old woman with biopsy-proven DLE refractory to prednisone and hydroxychloroquine who subsequently developed moderate-to-severe plaque psoriasis (Psoriasis Area and Severity Index [PASI] 16). Initial treatment with ixekizumab improved psoriasis but failed to control DLE, and psoriatic lesions later relapsed. Therapy was switched to deucravacitinib 6 mg daily. After 9 weeks, marked improvement of both conditions was observed (PASI 0.2) with progressive regression of DLE lesions. By week 27, complete clinical remission of psoriasis (PASI 0) and full resolution of DLE lesions were achieved, confirmed by reflectance confocal microscopy. Conclusion This case highlights the potential of deucravacitinib as an effective therapeutic option for refractory DLE, particularly in patients with concomitant psoriasis, supporting TYK2 inhibition as a promising targeted strategy in cutaneous autoimmunity.",
+      "abstract_sha256": "86262a1cd54271bf56a912e92139cfc8ab68904c958c1c8de77c78701ac424a2",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 178,
+          "text": "Introduction Cutaneous lupus erythematosus (CLE), particularly discoid lupus erythematosus (DLE), is a chronic autoimmune condition driven in part by type I interferon signaling.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 179,
+          "end": 307,
+          "text": "No systemic therapies are specifically approved for CLE, and management is often extrapolated from systemic lupus erythematosus.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 308,
+          "end": 537,
+          "text": "Deucravacitinib, a selective oral tyrosine kinase 2 (TYK2) inhibitor targeting the Janus kinase (JAK)-signal transducer and activator of transcription (STAT) pathway, has shown efficacy in psoriasis and emerging promise in lupus.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 538,
+          "end": 762,
+          "text": "Case report We describe a 29-year-old woman with biopsy-proven DLE refractory to prednisone and hydroxychloroquine who subsequently developed moderate-to-severe plaque psoriasis (Psoriasis Area and Severity Index [PASI] 16).",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 763,
+          "end": 880,
+          "text": "Initial treatment with ixekizumab improved psoriasis but failed to control DLE, and psoriatic lesions later relapsed.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 881,
+          "end": 932,
+          "text": "Therapy was switched to deucravacitinib 6 mg daily.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 933,
+          "end": 1053,
+          "text": "After 9 weeks, marked improvement of both conditions was observed (PASI 0.2) with progressive regression of DLE lesions.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1054,
+          "end": 1211,
+          "text": "By week 27, complete clinical remission of psoriasis (PASI 0) and full resolution of DLE lesions were achieved, confirmed by reflectance confocal microscopy.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1212,
+          "end": 1471,
+          "text": "Conclusion This case highlights the potential of deucravacitinib as an effective therapeutic option for refractory DLE, particularly in patients with concomitant psoriasis, supporting TYK2 inhibition as a promising targeted strategy in cutaneous autoimmunity.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "40823507",
+      "pmcid": "PMC12357608",
+      "doi": "10.2147/ptt.s535434",
+      "title": "TYK2 rs34536443 (P1104A) Variant Suppresses ICAM1-Mediated Inflammation: Insights From Mendelian Randomization and Functional Analyses.",
+      "journal": "Psoriasis (Auckland, N.Z.)",
+      "pub_year": 2025,
+      "is_open_access": true,
+      "abstract_text": "Background Genetic susceptibility to psoriasis involves multiple loci, including TYK2 (Tyrosine Kinase 2), which is associated with various autoimmune diseases. However, its specific role and mechanisms in psoriasis remain unclear. This study aimed to identify psoriasis-associated proteins using Summary-based Mendelian Randomization (SMR) and to explore their regulatory mechanisms. Methods SMR analysis integrating pQTL data was conducted to identify proteins linked to psoriasis, revealing ICAM1 (Intercellular Adhesion Molecule 1) as a potential pathogenic factor. A key SNP, rs34536443 (P1104A), located in TYK2, was found to regulate ICAM1. To assess its function, THP-1 cells carrying the TYK2-P1104A mutation were generated, and ICAM1 and cytokine expression were analyzed following LPS stimulation. The effect of the TYK2 inhibitor Deucravacitinib was tested in an imiquimod (IMQ)-induced psoriasis mouse model. Results SMR identified ICAM1 as a causal protein for psoriasis, regulated by the TYK2 SNP rs34536443. In TYK2-P1104A mutant THP-1 cells, LPS-induced ICAM1 expression was significantly reduced, with ICAM5 unaffected. The mutation also suppressed IL-1β, TNF-α, IL-6, and IL-18 expression, suggesting anti-inflammatory effects. Single-cell RNA-seq revealed enrichment of TYK2, ICAM1, and ICAM5 in dendritic cells and monocytes. In vivo, Deucravacitinib significantly downregulated ICAM1 in the IMQ-induced psoriasis model, with minimal effect on ICAM5. Conclusion This study identifies ICAM1 as a key mediator in psoriasis via SMR analysis and implicates the TYK2 SNP rs34536443 in its regulation. The TYK2-P1104A variant attenuates ICAM1 and cytokine expression, and Deucravacitinib downregulates ICAM1 in vivo. These findings provide mechanistic insights into the TYK2-ICAM1 axis and support the therapeutic potential of TYK2 inhibitors for psoriasis.",
+      "abstract_sha256": "6d640493f6c9c897c4f54d49287179e20da07188a685e0054a36727bddc0e2a1",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 160,
+          "text": "Background Genetic susceptibility to psoriasis involves multiple loci, including TYK2 (Tyrosine Kinase 2), which is associated with various autoimmune diseases.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 161,
+          "end": 231,
+          "text": "However, its specific role and mechanisms in psoriasis remain unclear.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 232,
+          "end": 384,
+          "text": "This study aimed to identify psoriasis-associated proteins using Summary-based Mendelian Randomization (SMR) and to explore their regulatory mechanisms.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 385,
+          "end": 569,
+          "text": "Methods SMR analysis integrating pQTL data was conducted to identify proteins linked to psoriasis, revealing ICAM1 (Intercellular Adhesion Molecule 1) as a potential pathogenic factor.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 570,
+          "end": 647,
+          "text": "A key SNP, rs34536443 (P1104A), located in TYK2, was found to regulate ICAM1.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 648,
+          "end": 808,
+          "text": "To assess its function, THP-1 cells carrying the TYK2-P1104A mutation were generated, and ICAM1 and cytokine expression were analyzed following LPS stimulation.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 809,
+          "end": 921,
+          "text": "The effect of the TYK2 inhibitor Deucravacitinib was tested in an imiquimod (IMQ)-induced psoriasis mouse model.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 922,
+          "end": 1023,
+          "text": "Results SMR identified ICAM1 as a causal protein for psoriasis, regulated by the TYK2 SNP rs34536443.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1024,
+          "end": 1137,
+          "text": "In TYK2-P1104A mutant THP-1 cells, LPS-induced ICAM1 expression was significantly reduced, with ICAM5 unaffected.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1138,
+          "end": 1246,
+          "text": "The mutation also suppressed IL-1β, TNF-α, IL-6, and IL-18 expression, suggesting anti-inflammatory effects.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1247,
+          "end": 1346,
+          "text": "Single-cell RNA-seq revealed enrichment of TYK2, ICAM1, and ICAM5 in dendritic cells and monocytes.",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1347,
+          "end": 1471,
+          "text": "In vivo, Deucravacitinib significantly downregulated ICAM1 in the IMQ-induced psoriasis model, with minimal effect on ICAM5.",
+          "hazard_codes": []
+        },
+        {
+          "index": 13,
+          "start": 1472,
+          "end": 1616,
+          "text": "Conclusion This study identifies ICAM1 as a key mediator in psoriasis via SMR analysis and implicates the TYK2 SNP rs34536443 in its regulation.",
+          "hazard_codes": []
+        },
+        {
+          "index": 14,
+          "start": 1617,
+          "end": 1731,
+          "text": "The TYK2-P1104A variant attenuates ICAM1 and cytokine expression, and Deucravacitinib downregulates ICAM1 in vivo.",
+          "hazard_codes": []
+        },
+        {
+          "index": 15,
+          "start": 1732,
+          "end": 1872,
+          "text": "These findings provide mechanistic insights into the TYK2-ICAM1 axis and support the therapeutic potential of TYK2 inhibitors for psoriasis.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "40127268",
+      "pmcid": "PMC12002270",
+      "doi": "10.1073/pnas.2422172122",
+      "title": "Central TYK2 inhibition identifies TYK2 as a key neuroimmune modulator.",
+      "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "pub_year": 2025,
+      "is_open_access": true,
+      "abstract_text": "GWAS have identified tyrosine kinase 2 (TYK2) variants in multiple inflammatory disorders, specifically a protective hypomorphic TYK2 allele (P1104A) in multiple sclerosis (MS). Impaired TYK2 signaling within the central nervous system (CNS) may impart the protective effects of TYK2 P1104A allele in MS. We deployed brain-penetrant TYK2 inhibitors (cTYK2i) alongside the peripherally restricted TYK2 inhibitor (pTYK2i; BMS-986165) to untangle the contributions of central TYK2 inhibition in diverse models of neuroinflammation. While pTYK2i had little impact, cTYK2i reduced clinical score, lymphoid cell infiltration, and cytokines/chemokines in experimental autoimmune encephalomyelitis (EAE). Microglial activation was attenuated in cTYK2i-treated EAE spinal cords and circulating neurofilament light (NfL) was reduced in plasma and cerebral spinal fluid (CSF). Additionally, cTYK2i was protective in an antibody-mediated mouse model of primary progressive MS (PPMS). Finally, we demonstrate TYK2 inhibition has a robust impact on a unique subset of activated astrocytes termed Interferon-Responsive-Reactive-Astrocytes (IRRA). The data presented herein identify a key role for CNS TYK2 signaling in regulating neuroinflammation and solidify TYK2 as a potential therapeutic target for MS.",
+      "abstract_sha256": "2a12bc61b8238bbb89e82f0a4d09cd0c202c89c5492a1030c55f615097fd208a",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 177,
+          "text": "GWAS have identified tyrosine kinase 2 (TYK2) variants in multiple inflammatory disorders, specifically a protective hypomorphic TYK2 allele (P1104A) in multiple sclerosis (MS).",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 178,
+          "end": 304,
+          "text": "Impaired TYK2 signaling within the central nervous system (CNS) may impart the protective effects of TYK2 P1104A allele in MS.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 305,
+          "end": 528,
+          "text": "We deployed brain-penetrant TYK2 inhibitors (cTYK2i) alongside the peripherally restricted TYK2 inhibitor (pTYK2i; BMS-986165) to untangle the contributions of central TYK2 inhibition in diverse models of neuroinflammation.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 529,
+          "end": 696,
+          "text": "While pTYK2i had little impact, cTYK2i reduced clinical score, lymphoid cell infiltration, and cytokines/chemokines in experimental autoimmune encephalomyelitis (EAE).",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 697,
+          "end": 865,
+          "text": "Microglial activation was attenuated in cTYK2i-treated EAE spinal cords and circulating neurofilament light (NfL) was reduced in plasma and cerebral spinal fluid (CSF).",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 866,
+          "end": 971,
+          "text": "Additionally, cTYK2i was protective in an antibody-mediated mouse model of primary progressive MS (PPMS).",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 972,
+          "end": 1131,
+          "text": "Finally, we demonstrate TYK2 inhibition has a robust impact on a unique subset of activated astrocytes termed Interferon-Responsive-Reactive-Astrocytes (IRRA).",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1132,
+          "end": 1292,
+          "text": "The data presented herein identify a key role for CNS TYK2 signaling in regulating neuroinflammation and solidify TYK2 as a potential therapeutic target for MS.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "30740104",
+      "pmcid": "PMC6355696",
+      "doi": "10.3389/fimmu.2019.00044",
+      "title": "The TYK2 -P1104A Autoimmune Protective Variant Limits Coordinate Signals Required to Generate Specialized T Cell Subsets.",
+      "journal": "Frontiers in immunology",
+      "pub_year": 2019,
+      "is_open_access": true,
+      "abstract_text": "TYK2 is a JAK family member that functions downstream of multiple cytokine receptors. Genome wide association studies have linked a SNP (rs34536443) within TYK2 encoding a Proline to Alanine substitution at amino acid 1104, to protection from multiple autoimmune diseases including systemic lupus erythematosus (SLE) and multiple sclerosis (MS). The protective role of this SNP in autoimmune pathogenesis, however, remains incompletely understood. Here we found that T follicular helper (Tfh) cells, switched memory B cells, and IFNAR signaling were decreased in healthy individuals that expressed the protective variant TYK2 A 1104 ( TYK2 P ). To study this variant in vivo , we developed a knock-in murine model of this allele. Murine Tyk2 P expressing T cells homozygous for the protective allele, but not cells heterozygous for this change, manifest decreased IL-12 receptor signaling, important for Tfh lineage commitment. Further, homozygous Tyk2 P T cells exhibited diminished in vitro Th1 skewing. Surprisingly, despite these signaling changes, in vivo formation of Tfh and GC B cells was unaffected in two models of T cell dependent immune responses and in two alternative SLE models. TYK2 is also activated downstream of IL-23 receptor engagement. Here, we found that Tyk2 P expressing T cells had reduced IL-23 dependent signaling as well as a diminished ability to skew toward Th17 in vitro . Consistent with these findings, homozygous, but not heterozygous, Tyk2 P mice were fully protected in a murine model of MS. Homozygous Tyk2 P mice had fewer infiltrating CD4 + T cells within the CNS. Most strikingly, homozygous mice had a decreased proportion of IL-17 + /IFNγ + , double positive, pathogenic CD4 + T cells in both the draining lymph nodes (LN) and CNS. Thus, in an autoimmune model, such as EAE, impacted by both altered Th1 and Th17 signaling, the Tyk2 P allele can effectively shield animals from disease. Taken together, our findings suggest that TYK2 P diminishes IL-12, IL-23, and IFN I signaling and that its protective effect is most likely manifest in the setting of autoimmune triggers that concurrently dysregulate at least two of these important signaling cascades.",
+      "abstract_sha256": "0558df13c0815c13c8a592b99fa7825d3d91dcb398614d112a771d81d1b5d4ad",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 85,
+          "text": "TYK2 is a JAK family member that functions downstream of multiple cytokine receptors.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 86,
+          "end": 345,
+          "text": "Genome wide association studies have linked a SNP (rs34536443) within TYK2 encoding a Proline to Alanine substitution at amino acid 1104, to protection from multiple autoimmune diseases including systemic lupus erythematosus (SLE) and multiple sclerosis (MS).",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 346,
+          "end": 447,
+          "text": "The protective role of this SNP in autoimmune pathogenesis, however, remains incompletely understood.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 448,
+          "end": 644,
+          "text": "Here we found that T follicular helper (Tfh) cells, switched memory B cells, and IFNAR signaling were decreased in healthy individuals that expressed the protective variant TYK2 A 1104 ( TYK2 P ).",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 645,
+          "end": 729,
+          "text": "To study this variant in vivo , we developed a knock-in murine model of this allele.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 730,
+          "end": 927,
+          "text": "Murine Tyk2 P expressing T cells homozygous for the protective allele, but not cells heterozygous for this change, manifest decreased IL-12 receptor signaling, important for Tfh lineage commitment.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 928,
+          "end": 1005,
+          "text": "Further, homozygous Tyk2 P T cells exhibited diminished in vitro Th1 skewing.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1006,
+          "end": 1193,
+          "text": "Surprisingly, despite these signaling changes, in vivo formation of Tfh and GC B cells was unaffected in two models of T cell dependent immune responses and in two alternative SLE models.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1194,
+          "end": 1257,
+          "text": "TYK2 is also activated downstream of IL-23 receptor engagement.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1258,
+          "end": 1404,
+          "text": "Here, we found that Tyk2 P expressing T cells had reduced IL-23 dependent signaling as well as a diminished ability to skew toward Th17 in vitro .",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1405,
+          "end": 1528,
+          "text": "Consistent with these findings, homozygous, but not heterozygous, Tyk2 P mice were fully protected in a murine model of MS.",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1529,
+          "end": 1604,
+          "text": "Homozygous Tyk2 P mice had fewer infiltrating CD4 + T cells within the CNS.",
+          "hazard_codes": []
+        },
+        {
+          "index": 13,
+          "start": 1605,
+          "end": 1774,
+          "text": "Most strikingly, homozygous mice had a decreased proportion of IL-17 + /IFNγ + , double positive, pathogenic CD4 + T cells in both the draining lymph nodes (LN) and CNS.",
+          "hazard_codes": []
+        },
+        {
+          "index": 14,
+          "start": 1775,
+          "end": 1929,
+          "text": "Thus, in an autoimmune model, such as EAE, impacted by both altered Th1 and Th17 signaling, the Tyk2 P allele can effectively shield animals from disease.",
+          "hazard_codes": []
+        },
+        {
+          "index": 15,
+          "start": 1930,
+          "end": 2198,
+          "text": "Taken together, our findings suggest that TYK2 P diminishes IL-12, IL-23, and IFN I signaling and that its protective effect is most likely manifest in the setting of autoimmune triggers that concurrently dysregulate at least two of these important signaling cascades.",
+          "hazard_codes": []
+        }
+      ]
+    }
+  ],
+  "pack_sha256": "e7f95d3a189067fa4b906bff31ab65ee9dd8917bb75dceaf926b8a0c007d4abe"
+}

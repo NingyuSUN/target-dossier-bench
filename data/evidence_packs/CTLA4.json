@@ -1,0 +1,905 @@
+{
+  "symbol": "CTLA4",
+  "approved_name": "cytotoxic T-lymphocyte associated protein 4",
+  "ensembl_id": "ENSG00000163599",
+  "uniprot_id": "P16410",
+  "therapeutic_area": "Oncology",
+  "primary_disease_id": "MONDO_0005105",
+  "primary_disease_name": "melanoma",
+  "clinical_context": "Evaluate CTLA4 checkpoint blockade in metastatic melanoma and combination immuno-oncology.",
+  "opentargets": {
+    "overall_association_score": 0.6085,
+    "genetic_association_score": 0.0,
+    "datatype_scores": {
+      "literature": 0.9518,
+      "clinical": 0.9533
+    },
+    "top_associated_diseases": [
+      {
+        "disease_id": "MONDO_0014493",
+        "disease_name": "autoimmune lymphoproliferative syndrome due to CTLA4 haploinsufficiency",
+        "score": 0.7994
+      },
+      {
+        "disease_id": "MONDO_0007699",
+        "disease_name": "Hashimoto thyroiditis",
+        "score": 0.6774
+      },
+      {
+        "disease_id": "MONDO_0007179",
+        "disease_name": "autoimmune disease",
+        "score": 0.6426
+      },
+      {
+        "disease_id": "MONDO_0007915",
+        "disease_name": "systemic lupus erythematosus",
+        "score": 0.6232
+      },
+      {
+        "disease_id": "MONDO_0008383",
+        "disease_name": "rheumatoid arthritis",
+        "score": 0.6097
+      }
+    ],
+    "tractability": {
+      "small_molecule": true,
+      "antibody": true,
+      "protac": false,
+      "other_modalities": false,
+      "active_labels": [
+        "SM:Structure with Ligand",
+        "AB:Approved Drug",
+        "AB:UniProt loc high conf",
+        "AB:GO CC high conf",
+        "AB:UniProt SigP or TMHMM"
+      ]
+    },
+    "safety_liabilities": [
+      {
+        "event": "a hypersensitivity reaction",
+        "datasource": "ClinPGx",
+        "biosamples": [],
+        "effects": []
+      },
+      {
+        "event": "earlier onset of bortezomib-induced peripheral neuropathy",
+        "datasource": "ClinPGx",
+        "biosamples": [],
+        "effects": []
+      },
+      {
+        "event": "gingival overgrowth",
+        "datasource": "ClinPGx",
+        "biosamples": [],
+        "effects": []
+      },
+      {
+        "event": "later onset of bortezomib-induced peripheral neuropathy",
+        "datasource": "ClinPGx",
+        "biosamples": [],
+        "effects": []
+      },
+      {
+        "event": "paradoxical psoriasiform reactions",
+        "datasource": "ClinPGx",
+        "biosamples": [],
+        "effects": []
+      }
+    ],
+    "drug_warnings": [],
+    "has_safety_signal": true,
+    "known_drugs_count": 6,
+    "max_clinical_phase": 4,
+    "raw_opentargets_max_phase": 4,
+    "clinical_candidates": [
+      {
+        "drug_name": "IPILIMUMAB",
+        "chembl_id": "CHEMBL1789844",
+        "drug_type": "Antibody",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Business objective has changed"
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "Lack of Efficacy"
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Business decision"
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "In light of the evolving regulatory landscape and growing indications that major Health Authorities will move towards a streamlined clinical development, Sandoz took a strategic de"
+          }
+        ]
+      },
+      {
+        "drug_name": "CADONILIMAB",
+        "chembl_id": "CHEMBL4594456",
+        "drug_type": "Antibody",
+        "max_stage": "PHASE_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative",
+              "Regulatory"
+            ],
+            "why_stopped": "Due to difficuty of erollment and consideration of clinical guideline,The sponsor decided to stop study."
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Study_Design"
+            ],
+            "why_stopped": "Protocol adjustment"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Another_Study"
+            ],
+            "why_stopped": "The PI has initiated a global multicenter Phase II clinical trial in the same direction, conducted by Akesobio."
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "The support from the relevant company was not obtained as planned"
+          }
+        ]
+      },
+      {
+        "drug_name": "ERFONRILIMAB",
+        "chembl_id": "CHEMBL4650483",
+        "drug_type": "Antibody",
+        "max_stage": "PHASE_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "Because the efficacy data did not meet expectations, the sponsor decided to terminate the study."
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "Cohort A,B,C end enrollments. Cohort D and E were considered to have no significant clinical benefit at the SMC meeting and decided to terminate enrollment."
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "The termination of this study does not involve safety issues. The overall safety of KN046 is good, and no new safety signals have been found. The decision to terminate this study w"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "Data collected did not support the study endpoints"
+          }
+        ]
+      },
+      {
+        "drug_name": "QUAVONLIMAB",
+        "chembl_id": "CHEMBL4650419",
+        "drug_type": "Antibody",
+        "max_stage": "PHASE_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": []
+      },
+      {
+        "drug_name": "ZALIFRELIMAB",
+        "chembl_id": "CHEMBL4297876",
+        "drug_type": "Antibody",
+        "max_stage": "PHASE_2",
+        "phase_num": 2,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Study_Design"
+            ],
+            "why_stopped": "Trial will not proceed due to changes in the treatment landscape."
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Sponsor strategic decision"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Study_Staff_Moved"
+            ],
+            "why_stopped": "PI left the institution"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Strategic business decision"
+          }
+        ]
+      },
+      {
+        "drug_name": "TREMELIMUMAB",
+        "chembl_id": "CHEMBL2108658",
+        "drug_type": "Antibody",
+        "max_stage": "WITHDRAWAL",
+        "phase_num": 0,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2",
+            "status": "WITHDRAWN",
+            "categories": [],
+            "why_stopped": ""
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "poor enrollment likely due to expanded availability of immunotherapy for patients"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "Criteria not met for second stage at time of interim analysis"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "loss of accrual"
+          }
+        ]
+      }
+    ],
+    "clinical_trials": [
+      {
+        "nct_id": "NCT07617818",
+        "title": "QL1706 Combined With Cisplatin/Paclitaxel as Neoadjuvant Therapy for Cervical Cancer",
+        "phases": [
+          "PHASE2"
+        ],
+        "overall_status": "NOT_YET_RECRUITING",
+        "why_stopped": ""
+      },
+      {
+        "nct_id": "NCT07436390",
+        "title": "IFN-Gamma Expression as a Predictor of Response to Immune Checkpoint Inhibitors in First-Line Metastatic Melanoma",
+        "phases": [],
+        "overall_status": "COMPLETED",
+        "why_stopped": ""
+      },
+      {
+        "nct_id": "NCT03459222",
+        "title": "An Investigational Study of Immunotherapy Combinations in Participants With Solid Cancers That Are Advanced or Have Spread",
+        "phases": [
+          "PHASE1",
+          "PHASE2"
+        ],
+        "overall_status": "COMPLETED",
+        "why_stopped": ""
+      }
+    ],
+    "source_sha256": "ec1d499a14ebf09810290b13ec45e73064d4ab6f32d7d92890105d55a62a758d"
+  },
+  "gnomad": {
+    "pli": 0.997,
+    "loeuf": 0.381,
+    "missense_z": 2.3783,
+    "oe_lof": 0.1474,
+    "constraint_source": "gnomAD_v4",
+    "high_lof_intolerance": true,
+    "source_sha256": "b22b6f4979cf3b11b588d621ee83c0a1dd4f91a71096eac41e47600d4cb30fb4"
+  },
+  "expression": {
+    "rna_tissue_specificity": "Tissue enriched",
+    "rna_tissue_distribution": "Detected in many",
+    "protein_classes": [
+      "CD markers",
+      "Disease related genes",
+      "FDA approved drug targets",
+      "Human disease related genes",
+      "Predicted intracellular proteins",
+      "Predicted membrane proteins"
+    ],
+    "subcellular_locations": [],
+    "vital_organ_tpm": {
+      "liver": 0.14,
+      "small_intestine": 4.65,
+      "kidney": 0.49,
+      "brain": 0.27,
+      "bone_marrow_blood": 6.27,
+      "heart": 0.18,
+      "lung": 4.41
+    },
+    "vital_organ_proteomics": {},
+    "vital_organ_red_flags": [],
+    "source_sha256": "7ff2d59c0b189ccb78c7c205653d358ee3e5e1455e67dc81e3a4d667a9334838"
+  },
+  "mechanism": {
+    "function_summary": "Inhibitory receptor acting as a major negative regulator of T-cell responses (PubMed:11279501, PubMed:11279502, PubMed:16551244, PubMed:1714933, PubMed:18641304, PubMed:28484017). Acts as a decoy receptor: the affinity of CTLA4 for its natural B7 family ligands, CD80 and CD86, is considerably stronger than the affinity of their cognate stimulatory coreceptor CD28 (PubMed:11279501, PubMed:11279502, PubMed:16551244, PubMed:1714933, PubMed:28484017)",
+    "reactome_pathways": [
+      {
+        "pathway_id": "R-HSA-389356",
+        "name": "Co-stimulation by CD28",
+        "top_level": "Immune System"
+      },
+      {
+        "pathway_id": "R-HSA-8877330",
+        "name": "RUNX1 and FOXP3 control the development of regulatory T lymphocytes (Tregs)",
+        "top_level": "Gene expression (Transcription)"
+      },
+      {
+        "pathway_id": "R-HSA-389513",
+        "name": "Co-inhibition by CTLA4",
+        "top_level": "Immune System"
+      }
+    ],
+    "string_interactors": [
+      {
+        "partner_symbol": "CD80",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "CD86",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "AP2M1",
+        "score": 0.993
+      },
+      {
+        "partner_symbol": "CD274",
+        "score": 0.988
+      },
+      {
+        "partner_symbol": "PDCD1",
+        "score": 0.986
+      },
+      {
+        "partner_symbol": "LOC102723996",
+        "score": 0.986
+      }
+    ],
+    "source_sha256": "284cb333fc57ccd5eac7b4ccdefe689540ee0e0efd8466a5b70204341b2bfa51"
+  },
+  "literature": [
+    {
+      "pmid": "42640721",
+      "pmcid": "PMC13722380",
+      "doi": "10.1172/jci205606",
+      "title": "B cell depletion improves therapeutic index of combination checkpoint blockade in patients with advanced melanoma.",
+      "journal": "The Journal of clinical investigation",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "BACKGROUNDCombined checkpoint blockade (CCB) of programmed-death-1 (PD-1) and cytotoxic-T-lymphocyte-associated protein-4 (CTLA-4) is highly active in melanoma but limited by significant morbidity from immune-related adverse events (irAEs). Effective strategies to prevent CCB-mediated irAEs are lacking.METHODSPatients with advanced melanoma were randomly assigned to receive standard of care ipilimumab and nivolumab alone (Arm A: ipi/nivo, n = 7) or with one cycle of rituximab (Arm B; ipi/nivo+rituximab, n = 7).RESULTSPatients receiving ipi/nivo+rituximab experienced lower rates of greater than grade-3(G3) irAEs (14% versus 57%) and superior G3-irAE-free survival compared with those in ipi/nivo arm (2-year G3-irAE-free survival 86% versus 29%, P = 0.01), without adverse impact on tumor regression or survival. G3 hypersensitivity reactions to rituximab (43% in Arm B) prompted trial closure. Rituximab depleted pretherapy activated naive B cells linked to autoimmunity and enhanced CCB-mediated induction of myeloid inflammation and CXCL13+ICOS+ CD4 T cells.CONCLUSIONB cell depletion favorably modulates CCB-mediated immune activation and may reduce irAE risk.TRIAL REGISTRATIONClinicalTrials.gov NCT03719131.FUNDINGNIH CA238471, AR077926, CA289978, and CA290302.",
+      "abstract_sha256": "e4b6460c0cc332f28b094675064548800d07a34070ce8b1d5717893b35ebdb35",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 240,
+          "text": "BACKGROUNDCombined checkpoint blockade (CCB) of programmed-death-1 (PD-1) and cytotoxic-T-lymphocyte-associated protein-4 (CTLA-4) is highly active in melanoma but limited by significant morbidity from immune-related adverse events (irAEs).",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 241,
+          "end": 819,
+          "text": "Effective strategies to prevent CCB-mediated irAEs are lacking.METHODSPatients with advanced melanoma were randomly assigned to receive standard of care ipilimumab and nivolumab alone (Arm A: ipi/nivo, n = 7) or with one cycle of rituximab (Arm B; ipi/nivo+rituximab, n = 7).RESULTSPatients receiving ipi/nivo+rituximab experienced lower rates of greater than grade-3(G3) irAEs (14% versus 57%) and superior G3-irAE-free survival compared with those in ipi/nivo arm (2-year G3-irAE-free survival 86% versus 29%, P = 0.01), without adverse impact on tumor regression or survival.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 820,
+          "end": 901,
+          "text": "G3 hypersensitivity reactions to rituximab (43% in Arm B) prompted trial closure.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 902,
+          "end": 1274,
+          "text": "Rituximab depleted pretherapy activated naive B cells linked to autoimmunity and enhanced CCB-mediated induction of myeloid inflammation and CXCL13+ICOS+ CD4 T cells.CONCLUSIONB cell depletion favorably modulates CCB-mediated immune activation and may reduce irAE risk.TRIAL REGISTRATIONClinicalTrials.gov NCT03719131.FUNDINGNIH CA238471, AR077926, CA289978, and CA290302.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42168665",
+      "pmcid": "PMC13369082",
+      "doi": "10.1007/s12672-026-05202-x",
+      "title": "Nivolumab and ipilimumab combination therapy for melanoma efficacy, safety and clinical integration in metastatic and adjuvant settings.",
+      "journal": "Discover oncology",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Melanoma remains one of the most aggressive cutaneous malignancies, accounting for a disproportionate share of skin cancer-related mortality despite relatively lower incidence. Over the past decade, immune checkpoint inhibitors (ICIs) have revolutionized melanoma management, with dual blockade of programmed death receptor-1 (PD-1) and cytotoxic T-lymphocyte-associated protein-4 (CTLA-4) representing one of the most impactful therapeutic advances. This narrative review critically examines the clinical integration of nivolumab-ipilimumab (Nivo-Ipi) combination therapy across metastatic, neoadjuvant, and adjuvant melanoma settings, with emphasis on efficacy, safety, and emerging clinical challenges. Evidence from pivotal randomized trials, particularly the 10-year final outcomes of CheckMate 067, demonstrates that Nivo-Ipi confers substantial improvements in overall survival compared with ipilimumab monotherapy, and numerically superior outcomes compared with nivolumab monotherapy-though the trial was not powered to formally establish this latter comparison. Landmark analyses reveal durable survival plateaus extending beyond seven years in approximately 31% of combination-treated patients, redefining expectations for advanced melanoma. However, this enhanced efficacy is accompanied by significantly higher rates of immune-related adverse events (irAEs), necessitating careful patient selection and proactive toxicity management. Emerging data from the NADINA trial establish a compelling neoadjuvant role for the combination, while the adjuvant CheckMate 915 trial failed to demonstrate recurrence-free survival benefit over nivolumab monotherapy. Future progress will depend on biomarker-driven personalization, refined sequencing strategies, and integration of the combination within an increasingly competitive first-line landscape that now includes nivolumab plus relatlimab.",
+      "abstract_sha256": "4eb5729728ae2e8c70527aec00188f96a546b3eb0f32dafcec60fd68141cb31c",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 176,
+          "text": "Melanoma remains one of the most aggressive cutaneous malignancies, accounting for a disproportionate share of skin cancer-related mortality despite relatively lower incidence.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 177,
+          "end": 450,
+          "text": "Over the past decade, immune checkpoint inhibitors (ICIs) have revolutionized melanoma management, with dual blockade of programmed death receptor-1 (PD-1) and cytotoxic T-lymphocyte-associated protein-4 (CTLA-4) representing one of the most impactful therapeutic advances.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 451,
+          "end": 705,
+          "text": "This narrative review critically examines the clinical integration of nivolumab-ipilimumab (Nivo-Ipi) combination therapy across metastatic, neoadjuvant, and adjuvant melanoma settings, with emphasis on efficacy, safety, and emerging clinical challenges.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 706,
+          "end": 1071,
+          "text": "Evidence from pivotal randomized trials, particularly the 10-year final outcomes of CheckMate 067, demonstrates that Nivo-Ipi confers substantial improvements in overall survival compared with ipilimumab monotherapy, and numerically superior outcomes compared with nivolumab monotherapy-though the trial was not powered to formally establish this latter comparison.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 1072,
+          "end": 1252,
+          "text": "Landmark analyses reveal durable survival plateaus extending beyond seven years in approximately 31% of combination-treated patients, redefining expectations for advanced melanoma.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 1253,
+          "end": 1446,
+          "text": "However, this enhanced efficacy is accompanied by significantly higher rates of immune-related adverse events (irAEs), necessitating careful patient selection and proactive toxicity management.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1447,
+          "end": 1665,
+          "text": "Emerging data from the NADINA trial establish a compelling neoadjuvant role for the combination, while the adjuvant CheckMate 915 trial failed to demonstrate recurrence-free survival benefit over nivolumab monotherapy.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1666,
+          "end": 1897,
+          "text": "Future progress will depend on biomarker-driven personalization, refined sequencing strategies, and integration of the combination within an increasingly competitive first-line landscape that now includes nivolumab plus relatlimab.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42079618",
+      "pmcid": "PMC13128669",
+      "doi": "10.3389/fimmu.2026.1738772",
+      "title": "Clinical activity and safety of nivolumab in combination with ipilimumab in metastatic melanoma: findings from REALIPINIVO, a real-world study.",
+      "journal": "Frontiers in immunology",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Introduction Metastatic melanoma has historically had a poor prognosis; however, survival has improved with immunotherapies, such as PD-1 and CTLA-4 inhibitors, and molecular targeted therapies for BRAF-mutant tumors. The combination of nivolumab and ipilimumab is highly effective, though with increased rates of toxicity. In Italy, since January 2022, such therapeutic combination has been approved and reimbursed only for metastatic melanoma patients with brain metastases or with PD-L1 expression Methods We conducted a real-world study in six academic centers in southern Italy and analyzed the efficacy and toxicity outcomes in 72 patients. Results The response rate was 54% (39/72) and, after 13.6 months of median follow-up, a longer median progression-free survival [17.03 months (95% CI 4.8-18.6)] compared to the pivotal CheckMate-067 trial or to other real-world studies. Better survival correlated with objective responses (p<0.0001) and low disease burden (less than three metastatic sites) (p=0.0415). All patients achieving an objective response had tumors with high or intermediatetumor mutational burden. The rates of immune-related adverse events were similar to those reported in the literature, but there was a lower therapy discontinuation rate. This might be due to more appropriate managing of emerging immunotherapy toxicities.",
+      "abstract_sha256": "db8e738f123f0b21a6a38c30af1d4baece510a832547fe0a81cb52eedb3110bb",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 217,
+          "text": "Introduction Metastatic melanoma has historically had a poor prognosis; however, survival has improved with immunotherapies, such as PD-1 and CTLA-4 inhibitors, and molecular targeted therapies for BRAF-mutant tumors.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 218,
+          "end": 323,
+          "text": "The combination of nivolumab and ipilimumab is highly effective, though with increased rates of toxicity.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 324,
+          "end": 646,
+          "text": "In Italy, since January 2022, such therapeutic combination has been approved and reimbursed only for metastatic melanoma patients with brain metastases or with PD-L1 expression Methods We conducted a real-world study in six academic centers in southern Italy and analyzed the efficacy and toxicity outcomes in 72 patients.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 647,
+          "end": 883,
+          "text": "Results The response rate was 54% (39/72) and, after 13.6 months of median follow-up, a longer median progression-free survival [17.03 months (95% CI 4.8-18.6)] compared to the pivotal CheckMate-067 trial or to other real-world studies.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 884,
+          "end": 1016,
+          "text": "Better survival correlated with objective responses (p<0.0001) and low disease burden (less than three metastatic sites) (p=0.0415).",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 1017,
+          "end": 1122,
+          "text": "All patients achieving an objective response had tumors with high or intermediatetumor mutational burden.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1123,
+          "end": 1267,
+          "text": "The rates of immune-related adverse events were similar to those reported in the literature, but there was a lower therapy discontinuation rate.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1268,
+          "end": 1352,
+          "text": "This might be due to more appropriate managing of emerging immunotherapy toxicities.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "41952318",
+      "pmcid": "PMC13078739",
+      "doi": "10.12659/ajcr.950432",
+      "title": "Efficacy of Ipilimumab and Nivolumab Rechallenge in a Long-Term Melanoma Survivor: A Case Report.",
+      "journal": "The American journal of case reports",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "BACKGROUND The combination of anti-CTLA4 and anti-PD-1 immune checkpoint inhibitors (ICIs) has replaced chemotherapy as the most effective first-line therapy for advanced-stage melanoma, associated with a median overall survival of 72 months. Irrespective of BRAF status, ipilimumab-nivolumab (IPINIVO) is the most effective first-line approach but treatment-limiting toxicities are twice as common as with other ICIs. In recurrent disease, rechallenging with the same dual therapy has not shown great efficacy, although rechallenge with ipilimumab (anti-CTLA-4) is not well studied. Reported studies were limited by small sample sizes and populations with recurrence <24 months after initial therapy. CASE REPORT We present a 40-year-old woman with a history of resected stage IIIc, BRAF wild-type melanoma, previously treated in the adjuvant setting with low-dose IPINIVO (1: 3 mg/kg ipilimumab: nivolumab), with systemic progression in the peritoneum 7 years later, showing nodularity and ulceration at the original site with progressive abdominal and pelvic pressure. The patient was rechallenged with standard-dose IPINIVO (3: 1 mg/kg iplimumab: nivolumab) and achieved excellent clinical response despite multiple treatment-delaying toxicities: grade 2 cytokine release syndrome after cycle 1 and grade 2 pneumonitis and grade 3 colitis after cycle 2, managed with high-dose prednisone. The patient remains on maintenance nivolumab with ongoing radiographic and clinical response for over 18 months. CONCLUSIONS There are limited data on the benefit and safety of IPINIVO with rechallenge in patients who achieved initial PFS longer than 2 years, warranting further research in populations with resistant disease. Long-term safety data from rechallenge responders are needed.",
+      "abstract_sha256": "1d61913b478713ae723f542001757978d3c55df0160e6cb281d1bccd16792c6d",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 242,
+          "text": "BACKGROUND The combination of anti-CTLA4 and anti-PD-1 immune checkpoint inhibitors (ICIs) has replaced chemotherapy as the most effective first-line therapy for advanced-stage melanoma, associated with a median overall survival of 72 months.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 243,
+          "end": 418,
+          "text": "Irrespective of BRAF status, ipilimumab-nivolumab (IPINIVO) is the most effective first-line approach but treatment-limiting toxicities are twice as common as with other ICIs.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 419,
+          "end": 583,
+          "text": "In recurrent disease, rechallenging with the same dual therapy has not shown great efficacy, although rechallenge with ipilimumab (anti-CTLA-4) is not well studied.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 584,
+          "end": 701,
+          "text": "Reported studies were limited by small sample sizes and populations with recurrence <24 months after initial therapy.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 702,
+          "end": 1071,
+          "text": "CASE REPORT We present a 40-year-old woman with a history of resected stage IIIc, BRAF wild-type melanoma, previously treated in the adjuvant setting with low-dose IPINIVO (1: 3 mg/kg ipilimumab: nivolumab), with systemic progression in the peritoneum 7 years later, showing nodularity and ulceration at the original site with progressive abdominal and pelvic pressure.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 1072,
+          "end": 1392,
+          "text": "The patient was rechallenged with standard-dose IPINIVO (3: 1 mg/kg iplimumab: nivolumab) and achieved excellent clinical response despite multiple treatment-delaying toxicities: grade 2 cytokine release syndrome after cycle 1 and grade 2 pneumonitis and grade 3 colitis after cycle 2, managed with high-dose prednisone.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1393,
+          "end": 1505,
+          "text": "The patient remains on maintenance nivolumab with ongoing radiographic and clinical response for over 18 months.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1506,
+          "end": 1719,
+          "text": "CONCLUSIONS There are limited data on the benefit and safety of IPINIVO with rechallenge in patients who achieved initial PFS longer than 2 years, warranting further research in populations with resistant disease.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1720,
+          "end": 1781,
+          "text": "Long-term safety data from rechallenge responders are needed.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "35666292",
+      "pmcid": "PMC9438915",
+      "doi": "10.1093/oncolo/oyac108",
+      "title": "Moderate Colitis Not Requiring Intravenous Steroids Is Associated with Improved Survival in Stage IV Melanoma after Anti-CTLA4 Monotherapy, But Not Combination Therapy.",
+      "journal": "The oncologist",
+      "pub_year": 2022,
+      "is_open_access": true,
+      "abstract_text": "Background For patients with melanoma, gastrointestinal immune-related adverse events are common after receipt of anti-CTLA4 therapy. These present difficult decision points regarding whether to discontinue therapy. Detailing the situations in which colitis might predict for improved survival and how this is affected by discontinuation or resumption of therapy can help guide clinical decision-making. Materials and methods Patients with stage IV melanoma receiving anti-CTLA4 therapy from 2008 to 2019 were analyzed. Immune-related colitis treated with ≥50 mg prednisone or equivalent daily or secondary immunosuppression was included. Moderate colitis was defined as receipt of oral glucocorticoids only; severe colitis was defined as requiring intravenous glucocorticoids or secondary immunosuppression. The primary outcome was overall survival (OS). Results In total, 171 patients received monotherapy, and 91 received dual checkpoint therapy. In the monotherapy group, 25 patients developed colitis and a nonsignificant trend toward improved OS was observed in this group. Notably, when colitis was categorized as none, moderate or severe, OS was significantly improved for moderate colitis only. This survival difference was not present after dual checkpoint therapy. There were no differences in known prognostic variables between groups, and on multivariable analysis neither completion of all ipilimumab cycles nor resumption of immunotherapy correlated with OS, while the development of moderate colitis did significantly affect OS. Conclusion This single-institution retrospective series suggests moderate colitis correlates with improved OS for patients with stage IV melanoma treated with single-agent anti-CTLA4, but not dual agent, and that this is true regardless of whether the immune-checkpoint blockade is permanently discontinued.",
+      "abstract_sha256": "92a1355ffac8dd62d51fa5ce4b636d681af1a8195d29052d13506389b16cb6a2",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 133,
+          "text": "Background For patients with melanoma, gastrointestinal immune-related adverse events are common after receipt of anti-CTLA4 therapy.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 134,
+          "end": 215,
+          "text": "These present difficult decision points regarding whether to discontinue therapy.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 216,
+          "end": 403,
+          "text": "Detailing the situations in which colitis might predict for improved survival and how this is affected by discontinuation or resumption of therapy can help guide clinical decision-making.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 404,
+          "end": 519,
+          "text": "Materials and methods Patients with stage IV melanoma receiving anti-CTLA4 therapy from 2008 to 2019 were analyzed.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 520,
+          "end": 638,
+          "text": "Immune-related colitis treated with ≥50 mg prednisone or equivalent daily or secondary immunosuppression was included.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 639,
+          "end": 808,
+          "text": "Moderate colitis was defined as receipt of oral glucocorticoids only; severe colitis was defined as requiring intravenous glucocorticoids or secondary immunosuppression.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 809,
+          "end": 855,
+          "text": "The primary outcome was overall survival (OS).",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 856,
+          "end": 949,
+          "text": "Results In total, 171 patients received monotherapy, and 91 received dual checkpoint therapy.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 950,
+          "end": 1079,
+          "text": "In the monotherapy group, 25 patients developed colitis and a nonsignificant trend toward improved OS was observed in this group.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1080,
+          "end": 1203,
+          "text": "Notably, when colitis was categorized as none, moderate or severe, OS was significantly improved for moderate colitis only.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1204,
+          "end": 1275,
+          "text": "This survival difference was not present after dual checkpoint therapy.",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1276,
+          "end": 1544,
+          "text": "There were no differences in known prognostic variables between groups, and on multivariable analysis neither completion of all ipilimumab cycles nor resumption of immunotherapy correlated with OS, while the development of moderate colitis did significantly affect OS.",
+          "hazard_codes": []
+        },
+        {
+          "index": 13,
+          "start": 1545,
+          "end": 1852,
+          "text": "Conclusion This single-institution retrospective series suggests moderate colitis correlates with improved OS for patients with stage IV melanoma treated with single-agent anti-CTLA4, but not dual agent, and that this is true regardless of whether the immune-checkpoint blockade is permanently discontinued.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "33796257",
+      "pmcid": "PMC7970695",
+      "doi": "10.1177/2042098621991279",
+      "title": "Association of immune-checkpoint inhibitors and the risk of immune-related colitis among elderly patients with advanced melanoma: real-world evidence from the SEER-Medicare database.",
+      "journal": "Therapeutic advances in drug safety",
+      "pub_year": 2021,
+      "is_open_access": true,
+      "abstract_text": "Background The use of anti-cytotoxic T-lymphocyte antigen 4 (anti-CTLA4) therapy (ipilimumab) and anti-programmed cell-death 1 (anti-PD1) agents (nivolumab and pembrolizumab) in advanced melanoma have been associated with immune-related adverse events (irAEs) including colitis. We aimed to estimate the incidence and the risk of colitis in elderly patients with advanced melanoma treated with anti-CTLA4 and anti-PD1 in the real-world setting. Methods Elderly patients (age ⩾ 65 years) diagnosed with advanced melanoma between 2011 and 2015 and treated with anti-CTLA4 or anti-PD1 agents were identified from the Surveillance, Epidemiology, and End Results (SEER)-Medicare data. We estimated the risk of colitis from start of treatment up to 90 days from the last dose of therapy. We used the log-rank test and logistic regression with adjustment for potential confounders using the inverse probability of treatment weighting method. We conducted several sensitivity analyses. Results A total of 274 elderly patients with advanced melanoma were included in our cohort. The risk of colitis was similar between anti-PD1 users and anti-CTLA4 users based on log-rank test ( p = 0.17) and logistic regression [odds ratio (OR) = 0.35, 95% confidence interval (95%CI) 0.04-2.79]. Sensitivity analyses for patients with all-stage melanoma showed a significantly lower risk of colitis in anti-PD1 compared with anti-CTLA4 treated patients based on log-rank test ( p = 0.017) and logistic regression (OR = 0.21, 95%CI 0.09-0.53). Conclusion Elderly with advanced melanoma treated with anti-CTLA4 or anti-PD1 had a similar risk of developing colitis. However, there was a statistically significant difference in the risk of colitis between anti-CTLA4 or anti-PD1 users among all-stage-melanoma patients. Plain language summary Risk of colitis (inflammation of the large intestine) in elderly patients with melanoma treated with immune-checkpoint inhibitors (a group of medications that uses the patient's immune system to fight cancer) While the anti-cancer agents known as immune-checkpoint inhibitors have had a great impact on the treatment of melanoma, they may also have side effects. This study estimated the risk of colitis, a chronic inflammation of the colon, in elderly patients with melanoma treated with anti-cytotoxic T-lymphocyte antigen 4 (anti-CTLA4) or anti-programmed cell-death 1 (anti-PD1) agents, using data from the Surveillance, Epidemiology, and End Results (SEER)-Medicare linked database. Overall, we found that the risk of colitis was not different between anti-PD1 users and anti-CTLA4 users with advanced-stage melanoma. However, after including patients across all stages of melanoma, we found a significantly lower risk of colitis with anti-PD1 compared with anti-CTLA4.",
+      "abstract_sha256": "e6c0b0a8b5572081b8aa902821256c8ebee1188c66e3b1ceea79be19e9a89ad4",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 278,
+          "text": "Background The use of anti-cytotoxic T-lymphocyte antigen 4 (anti-CTLA4) therapy (ipilimumab) and anti-programmed cell-death 1 (anti-PD1) agents (nivolumab and pembrolizumab) in advanced melanoma have been associated with immune-related adverse events (irAEs) including colitis.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 279,
+          "end": 444,
+          "text": "We aimed to estimate the incidence and the risk of colitis in elderly patients with advanced melanoma treated with anti-CTLA4 and anti-PD1 in the real-world setting.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 445,
+          "end": 679,
+          "text": "Methods Elderly patients (age ⩾ 65 years) diagnosed with advanced melanoma between 2011 and 2015 and treated with anti-CTLA4 or anti-PD1 agents were identified from the Surveillance, Epidemiology, and End Results (SEER)-Medicare data.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 680,
+          "end": 781,
+          "text": "We estimated the risk of colitis from start of treatment up to 90 days from the last dose of therapy.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 782,
+          "end": 934,
+          "text": "We used the log-rank test and logistic regression with adjustment for potential confounders using the inverse probability of treatment weighting method.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 935,
+          "end": 977,
+          "text": "We conducted several sensitivity analyses.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 978,
+          "end": 1069,
+          "text": "Results A total of 274 elderly patients with advanced melanoma were included in our cohort.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1070,
+          "end": 1273,
+          "text": "The risk of colitis was similar between anti-PD1 users and anti-CTLA4 users based on log-rank test ( p = 0.17) and logistic regression [odds ratio (OR) = 0.35, 95% confidence interval (95%CI) 0.04-2.79].",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1274,
+          "end": 1520,
+          "text": "Sensitivity analyses for patients with all-stage melanoma showed a significantly lower risk of colitis in anti-PD1 compared with anti-CTLA4 treated patients based on log-rank test ( p = 0.017) and logistic regression (OR = 0.21, 95%CI 0.09-0.53).",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1521,
+          "end": 1640,
+          "text": "Conclusion Elderly with advanced melanoma treated with anti-CTLA4 or anti-PD1 had a similar risk of developing colitis.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1641,
+          "end": 1793,
+          "text": "However, there was a statistically significant difference in the risk of colitis between anti-CTLA4 or anti-PD1 users among all-stage-melanoma patients.",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1794,
+          "end": 2179,
+          "text": "Plain language summary Risk of colitis (inflammation of the large intestine) in elderly patients with melanoma treated with immune-checkpoint inhibitors (a group of medications that uses the patient's immune system to fight cancer) While the anti-cancer agents known as immune-checkpoint inhibitors have had a great impact on the treatment of melanoma, they may also have side effects.",
+          "hazard_codes": []
+        },
+        {
+          "index": 13,
+          "start": 2180,
+          "end": 2504,
+          "text": "This study estimated the risk of colitis, a chronic inflammation of the colon, in elderly patients with melanoma treated with anti-cytotoxic T-lymphocyte antigen 4 (anti-CTLA4) or anti-programmed cell-death 1 (anti-PD1) agents, using data from the Surveillance, Epidemiology, and End Results (SEER)-Medicare linked database.",
+          "hazard_codes": []
+        },
+        {
+          "index": 14,
+          "start": 2505,
+          "end": 2639,
+          "text": "Overall, we found that the risk of colitis was not different between anti-PD1 users and anti-CTLA4 users with advanced-stage melanoma.",
+          "hazard_codes": []
+        },
+        {
+          "index": 15,
+          "start": 2640,
+          "end": 2791,
+          "text": "However, after including patients across all stages of melanoma, we found a significantly lower risk of colitis with anti-PD1 compared with anti-CTLA4.",
+          "hazard_codes": []
+        }
+      ]
+    }
+  ],
+  "pack_sha256": "8b4d2b2fbf3e57f4428b139ef531771078355f4b768514090dda8f0e48818938"
+}

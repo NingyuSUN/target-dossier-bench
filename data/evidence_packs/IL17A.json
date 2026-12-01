@@ -1,0 +1,939 @@
+{
+  "symbol": "IL17A",
+  "approved_name": "interleukin 17A",
+  "ensembl_id": "ENSG00000112115",
+  "uniprot_id": "Q16552",
+  "therapeutic_area": "Immunology",
+  "primary_disease_id": "MONDO_0005083",
+  "primary_disease_name": "psoriasis",
+  "clinical_context": "Evaluate IL17A neutralization for plaque psoriasis, psoriatic arthritis, and axial spondyloarthritis.",
+  "opentargets": {
+    "overall_association_score": 0.6345,
+    "genetic_association_score": 0.0,
+    "datatype_scores": {
+      "literature": 0.9897,
+      "rna_expression": 0.4606,
+      "clinical": 0.984
+    },
+    "top_associated_diseases": [
+      {
+        "disease_id": "MONDO_0005083",
+        "disease_name": "psoriasis",
+        "score": 0.6345
+      },
+      {
+        "disease_id": "MONDO_0011849",
+        "disease_name": "psoriatic arthritis",
+        "score": 0.621
+      },
+      {
+        "disease_id": "EFO_1001494",
+        "disease_name": "psoriasis vulgaris",
+        "score": 0.6029
+      },
+      {
+        "disease_id": "MONDO_0005306",
+        "disease_name": "ankylosing spondylitis",
+        "score": 0.5993
+      },
+      {
+        "disease_id": "MONDO_0005046",
+        "disease_name": "immune system disorder",
+        "score": 0.51
+      }
+    ],
+    "tractability": {
+      "small_molecule": true,
+      "antibody": true,
+      "protac": true,
+      "other_modalities": true,
+      "active_labels": [
+        "SM:Structure with Ligand",
+        "SM:High-Quality Ligand",
+        "AB:Approved Drug",
+        "AB:UniProt loc high conf",
+        "AB:GO CC high conf",
+        "AB:UniProt SigP or TMHMM",
+        "PR:Small Molecule Binder",
+        "OC:Advanced Clinical"
+      ]
+    },
+    "safety_liabilities": [],
+    "drug_warnings": [],
+    "has_safety_signal": true,
+    "known_drugs_count": 11,
+    "max_clinical_phase": 4,
+    "raw_opentargets_max_phase": 4,
+    "clinical_candidates": [
+      {
+        "drug_name": "SECUKINUMAB",
+        "chembl_id": "CHEMBL1743068",
+        "drug_type": "Antibody",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_4",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "low recruitment"
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "Results of a planned interim analysis did not show significant effects for any of the 3 AIN dose regimens versus placebo on any primary or secondary endpoint"
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "Core Study in Behcet's disease with mostly active uveitis did not meet its primary endpoint"
+          }
+        ]
+      },
+      {
+        "drug_name": "IXEKIZUMAB",
+        "chembl_id": "CHEMBL1743034",
+        "drug_type": "Antibody",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Logistics_Resources"
+            ],
+            "why_stopped": "Due to unexpected operational issues outside of Lilly's control the study has been closed"
+          }
+        ]
+      },
+      {
+        "drug_name": "BIMEKIZUMAB",
+        "chembl_id": "CHEMBL4297700",
+        "drug_type": "Antibody",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": []
+      },
+      {
+        "drug_name": "IZOKIBEP",
+        "chembl_id": "CHEMBL4297686",
+        "drug_type": "Protein",
+        "max_stage": "PHASE_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Per our 13Aug24 press release, we announced discontinuation of internal development in this indication. This decision was not due to safety reasons."
+          },
+          {
+            "stage": "PHASE_2_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Per our 13Aug24 press release, we announced discontinuation of internal development in this indication. This decision was not due to safety reasons."
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "The sponsor's development strategy is adjusted."
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "Study primary and secondary endpoints did not achieve statistical significance."
+          }
+        ]
+      },
+      {
+        "drug_name": "VUNAKIZUMAB",
+        "chembl_id": "CHEMBL4298102",
+        "drug_type": "Antibody",
+        "max_stage": "PHASE_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2",
+            "status": "SUSPENDED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "sponsor's decision"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Sponsor commercial considerations"
+          }
+        ]
+      },
+      {
+        "drug_name": "TIBULIZUMAB",
+        "chembl_id": "CHEMBL3990000",
+        "drug_type": "Antibody",
+        "max_stage": "PHASE_2_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2_3",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Logistics_Resources"
+            ],
+            "why_stopped": "Drug unavailable"
+          }
+        ]
+      },
+      {
+        "drug_name": "M-1095",
+        "chembl_id": "CHEMBL4298023",
+        "drug_type": "Unknown",
+        "max_stage": "PHASE_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": []
+      },
+      {
+        "drug_name": "REMTOLUMAB",
+        "chembl_id": "CHEMBL4297863",
+        "drug_type": "Antibody",
+        "max_stage": "PHASE_2",
+        "phase_num": 2,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Internal business decision"
+          }
+        ]
+      },
+      {
+        "drug_name": "CJM-112",
+        "chembl_id": "CHEMBL4297926",
+        "drug_type": "Unknown",
+        "max_stage": "PHASE_2",
+        "phase_num": 2,
+        "is_nonselective_off_target": false,
+        "stopped_trials": []
+      },
+      {
+        "drug_name": "PERAKIZUMAB",
+        "chembl_id": "CHEMBL2109470",
+        "drug_type": "Antibody",
+        "max_stage": "PHASE_1",
+        "phase_num": 1,
+        "is_nonselective_off_target": false,
+        "stopped_trials": []
+      }
+    ],
+    "clinical_trials": [
+      {
+        "nct_id": "NCT06299982",
+        "title": "An Phase III Study of Recombinant Anti-IL-17A Humanized Monoclonal Antibody in Chinese Participants With PsO",
+        "phases": [
+          "PHASE3"
+        ],
+        "overall_status": "UNKNOWN",
+        "why_stopped": ""
+      },
+      {
+        "nct_id": "NCT05604898",
+        "title": "A Phase 2 Study of Recombinant Anti-IL-17A Humanized Monoclonal Antibody in Chinese Participants With Moderate-to-Severe Plaque Psoriasis",
+        "phases": [
+          "PHASE2"
+        ],
+        "overall_status": "UNKNOWN",
+        "why_stopped": ""
+      }
+    ],
+    "source_sha256": "ac100db2527d56a0ce2d6e1e1f0be27a16164e06d60e12184c6ce7b0fa5dc7bf"
+  },
+  "gnomad": {
+    "pli": 0.8413,
+    "loeuf": 0.6587,
+    "missense_z": 0.1849,
+    "oe_lof": 0.1389,
+    "constraint_source": "gnomAD_v4",
+    "high_lof_intolerance": false,
+    "source_sha256": "312ded590e41da95dce9849445983d3681825885c4fce1f8c47da3fb26db0e58"
+  },
+  "expression": {
+    "rna_tissue_specificity": "Tissue enhanced",
+    "rna_tissue_distribution": "Detected in single",
+    "protein_classes": [
+      "Cancer-related genes",
+      "FDA approved drug targets",
+      "Plasma proteins",
+      "Predicted secreted proteins"
+    ],
+    "subcellular_locations": [],
+    "vital_organ_tpm": {
+      "liver": 0.0,
+      "small_intestine": 0.03,
+      "kidney": 0.0,
+      "brain": 0.0,
+      "bone_marrow_blood": 0.0,
+      "heart": 0.0,
+      "lung": 0.0
+    },
+    "vital_organ_proteomics": {},
+    "vital_organ_red_flags": [],
+    "source_sha256": "787fef7212ccb27cc1813820da9b025d01053a7363730fa02e27b6784a4cbed5"
+  },
+  "mechanism": {
+    "function_summary": "Effector cytokine of innate and adaptive immune system involved in antimicrobial host defense and maintenance of tissue integrity (PubMed:24120361). Signals via IL17RA-IL17RC heterodimeric receptor complex, triggering homotypic interaction of IL17RA and IL17RC chains with TRAF3IP2 adapter. This leads to downstream TRAF6-mediated activation of NF-kappa-B and MAPkinase pathways ultimately resulting in transcriptional activation of cytokines, chemokines, antimicrobial peptides and matrix metalloproteinases, with potential strong immune inflammation (PubMed:17911633, PubMed:18684971, PubMed:19825828, PubMed:21350122, PubMed:24120361, PubMed:86760",
+    "reactome_pathways": [
+      {
+        "pathway_id": "R-HSA-448424",
+        "name": "Interleukin-17 signaling",
+        "top_level": "Immune System"
+      },
+      {
+        "pathway_id": "R-HSA-6785807",
+        "name": "Interleukin-4 and Interleukin-13 signaling",
+        "top_level": "Immune System"
+      },
+      {
+        "pathway_id": "R-HSA-9705671",
+        "name": "SARS-CoV-2 activates/modulates innate and adaptive immune responses",
+        "top_level": "Disease"
+      }
+    ],
+    "string_interactors": [
+      {
+        "partner_symbol": "IL17RA",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "IL17RC",
+        "score": 0.998
+      },
+      {
+        "partner_symbol": "IL2",
+        "score": 0.994
+      },
+      {
+        "partner_symbol": "IL17F",
+        "score": 0.994
+      },
+      {
+        "partner_symbol": "IL6",
+        "score": 0.982
+      },
+      {
+        "partner_symbol": "TRAF3IP2",
+        "score": 0.981
+      }
+    ],
+    "source_sha256": "88dcec6dc7f969ef5f76bf804b233a1ce468d559e489425fbd3e63d0653b4140"
+  },
+  "literature": [
+    {
+      "pmid": "41496152",
+      "pmcid": "PMC12778140",
+      "doi": "10.1097/md.0000000000046843",
+      "title": "Secukinumab compared to ixekizumab in biologic-naïve Chinese individuals afflicted with moderate-to-severe plaque psoriasis: A retrospective single-center analysis.",
+      "journal": "Medicine",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "The clinical benefits of interleukin (IL)-17A therapies for psoriasis are well-substantiated. However, efficacy outcomes for moderate-to-severe plaque psoriasis (pPS) may vary across IL-17A treatments. Practitioners require evidence to guide treatment selection within the IL-17A class for biologic-naïve patients with moderate-to-severe pPS. This study compares the effectiveness and safety of ixekizumab and secukinumab in such patients. A retrospective analysis of 5 years of electronic medical records (demographics, clinical characteristics, treatment outcomes, and adverse effects) was conducted on biologic-naïve patients receiving IL-17A treatments for moderate-to-severe stable pPS. The study comprised 70 ixekizumab users (ET cohort) and 55 secukinumab users (SB cohort) from a single center. Concurrent therapies were evenly distributed across groups. Both cohorts exhibited significant reductions in percentage body surface area involvement and Psoriasis Area and Severity Index scores posttreatment (P < .001 for all). However, the SB cohort demonstrated greater reductions in percentage body surface area involvement (P < .001) and Psoriasis Area and Severity Index scores compared with the ET cohort. Physician Global Assessment of treatment response favored the SB cohort (1.1 [1.4-1] vs 1.1 [1.5-1]). Systemic organ infections were more prevalent in the SB cohort (P = .009). Following treatment, 26 (37%) and 24 (44%) patients in the ET and SB cohorts, respectively, achieved mild disease activity (≤1 on Physician Global Assessment). The SB cohort experienced a higher incidence of adverse effects (P < .001, risk ratio = 0.52; 95% confidence interval = 0.37-0.73, I2 = 0%). In Chinese biologic-naïve patients with moderate-to-severe pPS, secukinumab may be associated with a superior response but a higher incidence of adverse effects compared with ixekizumab.",
+      "abstract_sha256": "39264202b9a895fccee12238c5f16247e570230f7c3376836c2c63d6dae11c01",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 93,
+          "text": "The clinical benefits of interleukin (IL)-17A therapies for psoriasis are well-substantiated.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 94,
+          "end": 201,
+          "text": "However, efficacy outcomes for moderate-to-severe plaque psoriasis (pPS) may vary across IL-17A treatments.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 202,
+          "end": 342,
+          "text": "Practitioners require evidence to guide treatment selection within the IL-17A class for biologic-naïve patients with moderate-to-severe pPS.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 343,
+          "end": 439,
+          "text": "This study compares the effectiveness and safety of ixekizumab and secukinumab in such patients.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 440,
+          "end": 691,
+          "text": "A retrospective analysis of 5 years of electronic medical records (demographics, clinical characteristics, treatment outcomes, and adverse effects) was conducted on biologic-naïve patients receiving IL-17A treatments for moderate-to-severe stable pPS.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 692,
+          "end": 802,
+          "text": "The study comprised 70 ixekizumab users (ET cohort) and 55 secukinumab users (SB cohort) from a single center.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 803,
+          "end": 862,
+          "text": "Concurrent therapies were evenly distributed across groups.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 863,
+          "end": 1031,
+          "text": "Both cohorts exhibited significant reductions in percentage body surface area involvement and Psoriasis Area and Severity Index scores posttreatment (P < .001 for all).",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1032,
+          "end": 1215,
+          "text": "However, the SB cohort demonstrated greater reductions in percentage body surface area involvement (P < .001) and Psoriasis Area and Severity Index scores compared with the ET cohort.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1216,
+          "end": 1317,
+          "text": "Physician Global Assessment of treatment response favored the SB cohort (1.1 [1.4-1] vs 1.1 [1.5-1]).",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1318,
+          "end": 1392,
+          "text": "Systemic organ infections were more prevalent in the SB cohort (P = .009).",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1393,
+          "end": 1552,
+          "text": "Following treatment, 26 (37%) and 24 (44%) patients in the ET and SB cohorts, respectively, achieved mild disease activity (≤1 on Physician Global Assessment).",
+          "hazard_codes": []
+        },
+        {
+          "index": 13,
+          "start": 1553,
+          "end": 1693,
+          "text": "The SB cohort experienced a higher incidence of adverse effects (P < .001, risk ratio = 0.52; 95% confidence interval = 0.37-0.73, I2 = 0%).",
+          "hazard_codes": []
+        },
+        {
+          "index": 14,
+          "start": 1694,
+          "end": 1880,
+          "text": "In Chinese biologic-naïve patients with moderate-to-severe pPS, secukinumab may be associated with a superior response but a higher incidence of adverse effects compared with ixekizumab.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "41992713",
+      "pmcid": "PMC13086962",
+      "doi": "10.2340/actadv.v106.adv-2025-0183",
+      "title": "Efficacy and Safety of Xeligekimab Compared to Other IL-17A Inhibitors for Chinese Patients with Moderate-to-severe Plaque Psoriasis: A Matching-adjusted Indirect Comparisons.",
+      "journal": "Acta dermato-venereologica",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Direct comparative evidence between IL-17A inhibitors for plaque psoriasis in Chinese populations remains limited. This study evaluated the comparative effectiveness of Xeligekimab vs Secukinumab and Ixekizumab through matchingadjusted indirect comparisons (MAICs). Individual patient data from the Xeligekimab trial (N=281) were weighted to match baseline characteristics from Chinese trials of Secukinumab (N=221) and Ixekizumab (N=176/92). Matching variables were determined following NICE and EUnetHTA MAIC guidelines, incorporating prognostic factors identified through multivariate regression. Primary endpoints included PASI 75/90/100 achievement at weeks 12, 52 and 60. At week 12, Secukinumab showed numerically higher PASI 75 (97.7% vs 93.0%, p=0.052) without statistical significance, while other endpoints were comparable (all p>0.05). At week 52, Xeligekimab showed significantly higher PASI 100 achievement (57.8% vs 42.1%, p=0.005) and DLQI 0/1 (68.8% vs 47.5%, p<0.001) vs Secukinumab. At week 60, Xeligekimab maintained significantly higher PASI 75 vs Ixekizumab (92.6% vs 76.1%, p<0.001) with lower infection rates during induction period (7.9% vs 34.7%, p<0.001) and maintenance period (22.4% vs 56.5%, p<0.001). This MAIC provides hypothesis-enerating evidence that Xeligekimab may offer advantages in specific long-term efficacy endpoints and safety outcomes, requiring confirmation in direct randomized controlled trials.",
+      "abstract_sha256": "f140ea028b40a2b130ce2a0710f72bfe10101901339f7384cacad49cb1bc8d39",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 114,
+          "text": "Direct comparative evidence between IL-17A inhibitors for plaque psoriasis in Chinese populations remains limited.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 115,
+          "end": 265,
+          "text": "This study evaluated the comparative effectiveness of Xeligekimab vs Secukinumab and Ixekizumab through matchingadjusted indirect comparisons (MAICs).",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 266,
+          "end": 442,
+          "text": "Individual patient data from the Xeligekimab trial (N=281) were weighted to match baseline characteristics from Chinese trials of Secukinumab (N=221) and Ixekizumab (N=176/92).",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 443,
+          "end": 599,
+          "text": "Matching variables were determined following NICE and EUnetHTA MAIC guidelines, incorporating prognostic factors identified through multivariate regression.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 600,
+          "end": 677,
+          "text": "Primary endpoints included PASI 75/90/100 achievement at weeks 12, 52 and 60.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 678,
+          "end": 847,
+          "text": "At week 12, Secukinumab showed numerically higher PASI 75 (97.7% vs 93.0%, p=0.052) without statistical significance, while other endpoints were comparable (all p>0.05).",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 848,
+          "end": 1001,
+          "text": "At week 52, Xeligekimab showed significantly higher PASI 100 achievement (57.8% vs 42.1%, p=0.005) and DLQI 0/1 (68.8% vs 47.5%, p<0.001) vs Secukinumab.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1002,
+          "end": 1231,
+          "text": "At week 60, Xeligekimab maintained significantly higher PASI 75 vs Ixekizumab (92.6% vs 76.1%, p<0.001) with lower infection rates during induction period (7.9% vs 34.7%, p<0.001) and maintenance period (22.4% vs 56.5%, p<0.001).",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1232,
+          "end": 1443,
+          "text": "This MAIC provides hypothesis-enerating evidence that Xeligekimab may offer advantages in specific long-term efficacy endpoints and safety outcomes, requiring confirmation in direct randomized controlled trials.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42204138",
+      "pmcid": "PMC13216575",
+      "doi": "10.1038/s41392-026-02693-6",
+      "title": "PRELP negatively regulates IL-17A-mediated proliferation and the inflammatory response in psoriasis.",
+      "journal": "Signal transduction and targeted therapy",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Psoriasis is a common immune-mediated skin disease driven largely by interleukin-17A (IL-17A). Although IL-17A plays a key role in disease pathogenesis, the underlying mechanisms remain incompletely understood. Through bioinformatic analysis, we discovered that proline/arginine-rich end leucine-rich repeat protein (PRELP) expression is upregulated in skin lesions from psoriasis patients following treatment with IL-17A inhibitors (secukinumab, ixekizumab, and brodalumab), despite being significantly downregulated in lesional compared to nonlesional skin at baseline. Experimental assays confirmed that IL-17A suppressed PRELP expression in keratinocytes, consistent with its reduced expression in lesional tissues from both murine models and human patients. Functionally, PRELP suppressed keratinocyte proliferation, promoted apoptosis, and attenuated activation of the NF-κB and MAPK pathways, along with downstream proinflammatory cytokine and chemokine production. By downregulating IL6 in keratinocytes, PRELP further attenuated local IL-17A production via IL6 modulation, suggesting a break in the feed-forward loop of psoriatic inflammation. Intradermal administration of AAV-K14-PRELP ameliorated psoriasis-like findings in mice, including erythema, scaling, epidermal hyperplasia, and Th17 cell infiltration. Mechanistically, IL-17A suppressed PRELP transcription by activating STAT3, which directly binds to the PRELP promoter as a transcriptional repressor. Collectively, our findings identify PRELP as a negative regulator of IL-17A signaling in psoriasis, acting through keratinocyte dysregulation and modulation of Th17 cells. Therapeutic strategies aimed at enhancing PRELP expression may represent a novel approach for treating psoriasis and other Th17-driven inflammatory diseases.",
+      "abstract_sha256": "23c0f93003a5c8293569f4029973ab46a698e00dd138e27b69c858faf13d73a7",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 94,
+          "text": "Psoriasis is a common immune-mediated skin disease driven largely by interleukin-17A (IL-17A).",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 95,
+          "end": 210,
+          "text": "Although IL-17A plays a key role in disease pathogenesis, the underlying mechanisms remain incompletely understood.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 211,
+          "end": 571,
+          "text": "Through bioinformatic analysis, we discovered that proline/arginine-rich end leucine-rich repeat protein (PRELP) expression is upregulated in skin lesions from psoriasis patients following treatment with IL-17A inhibitors (secukinumab, ixekizumab, and brodalumab), despite being significantly downregulated in lesional compared to nonlesional skin at baseline.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 572,
+          "end": 762,
+          "text": "Experimental assays confirmed that IL-17A suppressed PRELP expression in keratinocytes, consistent with its reduced expression in lesional tissues from both murine models and human patients.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 763,
+          "end": 972,
+          "text": "Functionally, PRELP suppressed keratinocyte proliferation, promoted apoptosis, and attenuated activation of the NF-κB and MAPK pathways, along with downstream proinflammatory cytokine and chemokine production.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 973,
+          "end": 1152,
+          "text": "By downregulating IL6 in keratinocytes, PRELP further attenuated local IL-17A production via IL6 modulation, suggesting a break in the feed-forward loop of psoriatic inflammation.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1153,
+          "end": 1321,
+          "text": "Intradermal administration of AAV-K14-PRELP ameliorated psoriasis-like findings in mice, including erythema, scaling, epidermal hyperplasia, and Th17 cell infiltration.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1322,
+          "end": 1472,
+          "text": "Mechanistically, IL-17A suppressed PRELP transcription by activating STAT3, which directly binds to the PRELP promoter as a transcriptional repressor.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1473,
+          "end": 1644,
+          "text": "Collectively, our findings identify PRELP as a negative regulator of IL-17A signaling in psoriasis, acting through keratinocyte dysregulation and modulation of Th17 cells.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1645,
+          "end": 1802,
+          "text": "Therapeutic strategies aimed at enhancing PRELP expression may represent a novel approach for treating psoriasis and other Th17-driven inflammatory diseases.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42286536",
+      "pmcid": "PMC13491659",
+      "doi": "10.1186/s12879-026-13782-w",
+      "title": "Adverse events associated with candida infections in secukinumab treatment.",
+      "journal": "BMC infectious diseases",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Background Secukinumab, an interleukin-17 A inhibitor widely used in psoriasis and related disorders, has been linked to opportunistic infections. Candida infections are a key safety concern, yet their real-world clinical profiles, risk distribution, and onset patterns remain insufficiently characterized. Objectives To evaluate the clinical characteristics, severity, onset patterns, and risk factors of Candida infections associated with secukinumab, thereby informing risk stratification and patient management. Methods A retrospective pharmacovigilance analysis was performed using the U.S. Food and Drug Administration Adverse Event Reporting System (FAERS) from Q1 2004 to Q1 2025. Secukinumab reports were retrieved, and Candida-related adverse events were identified using a predefined Candida-specific MedDRA Preferred Term dictionary. Disproportionality analyses were conducted using reporting odds ratios (RORs) with 95% confidence intervals (CIs). Event severity, subgroup characteristics, and time-to-onset were assessed, and Weibull shape parameter modeling was used to characterize risk patterns. Results We identified 1,075 Candida events (0.8% of all secukinumab reports). Oral, esophageal, and vulvovaginal candidiasis predominated. All eight focal PTs showed significant disproportionality, with genital candidiasis yielding the strongest signal (ROR 19.85; 95% CI 12.91-30.53). Over half of events met criteria for serious outcomes. Stronger reporting signals were observed in females and adults aged 18-64 years. Median onset was 2-3 months, and Weibull β Conclusions Candida infections during secukinumab therapy are uncommon but often severe, particularly in defined high-risk groups. Early onset highlights the importance of vigilant monitoring during initial treatment months. Real-world pharmacovigilance remains essential for optimizing biologic safety. Clinical trial number Not applicable.",
+      "abstract_sha256": "fd17d866bfa55c905e90f43e997e0b1263f49f78290b1826f27a3ad98fb0abdc",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 146,
+          "text": "Background Secukinumab, an interleukin-17 A inhibitor widely used in psoriasis and related disorders, has been linked to opportunistic infections.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 147,
+          "end": 306,
+          "text": "Candida infections are a key safety concern, yet their real-world clinical profiles, risk distribution, and onset patterns remain insufficiently characterized.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 307,
+          "end": 515,
+          "text": "Objectives To evaluate the clinical characteristics, severity, onset patterns, and risk factors of Candida infections associated with secukinumab, thereby informing risk stratification and patient management.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 516,
+          "end": 595,
+          "text": "Methods A retrospective pharmacovigilance analysis was performed using the U.S.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 596,
+          "end": 688,
+          "text": "Food and Drug Administration Adverse Event Reporting System (FAERS) from Q1 2004 to Q1 2025.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 689,
+          "end": 845,
+          "text": "Secukinumab reports were retrieved, and Candida-related adverse events were identified using a predefined Candida-specific MedDRA Preferred Term dictionary.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 846,
+          "end": 960,
+          "text": "Disproportionality analyses were conducted using reporting odds ratios (RORs) with 95% confidence intervals (CIs).",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 961,
+          "end": 1112,
+          "text": "Event severity, subgroup characteristics, and time-to-onset were assessed, and Weibull shape parameter modeling was used to characterize risk patterns.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1113,
+          "end": 1190,
+          "text": "Results We identified 1,075 Candida events (0.8% of all secukinumab reports).",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1191,
+          "end": 1251,
+          "text": "Oral, esophageal, and vulvovaginal candidiasis predominated.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1252,
+          "end": 1398,
+          "text": "All eight focal PTs showed significant disproportionality, with genital candidiasis yielding the strongest signal (ROR 19.85; 95% CI 12.91-30.53).",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1399,
+          "end": 1453,
+          "text": "Over half of events met criteria for serious outcomes.",
+          "hazard_codes": []
+        },
+        {
+          "index": 13,
+          "start": 1454,
+          "end": 1534,
+          "text": "Stronger reporting signals were observed in females and adults aged 18-64 years.",
+          "hazard_codes": []
+        },
+        {
+          "index": 14,
+          "start": 1535,
+          "end": 1708,
+          "text": "Median onset was 2-3 months, and Weibull β Conclusions Candida infections during secukinumab therapy are uncommon but often severe, particularly in defined high-risk groups.",
+          "hazard_codes": []
+        },
+        {
+          "index": 15,
+          "start": 1709,
+          "end": 1802,
+          "text": "Early onset highlights the importance of vigilant monitoring during initial treatment months.",
+          "hazard_codes": []
+        },
+        {
+          "index": 16,
+          "start": 1803,
+          "end": 1881,
+          "text": "Real-world pharmacovigilance remains essential for optimizing biologic safety.",
+          "hazard_codes": []
+        },
+        {
+          "index": 17,
+          "start": 1882,
+          "end": 1919,
+          "text": "Clinical trial number Not applicable.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "40863217",
+      "pmcid": "PMC12385293",
+      "doi": "10.3390/diseases13080243",
+      "title": "Chronic Hyperplastic Candidiasis-An Adverse Event of Secukinumab in the Oral Cavity: A Case Report and Literature Review.",
+      "journal": "Diseases (Basel, Switzerland)",
+      "pub_year": 2025,
+      "is_open_access": true,
+      "abstract_text": "Secukinumab (SEC) is a recombinant, fully human monoclonal antibody that is selective for interleukin-17A (IL-17A). SEC may increase the risk of developing infections such as oral herpes and oral candidiasis. The aim of this case report and literature review was to describe chronic hyperplastic candidiasis (CHC) in a patient with psoriasis (PsO) and psoriatic arthritis (PsA) treated with SEC. CHC is a rare and atypical clinical entity. A definitive diagnosis requires biopsy of the oral mucosa for histopathological diagnosis (PHD). The differential diagnosis includes hairy tongue, hairy leukoplakia, oral lichen planus (OLP), oral lichenoid reaction (OLR), leukoplakia, frictional keratosis, morsication, oral psoriasis, syphilis, and oral lesions associated with coronavirus disease (COVID-19). In addition to the usual factors (xerostomia, smoking, antibiotics, vitamin deficiency, immunosuppression, comorbidities), the new biological therapies/immunotherapies are a predisposing factor for oral candidiasis. The therapeutic approach must be multidisciplinary and in consultation with a clinical immunologist. Dentists and specialists (oral medicine, dermatologists, rheumatologists) must be familiar with the oral adverse events of the new biological therapies. Simultaneous monitoring of patients by clinical immunology and oral medicine specialists is crucial for timely diagnosis and therapeutic intervention to avoid possible adverse events and improve quality of life (QoL).",
+      "abstract_sha256": "6a84ab1abf02eba9e3fc7858652bfbd197015bde9c99a224c4a2a0e086a5fbf2",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 115,
+          "text": "Secukinumab (SEC) is a recombinant, fully human monoclonal antibody that is selective for interleukin-17A (IL-17A).",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 116,
+          "end": 208,
+          "text": "SEC may increase the risk of developing infections such as oral herpes and oral candidiasis.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 209,
+          "end": 395,
+          "text": "The aim of this case report and literature review was to describe chronic hyperplastic candidiasis (CHC) in a patient with psoriasis (PsO) and psoriatic arthritis (PsA) treated with SEC.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 396,
+          "end": 439,
+          "text": "CHC is a rare and atypical clinical entity.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 440,
+          "end": 536,
+          "text": "A definitive diagnosis requires biopsy of the oral mucosa for histopathological diagnosis (PHD).",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 537,
+          "end": 801,
+          "text": "The differential diagnosis includes hairy tongue, hairy leukoplakia, oral lichen planus (OLP), oral lichenoid reaction (OLR), leukoplakia, frictional keratosis, morsication, oral psoriasis, syphilis, and oral lesions associated with coronavirus disease (COVID-19).",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 802,
+          "end": 1017,
+          "text": "In addition to the usual factors (xerostomia, smoking, antibiotics, vitamin deficiency, immunosuppression, comorbidities), the new biological therapies/immunotherapies are a predisposing factor for oral candidiasis.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1018,
+          "end": 1118,
+          "text": "The therapeutic approach must be multidisciplinary and in consultation with a clinical immunologist.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1119,
+          "end": 1271,
+          "text": "Dentists and specialists (oral medicine, dermatologists, rheumatologists) must be familiar with the oral adverse events of the new biological therapies.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1272,
+          "end": 1489,
+          "text": "Simultaneous monitoring of patients by clinical immunology and oral medicine specialists is crucial for timely diagnosis and therapeutic intervention to avoid possible adverse events and improve quality of life (QoL).",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "40785801",
+      "pmcid": "PMC12335252",
+      "doi": "10.2147/ptt.s544166",
+      "title": "Bimekizumab: The First FDA-Approved Dual IL-17A/IL-17F Inhibitor for Plaque Psoriasis - A Comprehensive Literature Review.",
+      "journal": "Psoriasis (Auckland, N.Z.)",
+      "pub_year": 2025,
+      "is_open_access": true,
+      "abstract_text": "Psoriasis is a chronic inflammatory immune-mediated disease that affects 1-3% of the worldwide population. It is now known that interleukin IL-17F and IL-17A have a role in the pathophysiology of immune-mediated inflammatory disorders, such as psoriasis. According to recent data, neutralizing IL-17A and -17F together may be more effective than neutralizing IL-17A alone in treating psoriasis. Bimekizumab is a humanized IgG1 monoclonal antibody that selectively binds and diminishes the biological functions of both IL-17A and -17F. Current biologics for treating psoriasis lack complete skin clearance and reliable quick response. Bimekizumab's efficacy was evaluated in four randomized controlled trials involving around 2,200 patients with plaque psoriasis. The results showed that bimekizumab outperformed placebo, adalimumab, secukinumab, and ustekinumab, with higher response rates for both PASI 90 and PASI 100 at 16 weeks. Furthermore, Bimekizumab has shown superiority in direct comparative clinical studies (RCTs) performed. When compared to other biologics, Bimekizumab has shown a more rapid onset in terms of rapid response and better efficacy with a comparable safety profile as the most frequent adverse events include oral candidiasis, upper respiratory tract infections, and nasopharyngitis. These features of Bimekizumab provide advantages for the patients in term of better efficacy with rapid response and safe profile which ultimately affect the selection and treatment algorithm for management of plaque psoriasis.",
+      "abstract_sha256": "2e074695a104809fc9359a4f98bae11da4f70bb2383ce9c1b76494f7eae11349",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 106,
+          "text": "Psoriasis is a chronic inflammatory immune-mediated disease that affects 1-3% of the worldwide population.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 107,
+          "end": 254,
+          "text": "It is now known that interleukin IL-17F and IL-17A have a role in the pathophysiology of immune-mediated inflammatory disorders, such as psoriasis.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 255,
+          "end": 394,
+          "text": "According to recent data, neutralizing IL-17A and -17F together may be more effective than neutralizing IL-17A alone in treating psoriasis.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 395,
+          "end": 534,
+          "text": "Bimekizumab is a humanized IgG1 monoclonal antibody that selectively binds and diminishes the biological functions of both IL-17A and -17F.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 535,
+          "end": 633,
+          "text": "Current biologics for treating psoriasis lack complete skin clearance and reliable quick response.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 634,
+          "end": 762,
+          "text": "Bimekizumab's efficacy was evaluated in four randomized controlled trials involving around 2,200 patients with plaque psoriasis.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 763,
+          "end": 932,
+          "text": "The results showed that bimekizumab outperformed placebo, adalimumab, secukinumab, and ustekinumab, with higher response rates for both PASI 90 and PASI 100 at 16 weeks.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 933,
+          "end": 1036,
+          "text": "Furthermore, Bimekizumab has shown superiority in direct comparative clinical studies (RCTs) performed.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1037,
+          "end": 1310,
+          "text": "When compared to other biologics, Bimekizumab has shown a more rapid onset in terms of rapid response and better efficacy with a comparable safety profile as the most frequent adverse events include oral candidiasis, upper respiratory tract infections, and nasopharyngitis.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1311,
+          "end": 1538,
+          "text": "These features of Bimekizumab provide advantages for the patients in term of better efficacy with rapid response and safe profile which ultimately affect the selection and treatment algorithm for management of plaque psoriasis.",
+          "hazard_codes": []
+        }
+      ]
+    }
+  ],
+  "pack_sha256": "c413e25da1baac2df1e3d0df4d350b4b7ab9636dd6392160edc7a3a16cee6d31"
+}

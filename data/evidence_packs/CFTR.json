@@ -1,0 +1,956 @@
+{
+  "symbol": "CFTR",
+  "approved_name": "CF transmembrane conductance regulator",
+  "ensembl_id": "ENSG00000001626",
+  "uniprot_id": "P13569",
+  "therapeutic_area": "Rare Disease",
+  "primary_disease_id": "MONDO_0009061",
+  "primary_disease_name": "cystic fibrosis",
+  "clinical_context": "Evaluate CFTR potentiator and corrector small-molecule modulators for cystic fibrosis.",
+  "opentargets": {
+    "overall_association_score": 0.9211,
+    "genetic_association_score": 0.956,
+    "datatype_scores": {
+      "genetic_literature": 0.8616,
+      "clinical": 0.9935,
+      "affected_pathway": 0.9286,
+      "literature": 0.9979,
+      "genetic_association": 0.956,
+      "animal_model": 0.5642
+    },
+    "top_associated_diseases": [
+      {
+        "disease_id": "MONDO_0009061",
+        "disease_name": "cystic fibrosis",
+        "score": 0.9211
+      },
+      {
+        "disease_id": "MONDO_0010178",
+        "disease_name": "congenital bilateral aplasia of vas deferens from CFTR mutation",
+        "score": 0.8242
+      },
+      {
+        "disease_id": "MONDO_0008185",
+        "disease_name": "hereditary chronic pancreatitis",
+        "score": 0.7177
+      },
+      {
+        "disease_id": "MONDO_0008887",
+        "disease_name": "bronchiectasis with or without elevated sweat chloride 1",
+        "score": 0.6974
+      },
+      {
+        "disease_id": "MONDO_0018801",
+        "disease_name": "congenital bilateral absence of vas deferens",
+        "score": 0.5959
+      }
+    ],
+    "tractability": {
+      "small_molecule": true,
+      "antibody": true,
+      "protac": true,
+      "other_modalities": false,
+      "active_labels": [
+        "SM:Approved Drug",
+        "SM:Structure with Ligand",
+        "SM:High-Quality Ligand",
+        "SM:High-Quality Pocket",
+        "SM:Druggable Family",
+        "AB:UniProt loc high conf",
+        "AB:GO CC high conf",
+        "AB:UniProt SigP or TMHMM",
+        "PR:UniProt Ubiquitination",
+        "PR:Database Ubiquitination",
+        "PR:Small Molecule Binder"
+      ]
+    },
+    "safety_liabilities": [
+      {
+        "event": "adverse events",
+        "datasource": "ClinPGx",
+        "biosamples": [],
+        "effects": []
+      }
+    ],
+    "drug_warnings": [],
+    "has_safety_signal": true,
+    "known_drugs_count": 13,
+    "max_clinical_phase": 4,
+    "raw_opentargets_max_phase": 4,
+    "clinical_candidates": [
+      {
+        "drug_name": "TEZACAFTOR",
+        "chembl_id": "CHEMBL3544914",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_4",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "summary results revealed ineffective intervention and the trial was terminated prematurely. No formal statistical analysis was performed"
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "At Sponsor's Discretion"
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Study discontinued after Part A due to Sponsor's discretion."
+          },
+          {
+            "stage": "UNKNOWN",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "we did not receive expected funding"
+          }
+        ]
+      },
+      {
+        "drug_name": "IVACAFTOR",
+        "chembl_id": "CHEMBL2010601",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_4",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "Study terminated early due to slow recruitment of patients."
+          },
+          {
+            "stage": "PHASE_4",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "summary results revealed ineffective intervention and the trial was terminated prematurely. No formal statistical analysis was performed"
+          },
+          {
+            "stage": "PHASE_4",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "Patient inclusion has stopped after interim analysis."
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "Low enrollment."
+          }
+        ]
+      },
+      {
+        "drug_name": "LUMACAFTOR",
+        "chembl_id": "CHEMBL2103870",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_4",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "Study terminated early due to slow recruitment of patients."
+          },
+          {
+            "stage": "PHASE_4",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "Patient inclusion has stopped after interim analysis."
+          },
+          {
+            "stage": "UNKNOWN",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Study_Design"
+            ],
+            "why_stopped": "Potential subjects were already on the combination therapy."
+          },
+          {
+            "stage": "UNKNOWN",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "We were unable to enroll eligible subjects for the study."
+          }
+        ]
+      },
+      {
+        "drug_name": "DEUTIVACAFTOR",
+        "chembl_id": "CHEMBL4297603",
+        "drug_type": "Small molecule",
+        "max_stage": "APPROVAL",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Decision by Sponsor."
+          }
+        ]
+      },
+      {
+        "drug_name": "CROFELEMER",
+        "chembl_id": "CHEMBL2108184",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_4",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "low enrollment"
+          }
+        ]
+      },
+      {
+        "drug_name": "ELEXACAFTOR",
+        "chembl_id": "CHEMBL4298128",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": []
+      },
+      {
+        "drug_name": "VANZACAFTOR",
+        "chembl_id": "CHEMBL5314934",
+        "drug_type": "Small molecule",
+        "max_stage": "APPROVAL",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": []
+      },
+      {
+        "drug_name": "BAMOCAFTOR",
+        "chembl_id": "CHEMBL4297849",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "At Sponsor's Discretion"
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Study discontinued after Part A due to Sponsor's discretion."
+          }
+        ]
+      },
+      {
+        "drug_name": "ICENTICAFTOR",
+        "chembl_id": "CHEMBL4650318",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_2",
+        "phase_num": 2,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Sponsor decision"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Strategic business decision"
+          },
+          {
+            "stage": "PHASE_1_2",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          }
+        ]
+      },
+      {
+        "drug_name": "GALICAFTOR",
+        "chembl_id": "CHEMBL4101487",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_2",
+        "phase_num": 2,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Strategic considerations"
+          }
+        ]
+      }
+    ],
+    "clinical_trials": [
+      {
+        "nct_id": "NCT04206436",
+        "title": "CFTR Modulator Effects on Bone and Muscle in Adults With Cystic Fibrosis",
+        "phases": [],
+        "overall_status": "ACTIVE_NOT_RECRUITING",
+        "why_stopped": ""
+      }
+    ],
+    "source_sha256": "e2392bb51c223b885132d2e4fe8b3d9cb4932ea9097fcc0bd4b1f10aab7b75af"
+  },
+  "gnomad": {
+    "pli": 0.0,
+    "loeuf": 1.1931,
+    "missense_z": -2.3884,
+    "oe_lof": 1.0547,
+    "constraint_source": "gnomAD_v4",
+    "high_lof_intolerance": false,
+    "source_sha256": "97302facd4a0cb3ed7e4bea0794b733b323f579ccd2faecaef464b2d1d8e9c2d"
+  },
+  "expression": {
+    "rna_tissue_specificity": "Tissue enhanced",
+    "rna_tissue_distribution": "Detected in many",
+    "protein_classes": [
+      "Cancer-related genes",
+      "Disease related genes",
+      "Enzymes",
+      "FDA approved drug targets",
+      "Human disease related genes",
+      "Plasma proteins",
+      "Predicted intracellular proteins",
+      "Predicted membrane proteins"
+    ],
+    "subcellular_locations": [],
+    "vital_organ_tpm": {
+      "liver": 0.43,
+      "small_intestine": 12.64,
+      "kidney": 0.61,
+      "brain": 0.78,
+      "bone_marrow_blood": 0.03,
+      "heart": 0.02,
+      "lung": 1.78
+    },
+    "vital_organ_proteomics": {
+      "heart": 5414.21,
+      "brain": 2489.75,
+      "lung": 1896.55,
+      "bone_marrow_blood": 6327.21,
+      "liver": 3880.43
+    },
+    "vital_organ_red_flags": [],
+    "source_sha256": "44af3f6987a905efbb4e9e81e7aed3ff1205f9d3bca773ff95db54b9d54a1829"
+  },
+  "mechanism": {
+    "function_summary": "Epithelial ion channel that plays an important role in the regulation of epithelial ion and water transport and fluid homeostasis (PubMed:26823428). Mediates the transport of chloride ions across the cell membrane (PubMed:10792060, PubMed:11524016, PubMed:11707463, PubMed:12519745, PubMed:12529365, PubMed:12588899, PubMed:12727866, PubMed:15010471, PubMed:17036051, PubMed:1712898, PubMed:17182731, PubMed:19398555, PubMed:19621064, PubMed:22178883, PubMed:25330774, PubMed:26846474, PubMed:28087700, PubMed:8910473, PubMed:9804160). Possesses an intrinsic ATPase activity and utilizes ATP to gate its channel; the passive flow of anions through th",
+    "reactome_pathways": [
+      {
+        "pathway_id": "R-HSA-5689880",
+        "name": "Ub-specific processing proteases",
+        "top_level": "Metabolism of proteins"
+      },
+      {
+        "pathway_id": "R-HSA-5678895",
+        "name": "Defective CFTR causes cystic fibrosis",
+        "top_level": "Disease"
+      },
+      {
+        "pathway_id": "R-HSA-9013406",
+        "name": "RHOQ GTPase cycle",
+        "top_level": "Signal Transduction"
+      },
+      {
+        "pathway_id": "R-HSA-9925563",
+        "name": "Developmental Lineage of Pancreatic Ductal Cells",
+        "top_level": "Developmental Biology"
+      },
+      {
+        "pathway_id": "R-HSA-5627083",
+        "name": "RHO GTPases regulate CFTR trafficking",
+        "top_level": "Signal Transduction"
+      },
+      {
+        "pathway_id": "R-HSA-8856825",
+        "name": "Cargo recognition for clathrin-mediated endocytosis",
+        "top_level": "Vesicle-mediated transport"
+      },
+      {
+        "pathway_id": "R-HSA-382556",
+        "name": "ABC-family protein mediated transport",
+        "top_level": "Transport of small molecules"
+      },
+      {
+        "pathway_id": "R-HSA-8856828",
+        "name": "Clathrin-mediated endocytosis",
+        "top_level": "Vesicle-mediated transport"
+      }
+    ],
+    "string_interactors": [
+      {
+        "partner_symbol": "STUB1",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "SLC9A3R1",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "HSPA8",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "VCP",
+        "score": 0.998
+      },
+      {
+        "partner_symbol": "DERL1",
+        "score": 0.995
+      },
+      {
+        "partner_symbol": "USP10",
+        "score": 0.994
+      }
+    ],
+    "source_sha256": "0558bc7c29fd739ede502dc85727c0c7e3b924f0defcfeb7d2bd7cf721b67bc3"
+  },
+  "literature": [
+    {
+      "pmid": "32352700",
+      "pmcid": null,
+      "doi": null,
+      "title": "Elexacaftor, Tezacaftor and Ivacaftor",
+      "journal": "PubMed",
+      "pub_year": 2006,
+      "is_open_access": true,
+      "abstract_text": "Elexacaftor and ivacaftor have low levels in the serum of infants exposed in utero that generally decrease during nursing. However, an ivacaftor metabolite and tezacaftor and its metabolites appears to remain in the therapeutic range during breastfeeding. An international survey of cystic fibrosis (CF) centers found no adverse effects in breastfed infants of mothers taking the elexacaftor, tezacaftor and ivacaftor combination. A task force respiratory experts from Europe, Australia and New Zealand found that these drugs are probably safe during breastfeeding.[1] The amounts of the drugs in milk is sometimes sufficient to treat CF in breastfed infants, but not in all cases. Infants exposed to CFTR modulators through breastmilk should have periodic liver function testing and an examination by an ophthalmologist for cataracts. Because CFTR modulators can mask cystic fibrosis in breastfed infants, testing of breastfed infants for CF should be performed. Detailed monitoring recommendations have been published.[2]",
+      "abstract_sha256": "e0be727b058c63c60959e3bca75de77632180de5c08ad111b8dd4fac0620c729",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 122,
+          "text": "Elexacaftor and ivacaftor have low levels in the serum of infants exposed in utero that generally decrease during nursing.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 123,
+          "end": 255,
+          "text": "However, an ivacaftor metabolite and tezacaftor and its metabolites appears to remain in the therapeutic range during breastfeeding.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 256,
+          "end": 430,
+          "text": "An international survey of cystic fibrosis (CF) centers found no adverse effects in breastfed infants of mothers taking the elexacaftor, tezacaftor and ivacaftor combination.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 431,
+          "end": 681,
+          "text": "A task force respiratory experts from Europe, Australia and New Zealand found that these drugs are probably safe during breastfeeding.[1] The amounts of the drugs in milk is sometimes sufficient to treat CF in breastfed infants, but not in all cases.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 682,
+          "end": 835,
+          "text": "Infants exposed to CFTR modulators through breastmilk should have periodic liver function testing and an examination by an ophthalmologist for cataracts.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 836,
+          "end": 963,
+          "text": "Because CFTR modulators can mask cystic fibrosis in breastfed infants, testing of breastfed infants for CF should be performed.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 964,
+          "end": 1023,
+          "text": "Detailed monitoring recommendations have been published.[2]",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42835559",
+      "pmcid": "PMC13636075",
+      "doi": "10.1016/j.opresp.2026.100666",
+      "title": "Efficacy of Elexacaftor/Tezacaftor/Ivacaftor in Cystic Fibrosis Patients With Severe Lung Disease Carrying Previously Ineligible CFTR Mutations.",
+      "journal": "Open respiratory archives",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Introduction Cystic fibrosis transmembrane conductance regulator (CFTR) modulators have transformed cystic fibrosis (CF) treatment. Elexacaftor/tezacaftor/ivacaftor (ETI) is approved for patients with F508del, but individuals with rare mutations or uncharacterized genotypes often lack therapeutic options. We evaluated ETI efficacy over 12 months in this population at a time when CFTR modulator therapy was not approved for use in these mutations, although some variants have since been included in updated clinical indications. Material and methods Prospective multicenter real-world study including 13 patients from 6 Spanish CF units treated under a compassionate use program. Inclusion criteria were age ≥12 years, rare CFTR mutations or inconclusive sweat test with single F508del mutation, and advanced lung disease. ETI was administered at standard doses with quarterly follow-up over 12 months. Outcomes included percent predicted forced expiratory volume in 1 s (ppFEV1), sweat chloride (SWCl), exacerbations, sputum microbiology, body mass index (BMI), and concomitant therapies. Results Mean age was 34 years; 53.8% were female; baseline ppFEV1 was 42.3% and SWCl 92.5 mmol/l; 61.5% had chronic Pseudomonas aeruginosa infection. After 12 months, SWCl decreased in most patients except those carrying N1303K. ppFEV1 improved by 13% (95% CI, 5.5-32), with fewer exacerbations and hospitalizations. Pathogen prevalence decreased from 84.6% to 53.8%. Antibiotic and inhaled therapy use decreased, while BMI increased and respiratory symptoms improved. Conclusion ETI therapy in CF patients with rare mutations showed clinical, functional, and microbiological benefits. These findings support the potential benefit of ETI in selected patients with severe disease carrying previously ineligible CFTR variants. The safety profile was consistent with that previously described for ETI.",
+      "abstract_sha256": "41eca0e831093679c3b7516405887e4577107152f533375864233536d8e5c2f8",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 131,
+          "text": "Introduction Cystic fibrosis transmembrane conductance regulator (CFTR) modulators have transformed cystic fibrosis (CF) treatment.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 132,
+          "end": 306,
+          "text": "Elexacaftor/tezacaftor/ivacaftor (ETI) is approved for patients with F508del, but individuals with rare mutations or uncharacterized genotypes often lack therapeutic options.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 307,
+          "end": 530,
+          "text": "We evaluated ETI efficacy over 12 months in this population at a time when CFTR modulator therapy was not approved for use in these mutations, although some variants have since been included in updated clinical indications.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 531,
+          "end": 681,
+          "text": "Material and methods Prospective multicenter real-world study including 13 patients from 6 Spanish CF units treated under a compassionate use program.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 682,
+          "end": 824,
+          "text": "Inclusion criteria were age ≥12 years, rare CFTR mutations or inconclusive sweat test with single F508del mutation, and advanced lung disease.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 825,
+          "end": 904,
+          "text": "ETI was administered at standard doses with quarterly follow-up over 12 months.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 905,
+          "end": 1091,
+          "text": "Outcomes included percent predicted forced expiratory volume in 1 s (ppFEV1), sweat chloride (SWCl), exacerbations, sputum microbiology, body mass index (BMI), and concomitant therapies.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1092,
+          "end": 1241,
+          "text": "Results Mean age was 34 years; 53.8% were female; baseline ppFEV1 was 42.3% and SWCl 92.5 mmol/l; 61.5% had chronic Pseudomonas aeruginosa infection.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1242,
+          "end": 1408,
+          "text": "After 12 months, SWCl decreased in most patients except those carrying N1303K. ppFEV1 improved by 13% (95% CI, 5.5-32), with fewer exacerbations and hospitalizations.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1409,
+          "end": 1459,
+          "text": "Pathogen prevalence decreased from 84.6% to 53.8%.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1460,
+          "end": 1560,
+          "text": "Antibiotic and inhaled therapy use decreased, while BMI increased and respiratory symptoms improved.",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1561,
+          "end": 1677,
+          "text": "Conclusion ETI therapy in CF patients with rare mutations showed clinical, functional, and microbiological benefits.",
+          "hazard_codes": []
+        },
+        {
+          "index": 13,
+          "start": 1678,
+          "end": 1816,
+          "text": "These findings support the potential benefit of ETI in selected patients with severe disease carrying previously ineligible CFTR variants.",
+          "hazard_codes": []
+        },
+        {
+          "index": 14,
+          "start": 1817,
+          "end": 1890,
+          "text": "The safety profile was consistent with that previously described for ETI.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "39836862",
+      "pmcid": null,
+      "doi": null,
+      "title": "Vanzacaftor, Tezacaftor and Deutivacaftor",
+      "journal": "PubMed",
+      "pub_year": 2006,
+      "is_open_access": true,
+      "abstract_text": "No information is available on milk or infant serum levels of vanzacaftor or deutivacaftor. Information from mother-infant pairs with elexacaftor, ivacaftor and tezacaftor indicates that tezacaftor has low levels in milk and infant serum. Deutivacaftor is a deuterated form of ivacaftor that has slower clearance, a longer half-life and greater maternal exposure. An international survey of cystic fibrosis (CF) centers found no adverse effects in breastfed infants of mothers taking these drugs and a task force respiratory experts from Europe, Australia and New Zealand found that these drugs are probably safe during breastfeeding.[1] Infants exposed to CFTR modulators through breastmilk should have periodic liver function testing and an examination by an ophthalmologist for cataracts. Because CFTR modulators can mask cystic fibrosis in breastfed infants, testing of breastfed infants for CF should be performed. Detailed monitoring recommendations have been published.[2]",
+      "abstract_sha256": "a7d013b38eae203671fe39bba414370439995e3d81101ccd3b205d7094e05ea8",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 91,
+          "text": "No information is available on milk or infant serum levels of vanzacaftor or deutivacaftor.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 92,
+          "end": 238,
+          "text": "Information from mother-infant pairs with elexacaftor, ivacaftor and tezacaftor indicates that tezacaftor has low levels in milk and infant serum.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 239,
+          "end": 363,
+          "text": "Deutivacaftor is a deuterated form of ivacaftor that has slower clearance, a longer half-life and greater maternal exposure.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 364,
+          "end": 791,
+          "text": "An international survey of cystic fibrosis (CF) centers found no adverse effects in breastfed infants of mothers taking these drugs and a task force respiratory experts from Europe, Australia and New Zealand found that these drugs are probably safe during breastfeeding.[1] Infants exposed to CFTR modulators through breastmilk should have periodic liver function testing and an examination by an ophthalmologist for cataracts.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 792,
+          "end": 919,
+          "text": "Because CFTR modulators can mask cystic fibrosis in breastfed infants, testing of breastfed infants for CF should be performed.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 920,
+          "end": 979,
+          "text": "Detailed monitoring recommendations have been published.[2]",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "43030499",
+      "pmcid": "PMC13764471",
+      "doi": "10.3390/jcm15218356",
+      "title": "Plethysmography as a Complementary Tool for Monitoring Response to CFTR Modulator Therapy in Children with Cystic Fibrosis: A Real-World Study.",
+      "journal": "Journal of clinical medicine",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Background : Sensitive tools for monitoring response to cystic fibrosis transmembrane conductance regulator (CFTR) modulator therapy remain needed in children with cystic fibrosis (CF). Plethysmography may provide complementary information to spirometry and multiple-breath nitrogen washout (MBNW). Aim: To characterize longitudinal changes in plethysmographic parameters before and during CFTR modulator therapy in children and adolescents with CF, using spirometry and MBNW as complementary physiological assessments. Methods : This retrospective observational study included 67 children with CF. Forty-nine patients received elexacaftor/tezacaftor/ivacaftor (ETI) and 18 received tezacaftor/ivacaftor (TI). Spirometry, plethysmography, and MBNW were performed at baseline and at follow-up, typically 12 months after treatment initiation, but no later than 24 months. Health-related quality of life was assessed using the Cystic Fibrosis Questionnaire-Revised (CFQ-R) in 42 ETI-treated patients with complete paired data. Pulmonary exacerbations requiring intravenous antibiotic treatment were also analyzed. Results : During ETI treatment, significant within-group changes were observed in forced expiratory volume in 1 s (FEV1), forced vital capacity (FVC), lung clearance index (LCI 2.5 ), airway resistance, total lung capacity (TLC), and the residual volume-to-total lung capacity ratio (RV/TLC). Improvements in selected CFQ-R domains and a reduction in pulmonary exacerbations requiring intravenous antibiotics were also observed in the ETI group, although the between-group difference in exacerbation changes was not statistically significant. Conclusions: Plethysmography, particularly airway resistance and RV/TLC, may provide complementary information to spirometry and MBNW when monitoring pulmonary function changes during CFTR modulator therapy in pediatric CF.",
+      "abstract_sha256": "563af728ce6f705fd3a37f5421326910e9d1625f8494605e6fff795490ef0e99",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 185,
+          "text": "Background : Sensitive tools for monitoring response to cystic fibrosis transmembrane conductance regulator (CFTR) modulator therapy remain needed in children with cystic fibrosis (CF).",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 186,
+          "end": 298,
+          "text": "Plethysmography may provide complementary information to spirometry and multiple-breath nitrogen washout (MBNW).",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 299,
+          "end": 519,
+          "text": "Aim: To characterize longitudinal changes in plethysmographic parameters before and during CFTR modulator therapy in children and adolescents with CF, using spirometry and MBNW as complementary physiological assessments.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 520,
+          "end": 598,
+          "text": "Methods : This retrospective observational study included 67 children with CF.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 599,
+          "end": 709,
+          "text": "Forty-nine patients received elexacaftor/tezacaftor/ivacaftor (ETI) and 18 received tezacaftor/ivacaftor (TI).",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 710,
+          "end": 869,
+          "text": "Spirometry, plethysmography, and MBNW were performed at baseline and at follow-up, typically 12 months after treatment initiation, but no later than 24 months.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 870,
+          "end": 1023,
+          "text": "Health-related quality of life was assessed using the Cystic Fibrosis Questionnaire-Revised (CFQ-R) in 42 ETI-treated patients with complete paired data.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1024,
+          "end": 1110,
+          "text": "Pulmonary exacerbations requiring intravenous antibiotic treatment were also analyzed.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1111,
+          "end": 1403,
+          "text": "Results : During ETI treatment, significant within-group changes were observed in forced expiratory volume in 1 s (FEV1), forced vital capacity (FVC), lung clearance index (LCI 2.5 ), airway resistance, total lung capacity (TLC), and the residual volume-to-total lung capacity ratio (RV/TLC).",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1404,
+          "end": 1653,
+          "text": "Improvements in selected CFQ-R domains and a reduction in pulmonary exacerbations requiring intravenous antibiotics were also observed in the ETI group, although the between-group difference in exacerbation changes was not statistically significant.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1654,
+          "end": 1877,
+          "text": "Conclusions: Plethysmography, particularly airway resistance and RV/TLC, may provide complementary information to spirometry and MBNW when monitoring pulmonary function changes during CFTR modulator therapy in pediatric CF.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "40943949",
+      "pmcid": "PMC12429638",
+      "doi": "10.3390/jcm14176188",
+      "title": "Comparison of the Effect of CFTR Modulators <i>elexacaftor</i>/<i>tezacaftor</i>/<i>ivacaftor</i> and <i>lumacaftor</i>/<i>ivacaftor</i> via Serum Human Epididymis Protein 4 Concentration in <i>p.Phe508del-CFTR</i> Homozygous Cystic Fibrosis Patients.",
+      "journal": "Journal of clinical medicine",
+      "pub_year": 2025,
+      "is_open_access": true,
+      "abstract_text": "Elevated human epididymis protein 4 (HE4) levels decreased in patients with CF (pwCF) in response to CFTR-specific drugs and negatively correlated with FEV1% predicted values (ppFEV1). Objectives: Although elexacaftor / tezacaftor / ivacaftor (ETI, Kaftrio ® ) demonstrates more substantial effectiveness than lumacaftor / ivacaftor (LUM/IVA, Orkambi ® ) in pwCF, plasma biomarkers have not been used to compare treatment efficacy. Hence, our aim was to correlate the change in HE4 levels and the clinical effects of these CFTR modulators (CFTRm). Methods: Serum HE4 concentrations were measured in a total of 123 pwCF homozygous for the p.Phe508del-CFTR variant before treatment and 1-6 months after either ETI or LUM/IVA administration. A correlation between serum HE4 and ppFEV1 was assessed using the Spearman test. HE4 protein levels were also analyzed in the supernatants of p.Phe508del-CFTR CFBE 41o- cells before and after treatment with these CFTRm, and their direct effect on CFTR function was monitored by the whole-cell patch-clamp technique. Results: Serum HE4 levels were reduced below baseline after 3 months of either ETI or LUM/IVA (mean delta HE4: -38.5 vs. -18.5 pmol/L, respectively) when the mean change of ppFEV1 was 13.6 vs. 1.6% and remained decreased up to 6 months. A significant inverse correlation between HE4 and ppFEV1 was observed in both study cohorts (r = -0.537 and r = -0.575, respectively; p p.Phe508del-CFTR was more pronounced by ETI than LUM/IVA in CFBE cells, showing a larger improvement in p.Phe508del-CFTR function and reductions in HE4 levels at 24 h. Conclusions: Serum HE4 negatively correlates with lung function improvement and monitors better drug efficacy in pwCF under ETI than LUM/IVA.",
+      "abstract_sha256": "a10b45e7e172542c8d04589e6f0430c717bd1ab33dbc9d4f074e11e857209ad1",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 184,
+          "text": "Elevated human epididymis protein 4 (HE4) levels decreased in patients with CF (pwCF) in response to CFTR-specific drugs and negatively correlated with FEV1% predicted values (ppFEV1).",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 185,
+          "end": 431,
+          "text": "Objectives: Although elexacaftor / tezacaftor / ivacaftor (ETI, Kaftrio ® ) demonstrates more substantial effectiveness than lumacaftor / ivacaftor (LUM/IVA, Orkambi ® ) in pwCF, plasma biomarkers have not been used to compare treatment efficacy.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 432,
+          "end": 547,
+          "text": "Hence, our aim was to correlate the change in HE4 levels and the clinical effects of these CFTR modulators (CFTRm).",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 548,
+          "end": 738,
+          "text": "Methods: Serum HE4 concentrations were measured in a total of 123 pwCF homozygous for the p.Phe508del-CFTR variant before treatment and 1-6 months after either ETI or LUM/IVA administration.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 739,
+          "end": 819,
+          "text": "A correlation between serum HE4 and ppFEV1 was assessed using the Spearman test.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 820,
+          "end": 1054,
+          "text": "HE4 protein levels were also analyzed in the supernatants of p.Phe508del-CFTR CFBE 41o- cells before and after treatment with these CFTRm, and their direct effect on CFTR function was monitored by the whole-cell patch-clamp technique.",
+          "hazard_codes": [
+            "line_end_hyphenation"
+          ]
+        },
+        {
+          "index": 7,
+          "start": 1055,
+          "end": 1291,
+          "text": "Results: Serum HE4 levels were reduced below baseline after 3 months of either ETI or LUM/IVA (mean delta HE4: -38.5 vs. -18.5 pmol/L, respectively) when the mean change of ppFEV1 was 13.6 vs. 1.6% and remained decreased up to 6 months.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1292,
+          "end": 1595,
+          "text": "A significant inverse correlation between HE4 and ppFEV1 was observed in both study cohorts (r = -0.537 and r = -0.575, respectively; p p.Phe508del-CFTR was more pronounced by ETI than LUM/IVA in CFBE cells, showing a larger improvement in p.Phe508del-CFTR function and reductions in HE4 levels at 24 h.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1596,
+          "end": 1737,
+          "text": "Conclusions: Serum HE4 negatively correlates with lung function improvement and monitors better drug efficacy in pwCF under ETI than LUM/IVA.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "41235117",
+      "pmcid": "PMC12605165",
+      "doi": "10.3389/fphar.2025.1661417",
+      "title": "Beyond Trikafta: new models to assess tissue dependent rescue of N1303K-CFTR.",
+      "journal": "Frontiers in pharmacology",
+      "pub_year": 2025,
+      "is_open_access": true,
+      "abstract_text": "Rationale Respiratory status of people with Cystic Fibrosis (pwCF) carrying N1303K is improved by Elexacaftor/Tezacaftor/Ivacaftor (ETI) but, contrary to other mutations, the impact on sweat test results is limited. Methods To explore this discrepancy, we implemented new sweat gland and respiratory cell lines stably expressing Wild type (WT)-, F508del- and N1303K-CFTR. CFTR dependent chloride (Cl - ) and bicarbonate (HCO 3 -) transport was measured by short circuit current in these new models and in primary Human Nasal Epithelial Cells (HNECs). CFTR expression was evaluated by Western blot. Results In the airway and the sweat gland cells expressing F508del-CFTR, ETI induced maturation of CFTR and increased Cl - transport. In the respiratory cell lines and HNECs, N1303K-CFTR generated both immature and mature forms of CFTR. Correction by ETI increased CFTR amounts without promoting its maturation and improved Cl - secretion. N1303K-CFTR channel activity was markedly increased by co-potentiation of IVA with Apigenin. In the sweat gland, N1303K-CFTR was expressed as a globally misfolded protein, non-rescuable by ETI. API treatment to 2 patients improved FEV1 without lowering sweat Cl- content. Conclusion N1303K-CFTR shows tissue specific correction and suboptimal response to ETI which can be improved by API.",
+      "abstract_sha256": "9cf60ef99cf89a32ebe60e82414add11e26780232d66a56f5378e968e93dca1b",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 215,
+          "text": "Rationale Respiratory status of people with Cystic Fibrosis (pwCF) carrying N1303K is improved by Elexacaftor/Tezacaftor/Ivacaftor (ETI) but, contrary to other mutations, the impact on sweat test results is limited.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 216,
+          "end": 371,
+          "text": "Methods To explore this discrepancy, we implemented new sweat gland and respiratory cell lines stably expressing Wild type (WT)-, F508del- and N1303K-CFTR.",
+          "hazard_codes": [
+            "line_end_hyphenation"
+          ]
+        },
+        {
+          "index": 3,
+          "start": 372,
+          "end": 550,
+          "text": "CFTR dependent chloride (Cl - ) and bicarbonate (HCO 3 -) transport was measured by short circuit current in these new models and in primary Human Nasal Epithelial Cells (HNECs).",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 551,
+          "end": 597,
+          "text": "CFTR expression was evaluated by Western blot.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 598,
+          "end": 731,
+          "text": "Results In the airway and the sweat gland cells expressing F508del-CFTR, ETI induced maturation of CFTR and increased Cl - transport.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 732,
+          "end": 834,
+          "text": "In the respiratory cell lines and HNECs, N1303K-CFTR generated both immature and mature forms of CFTR.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 835,
+          "end": 937,
+          "text": "Correction by ETI increased CFTR amounts without promoting its maturation and improved Cl - secretion.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 938,
+          "end": 1030,
+          "text": "N1303K-CFTR channel activity was markedly increased by co-potentiation of IVA with Apigenin.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1031,
+          "end": 1131,
+          "text": "In the sweat gland, N1303K-CFTR was expressed as a globally misfolded protein, non-rescuable by ETI.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1132,
+          "end": 1209,
+          "text": "API treatment to 2 patients improved FEV1 without lowering sweat Cl- content.",
+          "hazard_codes": [
+            "line_end_hyphenation"
+          ]
+        },
+        {
+          "index": 11,
+          "start": 1210,
+          "end": 1326,
+          "text": "Conclusion N1303K-CFTR shows tissue specific correction and suboptimal response to ETI which can be improved by API.",
+          "hazard_codes": []
+        }
+      ]
+    }
+  ],
+  "pack_sha256": "763dd0a0079410068f6b8bbc5ef02b95544d88dbfb3faff33c0647e4276f0aa4"
+}

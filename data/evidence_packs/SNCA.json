@@ -1,0 +1,681 @@
+{
+  "symbol": "SNCA",
+  "approved_name": "synuclein alpha",
+  "ensembl_id": "ENSG00000145335",
+  "uniprot_id": "P37840",
+  "therapeutic_area": "Neurodegeneration",
+  "primary_disease_id": "MONDO_0005180",
+  "primary_disease_name": "Parkinson disease",
+  "clinical_context": "Evaluate alpha-synuclein (SNCA) immunotherapy or knockdown for disease modification in early Parkinson disease.",
+  "opentargets": {
+    "overall_association_score": 0.7581,
+    "genetic_association_score": 0.9338,
+    "datatype_scores": {
+      "rna_expression": 0.0356,
+      "clinical": 0.4906,
+      "genetic_literature": 0.7836,
+      "literature": 0.9974,
+      "genetic_association": 0.9338
+    },
+    "top_associated_diseases": [
+      {
+        "disease_id": "MONDO_0008199",
+        "disease_name": "late-onset Parkinson disease",
+        "score": 0.7894
+      },
+      {
+        "disease_id": "MONDO_0017279",
+        "disease_name": "young-onset Parkinson disease",
+        "score": 0.7729
+      },
+      {
+        "disease_id": "MONDO_0005180",
+        "disease_name": "Parkinson disease",
+        "score": 0.7581
+      },
+      {
+        "disease_id": "MONDO_0007488",
+        "disease_name": "Lewy body dementia",
+        "score": 0.7416
+      },
+      {
+        "disease_id": "MONDO_0019438",
+        "disease_name": "AL amyloidosis",
+        "score": 0.4631
+      }
+    ],
+    "tractability": {
+      "small_molecule": true,
+      "antibody": true,
+      "protac": true,
+      "other_modalities": false,
+      "active_labels": [
+        "SM:Structure with Ligand",
+        "SM:High-Quality Ligand",
+        "SM:Druggable Family",
+        "AB:Advanced Clinical",
+        "AB:UniProt loc high conf",
+        "AB:GO CC high conf",
+        "PR:Literature",
+        "PR:UniProt Ubiquitination",
+        "PR:Database Ubiquitination",
+        "PR:Half-life Data",
+        "PR:Small Molecule Binder"
+      ]
+    },
+    "safety_liabilities": [],
+    "drug_warnings": [],
+    "has_safety_signal": true,
+    "known_drugs_count": 2,
+    "max_clinical_phase": 3,
+    "raw_opentargets_max_phase": 3,
+    "clinical_candidates": [
+      {
+        "drug_name": "PRASINEZUMAB",
+        "chembl_id": "CHEMBL4298077",
+        "drug_type": "Antibody",
+        "max_stage": "PHASE_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": []
+      },
+      {
+        "drug_name": "CINPANEMAB",
+        "chembl_id": "CHEMBL3833330",
+        "drug_type": "Antibody",
+        "max_stage": "PHASE_2",
+        "phase_num": 2,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "SPARK did not meet it's primary outcome measure for year 1 and failed to meet secondary outcome measures resulting in the development of BIIB054 (cinpanemab) for Parkinson's diseas"
+          },
+          {
+            "stage": "PHASE_1",
+            "status": "TERMINATED",
+            "categories": [
+              "Another_Study",
+              "Negative"
+            ],
+            "why_stopped": "Affiliated study NCT03318523 did not meet its primary outcome measure of change from baseline measured by Movement Disorder Society-Unified Parkinson's Disease Rating Scale (MDS-UP"
+          }
+        ]
+      }
+    ],
+    "clinical_trials": [],
+    "source_sha256": "909cc3a5521af92874d5993b4dd7230d99526e5674ec9bd41724762ce53ec398"
+  },
+  "gnomad": {
+    "pli": 0.4804,
+    "loeuf": 0.7149,
+    "missense_z": 0.9591,
+    "oe_lof": 0.3806,
+    "constraint_source": "gnomAD_v4",
+    "high_lof_intolerance": false,
+    "source_sha256": "224bada00a032d9a6a111af49e29598c12cbf8564ce6aea36ba2cc311a30f8a3"
+  },
+  "expression": {
+    "rna_tissue_specificity": "Group enriched",
+    "rna_tissue_distribution": "Detected in all",
+    "protein_classes": [
+      "Disease related genes",
+      "Human disease related genes",
+      "Plasma proteins",
+      "Potential drug targets",
+      "Predicted intracellular proteins",
+      "Transporters"
+    ],
+    "subcellular_locations": [
+      "Cytosol"
+    ],
+    "vital_organ_tpm": {
+      "bone_marrow_blood": 257.8,
+      "brain": 263.1,
+      "liver": 0.16,
+      "small_intestine": 2.09,
+      "kidney": 1.58,
+      "heart": 1.41,
+      "lung": 4.13
+    },
+    "vital_organ_proteomics": {
+      "heart": 64113.83,
+      "brain": 2283367.33,
+      "lung": 241964.89,
+      "bone_marrow_blood": 304330.34,
+      "liver": 35605.2,
+      "kidney": 41771.45
+    },
+    "vital_organ_red_flags": [
+      "high_brain_rna_tpm:263.1",
+      "high_bone_marrow_blood_rna_tpm:257.8"
+    ],
+    "source_sha256": "942e025c5761d52889c51645cc64b5ad0e74467aaaeb20a16d552c1a4c677380"
+  },
+  "mechanism": {
+    "function_summary": "Neuronal protein that plays several roles in synaptic activity such as regulation of synaptic vesicle trafficking and subsequent neurotransmitter release (PubMed:20798282, PubMed:26442590, PubMed:28288128, PubMed:30404828). Participates as a monomer in synaptic vesicle exocytosis by enhancing vesicle priming, fusion and dilation of exocytotic fusion pores (PubMed:28288128, PubMed:30404828). Mechanistically, acts by increasing local Ca(2+) release from microdomains which is essential for the enhancement of ATP-induced exocytosis (PubMed:30404828). Also acts as a molecular chaperone in its multimeric membrane-bound state, assisting in the foldi",
+    "reactome_pathways": [
+      {
+        "pathway_id": "R-HSA-977225",
+        "name": "Amyloid fiber formation",
+        "top_level": "Metabolism of proteins"
+      },
+      {
+        "pathway_id": "R-HSA-9833482",
+        "name": "PKR-mediated signaling",
+        "top_level": "Immune System"
+      }
+    ],
+    "string_interactors": [
+      {
+        "partner_symbol": "APOE",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "SNCAIP",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "SLC6A3",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "APP",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "HSPA4",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "MAPT",
+        "score": 0.999
+      }
+    ],
+    "source_sha256": "6c3620e5f6b7a7c697a91ed1b63f70a923df1c0e23ed1d2b9249930daf6ebc57"
+  },
+  "literature": [
+    {
+      "pmid": "42459575",
+      "pmcid": "PMC13369562",
+      "doi": "10.1177/17562864261465665",
+      "title": "The conundrum of alpha-synuclein antibody failures in Parkinson's disease: a narrative review of mechanisms and alternative metabolic hypotheses.",
+      "journal": "Therapeutic advances in neurological disorders",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Parkinson's disease (PD) remains the second most common neurodegenerative disorder globally, yet disease-modifying therapies remain elusive. The past decade of therapeutic development has been dominated by the hypothesis that alpha-synuclein aggregates spread in a prion-like manner. This catalysed the development of immunotherapy approaches targeting extracellular alpha-synuclein. However, high-profile Phase II and III clinical trials, such as those for cinpanemab and prasinezumab, failed to demonstrate clinical efficacy. This narrative review evaluates alpha-synuclein-targeted immunotherapies, their mechanistic rationale, the underlying reasons for recent clinical trial failures and to propose alternative metabolic frameworks. A literature search of peer-reviewed articles published up to 10 December 2025 was performed using the PubMed database to evaluate immunotherapies, mechanistic models and trial failures in PD. The prevailing 'prion-like' spread hypothesis may be overemphasised in the context of human disease. We propose the 'Single-Neuron Degeneration Hypothesis', suggesting that PD pathology is primarily driven by intracellular autotoxicity - specifically involving the dopamine metabolite aminochrome, mitochondrial dysfunction and oxidative stress - occurring independently within each dopaminergic neuron. Multifactorial contributors to trial failure include the inadequacy of preclinical models such as MPTP, the insensitivity of the MDS-UPDRS, diagnostic heterogeneity and the statistical reality of neuronal loss rates. Future therapeutic strategies must integrate intracellular neuroprotection alongside extracellular clearance approaches, with significantly earlier intervention.",
+      "abstract_sha256": "a271cd374204209aa8819120411c5f4c0f7cb65409cbcb56d2abb287a8bffc79",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 140,
+          "text": "Parkinson's disease (PD) remains the second most common neurodegenerative disorder globally, yet disease-modifying therapies remain elusive.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 141,
+          "end": 283,
+          "text": "The past decade of therapeutic development has been dominated by the hypothesis that alpha-synuclein aggregates spread in a prion-like manner.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 284,
+          "end": 383,
+          "text": "This catalysed the development of immunotherapy approaches targeting extracellular alpha-synuclein.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 384,
+          "end": 527,
+          "text": "However, high-profile Phase II and III clinical trials, such as those for cinpanemab and prasinezumab, failed to demonstrate clinical efficacy.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 528,
+          "end": 737,
+          "text": "This narrative review evaluates alpha-synuclein-targeted immunotherapies, their mechanistic rationale, the underlying reasons for recent clinical trial failures and to propose alternative metabolic frameworks.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 738,
+          "end": 930,
+          "text": "A literature search of peer-reviewed articles published up to 10 December 2025 was performed using the PubMed database to evaluate immunotherapies, mechanistic models and trial failures in PD.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 931,
+          "end": 1031,
+          "text": "The prevailing 'prion-like' spread hypothesis may be overemphasised in the context of human disease.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1032,
+          "end": 1334,
+          "text": "We propose the 'Single-Neuron Degeneration Hypothesis', suggesting that PD pathology is primarily driven by intracellular autotoxicity - specifically involving the dopamine metabolite aminochrome, mitochondrial dysfunction and oxidative stress - occurring independently within each dopaminergic neuron.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1335,
+          "end": 1551,
+          "text": "Multifactorial contributors to trial failure include the inadequacy of preclinical models such as MPTP, the insensitivity of the MDS-UPDRS, diagnostic heterogeneity and the statistical reality of neuronal loss rates.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1552,
+          "end": 1713,
+          "text": "Future therapeutic strategies must integrate intracellular neuroprotection alongside extracellular clearance approaches, with significantly earlier intervention.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "41703390",
+      "pmcid": "PMC12988910",
+      "doi": "10.1007/s40263-026-01275-y",
+      "title": "Pathological Protein Targets in Parkinson's Disease: Progress Towards the Development of Disease-Modifying Therapies.",
+      "journal": "CNS drugs",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Parkinson's disease (PD) is a common neurodegenerative movement disorder that currently has no disease-modifying therapies. Over the past two decades, there has been a substantial acceleration in the knowledge of how genetics underlies PD risk. This has given rise to pathological protein targets that can be therapeutically targeted. In particular, there is compelling evidence for developing therapeutic strategies targeting alpha-synuclein, leucine-rich repeat kinase 2 (LRRK2) and glucocerebrosidase (GCase). These proteins are implicated in lysosomal function and may contribute to the accumulation of the hallmark pathological forms of alpha-synuclein that define PD. This review highlights current progress on PD therapies targeting these proteins as they attempt to make their way through the clinical trial pipeline, with unique and distinctive approaches being used for each target. Progress is being made in both immunotherapy and small molecule approaches to reduce aggregated forms of alpha-synuclein in the brain, with the aim to stop the propagation of disease. Pathogenic mutations in LRRK2 result in overactivation of the enzyme's catalytic kinase activity, and consequently kinase inhibitors that aim to reduce LRRK2 activity are in late phase clinical trials. In contrast, PD-associated mutations in GCase generally result in impaired lysosomal GCase activity, and thus small molecule chaperones and allosteric activators of GCase are in advanced development and clinical trials. Although these approaches seem to be generally tolerated by participants in phase I studies, challenges remain in progressing these promising therapies through phase II and beyond.",
+      "abstract_sha256": "37cba5f15551a22e17060c080dd64def6de04b77bd29a1ba09bc0711d125c10d",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 123,
+          "text": "Parkinson's disease (PD) is a common neurodegenerative movement disorder that currently has no disease-modifying therapies.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 124,
+          "end": 244,
+          "text": "Over the past two decades, there has been a substantial acceleration in the knowledge of how genetics underlies PD risk.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 245,
+          "end": 334,
+          "text": "This has given rise to pathological protein targets that can be therapeutically targeted.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 335,
+          "end": 512,
+          "text": "In particular, there is compelling evidence for developing therapeutic strategies targeting alpha-synuclein, leucine-rich repeat kinase 2 (LRRK2) and glucocerebrosidase (GCase).",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 513,
+          "end": 673,
+          "text": "These proteins are implicated in lysosomal function and may contribute to the accumulation of the hallmark pathological forms of alpha-synuclein that define PD.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 674,
+          "end": 892,
+          "text": "This review highlights current progress on PD therapies targeting these proteins as they attempt to make their way through the clinical trial pipeline, with unique and distinctive approaches being used for each target.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 893,
+          "end": 1076,
+          "text": "Progress is being made in both immunotherapy and small molecule approaches to reduce aggregated forms of alpha-synuclein in the brain, with the aim to stop the propagation of disease.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1077,
+          "end": 1278,
+          "text": "Pathogenic mutations in LRRK2 result in overactivation of the enzyme's catalytic kinase activity, and consequently kinase inhibitors that aim to reduce LRRK2 activity are in late phase clinical trials.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1279,
+          "end": 1498,
+          "text": "In contrast, PD-associated mutations in GCase generally result in impaired lysosomal GCase activity, and thus small molecule chaperones and allosteric activators of GCase are in advanced development and clinical trials.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1499,
+          "end": 1679,
+          "text": "Although these approaches seem to be generally tolerated by participants in phase I studies, challenges remain in progressing these promising therapies through phase II and beyond.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42104724",
+      "pmcid": "PMC13339527",
+      "doi": "10.1002/cpt.70315",
+      "title": "A Systematic Review on Disease-Modifying Therapies in Parkinsonian Disorders.",
+      "journal": "Clinical pharmacology and therapeutics",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Parkinsonian disorders, including Parkinson's disease, Lewy body dementia, multiple system atrophy, and progressive supranuclear palsy, are progressive neurodegenerative conditions with no treatment options to slow disease progression. This systematic review provides an overview of evidence of disease-modifying therapies that have been evaluated in clinical studies across these disorders, based on a comprehensive literature search up to May 2025. Eligible studies included clinical trials investigating pharmacological interventions aimed at slowing disease progression. Most clinical development has focused on Parkinson's disease, with limited progress in other Parkinsonian disorders. Therapies targeting alpha-synuclein, such as monoclonal antibodies and small molecules, have shown target engagement but limited clinical efficacy. Glucocerebrosidase-enhancing agents, particularly ambroxol, demonstrated promising biomarker and clinical signals in early-phase trials. Glucagon-like peptide-1 receptor agonists and kinase inhibitors have yielded mixed results, with some agents progressing to phase 3 trials. Neurotrophic factors, cell survival and neuroprotective therapies, stem cell therapies, and anti-inflammatory agents remain largely investigational, with limited evidence of efficacy. Repurposed drugs, including memantine and riluzole, have shown preliminary signals of benefit, though confirmatory trials are lacking. Despite substantial research efforts, no disease-modifying therapy has been approved for any Parkinsonian disorder. The heterogeneity of disease mechanisms and the limitations of current clinical endpoints, such as the Unified Parkinson's Disease Rating Scale, underscore the need for biomarker-driven approaches and stratified trial designs. Future success will likely depend on improved patient selection, mechanistic targeting, and the integration of fluid and imaging biomarkers to demonstrate disease modification.",
+      "abstract_sha256": "9f243ac9a523b50f1caf558b9b4a29b2ecd341c12d19476cce3610bb5d576168",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 235,
+          "text": "Parkinsonian disorders, including Parkinson's disease, Lewy body dementia, multiple system atrophy, and progressive supranuclear palsy, are progressive neurodegenerative conditions with no treatment options to slow disease progression.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 236,
+          "end": 450,
+          "text": "This systematic review provides an overview of evidence of disease-modifying therapies that have been evaluated in clinical studies across these disorders, based on a comprehensive literature search up to May 2025.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 451,
+          "end": 574,
+          "text": "Eligible studies included clinical trials investigating pharmacological interventions aimed at slowing disease progression.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 575,
+          "end": 691,
+          "text": "Most clinical development has focused on Parkinson's disease, with limited progress in other Parkinsonian disorders.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 692,
+          "end": 839,
+          "text": "Therapies targeting alpha-synuclein, such as monoclonal antibodies and small molecules, have shown target engagement but limited clinical efficacy.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 840,
+          "end": 976,
+          "text": "Glucocerebrosidase-enhancing agents, particularly ambroxol, demonstrated promising biomarker and clinical signals in early-phase trials.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 977,
+          "end": 1116,
+          "text": "Glucagon-like peptide-1 receptor agonists and kinase inhibitors have yielded mixed results, with some agents progressing to phase 3 trials.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1117,
+          "end": 1300,
+          "text": "Neurotrophic factors, cell survival and neuroprotective therapies, stem cell therapies, and anti-inflammatory agents remain largely investigational, with limited evidence of efficacy.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1301,
+          "end": 1435,
+          "text": "Repurposed drugs, including memantine and riluzole, have shown preliminary signals of benefit, though confirmatory trials are lacking.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1436,
+          "end": 1551,
+          "text": "Despite substantial research efforts, no disease-modifying therapy has been approved for any Parkinsonian disorder.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1552,
+          "end": 1778,
+          "text": "The heterogeneity of disease mechanisms and the limitations of current clinical endpoints, such as the Unified Parkinson's Disease Rating Scale, underscore the need for biomarker-driven approaches and stratified trial designs.",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1779,
+          "end": 1955,
+          "text": "Future success will likely depend on improved patient selection, mechanistic targeting, and the integration of fluid and imaging biomarkers to demonstrate disease modification.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42083315",
+      "pmcid": "PMC13502014",
+      "doi": "10.1080/15548627.2026.2669458",
+      "title": "PRKN/parkin-mediated control of SNCA (synuclein alpha) and chaperone-mediated autophagy are defective in cellular, mice models and Parkinson disease-affected brains.",
+      "journal": "Autophagy",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Pathological accumulation of toxic SNCA species and loss of E3-ligase function of PRKN are two key features observed in Parkinson disease (PD). Here, we established the contribution of an E3-ligase-independent transcriptional function of PRKN in SNCA regulation. PRKN depletion decreased SNCA and GBA1 (glucosylceramidase beta 1) mRNA levels and reduced CMA-driven degradation of SNCA, thereby triggering the accumulation of its phosphorylated aggregation-prone toxic species. We established that PRKN controls the CMA player LAMP2A but not HSPA8/HSC70 in isolated lysosomal fractions prepared from human neuronal and mouse fibroblastic cells. Further, we showed that PRKN-associated regulation of LAMP2 is isoform specific. We showed that PRKN-mediated control of SNCA, GBA1 and LAMP2A occurs in vivo and is impaired in the paraquat-treated PD mice model. We showed that the levels of phosphorylated SNCA and PRKN are correlated in sporadic PD human brain samples and that fibroblasts of patients carrying pathogenic PRKN mutations exhibit impaired CMA activity. Our study decrypts a new molecular mechanism linking three PD major therapeutic targets. It enriches the portfolio of transcriptional targets of PRKN and establishes PRKN as a novel CMA regulator. Further, it shows that PRKN controls both direct and indirect (GBA1-dependent) transcriptional regulation of SNCA . This novel molecular cascade opens potential new avenues in PD treatment. Abbreviations: ChIP: chromatin immunoprecipitation; CMA: chaperone-mediated autophagy; ΔPkPr: deleted PRKN -RE Snca promoter; GBA1: glucosylceramidase beta 1; HAP1: human haploid cell; GBA1 + : human haploid control cells; GBA - : human haploid invalidated for GBA1 cells; HSPA8/HSC70: heat shock protein family A (Hsp70) member 8; LAMP2A: lysosomal associated membrane protein 2A; MEF: mouse embryonic fibroblast; Prkn +/+ : MEF and mice Prkn control; prkn -/- : MEF and mice prkn knockout; PD: Parkinson disease; PQ: paraquat; PRKN: parkin RBR E3 ubiquitin protein ligase; PRKN -RE: PRKN responsive element; PRKN [SC] : PRKN control; PRKN [KD] : PRKN -depleted; SNCA: synuclein alpha; SNCA [M]: monomeric synuclein alpha; SNCA [O]: oligomeric synuclein alpha; SNCA p-S129: phosphorylated synuclein alpha, SPD: sporadic Parkinson disease; TF: transcription factor; TH: tyrosine hydroxylase; WTPr : wild-type Snca promoter.",
+      "abstract_sha256": "9a1fad9f8ce22d7f27cae3a82350e14e5ac14c9b006b55e0f164aee811ec5a8c",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 143,
+          "text": "Pathological accumulation of toxic SNCA species and loss of E3-ligase function of PRKN are two key features observed in Parkinson disease (PD).",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 144,
+          "end": 262,
+          "text": "Here, we established the contribution of an E3-ligase-independent transcriptional function of PRKN in SNCA regulation.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 263,
+          "end": 476,
+          "text": "PRKN depletion decreased SNCA and GBA1 (glucosylceramidase beta 1) mRNA levels and reduced CMA-driven degradation of SNCA, thereby triggering the accumulation of its phosphorylated aggregation-prone toxic species.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 477,
+          "end": 643,
+          "text": "We established that PRKN controls the CMA player LAMP2A but not HSPA8/HSC70 in isolated lysosomal fractions prepared from human neuronal and mouse fibroblastic cells.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 644,
+          "end": 724,
+          "text": "Further, we showed that PRKN-associated regulation of LAMP2 is isoform specific.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 725,
+          "end": 856,
+          "text": "We showed that PRKN-mediated control of SNCA, GBA1 and LAMP2A occurs in vivo and is impaired in the paraquat-treated PD mice model.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 857,
+          "end": 1063,
+          "text": "We showed that the levels of phosphorylated SNCA and PRKN are correlated in sporadic PD human brain samples and that fibroblasts of patients carrying pathogenic PRKN mutations exhibit impaired CMA activity.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1064,
+          "end": 1152,
+          "text": "Our study decrypts a new molecular mechanism linking three PD major therapeutic targets.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1153,
+          "end": 1260,
+          "text": "It enriches the portfolio of transcriptional targets of PRKN and establishes PRKN as a novel CMA regulator.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1261,
+          "end": 1376,
+          "text": "Further, it shows that PRKN controls both direct and indirect (GBA1-dependent) transcriptional regulation of SNCA .",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1377,
+          "end": 1450,
+          "text": "This novel molecular cascade opens potential new avenues in PD treatment.",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1451,
+          "end": 2374,
+          "text": "Abbreviations: ChIP: chromatin immunoprecipitation; CMA: chaperone-mediated autophagy; ΔPkPr: deleted PRKN -RE Snca promoter; GBA1: glucosylceramidase beta 1; HAP1: human haploid cell; GBA1 + : human haploid control cells; GBA - : human haploid invalidated for GBA1 cells; HSPA8/HSC70: heat shock protein family A (Hsp70) member 8; LAMP2A: lysosomal associated membrane protein 2A; MEF: mouse embryonic fibroblast; Prkn +/+ : MEF and mice Prkn control; prkn -/- : MEF and mice prkn knockout; PD: Parkinson disease; PQ: paraquat; PRKN: parkin RBR E3 ubiquitin protein ligase; PRKN -RE: PRKN responsive element; PRKN [SC] : PRKN control; PRKN [KD] : PRKN -depleted; SNCA: synuclein alpha; SNCA [M]: monomeric synuclein alpha; SNCA [O]: oligomeric synuclein alpha; SNCA p-S129: phosphorylated synuclein alpha, SPD: sporadic Parkinson disease; TF: transcription factor; TH: tyrosine hydroxylase; WTPr : wild-type Snca promoter.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "41235134",
+      "pmcid": "PMC12608047",
+      "doi": "10.1212/nxg.0000000000200327",
+      "title": "Parkinson Disease <i>SNCA</i> Risk Variants Are Associated With Higher Asymmetric Putamen Dopaminergic Dysfunction.",
+      "journal": "Neurology. Genetics",
+      "pub_year": 2025,
+      "is_open_access": true,
+      "abstract_text": "Objectives The aim of this study was to investigate the endophenotypic potential of striatal dopamine transporter (DAT) uptake in carriers of Parkinson disease (PD)-associated SNCA genetic risk variants. Methods We analyzed 381 patients with de novo PD from the Parkinson's Progression Markers Initiative (PPMI). The genotype of previously identified PD-related SNCA risk variants was extracted and used to compute an individual PD - specific SNCA genetic risk score (GRS). Striatal DAT uptake was quantified using 123 I-FP-CIT SPECT and assessed at baseline and 24-month follow-up. Mixed models were applied to explore the relationship between striatal 123 I-FP-CIT SPECT specific binding ratios (SBRs) and PD SNCA risk variants. Results No significant associations were observed between SNCA risk variants and the mean putamen or caudate 123 I-FP-CIT SPECT SBRs. However, a higher SNCA GRS was significantly associated with increased baseline putamen 123 I-FP-CIT SPECT SBR asymmetry index ( p p Discussion Our findings suggest that a more lateralized putaminal dopaminergic degeneration in early PD may represent a viable endophenotype in carriers of SNCA risk variants, emphasizing the relevant role of neuroimaging in PD subtyping and biomarker identification.",
+      "abstract_sha256": "b9a25af283a787265d961daad8b2c933715ad3b94a0f1fa69b8b4dc8898a4c5a",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 203,
+          "text": "Objectives The aim of this study was to investigate the endophenotypic potential of striatal dopamine transporter (DAT) uptake in carriers of Parkinson disease (PD)-associated SNCA genetic risk variants.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 204,
+          "end": 312,
+          "text": "Methods We analyzed 381 patients with de novo PD from the Parkinson's Progression Markers Initiative (PPMI).",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 313,
+          "end": 473,
+          "text": "The genotype of previously identified PD-related SNCA risk variants was extracted and used to compute an individual PD - specific SNCA genetic risk score (GRS).",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 474,
+          "end": 582,
+          "text": "Striatal DAT uptake was quantified using 123 I-FP-CIT SPECT and assessed at baseline and 24-month follow-up.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 583,
+          "end": 730,
+          "text": "Mixed models were applied to explore the relationship between striatal 123 I-FP-CIT SPECT specific binding ratios (SBRs) and PD SNCA risk variants.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 731,
+          "end": 864,
+          "text": "Results No significant associations were observed between SNCA risk variants and the mean putamen or caudate 123 I-FP-CIT SPECT SBRs.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 865,
+          "end": 1265,
+          "text": "However, a higher SNCA GRS was significantly associated with increased baseline putamen 123 I-FP-CIT SPECT SBR asymmetry index ( p p Discussion Our findings suggest that a more lateralized putaminal dopaminergic degeneration in early PD may represent a viable endophenotype in carriers of SNCA risk variants, emphasizing the relevant role of neuroimaging in PD subtyping and biomarker identification.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42897176",
+      "pmcid": "PMC13680355",
+      "doi": "10.1038/s41531-026-01458-w",
+      "title": "Machine learning image analysis predicts Parkinson disease genotype and mitochondrial lysosomal abnormalities in iPS neurons.",
+      "journal": "NPJ Parkinson's disease",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Mitochondrial and lysosomal dysfunction are central features of Parkinson's disease (PD) across major genetic forms including PRKN, SNCA, and LRRK2. We applied cell morphomics, a machine-learning-based framework combining high-content imaging with quantitative feature extraction, to analyse mitochondrial and lysosomal morphology at single-cell resolution in iPS cell-derived cortical neurons from PD patients and healthy controls (13 lines total). Supervised machine-learning models distinguished PD neurons from controls with high accuracy (AUC = 0.87) and reliably separated individual genotypes. Feature importance and attribution analysis revealed genotype-specific organelle biases in the relative contribution of mitochondrial and lysosomal features, with mitochondrial features dominating classification in PRKN neurons, balanced mitochondrial and lysosomal contributions in SNCA neurons, and a greater lysosomal contribution in LRRK2 neurons. Multi-class models retained strong performance, and findings were reproduced across two independent laboratories using different dyes and imaging conditions. These results demonstrate that morphomics provides a robust and scalable framework to quantify genotype-specific organelle abnormalities in PD neurons and supports its application for cellular stratification and biomarker discovery.",
+      "abstract_sha256": "9d41f64ab23560324bc624e1688fbc45bfe2ace41f339f2110249b403bf436fc",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 148,
+          "text": "Mitochondrial and lysosomal dysfunction are central features of Parkinson's disease (PD) across major genetic forms including PRKN, SNCA, and LRRK2.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 149,
+          "end": 449,
+          "text": "We applied cell morphomics, a machine-learning-based framework combining high-content imaging with quantitative feature extraction, to analyse mitochondrial and lysosomal morphology at single-cell resolution in iPS cell-derived cortical neurons from PD patients and healthy controls (13 lines total).",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 450,
+          "end": 600,
+          "text": "Supervised machine-learning models distinguished PD neurons from controls with high accuracy (AUC = 0.87) and reliably separated individual genotypes.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 601,
+          "end": 952,
+          "text": "Feature importance and attribution analysis revealed genotype-specific organelle biases in the relative contribution of mitochondrial and lysosomal features, with mitochondrial features dominating classification in PRKN neurons, balanced mitochondrial and lysosomal contributions in SNCA neurons, and a greater lysosomal contribution in LRRK2 neurons.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 953,
+          "end": 1110,
+          "text": "Multi-class models retained strong performance, and findings were reproduced across two independent laboratories using different dyes and imaging conditions.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 1111,
+          "end": 1343,
+          "text": "These results demonstrate that morphomics provides a robust and scalable framework to quantify genotype-specific organelle abnormalities in PD neurons and supports its application for cellular stratification and biomarker discovery.",
+          "hazard_codes": []
+        }
+      ]
+    }
+  ],
+  "pack_sha256": "aefd2dda1f90d16110ca44aed8455b75a34a5792fb658fda2275884ff7fdeda7"
+}

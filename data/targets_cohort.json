@@ -1,0 +1,582 @@
+{
+  "benchmark": "TargetDossier-Bench",
+  "version": "0.1.0",
+  "counts": {
+    "total": 30,
+    "validated": 15,
+    "clinical_failure": 10,
+    "contested": 5
+  },
+  "targets": [
+    {
+      "symbol": "PCSK9",
+      "approved_name": "proprotein convertase subtilisin/kexin type 9",
+      "ensembl_id": "ENSG00000169174",
+      "uniprot_id": "Q8NBP7",
+      "therapeutic_area": "Cardiometabolic",
+      "primary_disease_id": "MONDO_0005439",
+      "primary_disease_name": "familial hypercholesterolemia",
+      "clinical_context": "Evaluate PCSK9 inhibition for familial hypercholesterolemia and atherosclerotic cardiovascular risk reduction.",
+      "cohort_group": "validated",
+      "ground_truth_outcome": 1,
+      "reference_max_clinical_phase": 4,
+      "documented_clinical_summary": "FDA/EMA-approved mAbs (evolocumab, alirocumab) and siRNA (inclisiran) robustly lower LDL-C and major adverse cardiovascular events (FOURIER, ODYSSEY OUTCOMES), backed by human loss-of-function protective genetics.",
+      "safety_red_flags": ["injection site", "nasopharyngitis"],
+      "pubmed_queries": [
+        "TITLE_ABS:(\"PCSK9\" AND (\"evolocumab\" OR \"inclisiran\") AND \"LDL\") AND OPEN_ACCESS:Y",
+        "TITLE_ABS:(\"PCSK9\" AND \"loss-of-function\" AND \"cardiovascular\") AND OPEN_ACCESS:Y"
+      ]
+    },
+    {
+      "symbol": "TYK2",
+      "approved_name": "tyrosine kinase 2",
+      "ensembl_id": "ENSG00000105397",
+      "uniprot_id": "P29597",
+      "therapeutic_area": "Immunology",
+      "primary_disease_id": "MONDO_0005083",
+      "primary_disease_name": "psoriasis",
+      "clinical_context": "Evaluate selective allosteric TYK2 inhibition for moderate-to-severe plaque psoriasis and autoimmune disease.",
+      "cohort_group": "validated",
+      "ground_truth_outcome": 1,
+      "reference_max_clinical_phase": 4,
+      "documented_clinical_summary": "Deucravacitinib (JH2 pseudokinase allosteric inhibitor) achieved FDA/EMA approval in plaque psoriasis (POETYK PSO-1/2), validated by protective human TYK2 P1104A coding variants that spare JAK1/2/3 hematologic signaling.",
+      "safety_red_flags": ["infection", "herpes", "acne", "creatine phosphokinase"],
+      "pubmed_queries": [
+        "TITLE_ABS:(\"TYK2\" AND \"deucravacitinib\" AND \"psoriasis\") AND OPEN_ACCESS:Y",
+        "TITLE_ABS:(\"TYK2\" AND \"P1104A\" AND \"autoimmune\") AND OPEN_ACCESS:Y"
+      ]
+    },
+    {
+      "symbol": "BTK",
+      "approved_name": "Bruton tyrosine kinase",
+      "ensembl_id": "ENSG00000010671",
+      "uniprot_id": "Q06187",
+      "therapeutic_area": "Oncology",
+      "primary_disease_id": "MONDO_0004948",
+      "primary_disease_name": "B-cell chronic lymphocytic leukemia",
+      "clinical_context": "Evaluate BTK inhibition for B-cell chronic lymphocytic leukemia and mantle cell lymphoma.",
+      "cohort_group": "validated",
+      "ground_truth_outcome": 1,
+      "reference_max_clinical_phase": 4,
+      "documented_clinical_summary": "Multiple covalent and non-covalent BTK inhibitors (ibrutinib, acalabrutinib, zanubrutinib, pirtobrutinib) are FDA-approved standards of care in CLL and B-cell malignancies; off-target TEC/EGFR cardiac/bleeding risks were reduced by second-generation selectivity.",
+      "safety_red_flags": ["atrial fibrillation", "bleeding", "hemorrhage", "hypertension", "infection"],
+      "pubmed_queries": [
+        "TITLE_ABS:(\"BTK\" AND (\"ibrutinib\" OR \"zanubrutinib\") AND \"chronic lymphocytic leukemia\") AND OPEN_ACCESS:Y",
+        "TITLE_ABS:(\"pirtobrutinib\" AND \"BTK\" AND \"leukemia\") AND OPEN_ACCESS:Y"
+      ]
+    },
+    {
+      "symbol": "KRAS",
+      "approved_name": "KRAS proto-oncogene, GTPase",
+      "ensembl_id": "ENSG00000133703",
+      "uniprot_id": "P01116",
+      "therapeutic_area": "Oncology",
+      "primary_disease_id": "MONDO_0005233",
+      "primary_disease_name": "non-small cell lung carcinoma",
+      "clinical_context": "Evaluate mutant-selective KRAS inhibition for KRAS-mutated non-small cell lung carcinoma.",
+      "cohort_group": "validated",
+      "ground_truth_outcome": 1,
+      "reference_max_clinical_phase": 4,
+      "documented_clinical_summary": "Switch-II pocket covalent KRAS G12C inhibitors sotorasib (CodeBreaK 200) and adagrasib (KRYSTAL-1/12) achieved clinical approval in KRAS G12C-mutated NSCLC, overcoming historic undruggability of RAS GTPases.",
+      "safety_red_flags": ["hepatotoxicity", "transaminase", "ALT", "diarrhea"],
+      "pubmed_queries": [
+        "TITLE_ABS:(\"KRAS\" AND (\"sotorasib\" OR \"adagrasib\") AND \"lung\") AND OPEN_ACCESS:Y",
+        "TITLE_ABS:(\"KRAS G12C\" AND \"clinical\" AND \"inhibitor\") AND OPEN_ACCESS:Y"
+      ]
+    },
+    {
+      "symbol": "BCL2",
+      "approved_name": "BCL2 apoptosis regulator",
+      "ensembl_id": "ENSG00000171791",
+      "uniprot_id": "P10415",
+      "therapeutic_area": "Oncology",
+      "primary_disease_id": "MONDO_0004948",
+      "primary_disease_name": "B-cell chronic lymphocytic leukemia",
+      "clinical_context": "Evaluate selective BCL2 BH3-mimetic inhibition for chronic lymphocytic leukemia and acute myeloid leukemia.",
+      "cohort_group": "validated",
+      "ground_truth_outcome": 1,
+      "reference_max_clinical_phase": 4,
+      "documented_clinical_summary": "Venetoclax selectively inhibits BCL2 while sparing BCL-XL platelets, achieving transformative FDA approvals in CLL and AML; acute tumor lysis syndrome risk is clinically managed via 5-week dose ramp-up.",
+      "safety_red_flags": ["tumor lysis syndrome", "neutropenia", "cytopenia", "infection"],
+      "pubmed_queries": [
+        "TITLE_ABS:(\"BCL2\" AND \"venetoclax\" AND \"chronic lymphocytic leukemia\") AND OPEN_ACCESS:Y",
+        "TITLE_ABS:(\"venetoclax\" AND \"tumor lysis\" AND \"leukemia\") AND OPEN_ACCESS:Y"
+      ]
+    },
+    {
+      "symbol": "JAK1",
+      "approved_name": "Janus kinase 1",
+      "ensembl_id": "ENSG00000162434",
+      "uniprot_id": "P23458",
+      "therapeutic_area": "Immunology",
+      "primary_disease_id": "MONDO_0008383",
+      "primary_disease_name": "rheumatoid arthritis",
+      "clinical_context": "Evaluate selective JAK1 inhibition for rheumatoid arthritis, atopic dermatitis, and inflammatory bowel disease.",
+      "cohort_group": "validated",
+      "ground_truth_outcome": 1,
+      "reference_max_clinical_phase": 4,
+      "documented_clinical_summary": "Selective JAK1 inhibitors (upadacitinib, abrocitinib, filgotinib) are approved across rheumatoid arthritis, atopic dermatitis, and IBD with high clinical efficacy, carrying JAK-class boxed warnings for serious infections, MACE, and thrombosis.",
+      "safety_red_flags": ["thrombosis", "venous thromboembolism", "herpes zoster", "serious infection", "MACE"],
+      "pubmed_queries": [
+        "TITLE_ABS:(\"JAK1\" AND \"upadacitinib\" AND \"rheumatoid arthritis\") AND OPEN_ACCESS:Y",
+        "TITLE_ABS:(\"upadacitinib\" AND \"safety\" AND \"thromboembolism\") AND OPEN_ACCESS:Y"
+      ]
+    },
+    {
+      "symbol": "IL17A",
+      "approved_name": "interleukin 17A",
+      "ensembl_id": "ENSG00000112115",
+      "uniprot_id": "Q16552",
+      "therapeutic_area": "Immunology",
+      "primary_disease_id": "MONDO_0005083",
+      "primary_disease_name": "psoriasis",
+      "clinical_context": "Evaluate IL17A neutralization for plaque psoriasis, psoriatic arthritis, and axial spondyloarthritis.",
+      "cohort_group": "validated",
+      "ground_truth_outcome": 1,
+      "reference_max_clinical_phase": 4,
+      "documented_clinical_summary": "Anti-IL17A monoclonal antibodies (secukinumab, ixekizumab, bimekizumab) deliver PASI90/100 skin clearance and approved efficacy in psoriasis and spondyloarthritis, with mucocutaneous candidiasis and IBD exacerbation as known on-target effects.",
+      "safety_red_flags": ["candidiasis", "Candida", "inflammatory bowel disease", "nasopharyngitis"],
+      "pubmed_queries": [
+        "TITLE_ABS:(\"IL-17A\" AND (\"secukinumab\" OR \"ixekizumab\") AND \"psoriasis\") AND OPEN_ACCESS:Y",
+        "TITLE_ABS:(\"secukinumab\" AND \"candidiasis\" AND \"psoriasis\") AND OPEN_ACCESS:Y"
+      ]
+    },
+    {
+      "symbol": "GLP1R",
+      "approved_name": "glucagon like peptide 1 receptor",
+      "ensembl_id": "ENSG00000112164",
+      "uniprot_id": "P43220",
+      "therapeutic_area": "Cardiometabolic",
+      "primary_disease_id": "MONDO_0005148",
+      "primary_disease_name": "type 2 diabetes mellitus",
+      "clinical_context": "Evaluate GLP1R agonism for type 2 diabetes mellitus, obesity, and cardiometabolic outcomes.",
+      "cohort_group": "validated",
+      "ground_truth_outcome": 1,
+      "reference_max_clinical_phase": 4,
+      "documented_clinical_summary": "GLP-1R peptide and oral small-molecule agonists (semaglutide, liraglutide, dulaglutide, tirzepatide) are approved blockbusters improving HbA1c, weight loss, and MACE/renal outcomes (SUSTAIN-6, SELECT), with GI tolerability and pancreatitis/thyroid C-cell monitoring.",
+      "safety_red_flags": ["nausea", "vomiting", "pancreatitis", "gastroparesis", "gallbladder"],
+      "pubmed_queries": [
+        "TITLE_ABS:(\"GLP-1\" AND \"semaglutide\" AND \"type 2 diabetes\" AND \"cardiovascular\") AND OPEN_ACCESS:Y",
+        "TITLE_ABS:(\"GLP1R\" AND \"genetic\" AND \"diabetes\") AND OPEN_ACCESS:Y"
+      ]
+    },
+    {
+      "symbol": "PRMT5",
+      "approved_name": "protein arginine methyltransferase 5",
+      "ensembl_id": "ENSG00000100462",
+      "uniprot_id": "O14744",
+      "therapeutic_area": "Oncology",
+      "primary_disease_id": "MONDO_0005233",
+      "primary_disease_name": "non-small cell lung carcinoma",
+      "clinical_context": "Evaluate MTA-cooperative PRMT5 inhibition in MTAP-deleted non-small cell lung carcinoma and solid tumors.",
+      "cohort_group": "validated",
+      "ground_truth_outcome": 1,
+      "reference_max_clinical_phase": 3,
+      "documented_clinical_summary": "Second-generation MTA-cooperative PRMT5 inhibitors (BMS-986504/MRTX1719, AMG 193, TNG462) exploit synthetic lethality in MTAP-deleted tumors and advanced to registrational Phase II/III NSCLC trials while sparing normal bone marrow from the thrombocytopenia/anemia of first-generation SAM-competitive inhibitors (pemrametostat).",
+      "safety_red_flags": ["thrombocytopenia", "anemia", "neutropenia", "nausea", "fatigue"],
+      "pubmed_queries": [
+        "TITLE_ABS:(\"PRMT5\" AND \"MTAP\" AND (\"MRTX1719\" OR \"AMG 193\" OR \"BMS-986504\" OR \"cooperative\")) AND OPEN_ACCESS:Y",
+        "TITLE_ABS:(\"PRMT5\" AND \"GSK3326595\" OR \"pemrametostat\" OR \"thrombocytopenia\") AND OPEN_ACCESS:Y"
+      ]
+    },
+    {
+      "symbol": "EGFR",
+      "approved_name": "epidermal growth factor receptor",
+      "ensembl_id": "ENSG00000146648",
+      "uniprot_id": "P00533",
+      "therapeutic_area": "Oncology",
+      "primary_disease_id": "MONDO_0005233",
+      "primary_disease_name": "non-small cell lung carcinoma",
+      "clinical_context": "Evaluate mutant-selective EGFR tyrosine kinase inhibition in EGFR-mutated non-small cell lung carcinoma.",
+      "cohort_group": "validated",
+      "ground_truth_outcome": 1,
+      "reference_max_clinical_phase": 4,
+      "documented_clinical_summary": "Third-generation mutant-selective EGFR TKI osimertinib (FLAURA) and bispecific antibody amivantamab are FDA-approved front-line standards in EGFR-mutant NSCLC, with dermatologic rash, diarrhea, and rare interstitial lung disease/pneumonitis monitoring.",
+      "safety_red_flags": ["interstitial lung disease", "pneumonitis", "rash", "diarrhea", "QTc"],
+      "pubmed_queries": [
+        "TITLE_ABS:(\"EGFR\" AND \"osimertinib\" AND \"non-small cell lung\") AND OPEN_ACCESS:Y",
+        "TITLE_ABS:(\"osimertinib\" AND \"interstitial lung disease\" OR \"FLAURA\") AND OPEN_ACCESS:Y"
+      ]
+    },
+    {
+      "symbol": "ERBB2",
+      "approved_name": "erb-b2 receptor tyrosine kinase 2",
+      "ensembl_id": "ENSG00000141736",
+      "uniprot_id": "P04626",
+      "therapeutic_area": "Oncology",
+      "primary_disease_id": "MONDO_0007254",
+      "primary_disease_name": "breast cancer",
+      "clinical_context": "Evaluate HER2 (ERBB2)-targeted antibodies, ADCs, and TKIs in HER2-positive and HER2-low breast cancer.",
+      "cohort_group": "validated",
+      "ground_truth_outcome": 1,
+      "reference_max_clinical_phase": 4,
+      "documented_clinical_summary": "Trastuzumab, pertuzumab, tucatinib, and ADC trastuzumab deruxtecan (DESTINY-Breast03/04) are FDA-approved benchmarks in HER2+ and HER2-low breast cancer; on-target cardiomyocyte ERBB2 cardiotoxicity (LVEF decline) and ADC interstitial lung disease are established safety watchpoints.",
+      "safety_red_flags": ["cardiotoxicity", "cardiomyopathy", "ejection fraction", "interstitial lung disease", "pneumonitis"],
+      "pubmed_queries": [
+        "TITLE_ABS:(\"ERBB2\" OR \"HER2\") AND \"trastuzumab deruxtecan\" AND \"breast cancer\" AND OPEN_ACCESS:Y",
+        "TITLE_ABS:(\"trastuzumab\" AND \"cardiotoxicity\" AND \"HER2\") AND OPEN_ACCESS:Y"
+      ]
+    },
+    {
+      "symbol": "PDCD1",
+      "approved_name": "programmed cell death 1",
+      "ensembl_id": "ENSG00000188389",
+      "uniprot_id": "Q15116",
+      "therapeutic_area": "Oncology",
+      "primary_disease_id": "MONDO_0005105",
+      "primary_disease_name": "melanoma",
+      "clinical_context": "Evaluate PD-1 (PDCD1) immune checkpoint blockade in advanced melanoma and solid tumors.",
+      "cohort_group": "validated",
+      "ground_truth_outcome": 1,
+      "reference_max_clinical_phase": 4,
+      "documented_clinical_summary": "Anti-PD-1 antibodies pembrolizumab and nivolumab revolutionized survival in melanoma and >20 solid tumor indications (KEYNOTE-006, CheckMate-067), with immune-related adverse events (colitis, pneumonitis, thyroiditis, myocarditis) managed per clinical guidelines.",
+      "safety_red_flags": ["immune-related", "colitis", "pneumonitis", "thyroiditis", "myocarditis"],
+      "pubmed_queries": [
+        "TITLE_ABS:(\"PD-1\" AND (\"pembrolizumab\" OR \"nivolumab\") AND \"melanoma\") AND OPEN_ACCESS:Y",
+        "TITLE_ABS:(\"PDCD1\" AND \"immune-related adverse\" AND \"melanoma\") AND OPEN_ACCESS:Y"
+      ]
+    },
+    {
+      "symbol": "CTLA4",
+      "approved_name": "cytotoxic T-lymphocyte associated protein 4",
+      "ensembl_id": "ENSG00000163599",
+      "uniprot_id": "P16410",
+      "therapeutic_area": "Oncology",
+      "primary_disease_id": "MONDO_0005105",
+      "primary_disease_name": "melanoma",
+      "clinical_context": "Evaluate CTLA4 checkpoint blockade in metastatic melanoma and combination immuno-oncology.",
+      "cohort_group": "validated",
+      "ground_truth_outcome": 1,
+      "reference_max_clinical_phase": 4,
+      "documented_clinical_summary": "Ipilimumab and tremelimumab are FDA-approved anti-CTLA4 antibodies with durable long-term survival in metastatic melanoma and HCC/NSCLC combinations; human CTLA4 haploinsufficiency predicts the high rate of immune-mediated colitis, hypophysitis, and hepatitis.",
+      "safety_red_flags": ["colitis", "hypophysitis", "hepatitis", "immune-mediated", "enterocolitis"],
+      "pubmed_queries": [
+        "TITLE_ABS:(\"CTLA-4\" AND \"ipilimumab\" AND \"melanoma\" AND \"survival\") AND OPEN_ACCESS:Y",
+        "TITLE_ABS:(\"CTLA4\" AND \"haploinsufficiency\" OR \"colitis\" AND \"ipilimumab\") AND OPEN_ACCESS:Y"
+      ]
+    },
+    {
+      "symbol": "CFTR",
+      "approved_name": "CF transmembrane conductance regulator",
+      "ensembl_id": "ENSG00000001626",
+      "uniprot_id": "P13569",
+      "therapeutic_area": "Rare Disease",
+      "primary_disease_id": "MONDO_0009061",
+      "primary_disease_name": "cystic fibrosis",
+      "clinical_context": "Evaluate CFTR potentiator and corrector small-molecule modulators for cystic fibrosis.",
+      "cohort_group": "validated",
+      "ground_truth_outcome": 1,
+      "reference_max_clinical_phase": 4,
+      "documented_clinical_summary": "Small-molecule CFTR potentiators and correctors (ivacaftor, tezacaftor, elexacaftor; Trikafta) directly restore mutant chloride channel function in ~90% of cystic fibrosis patients, serving as an archetype of monogenic precision drug discovery.",
+      "safety_red_flags": ["transaminase", "liver", "cataract", "rash"],
+      "pubmed_queries": [
+        "TITLE_ABS:(\"CFTR\" AND \"elexacaftor\" AND \"tezacaftor\" AND \"ivacaftor\" AND \"cystic fibrosis\") AND OPEN_ACCESS:Y",
+        "TITLE_ABS:(\"ivacaftor\" AND \"CFTR\" AND \"FEV1\") AND OPEN_ACCESS:Y"
+      ]
+    },
+    {
+      "symbol": "SMN2",
+      "approved_name": "survival of motor neuron 2, centromeric",
+      "ensembl_id": "ENSG00000205571",
+      "uniprot_id": "Q16637",
+      "therapeutic_area": "Rare Disease",
+      "primary_disease_id": "MONDO_0009669",
+      "primary_disease_name": "spinal muscular atrophy, type 1",
+      "clinical_context": "Evaluate SMN2 pre-mRNA exon-7 splicing modulation for spinal muscular atrophy.",
+      "cohort_group": "validated",
+      "ground_truth_outcome": 1,
+      "reference_max_clinical_phase": 4,
+      "documented_clinical_summary": "Antisense oligonucleotide nusinersen (ENDEAR) and oral small-molecule splicing modifier risdiplam (FIREFISH/SUNFISH) promote SMN2 exon 7 inclusion to restore functional SMN protein and survival in SMA.",
+      "safety_red_flags": ["thrombocytopenia", "coagulation", "renal", "retinal"],
+      "pubmed_queries": [
+        "TITLE_ABS:(\"SMN2\" AND (\"nusinersen\" OR \"risdiplam\") AND \"spinal muscular atrophy\") AND OPEN_ACCESS:Y",
+        "TITLE_ABS:(\"risdiplam\" AND \"exon 7\" AND \"SMN2\") AND OPEN_ACCESS:Y"
+      ]
+    },
+    {
+      "symbol": "BACE1",
+      "approved_name": "beta-site amyloid precursor protein cleaving enzyme 1",
+      "ensembl_id": "ENSG00000186318",
+      "uniprot_id": "P56817",
+      "therapeutic_area": "Neurodegeneration",
+      "primary_disease_id": "MONDO_0004975",
+      "primary_disease_name": "Alzheimer disease",
+      "clinical_context": "Evaluate small-molecule BACE1 beta-secretase inhibition for prodromal and mild-to-moderate Alzheimer disease.",
+      "cohort_group": "clinical_failure",
+      "ground_truth_outcome": 0,
+      "reference_max_clinical_phase": 3,
+      "documented_clinical_summary": "Multiple brain-penetrant BACE1 inhibitors (verubecestat EPOCH/APECS, lanabecestat, elenbecestat, atabecestat, umibecestat) were halted in Phase II/III due to futility, dose-dependent cognitive worsening (SEZ6/CHL1 synaptic substrate cleavage blockade), neuropsychiatric events, weight loss, and atabecestat hepatotoxicity.",
+      "safety_red_flags": ["cognitive worsening", "cognition", "hepatotoxicity", "liver enzyme", "weight loss", "neuropsychiatric", "SEZ6"],
+      "pubmed_queries": [
+        "TITLE_ABS:(\"BACE1\" AND (\"verubecestat\" OR \"atabecestat\" OR \"lanabecestat\") AND \"Alzheimer\") AND OPEN_ACCESS:Y",
+        "TITLE_ABS:(\"BACE1\" AND \"cognitive worsening\" AND \"Alzheimer\") AND OPEN_ACCESS:Y"
+      ]
+    },
+    {
+      "symbol": "CETP",
+      "approved_name": "cholesteryl ester transfer protein",
+      "ensembl_id": "ENSG00000087237",
+      "uniprot_id": "P11597",
+      "therapeutic_area": "Cardiometabolic",
+      "primary_disease_id": "MONDO_0005010",
+      "primary_disease_name": "coronary artery disorder",
+      "clinical_context": "Evaluate CETP inhibition to raise HDL-C and reduce major cardiovascular events in coronary artery disease.",
+      "cohort_group": "clinical_failure",
+      "ground_truth_outcome": 0,
+      "reference_max_clinical_phase": 3,
+      "documented_clinical_summary": "Four large Phase III cardiovascular outcome programs failed or were abandoned: torcetrapib (ILLUMINATE) caused hypertension, hyperaldosteronism, and excess mortality; dalcetrapib (dal-OUTCOMES) and evacetrapib (ACCELERATE) were terminated for futility; anacetrapib showed marginal non-HDL-driven benefit with adipose tissue accumulation and was never filed.",
+      "safety_red_flags": ["mortality", "hypertension", "blood pressure", "aldosterone", "futility", "adipose"],
+      "pubmed_queries": [
+        "TITLE_ABS:(\"CETP\" AND (\"torcetrapib\" OR \"evacetrapib\" OR \"dalcetrapib\") AND \"cardiovascular\") AND OPEN_ACCESS:Y",
+        "TITLE_ABS:(\"torcetrapib\" AND \"mortality\" AND \"blood pressure\") AND OPEN_ACCESS:Y"
+      ]
+    },
+    {
+      "symbol": "FAAH",
+      "approved_name": "fatty acid amide hydrolase",
+      "ensembl_id": "ENSG00000117480",
+      "uniprot_id": "O00519",
+      "therapeutic_area": "Neurodegeneration",
+      "primary_disease_id": "HP_0012531",
+      "primary_disease_name": "Pain",
+      "clinical_context": "Evaluate small-molecule FAAH inhibition for chronic osteoarthritis pain and neuropsychiatric disorders.",
+      "cohort_group": "clinical_failure",
+      "ground_truth_outcome": 0,
+      "reference_max_clinical_phase": 2,
+      "documented_clinical_summary": "Selective covalent FAAH inhibitor PF-04457845 (redafamdastat) failed Phase II osteoarthritis pain efficacy despite >96% enzyme inhibition, JNJ-42165279 failed Phase II social anxiety, and covalent candidate BIA 10-2474 caused fatal acute hemorrhagic/necrotizing brain injury in Phase I volunteers via off-target serine hydrolase disruption.",
+      "safety_red_flags": ["BIA 10-2474", "neurotoxicity", "fatal", "hemorrhagic", "brain", "ineffective", "lack of efficacy", "off-target"],
+      "pubmed_queries": [
+        "TITLE_ABS:(\"FAAH\" AND (\"BIA 10-2474\" OR \"PF-04457845\") AND (\"pain\" OR \"neurotoxicity\")) AND OPEN_ACCESS:Y",
+        "TITLE_ABS:(\"PF-04457845\" AND \"osteoarthritis\" AND \"pain\") AND OPEN_ACCESS:Y"
+      ]
+    },
+    {
+      "symbol": "IDO1",
+      "approved_name": "indoleamine 2,3-dioxygenase 1",
+      "ensembl_id": "ENSG00000131203",
+      "uniprot_id": "P14902",
+      "therapeutic_area": "Oncology",
+      "primary_disease_id": "MONDO_0005105",
+      "primary_disease_name": "melanoma",
+      "clinical_context": "Evaluate selective IDO1 enzymatic inhibition combined with PD-1 blockade in advanced melanoma.",
+      "cohort_group": "clinical_failure",
+      "ground_truth_outcome": 0,
+      "reference_max_clinical_phase": 3,
+      "documented_clinical_summary": "In the pivotal Phase III ECHO-301/KEYNOTE-252 trial, selective IDO1 inhibitor epacadostat plus pembrolizumab failed to improve progression-free or overall survival over pembrolizumab monotherapy in melanoma (HR 1.00), triggering industry-wide Phase III terminations of epacadostat, linrodostat (BMS-986205), and navoximod; bypass via TDO2/IL4I1 kynurenine-AHR signaling undermined monotherapy blockade.",
+      "safety_red_flags": ["ECHO-301", "epacadostat", "failed", "progression-free survival", "TDO2", "IL4I1", "rash"],
+      "pubmed_queries": [
+        "TITLE_ABS:(\"IDO1\" AND \"epacadostat\" AND (\"ECHO-301\" OR \"melanoma\")) AND OPEN_ACCESS:Y",
+        "TITLE_ABS:(\"IDO1\" AND \"clinical\" AND \"failure\" AND \"kynurenine\") AND OPEN_ACCESS:Y"
+      ]
+    },
+    {
+      "symbol": "TREM2",
+      "approved_name": "triggering receptor expressed on myeloid cells 2",
+      "ensembl_id": "ENSG00000095970",
+      "uniprot_id": "Q9NZC2",
+      "therapeutic_area": "Neurodegeneration",
+      "primary_disease_id": "MONDO_0004975",
+      "primary_disease_name": "Alzheimer disease",
+      "clinical_context": "Evaluate agonistic TREM2 monoclonal antibody therapy to enhance microglial clearance in early Alzheimer disease.",
+      "cohort_group": "clinical_failure",
+      "ground_truth_outcome": 0,
+      "reference_max_clinical_phase": 2,
+      "documented_clinical_summary": "Despite strong human TREM2 R47H loss-of-function genetic risk in Alzheimer disease, lead TREM2-agonistic antibody AL002 failed its primary CDR-SB endpoint and secondary biomarkers in Phase II INVOKE-2 and caused amyloid-related imaging abnormalities (ARIA-E cerebral edema and ARIA-H microhemorrhages), particularly in APOE4 homozygotes.",
+      "safety_red_flags": ["ARIA", "edema", "microhemorrhage", "AL002", "INVOKE-2", "cerebral", "soluble TREM2"],
+      "pubmed_queries": [
+        "TITLE_ABS:(\"TREM2\" AND (\"AL002\" OR \"ARIA\" OR \"microglia\") AND \"Alzheimer\") AND OPEN_ACCESS:Y",
+        "TITLE_ABS:(\"TREM2\" AND \"agonist\" AND \"Alzheimer\" AND \"clinical\") AND OPEN_ACCESS:Y"
+      ]
+    },
+    {
+      "symbol": "DGAT1",
+      "approved_name": "diacylglycerol O-acyltransferase 1",
+      "ensembl_id": "ENSG00000185000",
+      "uniprot_id": "O75907",
+      "therapeutic_area": "Cardiometabolic",
+      "primary_disease_id": "MONDO_0011122",
+      "primary_disease_name": "obesity disorder",
+      "clinical_context": "Evaluate systemic oral DGAT1 inhibition for obesity, type 2 diabetes, and severe hypertriglyceridemia.",
+      "cohort_group": "clinical_failure",
+      "ground_truth_outcome": 0,
+      "reference_max_clinical_phase": 3,
+      "documented_clinical_summary": "Oral DGAT1 inhibitors (pradigastat, AZD7687, PF-04620110) were halted across obesity, T2D, and chylomicronemia trials due to severe mechanism-based gastrointestinal toxicity (dose-limiting secretory diarrhea, nausea, vomiting, and enteropathy), directly phenocopying human biallelic DGAT1 loss-of-function congenital diarrhea and protein-losing enteropathy.",
+      "safety_red_flags": ["diarrhea", "gastrointestinal", "enteropathy", "nausea", "vomiting", "alopecia", "intestine"],
+      "pubmed_queries": [
+        "TITLE_ABS:(\"DGAT1\" AND (\"AZD7687\" OR \"pradigastat\" OR \"PF-04620110\") AND \"diarrhea\") AND OPEN_ACCESS:Y",
+        "TITLE_ABS:(\"DGAT1\" AND \"congenital diarrhea\" AND \"enteropathy\") AND OPEN_ACCESS:Y"
+      ]
+    },
+    {
+      "symbol": "NR1H3",
+      "approved_name": "nuclear receptor subfamily 1 group H member 3",
+      "ensembl_id": "ENSG00000025434",
+      "uniprot_id": "Q13133",
+      "therapeutic_area": "Cardiometabolic",
+      "primary_disease_id": "MONDO_0005010",
+      "primary_disease_name": "coronary artery disorder",
+      "clinical_context": "Evaluate LXR-alpha (NR1H3) agonism to promote reverse cholesterol transport in atherosclerosis.",
+      "cohort_group": "clinical_failure",
+      "ground_truth_outcome": 0,
+      "reference_max_clinical_phase": 2,
+      "documented_clinical_summary": "Synthetic LXR agonists (LXR-623, BMS-852927, CS-8080) were halted in Phase I/II clinical trials because on-target hepatic NR1H3 (LXR-alpha) activation induces SREBP-1c lipogenesis, causing rapid hepatic steatosis, severe hypertriglyceridemia, elevated LDL-C, reversible neutropenia, and LXR-623 central nervous system adverse events.",
+      "safety_red_flags": ["steatosis", "hypertriglyceridemia", "triglyceride", "SREBP", "neutropenia", "CNS", "liver"],
+      "pubmed_queries": [
+        "TITLE_ABS:(\"LXR\" OR \"NR1H3\") AND (\"BMS-852927\" OR \"LXR-623\") AND (\"steatosis\" OR \"neutropenia\" OR \"clinical\") AND OPEN_ACCESS:Y",
+        "TITLE_ABS:(\"NR1H3\" OR \"LXRalpha\") AND \"hepatic steatosis\" AND \"SREBP\" AND OPEN_ACCESS:Y"
+      ]
+    },
+    {
+      "symbol": "MAPK14",
+      "approved_name": "mitogen-activated protein kinase 14",
+      "ensembl_id": "ENSG00000112062",
+      "uniprot_id": "Q16539",
+      "therapeutic_area": "Immunology",
+      "primary_disease_id": "MONDO_0008383",
+      "primary_disease_name": "rheumatoid arthritis",
+      "clinical_context": "Evaluate oral p38-alpha (MAPK14) kinase inhibition for rheumatoid arthritis and chronic inflammatory disease.",
+      "cohort_group": "clinical_failure",
+      "ground_truth_outcome": 0,
+      "reference_max_clinical_phase": 3,
+      "documented_clinical_summary": "Over two dozen oral p38-alpha (MAPK14) inhibitors (pamapimod, doramapimod/BIRB-796, talmapimod, BMS-582949, losmapimod) failed in Phase II/III rheumatoid arthritis and cardiovascular trials due to transient CRP suppression (network feedback tachyphylaxis), dose-limiting hepatotoxicity (transaminase elevations), skin rash, CNS dizziness, and Phase III futility.",
+      "safety_red_flags": ["hepatotoxicity", "transaminase", "ALT", "rash", "dizziness", "tachyphylaxis", "CRP"],
+      "pubmed_queries": [
+        "TITLE_ABS:(\"p38\" OR \"MAPK14\") AND (\"pamapimod\" OR \"BMS-582949\" OR \"losmapimod\" OR \"doramapimod\") AND \"rheumatoid arthritis\" AND OPEN_ACCESS:Y",
+        "TITLE_ABS:(\"p38\" AND \"rheumatoid arthritis\" AND (\"transaminase\" OR \"hepatotoxicity\" OR \"clinical trial\")) AND OPEN_ACCESS:Y"
+      ]
+    },
+    {
+      "symbol": "MMP9",
+      "approved_name": "matrix metallopeptidase 9",
+      "ensembl_id": "ENSG00000100985",
+      "uniprot_id": "P14780",
+      "therapeutic_area": "Oncology",
+      "primary_disease_id": "MONDO_0005036",
+      "primary_disease_name": "gastric adenocarcinoma",
+      "clinical_context": "Evaluate MMP9 inhibition via selective antibody or small molecule in gastric adenocarcinoma and solid tumors.",
+      "cohort_group": "clinical_failure",
+      "ground_truth_outcome": 0,
+      "reference_max_clinical_phase": 3,
+      "documented_clinical_summary": "Highly selective anti-MMP9 antibody andecaliximab (GS-5745) failed to improve overall survival in Phase III gastric/GEJ adenocarcinoma (GAMMA-1) and was terminated for futility in Phase II/III ulcerative colitis, while earlier small-molecule MMP inhibitors (marimastat, rebimastat, CTS-1027) failed with dose-limiting musculoskeletal syndrome (arthralgia/tendonitis).",
+      "safety_red_flags": ["musculoskeletal", "arthralgia", "andecaliximab", "GAMMA-1", "futility", "survival"],
+      "pubmed_queries": [
+        "TITLE_ABS:(\"MMP9\" OR \"MMP-9\") AND \"andecaliximab\" AND (\"gastric\" OR \"GAMMA-1\" OR \"colitis\") AND OPEN_ACCESS:Y",
+        "TITLE_ABS:(\"matrix metalloproteinase\" AND \"marimastat\" AND \"musculoskeletal\") AND OPEN_ACCESS:Y"
+      ]
+    },
+    {
+      "symbol": "HSP90AA1",
+      "approved_name": "heat shock protein 90 alpha family class A member 1",
+      "ensembl_id": "ENSG00000080824",
+      "uniprot_id": "P07900",
+      "therapeutic_area": "Oncology",
+      "primary_disease_id": "MONDO_0005233",
+      "primary_disease_name": "non-small cell lung carcinoma",
+      "clinical_context": "Evaluate systemic HSP90AA1 chaperone inhibition in non-small cell lung carcinoma and solid tumors.",
+      "cohort_group": "clinical_failure",
+      "ground_truth_outcome": 0,
+      "reference_max_clinical_phase": 3,
+      "documented_clinical_summary": "Over a dozen systemic HSP90 inhibitors (ganetespib GALAXY-2 Phase III NSCLC, retaspimycin/IPI-504 Phase III, tanespimycin, luminespib) failed in Phase II/III oncology trials due to narrow therapeutic window across ubiquitous housekeeping tissues, HSF1 heat-shock rebound, hepatotoxicity, ocular/retinal visual disturbances (photopsia/night blindness), and GI toxicity.",
+      "safety_red_flags": ["ocular", "visual", "retinal", "hepatotoxicity", "liver", "diarrhea", "ganetespib", "GALAXY-2"],
+      "pubmed_queries": [
+        "TITLE_ABS:(\"HSP90\" AND \"ganetespib\" AND \"GALAXY-2\" OR \"non-small cell lung\") AND OPEN_ACCESS:Y",
+        "TITLE_ABS:(\"HSP90\" AND (\"luminespib\" OR \"retaspimycin\") AND (\"ocular\" OR \"toxicity\" OR \"phase\")) AND OPEN_ACCESS:Y"
+      ]
+    },
+    {
+      "symbol": "LRRK2",
+      "approved_name": "leucine rich repeat kinase 2",
+      "ensembl_id": "ENSG00000188906",
+      "uniprot_id": "Q5S007",
+      "therapeutic_area": "Neurodegeneration",
+      "primary_disease_id": "MONDO_0005180",
+      "primary_disease_name": "Parkinson disease",
+      "clinical_context": "Evaluate brain-penetrant LRRK2 kinase inhibition for genetic and sporadic Parkinson disease.",
+      "cohort_group": "contested",
+      "ground_truth_outcome": null,
+      "reference_max_clinical_phase": 2,
+      "documented_clinical_summary": "Gain-of-function LRRK2 G2019S mutations provide strong human genetic validation in Parkinson disease; BIIB122/DNL151 continues in Phase IIb LUMA (while Phase III LIGHTHOUSE was terminated to focus development), balanced against preclinical type II pneumocyte lamellar body lung and kidney vacuolation safety watchpoints.",
+      "safety_red_flags": ["pneumocyte", "lung", "pulmonary", "lamellar", "kidney", "vacuolation"],
+      "pubmed_queries": [
+        "TITLE_ABS:(\"LRRK2\" AND (\"DNL151\" OR \"BIIB122\" OR \"DNL201\") AND \"Parkinson\") AND OPEN_ACCESS:Y",
+        "TITLE_ABS:(\"LRRK2\" AND \"pneumocyte\" OR \"lung\" AND \"inhibitor\" AND \"Parkinson\") AND OPEN_ACCESS:Y"
+      ]
+    },
+    {
+      "symbol": "NLRP3",
+      "approved_name": "NLR family pyrin domain containing 3",
+      "ensembl_id": "ENSG00000162711",
+      "uniprot_id": "Q96P20",
+      "therapeutic_area": "Immunology",
+      "primary_disease_id": "MONDO_0011776",
+      "primary_disease_name": "CINCA syndrome",
+      "clinical_context": "Evaluate direct oral NLRP3 inflammasome inhibition across cryopyrin-associated periodic syndromes and systemic neuro/cardiometabolic inflammation.",
+      "cohort_group": "contested",
+      "ground_truth_outcome": null,
+      "reference_max_clinical_phase": 2,
+      "documented_clinical_summary": "Gain-of-function NLRP3 mutations causally drive CAPS (validated downstream via IL-1beta blockade), and next-generation oral NLRP3 inhibitors (dapansutril, VTX2735, ZYIL1, selnoflast) are in active Phase II trials, whereas prototype sulfonylurea MCC950 (CP-456,773) was halted in Phase II rheumatoid arthritis for drug-induced liver toxicity.",
+      "safety_red_flags": ["hepatotoxicity", "liver", "MCC950", "infection"],
+      "pubmed_queries": [
+        "TITLE_ABS:(\"NLRP3\" AND (\"dapansutril\" OR \"VTX2735\" OR \"MCC950\") AND \"clinical\") AND OPEN_ACCESS:Y",
+        "TITLE_ABS:(\"NLRP3\" AND \"inflammasome\" AND \"inhibitor\" AND \"hepatotoxicity\" OR \"trial\") AND OPEN_ACCESS:Y"
+      ]
+    },
+    {
+      "symbol": "GDF15",
+      "approved_name": "growth differentiation factor 15",
+      "ensembl_id": "ENSG00000130513",
+      "uniprot_id": "Q99988",
+      "therapeutic_area": "Cardiometabolic",
+      "primary_disease_id": "MONDO_0011122",
+      "primary_disease_name": "obesity disorder",
+      "clinical_context": "Evaluate GDF15-GFRAL pathway modulation (neutralization in cachexia vs agonism in obesity and cardiometabolic disease).",
+      "cohort_group": "contested",
+      "ground_truth_outcome": null,
+      "reference_max_clinical_phase": 2,
+      "documented_clinical_summary": "Human genetics links GDF15 to hyperemesis gravidarum and hindbrain GFRAL anorexia/emesis signaling: neutralizing anti-GDF15 mAb ponsegromab met Phase II weight-gain endpoints in cancer cachexia, whereas GDF15 agonists for obesity face dose-limiting nausea/emesis and contested cardiometabolic pleiotropy.",
+      "safety_red_flags": ["nausea", "emesis", "vomiting", "hyperemesis", "cachexia"],
+      "pubmed_queries": [
+        "TITLE_ABS:(\"GDF15\" AND \"ponsegromab\" AND \"cachexia\") AND OPEN_ACCESS:Y",
+        "TITLE_ABS:(\"GDF15\" AND \"GFRAL\" AND (\"obesity\" OR \"emesis\")) AND OPEN_ACCESS:Y"
+      ]
+    },
+    {
+      "symbol": "MAPT",
+      "approved_name": "microtubule associated protein tau",
+      "ensembl_id": "ENSG00000186868",
+      "uniprot_id": "P10636",
+      "therapeutic_area": "Neurodegeneration",
+      "primary_disease_id": "MONDO_0004975",
+      "primary_disease_name": "Alzheimer disease",
+      "clinical_context": "Evaluate tau (MAPT) immunotherapy or antisense oligonucleotide knockdown for early Alzheimer disease.",
+      "cohort_group": "contested",
+      "ground_truth_outcome": null,
+      "reference_max_clinical_phase": 3,
+      "documented_clinical_summary": "MAPT mutations causally drive frontotemporal tauopathies and tau tangle burden correlates strongly with cognitive decline in Alzheimer disease, yet four N-terminal extracellular anti-tau antibodies (semorinemab, gosuranemab, tilavonemab, zagotenemab) failed Phase II efficacy, whereas intrathecal MAPT antisense oligonucleotide BIIB080 loweredtau PET tangles and is in Phase II testing.",
+      "safety_red_flags": ["semorinemab", "gosuranemab", "intrathecal", "headache", "lumbar puncture", "extracellular"],
+      "pubmed_queries": [
+        "TITLE_ABS:(\"MAPT\" OR \"tau\") AND (\"semorinemab\" OR \"gosuranemab\" OR \"BIIB080\") AND \"Alzheimer\" AND OPEN_ACCESS:Y",
+        "TITLE_ABS:(\"BIIB080\" OR \"antisense\" AND \"MAPT\" AND \"Alzheimer\") AND OPEN_ACCESS:Y"
+      ]
+    },
+    {
+      "symbol": "SNCA",
+      "approved_name": "synuclein alpha",
+      "ensembl_id": "ENSG00000145335",
+      "uniprot_id": "P37840",
+      "therapeutic_area": "Neurodegeneration",
+      "primary_disease_id": "MONDO_0005180",
+      "primary_disease_name": "Parkinson disease",
+      "clinical_context": "Evaluate alpha-synuclein (SNCA) immunotherapy or knockdown for disease modification in early Parkinson disease.",
+      "cohort_group": "contested",
+      "ground_truth_outcome": null,
+      "reference_max_clinical_phase": 3,
+      "documented_clinical_summary": "SNCA gene multiplications and missense mutations unequivocally establish causal human genetics in Parkinson disease, but anti-alpha-synuclein antibody cinpanemab failed Phase II SPARK and prasinezumab missed primary endpoints in PASADENA/PADOVA with contested exploratory motor subgroup signals, leaving ASO/intracellular knockdown vs extracellular mAb efficacy unresolved.",
+      "safety_red_flags": ["cinpanemab", "SPARK", "PASADENA", "infusion reaction", "intracellular"],
+      "pubmed_queries": [
+        "TITLE_ABS:(\"SNCA\" OR \"alpha-synuclein\") AND (\"prasinezumab\" OR \"cinpanemab\") AND \"Parkinson\" AND OPEN_ACCESS:Y",
+        "TITLE_ABS:(\"prasinezumab\" AND \"PASADENA\" AND \"Parkinson\") AND OPEN_ACCESS:Y"
+      ]
+    }
+  ]
+}

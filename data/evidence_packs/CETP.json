@@ -1,0 +1,814 @@
+{
+  "symbol": "CETP",
+  "approved_name": "cholesteryl ester transfer protein",
+  "ensembl_id": "ENSG00000087237",
+  "uniprot_id": "P11597",
+  "therapeutic_area": "Cardiometabolic",
+  "primary_disease_id": "MONDO_0005010",
+  "primary_disease_name": "coronary artery disorder",
+  "clinical_context": "Evaluate CETP inhibition to raise HDL-C and reduce major cardiovascular events in coronary artery disease.",
+  "opentargets": {
+    "overall_association_score": 0.6613,
+    "genetic_association_score": 0.7364,
+    "datatype_scores": {
+      "literature": 0.9285,
+      "genetic_association": 0.7364,
+      "clinical": 0.5975
+    },
+    "top_associated_diseases": [
+      {
+        "disease_id": "MONDO_0007744",
+        "disease_name": "cholesterol-ester transfer protein deficiency",
+        "score": 0.7259
+      },
+      {
+        "disease_id": "MONDO_0005010",
+        "disease_name": "coronary artery disorder",
+        "score": 0.6613
+      },
+      {
+        "disease_id": "EFO_0000195",
+        "disease_name": "metabolic syndrome",
+        "score": 0.6538
+      },
+      {
+        "disease_id": "MONDO_0003004",
+        "disease_name": "macular degeneration",
+        "score": 0.5639
+      },
+      {
+        "disease_id": "MONDO_0005150",
+        "disease_name": "age-related macular degeneration",
+        "score": 0.5586
+      }
+    ],
+    "tractability": {
+      "small_molecule": true,
+      "antibody": true,
+      "protac": true,
+      "other_modalities": false,
+      "active_labels": [
+        "SM:Advanced Clinical",
+        "SM:Structure with Ligand",
+        "SM:High-Quality Ligand",
+        "SM:High-Quality Pocket",
+        "SM:Druggable Family",
+        "AB:UniProt loc high conf",
+        "AB:GO CC high conf",
+        "AB:UniProt SigP or TMHMM",
+        "PR:Small Molecule Binder"
+      ]
+    },
+    "safety_liabilities": [
+      {
+        "event": "cardiovascular disease events",
+        "datasource": "ClinPGx",
+        "biosamples": [],
+        "effects": []
+      }
+    ],
+    "drug_warnings": [],
+    "has_safety_signal": true,
+    "known_drugs_count": 6,
+    "max_clinical_phase": 3,
+    "raw_opentargets_max_phase": 3,
+    "clinical_candidates": [
+      {
+        "drug_name": "TORCETRAPIB",
+        "chembl_id": "CHEMBL479527",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          }
+        ]
+      },
+      {
+        "drug_name": "EVACETRAPIB",
+        "chembl_id": "CHEMBL2017179",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Study termination due to program termination."
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "Study termination due to insufficient efficacy."
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "Study termination due to insufficient efficacy."
+          }
+        ]
+      },
+      {
+        "drug_name": "ANACETRAPIB",
+        "chembl_id": "CHEMBL1800807",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          }
+        ]
+      },
+      {
+        "drug_name": "DALCETRAPIB",
+        "chembl_id": "CHEMBL313006",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Termination of the clinical development program by the Sponsor"
+          }
+        ]
+      },
+      {
+        "drug_name": "OBICETRAPIB",
+        "chembl_id": "CHEMBL3785197",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": []
+      },
+      {
+        "drug_name": "ROCACETRAPIB",
+        "chembl_id": "CHEMBL4297601",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_2",
+        "phase_num": 2,
+        "is_nonselective_off_target": false,
+        "stopped_trials": []
+      }
+    ],
+    "clinical_trials": [],
+    "source_sha256": "8d75c919e95f8ccf2d99a9d7d4cfa2e0bff9ba77346cb52351c9043959547d07"
+  },
+  "gnomad": {
+    "pli": 0.0,
+    "loeuf": 1.0516,
+    "missense_z": -0.0414,
+    "oe_lof": 0.8417,
+    "constraint_source": "gnomAD_v4",
+    "high_lof_intolerance": false,
+    "source_sha256": "02cbd28a3efcb9b9389b72ae1349a678243604c3b5704d3875c2ec07890ee6d9"
+  },
+  "expression": {
+    "rna_tissue_specificity": "Group enriched",
+    "rna_tissue_distribution": "Detected in many",
+    "protein_classes": [
+      "Candidate cardiovascular disease genes",
+      "Disease related genes",
+      "Human disease related genes",
+      "Plasma proteins",
+      "Potential drug targets",
+      "Predicted intracellular proteins",
+      "Predicted secreted proteins",
+      "Transporters"
+    ],
+    "subcellular_locations": [],
+    "vital_organ_tpm": {
+      "liver": 40.2,
+      "small_intestine": 1.14,
+      "kidney": 3.73,
+      "brain": 0.56,
+      "bone_marrow_blood": 37.33,
+      "heart": 0.44,
+      "lung": 3.14
+    },
+    "vital_organ_proteomics": {},
+    "vital_organ_red_flags": [
+      "high_liver_rna_tpm:40.2",
+      "high_bone_marrow_blood_rna_tpm:37.33"
+    ],
+    "source_sha256": "a6371b8d2aafcb77b8104a85b359b013477b8a60746c96e69dab70ec10d0491d"
+  },
+  "mechanism": {
+    "function_summary": "Involved in the transfer of neutral lipids, including cholesteryl ester and triglyceride, among lipoprotein particles. Allows the net movement of cholesteryl ester from high density lipoproteins/HDL to triglyceride-rich very low density lipoproteins/VLDL, and the equimolar transport of triglyceride from VLDL to HDL (PubMed:24293641, PubMed:3281933, PubMed:3600759). Regulates the reverse cholesterol transport, by which excess cholesterol is removed from peripheral tissues and returned to the liver for elimination (PubMed:17237796)",
+    "reactome_pathways": [
+      {
+        "pathway_id": "R-HSA-8964041",
+        "name": "LDL remodeling",
+        "top_level": "Transport of small molecules"
+      },
+      {
+        "pathway_id": "R-HSA-8964058",
+        "name": "HDL remodeling",
+        "top_level": "Transport of small molecules"
+      },
+      {
+        "pathway_id": "R-HSA-9029569",
+        "name": "NR1H3 & NR1H2 regulate gene expression linked to cholesterol transport and efflux",
+        "top_level": "Signal Transduction"
+      }
+    ],
+    "string_interactors": [
+      {
+        "partner_symbol": "APOA1",
+        "score": 0.994
+      },
+      {
+        "partner_symbol": "LCAT",
+        "score": 0.993
+      },
+      {
+        "partner_symbol": "APOE",
+        "score": 0.988
+      },
+      {
+        "partner_symbol": "APOA2",
+        "score": 0.988
+      },
+      {
+        "partner_symbol": "APOB",
+        "score": 0.986
+      },
+      {
+        "partner_symbol": "APOC1",
+        "score": 0.985
+      }
+    ],
+    "source_sha256": "ee623299c4bc89ade453ff7f5856288b370b67a56d6185300468830470482fc3"
+  },
+  "literature": [
+    {
+      "pmid": "42152387",
+      "pmcid": "PMC13183045",
+      "doi": "10.1097/md.0000000000048627",
+      "title": "Comparative effectiveness of cholesteryl ester transfer protein (CETP) inhibitors on cardiovascular outcomes: A comprehensive Bayesian network meta-analysis and network meta-regression.",
+      "journal": "Medicine",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Background Cardiovascular disease remains the leading cause of mortality worldwide, with residual cardiovascular (CVS) risk remaining high despite pharmacological interventions. Cholesteryl ester transfer protein (CETP) inhibitors have shown promise in improving lipid profiles, but their comparative effectiveness in reducing CVS outcomes remains unclear. This network meta-analysis and network meta-regression aimed to evaluate the comparative effectiveness of CETP inhibitors (Evacetrapib, Anacetrapib, Dalcetrapib, and Torcetrapib) on CVS outcomes, including CVS mortality, all-cause mortality, major adverse cardiovascular events, myocardial infarction, need for revascularization, and stroke. Methods A Bayesian network meta-analysis was conducted, incorporating data from 10 randomized controlled trials with 84,134 patients diagnosed with cardiovascular disease or at high risk. We compared various CETP inhibitors for their effectiveness in reducing CVS events. Network meta-regression was used to assess the impact of covariates such as age, sex, and baseline lipid levels. Results Evacetrapib ranked highest for CVS mortality (relative risk [RR]: 0.92, 95% credible interval [CrI]: 0.39-1.87; Surface Under the Cumulative Ranking Curve [SUCRA]: 71.91%) and Anacetrapib for major adverse cardiovascular events (RR: 0.40, 95% CrI: 0.07-1.06; SUCRA: 84.25%). Dalcetrapib showed favorable effects on all-cause mortality (RR: 0.72, 95% CrI: 0.16-1.42; SUCRA: 67.51%) and stroke (RR: 0.75, 95% CrI: 0.41-1.26; SUCRA: 83.03%). Anacetrapib had the highest rank in reducing myocardial infarction (RR: 0.83, 95% CrI: 0.46-1.15; SUCRA: 86.06%). Conclusions This analysis suggests that Evacetrapib and Anacetrapib are the most effective CETP inhibitors for improving CVS outcomes, with Dalcetrapib showing beneficial effects in certain outcomes. Further studies are needed to confirm these findings.",
+      "abstract_sha256": "499ccf8befc9e6d50b4ebdd7e6e7195047645ab312b9b627168b8e6965581212",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 177,
+          "text": "Background Cardiovascular disease remains the leading cause of mortality worldwide, with residual cardiovascular (CVS) risk remaining high despite pharmacological interventions.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 178,
+          "end": 356,
+          "text": "Cholesteryl ester transfer protein (CETP) inhibitors have shown promise in improving lipid profiles, but their comparative effectiveness in reducing CVS outcomes remains unclear.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 357,
+          "end": 698,
+          "text": "This network meta-analysis and network meta-regression aimed to evaluate the comparative effectiveness of CETP inhibitors (Evacetrapib, Anacetrapib, Dalcetrapib, and Torcetrapib) on CVS outcomes, including CVS mortality, all-cause mortality, major adverse cardiovascular events, myocardial infarction, need for revascularization, and stroke.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 699,
+          "end": 886,
+          "text": "Methods A Bayesian network meta-analysis was conducted, incorporating data from 10 randomized controlled trials with 84,134 patients diagnosed with cardiovascular disease or at high risk.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 887,
+          "end": 970,
+          "text": "We compared various CETP inhibitors for their effectiveness in reducing CVS events.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 971,
+          "end": 1083,
+          "text": "Network meta-regression was used to assess the impact of covariates such as age, sex, and baseline lipid levels.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1084,
+          "end": 1366,
+          "text": "Results Evacetrapib ranked highest for CVS mortality (relative risk [RR]: 0.92, 95% credible interval [CrI]: 0.39-1.87; Surface Under the Cumulative Ranking Curve [SUCRA]: 71.91%) and Anacetrapib for major adverse cardiovascular events (RR: 0.40, 95% CrI: 0.07-1.06; SUCRA: 84.25%).",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1367,
+          "end": 1530,
+          "text": "Dalcetrapib showed favorable effects on all-cause mortality (RR: 0.72, 95% CrI: 0.16-1.42; SUCRA: 67.51%) and stroke (RR: 0.75, 95% CrI: 0.41-1.26; SUCRA: 83.03%).",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1531,
+          "end": 1644,
+          "text": "Anacetrapib had the highest rank in reducing myocardial infarction (RR: 0.83, 95% CrI: 0.46-1.15; SUCRA: 86.06%).",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1645,
+          "end": 1844,
+          "text": "Conclusions This analysis suggests that Evacetrapib and Anacetrapib are the most effective CETP inhibitors for improving CVS outcomes, with Dalcetrapib showing beneficial effects in certain outcomes.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1845,
+          "end": 1898,
+          "text": "Further studies are needed to confirm these findings.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42547584",
+      "pmcid": "PMC13562521",
+      "doi": "10.1038/s44321-026-00482-w",
+      "title": "Reducing CETP activity prevents memory decline in an Alzheimer's disease mouse model.",
+      "journal": "EMBO molecular medicine",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Epidemiological studies have shown that lower activity of the cholesteryl ester transfer protein (CETP) correlates with reduced Alzheimer's disease (AD) risk. While small-molecule CETP inhibitors like evacetrapib have previously been assessed for cardiovascular diseases, their involvement in AD has not been investigated. Here, we establish CETP as a novel pharmacological target for AD treatment. Using CETP transgenic mice crossed to a mouse model of amyloidosis and administering evacetrapib, we provide evidence that CETP inhibition maintained memory independent of classic AD markers, likely through maintained vascular health, while increasing hippocampal cholesterol and altering plasma lipoproteins. Using proteomic data of cerebrospinal fluid (CSF) from cognitively unimpaired individuals at risk for AD in the PResymptomatic EValuation of Experimental or Novel Treatments for AD (PREVENT-AD) cohort, we confirm that our mouse model reflects physiological changes in pre-symptomatic human subjects. We propose the repurposing of CETP inhibitors as an effective therapeutic strategy to delay or prevent cognitive impairment in AD.",
+      "abstract_sha256": "bca35a43bdbba397d65784dd9a44e0491e8229d979ef27cbc7932f1ba85650a8",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 158,
+          "text": "Epidemiological studies have shown that lower activity of the cholesteryl ester transfer protein (CETP) correlates with reduced Alzheimer's disease (AD) risk.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 159,
+          "end": 322,
+          "text": "While small-molecule CETP inhibitors like evacetrapib have previously been assessed for cardiovascular diseases, their involvement in AD has not been investigated.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 323,
+          "end": 398,
+          "text": "Here, we establish CETP as a novel pharmacological target for AD treatment.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 399,
+          "end": 708,
+          "text": "Using CETP transgenic mice crossed to a mouse model of amyloidosis and administering evacetrapib, we provide evidence that CETP inhibition maintained memory independent of classic AD markers, likely through maintained vascular health, while increasing hippocampal cholesterol and altering plasma lipoproteins.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 709,
+          "end": 1008,
+          "text": "Using proteomic data of cerebrospinal fluid (CSF) from cognitively unimpaired individuals at risk for AD in the PResymptomatic EValuation of Experimental or Novel Treatments for AD (PREVENT-AD) cohort, we confirm that our mouse model reflects physiological changes in pre-symptomatic human subjects.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 1009,
+          "end": 1139,
+          "text": "We propose the repurposing of CETP inhibitors as an effective therapeutic strategy to delay or prevent cognitive impairment in AD.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "40947782",
+      "pmcid": "PMC12434180",
+      "doi": "10.1002/clc.70204",
+      "title": "Comparative Effectiveness of Cholesteryl Ester Transfer Protein (CETP) Inhibitors on Lipid Profiles in Adults With Hyperlipidemia: A Comprehensive Systematic Review and Frequentist Network Meta-Analysis of Randomized Controlled Trials.",
+      "journal": "Clinical cardiology",
+      "pub_year": 2025,
+      "is_open_access": true,
+      "abstract_text": "Background Hyperlipidemia, a key risk factor for cardiovascular disease, is characterized by elevated low-density lipoprotein cholesterol (LDL-C), triglycerides, and reduced high-density lipoprotein cholesterol (HDL-C). Cholesteryl ester transfer protein (CETP) inhibitors, such as anacetrapib, obicetrapib, evacetrapib, dalcetrapib, and torcetrapib, aim to improve lipid profiles by increasing HDL-C and reducing LDL-C, but their comparative efficacy remains unclear. Methods This systematic review and frequentist network meta-analysis, conducted per PRISMA-NMA guidelines, included 33 randomized controlled trials (RCTs) involving 120,292 adults with hyperlipidemia. We compared CETP inhibitors, alone or with statins, against placebo or other lipid-lowering therapies. Primary outcome was LDL-C reduction; secondary outcomes included HDL-C, triglycerides, and total cholesterol changes. Random-effects models calculated mean differences (MD) with 95% confidence intervals (CI), and P-scores ranked interventions. Results Atorvastatin + obicetrapib showed the largest reduction in LDL-C levels (MD: -69.00, 95% CI: -95.96 to -42.04, p Conclusion CETP inhibitors, particularly anacetrapib and obicetrapib combined with statins, significantly improve lipid profiles, offering potential therapeutic benefits for hyperlipidemia management and cardiovascular risk reduction. Trial registration The study was registered with PROSPERO to ensure transparency and adherence to methodological rigor (Registration ID: CRD420250652666).",
+      "abstract_sha256": "ccca72544fb77ee15012895e19a64b47057a888612841c3ca8d9d42514aaf935",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 219,
+          "text": "Background Hyperlipidemia, a key risk factor for cardiovascular disease, is characterized by elevated low-density lipoprotein cholesterol (LDL-C), triglycerides, and reduced high-density lipoprotein cholesterol (HDL-C).",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 220,
+          "end": 468,
+          "text": "Cholesteryl ester transfer protein (CETP) inhibitors, such as anacetrapib, obicetrapib, evacetrapib, dalcetrapib, and torcetrapib, aim to improve lipid profiles by increasing HDL-C and reducing LDL-C, but their comparative efficacy remains unclear.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 469,
+          "end": 669,
+          "text": "Methods This systematic review and frequentist network meta-analysis, conducted per PRISMA-NMA guidelines, included 33 randomized controlled trials (RCTs) involving 120,292 adults with hyperlipidemia.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 670,
+          "end": 772,
+          "text": "We compared CETP inhibitors, alone or with statins, against placebo or other lipid-lowering therapies.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 773,
+          "end": 890,
+          "text": "Primary outcome was LDL-C reduction; secondary outcomes included HDL-C, triglycerides, and total cholesterol changes.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 891,
+          "end": 1016,
+          "text": "Random-effects models calculated mean differences (MD) with 95% confidence intervals (CI), and P-scores ranked interventions.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1017,
+          "end": 1372,
+          "text": "Results Atorvastatin + obicetrapib showed the largest reduction in LDL-C levels (MD: -69.00, 95% CI: -95.96 to -42.04, p Conclusion CETP inhibitors, particularly anacetrapib and obicetrapib combined with statins, significantly improve lipid profiles, offering potential therapeutic benefits for hyperlipidemia management and cardiovascular risk reduction.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1373,
+          "end": 1527,
+          "text": "Trial registration The study was registered with PROSPERO to ensure transparency and adherence to methodological rigor (Registration ID: CRD420250652666).",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "41430545",
+      "pmcid": null,
+      "doi": "10.1097/crd.0000000000001136",
+      "title": "Obicetrapib: A Novel Cholesterol Ester Transfer Protein Inhibitor.",
+      "journal": "Cardiology in review",
+      "pub_year": 2025,
+      "is_open_access": false,
+      "abstract_text": "Despite widespread use of high-intensity statins, ezetimibe, and proprotein convertase subtilisin/kexin type 9 inhibitors, substantial atherosclerotic cardiovascular disease risk persists, especially in people with heterozygous familial hypercholesterolemia or elevated lipoprotein(a) [Lp(a)] levels. Cholesteryl ester transfer protein (CETP) inhibitors block the transfer of hydrophobic cholesteryl esters from high-density lipoprotein to apolipoprotein B (apoB)-containing particles. This process raises high-density lipoprotein-C and lowers low-density lipoprotein-C, apoB, and Lp(a) levels. The first-generation of CETP inhibitors was limited by toxicity, neutral outcomes, or unfavorable pharmacokinetics. Obicetrapib is a next-generation amphipathic CETP inhibitor that selectively targets both CETP's hydrophobic and hydrophilic tunnels. It reduces low-density lipoprotein-C by about 30-51%, apoB by 20-33%, and Lp(a) by 30-57% without causing tissue accumulation or toxicity. Phase 3 trials (BROOKLYN, BROADWAY, TANDEM) show that obicetrapib is effective when added to maximized therapy, with a safety profile similar to placebo. Its consistent reduction of Lp(a) addresses an important unmet need. In addition to lowering atherogenic lipoproteins, early data suggest potential for neuroprotection, such as reductions in p-tau217 seen among APOE4 carriers. A 2025 pooled analysis offers initial evidence that major adverse cardiovascular events are reduced, as studied in the ongoing PREVAIL outcomes trial. This review covers CETP biology and tunnel mechanics, outcomes from earlier CETP inhibitor studies, obicetrapib's pharmacology, and current efficacy and safety data, and will clarify its potential place in lipid management today.",
+      "abstract_sha256": "0bd893a1151a85ba52c4f60092807d8eb041a688305afaa34efc01dc95ccc700",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 300,
+          "text": "Despite widespread use of high-intensity statins, ezetimibe, and proprotein convertase subtilisin/kexin type 9 inhibitors, substantial atherosclerotic cardiovascular disease risk persists, especially in people with heterozygous familial hypercholesterolemia or elevated lipoprotein(a) [Lp(a)] levels.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 301,
+          "end": 485,
+          "text": "Cholesteryl ester transfer protein (CETP) inhibitors block the transfer of hydrophobic cholesteryl esters from high-density lipoprotein to apolipoprotein B (apoB)-containing particles.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 486,
+          "end": 594,
+          "text": "This process raises high-density lipoprotein-C and lowers low-density lipoprotein-C, apoB, and Lp(a) levels.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 595,
+          "end": 710,
+          "text": "The first-generation of CETP inhibitors was limited by toxicity, neutral outcomes, or unfavorable pharmacokinetics.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 711,
+          "end": 844,
+          "text": "Obicetrapib is a next-generation amphipathic CETP inhibitor that selectively targets both CETP's hydrophobic and hydrophilic tunnels.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 845,
+          "end": 983,
+          "text": "It reduces low-density lipoprotein-C by about 30-51%, apoB by 20-33%, and Lp(a) by 30-57% without causing tissue accumulation or toxicity.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 984,
+          "end": 1137,
+          "text": "Phase 3 trials (BROOKLYN, BROADWAY, TANDEM) show that obicetrapib is effective when added to maximized therapy, with a safety profile similar to placebo.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1138,
+          "end": 1206,
+          "text": "Its consistent reduction of Lp(a) addresses an important unmet need.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1207,
+          "end": 1364,
+          "text": "In addition to lowering atherogenic lipoproteins, early data suggest potential for neuroprotection, such as reductions in p-tau217 seen among APOE4 carriers.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1365,
+          "end": 1515,
+          "text": "A 2025 pooled analysis offers initial evidence that major adverse cardiovascular events are reduced, as studied in the ongoing PREVAIL outcomes trial.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1516,
+          "end": 1745,
+          "text": "This review covers CETP biology and tunnel mechanics, outcomes from earlier CETP inhibitor studies, obicetrapib's pharmacology, and current efficacy and safety data, and will clarify its potential place in lipid management today.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42407017",
+      "pmcid": null,
+      "doi": "10.1097/fjc.0000000000001856",
+      "title": "Efficacy and Safety of CETP Inhibitors in Patients With Atherosclerotic Cardiovascular Disease: A Systematic Review and Meta-analysis of Randomized Controlled Trials.",
+      "journal": "Journal of cardiovascular pharmacology",
+      "pub_year": 2026,
+      "is_open_access": false,
+      "abstract_text": "Abstract Atherosclerotic cardiovascular disease remains a leading cause of death globally. Cholesteryl ester transfer protein (CETP) inhibitors have been proposed as a novel strategy for cardiovascular risk reduction, yet evidence remains inconsistent. PubMed, EMBASE, and Scopus were searched for randomized controlled trials comparing CETP inhibitors with placebo in patients with atherosclerotic cardiovascular disease. Random-effects models were used to pool risk ratios (RRs) and mean differences (MDs) with 95% confidence intervals (CIs). Heterogeneity was assessed using I 2 statistics. Statistical analysis was performed using R software version 4.3.3. We included 5 RCTs involving 62,565 participants, of whom 31,698 (50.7%) received CETP inhibitors. Compared with placebo, CETP inhibitors showed no significant reduction in death from coronary heart disease (RR: 0.91; 95% CI, 0.82 to 1.01), unplanned coronary revascularization (RR: 0.91; 95% CI, 0.79-1.05), nonfatal myocardial infarction (RR: 0.94; 95% CI, 0.87-1.02), and stroke (RR: 1.02; 95% CI, 0.93-1.12). In addition, no excess risk of adverse events was observed (RR: 1.00; 95% CI, 0.99-1.02). Conversely, HDL-C (MD: +130.82%; 95% CI, 121.49-140.15), LDL-C (MD: -32.68%; 95% CI, -40.73 to -24.63), ApoA1 (MD: +45.04%; 95% CI, 40.51-49.57), and Apo B (MD: -17.26%; 95% CI, -20.51 to -14.00) showed significant improvement. CETP inhibitors produce substantial lipid modifications but do not reduce major adverse cardiovascular events, underscoring the limitations of surrogate lipid markers and the need for outcome-based validation of lipid-modifying therapies.",
+      "abstract_sha256": "6292177e18ec8635872488b2c581f2045820509fcb771620be87c2d593acc882",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 90,
+          "text": "Abstract Atherosclerotic cardiovascular disease remains a leading cause of death globally.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 91,
+          "end": 252,
+          "text": "Cholesteryl ester transfer protein (CETP) inhibitors have been proposed as a novel strategy for cardiovascular risk reduction, yet evidence remains inconsistent.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 253,
+          "end": 422,
+          "text": "PubMed, EMBASE, and Scopus were searched for randomized controlled trials comparing CETP inhibitors with placebo in patients with atherosclerotic cardiovascular disease.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 423,
+          "end": 544,
+          "text": "Random-effects models were used to pool risk ratios (RRs) and mean differences (MDs) with 95% confidence intervals (CIs).",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 545,
+          "end": 593,
+          "text": "Heterogeneity was assessed using I 2 statistics.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 594,
+          "end": 660,
+          "text": "Statistical analysis was performed using R software version 4.3.3.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 661,
+          "end": 759,
+          "text": "We included 5 RCTs involving 62,565 participants, of whom 31,698 (50.7%) received CETP inhibitors.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 760,
+          "end": 1073,
+          "text": "Compared with placebo, CETP inhibitors showed no significant reduction in death from coronary heart disease (RR: 0.91; 95% CI, 0.82 to 1.01), unplanned coronary revascularization (RR: 0.91; 95% CI, 0.79-1.05), nonfatal myocardial infarction (RR: 0.94; 95% CI, 0.87-1.02), and stroke (RR: 1.02; 95% CI, 0.93-1.12).",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1074,
+          "end": 1163,
+          "text": "In addition, no excess risk of adverse events was observed (RR: 1.00; 95% CI, 0.99-1.02).",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1164,
+          "end": 1391,
+          "text": "Conversely, HDL-C (MD: +130.82%; 95% CI, 121.49-140.15), LDL-C (MD: -32.68%; 95% CI, -40.73 to -24.63), ApoA1 (MD: +45.04%; 95% CI, 40.51-49.57), and Apo B (MD: -17.26%; 95% CI, -20.51 to -14.00) showed significant improvement.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1392,
+          "end": 1630,
+          "text": "CETP inhibitors produce substantial lipid modifications but do not reduce major adverse cardiovascular events, underscoring the limitations of surrogate lipid markers and the need for outcome-based validation of lipid-modifying therapies.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "41442665",
+      "pmcid": "PMC13043226",
+      "doi": "10.1097/fjc.0000000000001785",
+      "title": "Lipid-Lowering Efficacy and Adverse Events of CETP Inhibitor Combination Therapy: A Systematic Review and Network Meta-Analysis.",
+      "journal": "Journal of cardiovascular pharmacology",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Background The therapeutic effects of different combination therapies containing cholesteryl ester transfer protein (CETP) inhibitors vary. Evidence from head-to-head comparisons is scarce and inconsistent. This study aimed to evaluate the impact of CETP inhibitor-based combination therapy on lipid levels and explore its adverse events (AEs). Method Randomized controlled trials (RCTs) were retrieved from PubMed, Embase, Cochrane Library, and Web of Science up to August 30, 2025. Thirteen RCTs were analyzed through STATA 14.0. Results This systematic review and network meta-analysis of 13 studies (9248 participants) evaluated CETP inhibitor-based combination therapies. For HDL-C elevation, obicetrapib + ezetimibe + statin ranked highest (SUCRA = 95.1%). Evacetrapib + statin achieved reduction in LDL-C (SUCRA = 94.3%). Obicetrapib + ezetimibe + statin excelled in reducing TC (SUCRA = 100.0%) and TG (SUCRA = 99.9%). Obicetrapib + statin was most effective for ApoAI increase (SUCRA = 100.0%), while obicetrapib + ezetimibe + statin best reduced ApoB (SUCRA = 100.0%). Regarding safety, obicetrapib + statin had the optimal profile for all grade AEs (SUCRA = 19.2%) and severe AEs (SUCRA = 22.5%), conversely, evacetrapib + statin had the worst profile (SUCRA = 83.1% and 66.3%, respectively). Conclusions Our meta-analysis demonstrated that CETP inhibitor combination therapies offer distinct lipid-modulating benefits and safety profiles. The obicetrapib + ezetimibe + statin triple therapy showed superior comprehensive efficacy, while obicetrapib + statin exhibited the optimal safety. Evacetrapib + statin provided potent LDL-C reduction but had the poorest safety. These findings facilitate personalized treatment selection for dyslipidemia management. Trial registration PROSPERO CRD420251145396 ( https://www.crd.york.ac.uk/prospero/ ).",
+      "abstract_sha256": "1e4a498c9c53026ac8a6aee52173f07aefd49b38cf7a00afb203c31a5ce31193",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 139,
+          "text": "Background The therapeutic effects of different combination therapies containing cholesteryl ester transfer protein (CETP) inhibitors vary.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 140,
+          "end": 206,
+          "text": "Evidence from head-to-head comparisons is scarce and inconsistent.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 207,
+          "end": 344,
+          "text": "This study aimed to evaluate the impact of CETP inhibitor-based combination therapy on lipid levels and explore its adverse events (AEs).",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 345,
+          "end": 483,
+          "text": "Method Randomized controlled trials (RCTs) were retrieved from PubMed, Embase, Cochrane Library, and Web of Science up to August 30, 2025.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 484,
+          "end": 531,
+          "text": "Thirteen RCTs were analyzed through STATA 14.0.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 532,
+          "end": 676,
+          "text": "Results This systematic review and network meta-analysis of 13 studies (9248 participants) evaluated CETP inhibitor-based combination therapies.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 677,
+          "end": 762,
+          "text": "For HDL-C elevation, obicetrapib + ezetimibe + statin ranked highest (SUCRA = 95.1%).",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 763,
+          "end": 828,
+          "text": "Evacetrapib + statin achieved reduction in LDL-C (SUCRA = 94.3%).",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 829,
+          "end": 926,
+          "text": "Obicetrapib + ezetimibe + statin excelled in reducing TC (SUCRA = 100.0%) and TG (SUCRA = 99.9%).",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 927,
+          "end": 1078,
+          "text": "Obicetrapib + statin was most effective for ApoAI increase (SUCRA = 100.0%), while obicetrapib + ezetimibe + statin best reduced ApoB (SUCRA = 100.0%).",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1079,
+          "end": 1303,
+          "text": "Regarding safety, obicetrapib + statin had the optimal profile for all grade AEs (SUCRA = 19.2%) and severe AEs (SUCRA = 22.5%), conversely, evacetrapib + statin had the worst profile (SUCRA = 83.1% and 66.3%, respectively).",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1304,
+          "end": 1450,
+          "text": "Conclusions Our meta-analysis demonstrated that CETP inhibitor combination therapies offer distinct lipid-modulating benefits and safety profiles.",
+          "hazard_codes": []
+        },
+        {
+          "index": 13,
+          "start": 1451,
+          "end": 1599,
+          "text": "The obicetrapib + ezetimibe + statin triple therapy showed superior comprehensive efficacy, while obicetrapib + statin exhibited the optimal safety.",
+          "hazard_codes": []
+        },
+        {
+          "index": 14,
+          "start": 1600,
+          "end": 1680,
+          "text": "Evacetrapib + statin provided potent LDL-C reduction but had the poorest safety.",
+          "hazard_codes": []
+        },
+        {
+          "index": 15,
+          "start": 1681,
+          "end": 1768,
+          "text": "These findings facilitate personalized treatment selection for dyslipidemia management.",
+          "hazard_codes": []
+        },
+        {
+          "index": 16,
+          "start": 1769,
+          "end": 1854,
+          "text": "Trial registration PROSPERO CRD420251145396 ( https://www.crd.york.ac.uk/prospero/ ).",
+          "hazard_codes": []
+        }
+      ]
+    }
+  ],
+  "pack_sha256": "6d559f26cf508a57da9f8c350d937faa8bceafb57355587af386bc994135ce68"
+}

@@ -1,0 +1,944 @@
+{
+  "symbol": "PCSK9",
+  "approved_name": "proprotein convertase subtilisin/kexin type 9",
+  "ensembl_id": "ENSG00000169174",
+  "uniprot_id": "Q8NBP7",
+  "therapeutic_area": "Cardiometabolic",
+  "primary_disease_id": "MONDO_0005439",
+  "primary_disease_name": "familial hypercholesterolemia",
+  "clinical_context": "Evaluate PCSK9 inhibition for familial hypercholesterolemia and atherosclerotic cardiovascular risk reduction.",
+  "opentargets": {
+    "overall_association_score": 0.8557,
+    "genetic_association_score": 0.8659,
+    "datatype_scores": {
+      "clinical": 0.972,
+      "genetic_literature": 0.8644,
+      "literature": 0.7754,
+      "genetic_association": 0.8659,
+      "animal_model": 0.5097
+    },
+    "top_associated_diseases": [
+      {
+        "disease_id": "MONDO_0005439",
+        "disease_name": "familial hypercholesterolemia",
+        "score": 0.8557
+      },
+      {
+        "disease_id": "HP_0003124",
+        "disease_name": "Hypercholesterolemia",
+        "score": 0.8257
+      },
+      {
+        "disease_id": "MONDO_0011369",
+        "disease_name": "hypercholesterolemia, autosomal dominant, 3",
+        "score": 0.8157
+      },
+      {
+        "disease_id": "MONDO_0004995",
+        "disease_name": "cardiovascular disorder",
+        "score": 0.7315
+      },
+      {
+        "disease_id": "MONDO_0005010",
+        "disease_name": "coronary artery disorder",
+        "score": 0.7315
+      }
+    ],
+    "tractability": {
+      "small_molecule": true,
+      "antibody": true,
+      "protac": true,
+      "other_modalities": true,
+      "active_labels": [
+        "SM:Structure with Ligand",
+        "SM:High-Quality Ligand",
+        "SM:High-Quality Pocket",
+        "AB:Approved Drug",
+        "AB:GO CC high conf",
+        "AB:UniProt loc med conf",
+        "AB:UniProt SigP or TMHMM",
+        "PR:Database Ubiquitination",
+        "PR:Small Molecule Binder",
+        "OC:Advanced Clinical"
+      ]
+    },
+    "safety_liabilities": [],
+    "drug_warnings": [],
+    "has_safety_signal": true,
+    "known_drugs_count": 10,
+    "max_clinical_phase": 4,
+    "raw_opentargets_max_phase": 4,
+    "clinical_candidates": [
+      {
+        "drug_name": "ALIROCUMAB",
+        "chembl_id": "CHEMBL2109540",
+        "drug_type": "Antibody",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_4",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Logistics_Resources"
+            ],
+            "why_stopped": "Logistic reasons"
+          },
+          {
+            "stage": "PHASE_4",
+            "status": "TERMINATED",
+            "categories": [
+              "Another_Study",
+              "Safety_Sideeffects"
+            ],
+            "why_stopped": "The primary objective (to evaluate the long-term safety of Praluent) was adequately evaluated in other studies."
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "Difficult recruitment"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "SUSPENDED",
+            "categories": [
+              "Study_Design"
+            ],
+            "why_stopped": "Protocol is currently undergoing study design revisions and will re-open after amendment is IRB approved"
+          }
+        ]
+      },
+      {
+        "drug_name": "EVOLOCUMAB",
+        "chembl_id": "CHEMBL2364655",
+        "drug_type": "Antibody",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_4",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Logistics_Resources"
+            ],
+            "why_stopped": "Logistic reasons"
+          },
+          {
+            "stage": "PHASE_4",
+            "status": "TERMINATED",
+            "categories": [
+              "Covid19"
+            ],
+            "why_stopped": "Terminated Prematurely due to COVID-19"
+          },
+          {
+            "stage": "PHASE_4",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Funding withdrawn"
+          },
+          {
+            "stage": "PHASE_4",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative",
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "Slow patient enrollment and lack of financial support"
+          }
+        ]
+      },
+      {
+        "drug_name": "INCLISIRAN SODIUM",
+        "chembl_id": "CHEMBL5095052",
+        "drug_type": "Oligonucleotide",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": []
+      },
+      {
+        "drug_name": "BOCOCIZUMAB",
+        "chembl_id": "CHEMBL3137349",
+        "drug_type": "Antibody",
+        "max_stage": "PHASE_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Industry won't be moving forward with production of bococizumab"
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "WITHDRAWN",
+            "categories": [],
+            "why_stopped": ""
+          },
+          {
+            "stage": "PHASE_1",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Regulatory",
+              "Study_Design"
+            ],
+            "why_stopped": "Study was redesigned based on FDA feedback."
+          },
+          {
+            "stage": "PHASE_1",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "The study was terminated early on July 8, 2016 due to business priorities regarding study execution."
+          }
+        ]
+      },
+      {
+        "drug_name": "LERODALCIBEP",
+        "chembl_id": "CHEMBL4650405",
+        "drug_type": "Protein",
+        "max_stage": "PHASE_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": []
+      },
+      {
+        "drug_name": "ONGERICIMAB",
+        "chembl_id": "CHEMBL4594566",
+        "drug_type": "Antibody",
+        "max_stage": "PHASE_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": []
+      },
+      {
+        "drug_name": "TAFOLECIMAB",
+        "chembl_id": "CHEMBL4594554",
+        "drug_type": "Antibody",
+        "max_stage": "PHASE_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": []
+      },
+      {
+        "drug_name": "INCLISIRAN",
+        "chembl_id": "CHEMBL3990033",
+        "drug_type": "Oligonucleotide",
+        "max_stage": "PHASE_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": []
+      },
+      {
+        "drug_name": "FROVOCIMAB",
+        "chembl_id": "CHEMBL4298016",
+        "drug_type": "Antibody",
+        "max_stage": "PHASE_2",
+        "phase_num": 2,
+        "is_nonselective_off_target": false,
+        "stopped_trials": []
+      },
+      {
+        "drug_name": "RALPANCIZUMAB",
+        "chembl_id": "CHEMBL3137352",
+        "drug_type": "Antibody",
+        "max_stage": "PHASE_1",
+        "phase_num": 1,
+        "is_nonselective_off_target": false,
+        "stopped_trials": []
+      }
+    ],
+    "clinical_trials": [
+      {
+        "nct_id": "NCT06902740",
+        "title": "PCSK9 Inhibitor With Statin Therapy for Asymptomatic Intracranial Atherosclerosis",
+        "phases": [
+          "PHASE4"
+        ],
+        "overall_status": "RECRUITING",
+        "why_stopped": ""
+      },
+      {
+        "nct_id": "NCT07014215",
+        "title": "PD-1 Combined With Bevacizumab and PCSK-9 Inhibitor in Patients With Advanced NSCLC Who Have Progressed After Anti- PD- 1/L1 Therapy",
+        "phases": [
+          "PHASE2"
+        ],
+        "overall_status": "NOT_YET_RECRUITING",
+        "why_stopped": ""
+      },
+      {
+        "nct_id": "NCT07253584",
+        "title": "A Multicenter, Randomized, Double-blind, Placebo-controlled Phase III Clinical Study to Evaluate the Safety and Efficacy of SAL003 in Combination With Statin Therapy in Patients Wi",
+        "phases": [
+          "PHASE3"
+        ],
+        "overall_status": "COMPLETED",
+        "why_stopped": ""
+      },
+      {
+        "nct_id": "NCT05537948",
+        "title": "Efficacy and Safety of Pitavastatin and PCSK9 Inhibitors in Liver Transplant Patients",
+        "phases": [
+          "PHASE4"
+        ],
+        "overall_status": "ACTIVE_NOT_RECRUITING",
+        "why_stopped": ""
+      },
+      {
+        "nct_id": "NCT06675994",
+        "title": "In Vitro Demonstration of Direct Platelet-Related Effects of PCSK9 Enzyme",
+        "phases": [],
+        "overall_status": "UNKNOWN",
+        "why_stopped": ""
+      },
+      {
+        "nct_id": "NCT06391905",
+        "title": "PCSK9 Inhibitors in Combination With Advanced Treatment Strategies for the Treatment of Advanced Colorectal Cancer With pMMR/MSS",
+        "phases": [
+          "PHASE2"
+        ],
+        "overall_status": "NOT_YET_RECRUITING",
+        "why_stopped": ""
+      }
+    ],
+    "source_sha256": "860d1ed0457ece5ad7077952fc85fef0557b8da4cb97442a95408df7868afaaa"
+  },
+  "gnomad": {
+    "pli": 0.0,
+    "loeuf": 1.1441,
+    "missense_z": 1.236,
+    "oe_lof": 0.9176,
+    "constraint_source": "gnomAD_v4",
+    "high_lof_intolerance": false,
+    "source_sha256": "d3a7e2f2fe620c9008cfb7bb2ff9f919d8fbe48aec028000b30a4cfbea85424e"
+  },
+  "expression": {
+    "rna_tissue_specificity": "Tissue enriched",
+    "rna_tissue_distribution": "Detected in some",
+    "protein_classes": [
+      "Disease related genes",
+      "Enzymes",
+      "FDA approved drug targets",
+      "Human disease related genes",
+      "Plasma proteins",
+      "Predicted intracellular proteins",
+      "Predicted secreted proteins"
+    ],
+    "subcellular_locations": [],
+    "vital_organ_tpm": {
+      "liver": 47.5,
+      "small_intestine": 3.16,
+      "kidney": 0.34,
+      "brain": 22.69,
+      "bone_marrow_blood": 0.29,
+      "heart": 0.03,
+      "lung": 7.22
+    },
+    "vital_organ_proteomics": {},
+    "vital_organ_red_flags": [
+      "high_liver_rna_tpm:47.5"
+    ],
+    "source_sha256": "a97d7ca7bf968397940b52d26033cfd476f587a70d7dabd175ec0ba94c0a3a5a"
+  },
+  "mechanism": {
+    "function_summary": "Crucial player in the regulation of plasma cholesterol homeostasis. Binds to low-density lipid receptor family members: low density lipoprotein receptor (LDLR), very low density lipoprotein receptor (VLDLR), apolipoprotein E receptor (LRP1/APOER) and apolipoprotein receptor 2 (LRP8/APOER2), and promotes their degradation in intracellular acidic compartments (PubMed:18039658). Acts via a non-proteolytic mechanism to enhance the degradation of the hepatic LDLR through a clathrin LDLRAP1/ARH-mediated pathway. May prevent the recycling of LDLR from endosomes to the cell surface or direct it to lysosomes for degradation. Can induce ubiquitination ",
+    "reactome_pathways": [
+      {
+        "pathway_id": "R-HSA-8866427",
+        "name": "VLDLR internalisation and degradation",
+        "top_level": "Transport of small molecules"
+      },
+      {
+        "pathway_id": "R-HSA-8964038",
+        "name": "LDL clearance",
+        "top_level": "Transport of small molecules"
+      },
+      {
+        "pathway_id": "R-HSA-381426",
+        "name": "Regulation of Insulin-like Growth Factor (IGF) transport and uptake by Insulin-like Growth Factor Binding Proteins (IGFBPs)",
+        "top_level": "Metabolism of proteins"
+      },
+      {
+        "pathway_id": "R-HSA-8957275",
+        "name": "Post-translational protein phosphorylation",
+        "top_level": "Metabolism of proteins"
+      }
+    ],
+    "string_interactors": [
+      {
+        "partner_symbol": "LDLR",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "APOB",
+        "score": 0.966
+      },
+      {
+        "partner_symbol": "ANXA2",
+        "score": 0.957
+      },
+      {
+        "partner_symbol": "VLDLR",
+        "score": 0.956
+      },
+      {
+        "partner_symbol": "FAM20C",
+        "score": 0.916
+      },
+      {
+        "partner_symbol": "SREBF2",
+        "score": 0.912
+      }
+    ],
+    "source_sha256": "29f60417d84f902b5a11bd2872e091e8b12bd9b25ba6392560f29ee05f3b4fa0"
+  },
+  "literature": [
+    {
+      "pmid": "42630166",
+      "pmcid": "PMC13493235",
+      "doi": "10.3389/fcvm.2026.1853767",
+      "title": "PCSK9 inhibitors for lipid-lowering treatment in patients with atherosclerotic cardiovascular disease: a health technology assessment.",
+      "journal": "Frontiers in cardiovascular medicine",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Background In multiple countries, clinical guidelines recommend proprotein convertase subtilisin/kexin type 9 (PCSK9) inhibitors for lowering low-density lipoprotein cholesterol (LDL-C) in individuals with atherosclerotic cardiovascular disease (ASCVD). Comprehensive comparisons of the efficacy, safety, and cost-effectiveness across different PCSK9 inhibitors remain limited, and current evidence requires updating. To address this gap, this study applies a health technology assessment framework to systematically evaluate the use of PCSK9 inhibitors in patients with ASCVD. Methods A systematic search of PubMed, EMBASE, and the Cochrane Library was conducted from database inception to February 28, 2026 to identify randomized controlled trials (RCTs) comparing PCSK9 inhibitors with standard care (statins with or without ezetimibe) in patients with ASCVD. Both pairwise and network meta-analyses were applied to synthesize direct and indirect evidence. Trial sequential analysis (TSA) was performed to evaluate the sufficiency of the accumulated data. In addition, a Markov model was developed from the perspective of the Chinese healthcare system to assess the cost-effectiveness of PCSK9 inhibitors in ASCVD patients. Results In total, 24 RCTs comprising 63,328 participants were included. The results of TSA and network meta-analysis showed that, compared with SOC, all three PCSK9 inhibitors significantly reduced LDL-C levels. No statistically significant differences were found for stroke outcomes. However, both alirocumab and evolocumab significantly reduced the risk of non-fatal myocardial infarction. None of the three PCSK9 inhibitors was associated with an increased risk of serious adverse events. Using the meta-analysis findings and data from the Chinese healthcare system, the incremental cost-effectiveness ratios (ICERs) for alirocumab, evolocumab, and inclisiran versus standard care were estimated at USD 12,791.07/QALY, USD 11,646.38/QALY, and USD 31,730.14/QALY, respectively. In a scenario analysis incorporating a 72.1% reduction in the price of inclisiran, its ICER decreased to USD 9,686.31/QALY. The one-way sensitivity analysis showed that the discount rate exerted the greatest influence on model outcomes. In the price-reduction scenario, probabilistic sensitivity analysis indicated that inclisiran had a 96.6% probability of being cost-effective at a willingness-to-pay threshold of USD 13,410/QALY. Conclusion Currently, evolocumab demonstrates relative advantages in lipid-lowering efficacy, cardiovascular outcomes, and economic value for patients with ASCVD. Alirocumab represented a cost-effective alternative. In the scenario analysis incorporating a 72.1% reduction in the price of inclisiran, inclisiran became a potentially highly cost-effective option in the Chinese healthcare setting.",
+      "abstract_sha256": "9735ce0cac4a788bfadae1d659819436b91e799124b202967ca11219153f2b96",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 253,
+          "text": "Background In multiple countries, clinical guidelines recommend proprotein convertase subtilisin/kexin type 9 (PCSK9) inhibitors for lowering low-density lipoprotein cholesterol (LDL-C) in individuals with atherosclerotic cardiovascular disease (ASCVD).",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 254,
+          "end": 417,
+          "text": "Comprehensive comparisons of the efficacy, safety, and cost-effectiveness across different PCSK9 inhibitors remain limited, and current evidence requires updating.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 418,
+          "end": 577,
+          "text": "To address this gap, this study applies a health technology assessment framework to systematically evaluate the use of PCSK9 inhibitors in patients with ASCVD.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 578,
+          "end": 862,
+          "text": "Methods A systematic search of PubMed, EMBASE, and the Cochrane Library was conducted from database inception to February 28, 2026 to identify randomized controlled trials (RCTs) comparing PCSK9 inhibitors with standard care (statins with or without ezetimibe) in patients with ASCVD.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 863,
+          "end": 959,
+          "text": "Both pairwise and network meta-analyses were applied to synthesize direct and indirect evidence.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 960,
+          "end": 1058,
+          "text": "Trial sequential analysis (TSA) was performed to evaluate the sufficiency of the accumulated data.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1059,
+          "end": 1226,
+          "text": "In addition, a Markov model was developed from the perspective of the Chinese healthcare system to assess the cost-effectiveness of PCSK9 inhibitors in ASCVD patients.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1227,
+          "end": 1298,
+          "text": "Results In total, 24 RCTs comprising 63,328 participants were included.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1299,
+          "end": 1438,
+          "text": "The results of TSA and network meta-analysis showed that, compared with SOC, all three PCSK9 inhibitors significantly reduced LDL-C levels.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1439,
+          "end": 1511,
+          "text": "No statistically significant differences were found for stroke outcomes.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1512,
+          "end": 1618,
+          "text": "However, both alirocumab and evolocumab significantly reduced the risk of non-fatal myocardial infarction.",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1619,
+          "end": 1718,
+          "text": "None of the three PCSK9 inhibitors was associated with an increased risk of serious adverse events.",
+          "hazard_codes": []
+        },
+        {
+          "index": 13,
+          "start": 1719,
+          "end": 2006,
+          "text": "Using the meta-analysis findings and data from the Chinese healthcare system, the incremental cost-effectiveness ratios (ICERs) for alirocumab, evolocumab, and inclisiran versus standard care were estimated at USD 12,791.07/QALY, USD 11,646.38/QALY, and USD 31,730.14/QALY, respectively.",
+          "hazard_codes": []
+        },
+        {
+          "index": 14,
+          "start": 2007,
+          "end": 2130,
+          "text": "In a scenario analysis incorporating a 72.1% reduction in the price of inclisiran, its ICER decreased to USD 9,686.31/QALY.",
+          "hazard_codes": []
+        },
+        {
+          "index": 15,
+          "start": 2131,
+          "end": 2243,
+          "text": "The one-way sensitivity analysis showed that the discount rate exerted the greatest influence on model outcomes.",
+          "hazard_codes": []
+        },
+        {
+          "index": 16,
+          "start": 2244,
+          "end": 2439,
+          "text": "In the price-reduction scenario, probabilistic sensitivity analysis indicated that inclisiran had a 96.6% probability of being cost-effective at a willingness-to-pay threshold of USD 13,410/QALY.",
+          "hazard_codes": []
+        },
+        {
+          "index": 17,
+          "start": 2440,
+          "end": 2602,
+          "text": "Conclusion Currently, evolocumab demonstrates relative advantages in lipid-lowering efficacy, cardiovascular outcomes, and economic value for patients with ASCVD.",
+          "hazard_codes": []
+        },
+        {
+          "index": 18,
+          "start": 2603,
+          "end": 2655,
+          "text": "Alirocumab represented a cost-effective alternative.",
+          "hazard_codes": []
+        },
+        {
+          "index": 19,
+          "start": 2656,
+          "end": 2836,
+          "text": "In the scenario analysis incorporating a 72.1% reduction in the price of inclisiran, inclisiran became a potentially highly cost-effective option in the Chinese healthcare setting.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42141407",
+      "pmcid": "PMC13348329",
+      "doi": "10.1186/s12872-026-05931-5",
+      "title": "Comparative effectiveness and safety of inclisiran versus evolocumab and alirocumab: a 180-day real-world study.",
+      "journal": "BMC cardiovascular disorders",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Background and objectives Proprotein convertase subtilisin/kexin type 9 (PCSK9) inhibitors have become an important therapeutic option for patients with dyslipidemia. Evolocumab and alirocumab are monoclonal antibodies targeting circulating PCSK9, whereas inclisiran is a small interfering RNA (siRNA) agent that suppresses hepatic PCSK9 synthesis and requires only twice-yearly dosing. Although these agents are proven effective in clinical trials, direct real-world comparative evidence on lipid-lowering efficacy, apolipoprotein B (apoB) reduction, safety, and adherence remains limited. Methods This was a real-world, retrospective study conducted at a single center. A total of 198 patients were consecutively enrolled and assigned to three groups (n = 66 per group): inclisiran, evolocumab, or alirocumab. Baseline characteristics, including age, sex, and familial hypercholesterolemia (FH) status (assessed by DLCN criteria), were well-balanced across cohorts. All lipid parameters were analyzed using standardized automated biochemical analyzers at a centralized laboratory to ensure measurement consistency. Results At 180 days, all three agents achieved robust and significant reductions in LDL-C from baseline (p 0.05). Treatment persistence was highest in the inclisiran group (69.7%), followed by evolocumab (56.1%) and alirocumab (50.0%). All therapies were well-tolerated with no new safety signals. Conclusions In this real-world study, Inclisiran, evolocumab, and alirocumab are all highly effective in lowering LDL-C in a real-world setting. Inclisiran may offer additional clinical value through superior treatment persistence and a favorable numerical trend toward enhanced apoB suppression.",
+      "abstract_sha256": "8be5d0d17cfb387fe170eaeb1693aa97a217e06b88001c8207fba96561cacfe2",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 166,
+          "text": "Background and objectives Proprotein convertase subtilisin/kexin type 9 (PCSK9) inhibitors have become an important therapeutic option for patients with dyslipidemia.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 167,
+          "end": 386,
+          "text": "Evolocumab and alirocumab are monoclonal antibodies targeting circulating PCSK9, whereas inclisiran is a small interfering RNA (siRNA) agent that suppresses hepatic PCSK9 synthesis and requires only twice-yearly dosing.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 387,
+          "end": 590,
+          "text": "Although these agents are proven effective in clinical trials, direct real-world comparative evidence on lipid-lowering efficacy, apolipoprotein B (apoB) reduction, safety, and adherence remains limited.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 591,
+          "end": 671,
+          "text": "Methods This was a real-world, retrospective study conducted at a single center.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 672,
+          "end": 811,
+          "text": "A total of 198 patients were consecutively enrolled and assigned to three groups (n = 66 per group): inclisiran, evolocumab, or alirocumab.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 812,
+          "end": 967,
+          "text": "Baseline characteristics, including age, sex, and familial hypercholesterolemia (FH) status (assessed by DLCN criteria), were well-balanced across cohorts.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 968,
+          "end": 1116,
+          "text": "All lipid parameters were analyzed using standardized automated biochemical analyzers at a centralized laboratory to ensure measurement consistency.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1117,
+          "end": 1230,
+          "text": "Results At 180 days, all three agents achieved robust and significant reductions in LDL-C from baseline (p 0.05).",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1231,
+          "end": 1352,
+          "text": "Treatment persistence was highest in the inclisiran group (69.7%), followed by evolocumab (56.1%) and alirocumab (50.0%).",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1353,
+          "end": 1414,
+          "text": "All therapies were well-tolerated with no new safety signals.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1415,
+          "end": 1559,
+          "text": "Conclusions In this real-world study, Inclisiran, evolocumab, and alirocumab are all highly effective in lowering LDL-C in a real-world setting.",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1560,
+          "end": 1711,
+          "text": "Inclisiran may offer additional clinical value through superior treatment persistence and a favorable numerical trend toward enhanced apoB suppression.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42428632",
+      "pmcid": "PMC13349503",
+      "doi": "10.1253/circrep.cr-26-0094",
+      "title": "Real-World Low-Density Lipoprotein Cholesterol Control After Transitioning From Evolocumab to Inclisiran.",
+      "journal": "Circulation reports",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Background Inclisiran is a siRNA therapy that provides sustained reduction in low-density lipoprotein cholesterol (LDL-C) with twice-yearly dosing, but real-world data after switching from PCSK9 monoclonal antibodies remain limited. Methods and results We retrospectively analyzed 32 patients with coronary artery disease who transitioned from evolocumab to inclisiran. Median LDL-C was 27.0 mg/dL at baseline and remained stable at 3, 6, and 9 months (29.0, 30.5, and 29.5 mg/dL). Eight patients (25%) exceeded the LDL-C target ( Conclusions Switching to inclisiran generally maintained LDL-C levels, although patients with familial hypercholesterolemia may require closer monitoring.",
+      "abstract_sha256": "4d5cbc24ef9c3319eb77f74b65f6f3a22c7c8e5022dd29f652ba83286c7f20df",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 232,
+          "text": "Background Inclisiran is a siRNA therapy that provides sustained reduction in low-density lipoprotein cholesterol (LDL-C) with twice-yearly dosing, but real-world data after switching from PCSK9 monoclonal antibodies remain limited.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 233,
+          "end": 369,
+          "text": "Methods and results We retrospectively analyzed 32 patients with coronary artery disease who transitioned from evolocumab to inclisiran.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 370,
+          "end": 481,
+          "text": "Median LDL-C was 27.0 mg/dL at baseline and remained stable at 3, 6, and 9 months (29.0, 30.5, and 29.5 mg/dL).",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 482,
+          "end": 685,
+          "text": "Eight patients (25%) exceeded the LDL-C target ( Conclusions Switching to inclisiran generally maintained LDL-C levels, although patients with familial hypercholesterolemia may require closer monitoring.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "43091994",
+      "pmcid": "PMC13804184",
+      "doi": "10.3390/ijms272210372",
+      "title": "PCSK9 Inhibition in Transition: From Established Treatments to Emerging Therapeutic Approaches.",
+      "journal": "International journal of molecular sciences",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Proprotein convertase subtilisin/kexin type 9 (PCSK9) is a secreted proprotein convertase that promotes lysosomal degradation of the hepatic low-density lipoprotein receptor (LDLR), thereby reducing the clearance of circulating low-density lipoprotein cholesterol (LDL-C). Its validation as a therapeutic target is supported by human genetic evidence demonstrating that loss-of-function variants are associated with lifelong reductions in LDL-C and protection against cardiovascular disease. This review examines the biology of PCSK9 and the expanding range of strategies for its pharmacological inhibition, integrating evidence from human genetic studies, clinical trials, and preclinical models, with particular emphasis on translational relevance. The monoclonal antibodies evolocumab and alirocumab substantially reduce LDL-C levels and cardiovascular risk, whereas inclisiran, a small interfering RNA (siRNA), achieves sustained suppression of hepatic PCSK9 synthesis with infrequent dosing. Recent therapeutic advances include the FDA approvals of lerodalcibep, a third-generation injectable PCSK9 inhibitor, and enlicitide decanoate, an orally administered macrocyclic peptide inhibitor. In parallel, nanoparticle-based delivery systems, active PCSK9 vaccination, and CRISPR-based genome editing represent emerging therapeutic strategies that remain largely in preclinical development. Beyond cardiovascular disease, PCSK9 has been implicated in sepsis, cancer, and neurodegenerative, pulmonary, and autoimmune disorders, although the supporting evidence remains heterogeneous and predominantly preclinical. In oncology, experimental findings implicating PCSK9 in tumor immune evasion and modulation of responses to immune checkpoint blockade have prompted its clinical evaluation as a potential adjunct to anticancer therapy. Further prospective clinical studies are required to establish the efficacy and long-term safety of novel PCSK9-targeted approaches and determine whether their therapeutic potential translates into meaningful clinical benefits.",
+      "abstract_sha256": "390ca679522ff4ec117716e47ee3ae617dc5978f04be6630ee723e637af979fc",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 272,
+          "text": "Proprotein convertase subtilisin/kexin type 9 (PCSK9) is a secreted proprotein convertase that promotes lysosomal degradation of the hepatic low-density lipoprotein receptor (LDLR), thereby reducing the clearance of circulating low-density lipoprotein cholesterol (LDL-C).",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 273,
+          "end": 491,
+          "text": "Its validation as a therapeutic target is supported by human genetic evidence demonstrating that loss-of-function variants are associated with lifelong reductions in LDL-C and protection against cardiovascular disease.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 492,
+          "end": 750,
+          "text": "This review examines the biology of PCSK9 and the expanding range of strategies for its pharmacological inhibition, integrating evidence from human genetic studies, clinical trials, and preclinical models, with particular emphasis on translational relevance.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 751,
+          "end": 996,
+          "text": "The monoclonal antibodies evolocumab and alirocumab substantially reduce LDL-C levels and cardiovascular risk, whereas inclisiran, a small interfering RNA (siRNA), achieves sustained suppression of hepatic PCSK9 synthesis with infrequent dosing.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 997,
+          "end": 1194,
+          "text": "Recent therapeutic advances include the FDA approvals of lerodalcibep, a third-generation injectable PCSK9 inhibitor, and enlicitide decanoate, an orally administered macrocyclic peptide inhibitor.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 1195,
+          "end": 1392,
+          "text": "In parallel, nanoparticle-based delivery systems, active PCSK9 vaccination, and CRISPR-based genome editing represent emerging therapeutic strategies that remain largely in preclinical development.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1393,
+          "end": 1614,
+          "text": "Beyond cardiovascular disease, PCSK9 has been implicated in sepsis, cancer, and neurodegenerative, pulmonary, and autoimmune disorders, although the supporting evidence remains heterogeneous and predominantly preclinical.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1615,
+          "end": 1833,
+          "text": "In oncology, experimental findings implicating PCSK9 in tumor immune evasion and modulation of responses to immune checkpoint blockade have prompted its clinical evaluation as a potential adjunct to anticancer therapy.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1834,
+          "end": 2061,
+          "text": "Further prospective clinical studies are required to establish the efficacy and long-term safety of novel PCSK9-targeted approaches and determine whether their therapeutic potential translates into meaningful clinical benefits.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "43092031",
+      "pmcid": "PMC13803130",
+      "doi": "10.3390/ijms272210411",
+      "title": "Targeting ANGPTL3 for Lipid Lowering in Atherosclerotic Cardiovascular Disease: A Narrative Review of Genetic, Preclinical and Clinical Evidence.",
+      "journal": "International journal of molecular sciences",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Atherosclerotic cardiovascular disease remains the leading cause of death worldwide despite the widespread use of statins and proprotein convertase subtilisin/kexin type 9 (PCSK9) inhibitors. A substantial fraction of treated patients retain elevated triglyceride-rich lipoproteins and remnant cholesterol after low-density lipoprotein cholesterol (LDL-C) targets have been met, which has been proposed to contribute to residual cardiovascular risk; however, lowering triglycerides alone has not reliably reduced cardiovascular events, and benefit appears more closely tied to the reduction in apolipoprotein B (apoB)-containing particles. Angiopoietin-like protein 3 (ANGPTL3), a hepatically secreted regulator of lipoprotein lipase and endothelial lipase, has emerged as a mechanistically distinct target that lowers triglycerides, LDL-C, and high-density lipoprotein cholesterol (HDL-C) independently of the LDL receptor (LDLR). This narrative review, based on a structured PubMed/MEDLINE search, synthesizes the structural biology of ANGPTL3, compares ANGPTL3 with PCSK9, ANGPTL4, apolipoprotein C-III (APOC3) and other lipid-lowering therapies, summarizes the preclinical and clinical evidence on its pharmacological inhibition, including the effects of each agent on LDL-C, triglycerides, apoB and non-HDL-C, and discusses the limitations of that evidence and of the review itself. Loss-of-function variants in ANGPTL3 are associated with a lower risk of coronary artery disease in large population cohorts. Pharmacological inhibition has since been tested with several independent modalities, which lower atherogenic lipids but have not been shown to reduce cardiovascular events: monoclonal antibodies (evinacumab, SHR-1918), antisense oligonucleotides (vupanorsen), small interfering RNAs (zodasiran, solbinsiran), and, most recently, in vivo CRISPR-Cas9 gene editing (CTX310). In humans, the evidence for pharmacological inhibition is limited to lipid biomarkers in generally small and short trials; reductions in apoB are consistently smaller than reductions in triglycerides, and evidence of plaque regression derives from animal models only. Each modality carries a distinct efficacy and hepatic safety profile, a divergence (hepatic fat increased with the antisense agent vupanorsen but not with the siRNA agents studied) whose cause-platform chemistry, depth of knockdown, study population or ANGPTL3 biology itself-cannot be determined from the available cross-trial comparisons. We conclude with concrete recommendations for cardiovascular outcome trials, prospective hepatic-fat monitoring, and rational combination strategies with LDLR-dependent agents.",
+      "abstract_sha256": "b54c436cc45e103d6df4233ecdbe0f4a14dbeed8310983c5950dc9b81bafd81f",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 191,
+          "text": "Atherosclerotic cardiovascular disease remains the leading cause of death worldwide despite the widespread use of statins and proprotein convertase subtilisin/kexin type 9 (PCSK9) inhibitors.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 192,
+          "end": 639,
+          "text": "A substantial fraction of treated patients retain elevated triglyceride-rich lipoproteins and remnant cholesterol after low-density lipoprotein cholesterol (LDL-C) targets have been met, which has been proposed to contribute to residual cardiovascular risk; however, lowering triglycerides alone has not reliably reduced cardiovascular events, and benefit appears more closely tied to the reduction in apolipoprotein B (apoB)-containing particles.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 640,
+          "end": 931,
+          "text": "Angiopoietin-like protein 3 (ANGPTL3), a hepatically secreted regulator of lipoprotein lipase and endothelial lipase, has emerged as a mechanistically distinct target that lowers triglycerides, LDL-C, and high-density lipoprotein cholesterol (HDL-C) independently of the LDL receptor (LDLR).",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 932,
+          "end": 1387,
+          "text": "This narrative review, based on a structured PubMed/MEDLINE search, synthesizes the structural biology of ANGPTL3, compares ANGPTL3 with PCSK9, ANGPTL4, apolipoprotein C-III (APOC3) and other lipid-lowering therapies, summarizes the preclinical and clinical evidence on its pharmacological inhibition, including the effects of each agent on LDL-C, triglycerides, apoB and non-HDL-C, and discusses the limitations of that evidence and of the review itself.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 1388,
+          "end": 1513,
+          "text": "Loss-of-function variants in ANGPTL3 are associated with a lower risk of coronary artery disease in large population cohorts.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 1514,
+          "end": 1886,
+          "text": "Pharmacological inhibition has since been tested with several independent modalities, which lower atherogenic lipids but have not been shown to reduce cardiovascular events: monoclonal antibodies (evinacumab, SHR-1918), antisense oligonucleotides (vupanorsen), small interfering RNAs (zodasiran, solbinsiran), and, most recently, in vivo CRISPR-Cas9 gene editing (CTX310).",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1887,
+          "end": 2154,
+          "text": "In humans, the evidence for pharmacological inhibition is limited to lipid biomarkers in generally small and short trials; reductions in apoB are consistently smaller than reductions in triglycerides, and evidence of plaque regression derives from animal models only.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 2155,
+          "end": 2495,
+          "text": "Each modality carries a distinct efficacy and hepatic safety profile, a divergence (hepatic fat increased with the antisense agent vupanorsen but not with the siRNA agents studied) whose cause-platform chemistry, depth of knockdown, study population or ANGPTL3 biology itself-cannot be determined from the available cross-trial comparisons.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 2496,
+          "end": 2672,
+          "text": "We conclude with concrete recommendations for cardiovascular outcome trials, prospective hepatic-fat monitoring, and rational combination strategies with LDLR-dependent agents.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "41010058",
+      "pmcid": "PMC12470178",
+      "doi": "10.3390/genes16091113",
+      "title": "Effects of the <i>PCSK9</i> C378W Mutation on PCSK9 Levels and Lipid Profiles in Taiwanese Individuals: A Loss-of-Function Mutation with Potential Cardiovascular Benefits.",
+      "journal": "Genes",
+      "pub_year": 2025,
+      "is_open_access": true,
+      "abstract_text": "Background : Proprotein convertase subtilisin/kexin type 9 (PCSK9) is a key regulator of lipid metabolism. The rare PCSK9 C378W (rs776752113) mutation influences the level of low-density lipoprotein cholesterol (LDL-C); however, its association with PCSK9 levels remain unclear. Methods : This study investigates the frequency of the C378W mutation and its effects on PCSK9 levels and lipid profiles in 5901 Taiwan Biobank participants, including 1486 individuals with available whole-genome sequencing data. The C378W mutations were detected using a TaqMan genotyping assay and confirmed using direct DNA sequencing. Results : Whole-genome sequencing data revealed a single carrier of the C378W mutation. The TaqMan assay identified seven carriers of the 378W allele (7/5901 [0.119%]). After the exclusion of an individual with a history of hyperlipidemia, six carriers exhibited significantly lower levels of LDL-C (-30.5%) and PCSK9 (-56.4%) than noncarriers (LDL-C: 81.17 ± 21.79 vs. 116.70 ± 30.70 mg/dL [ p = 0.0005]; PCSK9: 67.20 ± 14.83 vs. 154.02 ± 45.52 ng/mL [ p = 3.59 × 10 -12 ]. Moreover, carriers exhibited significantly lower levels of total cholesterol (-18.6%) and non-high-density lipoprotein cholesterol (non-HDL-C; -28.4%) than noncarriers (total cholesterol: 157.17 ± 19.30 vs. 193.18 ± 35.22 mg/dL [ p = 0.0035]; non-HDL-C: 99.50 ± 20.22 vs. 138.91 ± 34.97 mg/dL [ p = 0.0005]). Mediation analysis suggests that the association between the C378W mutation and LDL-C levels persisted even after adjustment for PCSK9 levels. Functional characterization indicates that the C378W mutation impairs protein stability and function. Conclusion : In conclusion, the rare C378W mutation represents a loss-of-function mutation in the Taiwanese population. This variant is independently associated with reduced PCSK9 levels and improved lipid profiles, highlighting its potential cardioprotective role.",
+      "abstract_sha256": "241e4aa6cf128dfe637101635516bfedba4a6508272c40cbf0c063c00af78ead",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 106,
+          "text": "Background : Proprotein convertase subtilisin/kexin type 9 (PCSK9) is a key regulator of lipid metabolism.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 107,
+          "end": 278,
+          "text": "The rare PCSK9 C378W (rs776752113) mutation influences the level of low-density lipoprotein cholesterol (LDL-C); however, its association with PCSK9 levels remain unclear.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 279,
+          "end": 508,
+          "text": "Methods : This study investigates the frequency of the C378W mutation and its effects on PCSK9 levels and lipid profiles in 5901 Taiwan Biobank participants, including 1486 individuals with available whole-genome sequencing data.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 509,
+          "end": 617,
+          "text": "The C378W mutations were detected using a TaqMan genotyping assay and confirmed using direct DNA sequencing.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 618,
+          "end": 705,
+          "text": "Results : Whole-genome sequencing data revealed a single carrier of the C378W mutation.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 706,
+          "end": 786,
+          "text": "The TaqMan assay identified seven carriers of the 378W allele (7/5901 [0.119%]).",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 787,
+          "end": 1092,
+          "text": "After the exclusion of an individual with a history of hyperlipidemia, six carriers exhibited significantly lower levels of LDL-C (-30.5%) and PCSK9 (-56.4%) than noncarriers (LDL-C: 81.17 ± 21.79 vs. 116.70 ± 30.70 mg/dL [ p = 0.0005]; PCSK9: 67.20 ± 14.83 vs. 154.02 ± 45.52 ng/mL [ p = 3.59 × 10 -12 ].",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1093,
+          "end": 1401,
+          "text": "Moreover, carriers exhibited significantly lower levels of total cholesterol (-18.6%) and non-high-density lipoprotein cholesterol (non-HDL-C; -28.4%) than noncarriers (total cholesterol: 157.17 ± 19.30 vs. 193.18 ± 35.22 mg/dL [ p = 0.0035]; non-HDL-C: 99.50 ± 20.22 vs. 138.91 ± 34.97 mg/dL [ p = 0.0005]).",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1402,
+          "end": 1544,
+          "text": "Mediation analysis suggests that the association between the C378W mutation and LDL-C levels persisted even after adjustment for PCSK9 levels.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1545,
+          "end": 1646,
+          "text": "Functional characterization indicates that the C378W mutation impairs protein stability and function.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1647,
+          "end": 1766,
+          "text": "Conclusion : In conclusion, the rare C378W mutation represents a loss-of-function mutation in the Taiwanese population.",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1767,
+          "end": 1912,
+          "text": "This variant is independently associated with reduced PCSK9 levels and improved lipid profiles, highlighting its potential cardioprotective role.",
+          "hazard_codes": []
+        }
+      ]
+    }
+  ],
+  "pack_sha256": "1eecd5e73a8099d261ad6cd764aacc8b489c167b8a03637e82b19d25325de6a0"
+}

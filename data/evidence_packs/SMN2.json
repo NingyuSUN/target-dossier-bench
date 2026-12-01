@@ -1,0 +1,686 @@
+{
+  "symbol": "SMN2",
+  "approved_name": "survival of motor neuron 2, centromeric",
+  "ensembl_id": "ENSG00000205571",
+  "uniprot_id": "Q16637",
+  "therapeutic_area": "Rare Disease",
+  "primary_disease_id": "MONDO_0009669",
+  "primary_disease_name": "spinal muscular atrophy, type 1",
+  "clinical_context": "Evaluate SMN2 pre-mRNA exon-7 splicing modulation for spinal muscular atrophy.",
+  "opentargets": {
+    "overall_association_score": 0.6942,
+    "genetic_association_score": 0.7661,
+    "datatype_scores": {
+      "literature": 0.4261,
+      "genetic_association": 0.7661,
+      "genetic_literature": 0.6079,
+      "clinical": 0.6375
+    },
+    "top_associated_diseases": [
+      {
+        "disease_id": "MONDO_0009672",
+        "disease_name": "spinal muscular atrophy, type III",
+        "score": 0.7069
+      },
+      {
+        "disease_id": "MONDO_0009669",
+        "disease_name": "spinal muscular atrophy, type 1",
+        "score": 0.6942
+      },
+      {
+        "disease_id": "MONDO_0009673",
+        "disease_name": "spinal muscular atrophy, type II",
+        "score": 0.6772
+      },
+      {
+        "disease_id": "MONDO_0001516",
+        "disease_name": "spinal muscular atrophy",
+        "score": 0.6626
+      },
+      {
+        "disease_id": "MONDO_0005559",
+        "disease_name": "neurodegenerative disease",
+        "score": 0.5335
+      }
+    ],
+    "tractability": {
+      "small_molecule": false,
+      "antibody": false,
+      "protac": false,
+      "other_modalities": false,
+      "active_labels": []
+    },
+    "safety_liabilities": [],
+    "drug_warnings": [],
+    "has_safety_signal": true,
+    "known_drugs_count": 4,
+    "max_clinical_phase": 4,
+    "raw_opentargets_max_phase": 4,
+    "clinical_candidates": [
+      {
+        "drug_name": "NUSINERSEN",
+        "chembl_id": "CHEMBL3301572",
+        "drug_type": "Oligonucleotide",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "After a positive interim analysis, the decision was made to terminate the study early to allow for participants to enroll into an open label study"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Another_Study"
+            ],
+            "why_stopped": "The study was terminated early to roll over participants to open label extension study NCT02594124."
+          },
+          {
+            "stage": "EARLY_PHASE_1",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "no enrolled prospects"
+          }
+        ]
+      },
+      {
+        "drug_name": "ONASEMNOGENE ABEPARVOVEC",
+        "chembl_id": "CHEMBL4297240",
+        "drug_type": "Gene",
+        "max_stage": "APPROVAL",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_1",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Based upon overall strategic objectives within the broader intrathecal clinical development program, Novartis Gene Therapies decided to terminate the study early."
+          }
+        ]
+      },
+      {
+        "drug_name": "RISDIPLAM",
+        "chembl_id": "CHEMBL4297528",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": []
+      },
+      {
+        "drug_name": "NUSINERSEN SODIUM",
+        "chembl_id": "CHEMBL3833342",
+        "drug_type": "Oligonucleotide",
+        "max_stage": "APPROVAL",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": []
+      }
+    ],
+    "clinical_trials": [],
+    "source_sha256": "f206eae9945c2bcec660b6dd8404c4c1355c8badb4be04bc79826ca52f541780"
+  },
+  "gnomad": {
+    "pli": 0.3478,
+    "loeuf": 1.6831,
+    "missense_z": 0.5098,
+    "oe_lof": 0.3548,
+    "constraint_source": "gnomAD_v4",
+    "high_lof_intolerance": false,
+    "source_sha256": "c18e3eff93f79feb8827fd15625ecac788f141271157699ae1d7642c2e83deee"
+  },
+  "expression": {
+    "rna_tissue_specificity": "Low tissue specificity",
+    "rna_tissue_distribution": "Detected in many",
+    "protein_classes": [
+      "Disease related genes",
+      "FDA approved drug targets",
+      "Human disease related genes",
+      "Predicted intracellular proteins"
+    ],
+    "subcellular_locations": [
+      "Nuclear bodies",
+      "Cytosol"
+    ],
+    "vital_organ_tpm": {
+      "liver": 1.81,
+      "small_intestine": 2.43,
+      "kidney": 1.59,
+      "brain": 3.91,
+      "bone_marrow_blood": 3.45,
+      "heart": 1.26,
+      "lung": 3.07
+    },
+    "vital_organ_proteomics": {},
+    "vital_organ_red_flags": [
+      "ubiquitous_housekeeping_expression"
+    ],
+    "source_sha256": "47e2e76223a706586ea89ccd3e727220a87b163aa272084b81a24c8f948a470a"
+  },
+  "mechanism": {
+    "function_summary": "The SMN complex catalyzes the assembly of small nuclear ribonucleoproteins (snRNPs), the building blocks of the spliceosome, and thereby plays an important role in the splicing of cellular pre-mRNAs (PubMed:18984161, PubMed:9845364). Most spliceosomal snRNPs contain a common set of Sm proteins SNRPB, SNRPD1, SNRPD2, SNRPD3, SNRPE, SNRPF and SNRPG that assemble in a heptameric protein ring on the Sm site of the small nuclear RNA to form the core snRNP (Sm core) (PubMed:18984161). In the cytosol, the Sm proteins SNRPD1, SNRPD2, SNRPE, SNRPF and SNRPG are trapped in an inactive 6S pICln-Sm complex by the chaperone CLNS1A that controls the assemb",
+    "reactome_pathways": [
+      {
+        "pathway_id": "R-HSA-191859",
+        "name": "snRNP Assembly",
+        "top_level": "Metabolism of RNA"
+      },
+      {
+        "pathway_id": "R-HSA-9754678",
+        "name": "SARS-CoV-2 modulates host translation machinery",
+        "top_level": "Disease"
+      }
+    ],
+    "string_interactors": [
+      {
+        "partner_symbol": "SMN1",
+        "score": 0.995
+      },
+      {
+        "partner_symbol": "GEMIN2",
+        "score": 0.99
+      },
+      {
+        "partner_symbol": "DDX20",
+        "score": 0.979
+      },
+      {
+        "partner_symbol": "GEMIN7",
+        "score": 0.967
+      },
+      {
+        "partner_symbol": "GEMIN4",
+        "score": 0.955
+      },
+      {
+        "partner_symbol": "GEMIN6",
+        "score": 0.951
+      }
+    ],
+    "source_sha256": "b26c65a1a44283b62e3ad2f5b88840810d417f529e640dd87a240364791b2712"
+  },
+  "literature": [
+    {
+      "pmid": "42626503",
+      "pmcid": "PMC13492010",
+      "doi": "10.22037/ijcn.v20i3.51971",
+      "title": "From Genes to Function: Clinical Experience with the Effectiveness and Safety of Risdiplam and Nusinersen in Spinal Muscular Atrophy.",
+      "journal": "Iranian journal of child neurology",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Objective Spinal muscular atrophy (SMA) involves the survival motor neuron (SMN) 1 gene, leading to motor neuron degeneration. SMN2 is a homologous gene to SMN1, which can produce SMN protein at lower levels. The new gene-based drugs modify SMN2 pre-messenger RNA splicing, leading to production of functional SMN protein. Materials & methods This study aimed to evaluate the effectiveness and safety of Risdiplam and Nusinersen in patients with SMA types I-III. Hammersmith Functional Motor Scale-Expanded (HFMSE) was used for motor evaluation. Results Results revealed that changes were significant after six months (p Conclusion both Risdiplam and Nusinersen led to significant improvements in motor function; however, based on cost-effectiveness considerations, we recommend Risdiplam.",
+      "abstract_sha256": "4cdcf954dd813bc61708875c07f73a461ccd476c9dbc1e4bbf40bfadf32e47ad",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 126,
+          "text": "Objective Spinal muscular atrophy (SMA) involves the survival motor neuron (SMN) 1 gene, leading to motor neuron degeneration.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 127,
+          "end": 208,
+          "text": "SMN2 is a homologous gene to SMN1, which can produce SMN protein at lower levels.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 209,
+          "end": 322,
+          "text": "The new gene-based drugs modify SMN2 pre-messenger RNA splicing, leading to production of functional SMN protein.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 323,
+          "end": 462,
+          "text": "Materials & methods This study aimed to evaluate the effectiveness and safety of Risdiplam and Nusinersen in patients with SMA types I-III.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 463,
+          "end": 545,
+          "text": "Hammersmith Functional Motor Scale-Expanded (HFMSE) was used for motor evaluation.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 546,
+          "end": 789,
+          "text": "Results Results revealed that changes were significant after six months (p Conclusion both Risdiplam and Nusinersen led to significant improvements in motor function; however, based on cost-effectiveness considerations, we recommend Risdiplam.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42776081",
+      "pmcid": "PMC13761286",
+      "doi": "10.1017/erm.2026.10072",
+      "title": "Spinal muscular atrophy as a blueprint for precision therapy in neuromuscular disease.",
+      "journal": "Expert reviews in molecular medicine",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Background Spinal Muscular Atrophy (SMA) is caused by a deficiency of the survival motor neuron (SMN) protein due to loss of SMN1 and inefficient compensation by SMN2. This genetic architecture has driven the development of precision therapeutics. Over the past decade, SMA management has progressed from supportive care to RNA-based splicing modulation and gene replacement therapy. Methods This review analyzes the evolution of three therapeutic waves in SMA management: antisense oligonucleotides (nusinersen) for SMN2 splicing correction; systemic small-molecule splicing modifiers (risdiplam) addressing SMA as a multisystem disorder; and gene replacement therapy (onasemnogene abeparvovec), including recent intrathecal formulations expanding patient eligibility. Results Precision therapies have profoundly altered the disease trajectory, especially when administered presymptomatically. Nusinersen sustains splicing correction, risdiplam restores SMN across central and peripheral tissues, and gene replacement offers durable, one-time genetic correction. However, critical challenges persist regarding therapeutic durability, optimal treatment sequencing, systemic involvement, and long-term safety. Conclusions The evolution of SMA therapies has transformed neurogenetics. Clinical benchmarks have successfully shifted from reactive, symptomatic management to proactive, molecularly targeted precision medicine.",
+      "abstract_sha256": "4c22ce39cd4298359490647993fde76367e57a2f70be831286612c5daea309ab",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 167,
+          "text": "Background Spinal Muscular Atrophy (SMA) is caused by a deficiency of the survival motor neuron (SMN) protein due to loss of SMN1 and inefficient compensation by SMN2.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 168,
+          "end": 247,
+          "text": "This genetic architecture has driven the development of precision therapeutics.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 248,
+          "end": 383,
+          "text": "Over the past decade, SMA management has progressed from supportive care to RNA-based splicing modulation and gene replacement therapy.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 384,
+          "end": 769,
+          "text": "Methods This review analyzes the evolution of three therapeutic waves in SMA management: antisense oligonucleotides (nusinersen) for SMN2 splicing correction; systemic small-molecule splicing modifiers (risdiplam) addressing SMA as a multisystem disorder; and gene replacement therapy (onasemnogene abeparvovec), including recent intrathecal formulations expanding patient eligibility.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 770,
+          "end": 894,
+          "text": "Results Precision therapies have profoundly altered the disease trajectory, especially when administered presymptomatically.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 895,
+          "end": 1063,
+          "text": "Nusinersen sustains splicing correction, risdiplam restores SMN across central and peripheral tissues, and gene replacement offers durable, one-time genetic correction.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1064,
+          "end": 1208,
+          "text": "However, critical challenges persist regarding therapeutic durability, optimal treatment sequencing, systemic involvement, and long-term safety.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1209,
+          "end": 1282,
+          "text": "Conclusions The evolution of SMA therapies has transformed neurogenetics.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1283,
+          "end": 1421,
+          "text": "Clinical benchmarks have successfully shifted from reactive, symptomatic management to proactive, molecularly targeted precision medicine.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42149739",
+      "pmcid": "PMC13203021",
+      "doi": "10.1080/15476286.2026.2675858",
+      "title": "Nusinersen: the antisense oligonucleotide at the forefront of spinal muscular atrophy treatment.",
+      "journal": "RNA biology",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Spinal muscular atrophy (SMA) is the first human disease to be treated with an antisense oligonucleotide (ASO) that restores the full coding sequence of a mRNA through splicing modulation. The therapeutic ASO nusinersen (marketed as Spinraza TM ) targets intronic splicing silencer N1 (ISS-N1) located downstream of the predominantly skipped exon 7 of Survival Motor Neuron 2 ( SMN2 ) gene. The full-length transcript of SMN2 codes for SMN, an essential housekeeping protein with a prominent role in RNA metabolism. The success of nusinersen could be attributed at least in part to the accessibility of ISS-N1 that was found to have a strong inhibitory effect on splicing of SMN2 exon 7. Nusinersen has saved thousands of lives affected by SMA. However, limitations of an ASO-based therapy continue to emerge. Here we describe lessons learned from ASO-mediated splicing corrections in general and nusinersen in particular. Specific focus of this review is to discuss how information gleaned from the off-target effects of nusinersen could be utilized to develop next generation of ASO-based therapies with improved efficacies.",
+      "abstract_sha256": "e80907b36762df40121b0234bf530f78872791d08dd9fcc7421202c4a9840ddc",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 188,
+          "text": "Spinal muscular atrophy (SMA) is the first human disease to be treated with an antisense oligonucleotide (ASO) that restores the full coding sequence of a mRNA through splicing modulation.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 189,
+          "end": 390,
+          "text": "The therapeutic ASO nusinersen (marketed as Spinraza TM ) targets intronic splicing silencer N1 (ISS-N1) located downstream of the predominantly skipped exon 7 of Survival Motor Neuron 2 ( SMN2 ) gene.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 391,
+          "end": 515,
+          "text": "The full-length transcript of SMN2 codes for SMN, an essential housekeeping protein with a prominent role in RNA metabolism.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 516,
+          "end": 687,
+          "text": "The success of nusinersen could be attributed at least in part to the accessibility of ISS-N1 that was found to have a strong inhibitory effect on splicing of SMN2 exon 7.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 688,
+          "end": 744,
+          "text": "Nusinersen has saved thousands of lives affected by SMA.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 745,
+          "end": 809,
+          "text": "However, limitations of an ASO-based therapy continue to emerge.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 810,
+          "end": 922,
+          "text": "Here we describe lessons learned from ASO-mediated splicing corrections in general and nusinersen in particular.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 923,
+          "end": 1126,
+          "text": "Specific focus of this review is to discuss how information gleaned from the off-target effects of nusinersen could be utilized to develop next generation of ASO-based therapies with improved efficacies.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42792736",
+      "pmcid": "PMC13604858",
+      "doi": "10.3390/biomedicines14091994",
+      "title": "Comparative Analysis of <i>SMN2</i> Splicing Activity and Protein Production Following In Vitro Treatment with the Generic Risdiplam Drug Vapromin<sup>®</sup> and the Reference Drug Evrysdi<sup>®</sup>.",
+      "journal": "Biomedicines",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Background/Objectives : Risdiplam is a low-molecular-weight small-molecule modifier of SMN2 pre-mRNA splicing that was developed for spinal muscular atrophy (SMA) therapy and approved for the treatment of SMA as Evrysdi ® (Roche, Basel, Switzerland). Vapromin ® is a generic drug produced by JSC GENERIUM. In order to evaluate its biological activity and compare different batches of the reference drug and generic risdiplam, we performed comprehensive in vitro procedures. It is important to emphasize that this study did not assess the bioequivalence of the medicinal products for the purpose of comparing the biopharmaceutical quality of the generic and reference products. Instead, this study was designed specifically to compare their biological activity using cells derived from SMA patients and a reporter cell line. Methods : The biological activity of generic risdiplam was compared with that of the reference drug by assessing increases in SMN protein production and the relative transcription level of SMN2 mRNA in fibroblasts from SMA donors. Additionally, Exon 7 inclusion efficiency was evaluated using a constructed reporter cell line. Results : Using primary dermal fibroblasts from SMA probands, we demonstrated a concentration-dependent relationship between risdiplam concentration and SMN2 FL and SMN2 Δ7 transcript levels. At a risdiplam concentration of 0.18 μM, the relative SMN2 full-length transcript levels reached a maximum, with a mean 2.5-fold increase observed for both Evrysdi ® (Roche, Basel, Switzerland) and Vapromin ® . In primary fibroblasts derived from three SMA patients, the 2 SD quality range for Evrysdi ® (Roche, Basel, Switzerland) was 98.0-106.7% (σ(log RP) = 0.0092), and the activities of all Vapromin ® batches fell within this range. Using the reporter cell line, the quality range for Evrysdi ® (Roche, Basel, Switzerland) was 88.32-117.3% (σ = 0.0309), and the Vapromin ® values also fell within this range. Conclusions : This study experimentally confirmed that the in vitro biological activity of the generic drug Vapromin ® is comparable to that of Evrysdi ® (Roche, Basel, Switzerland). Further research should be conducted to confirm bioequivalence between the two products.",
+      "abstract_sha256": "e222df3b10bde8d07ebaf6ca14f7bfe8aee085dd693ae47b8edb7af91bb176c0",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 250,
+          "text": "Background/Objectives : Risdiplam is a low-molecular-weight small-molecule modifier of SMN2 pre-mRNA splicing that was developed for spinal muscular atrophy (SMA) therapy and approved for the treatment of SMA as Evrysdi ® (Roche, Basel, Switzerland).",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 251,
+          "end": 305,
+          "text": "Vapromin ® is a generic drug produced by JSC GENERIUM.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 306,
+          "end": 473,
+          "text": "In order to evaluate its biological activity and compare different batches of the reference drug and generic risdiplam, we performed comprehensive in vitro procedures.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 474,
+          "end": 676,
+          "text": "It is important to emphasize that this study did not assess the bioequivalence of the medicinal products for the purpose of comparing the biopharmaceutical quality of the generic and reference products.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 677,
+          "end": 823,
+          "text": "Instead, this study was designed specifically to compare their biological activity using cells derived from SMA patients and a reporter cell line.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 824,
+          "end": 1054,
+          "text": "Methods : The biological activity of generic risdiplam was compared with that of the reference drug by assessing increases in SMN protein production and the relative transcription level of SMN2 mRNA in fibroblasts from SMA donors.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1055,
+          "end": 1150,
+          "text": "Additionally, Exon 7 inclusion efficiency was evaluated using a constructed reporter cell line.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1151,
+          "end": 1342,
+          "text": "Results : Using primary dermal fibroblasts from SMA probands, we demonstrated a concentration-dependent relationship between risdiplam concentration and SMN2 FL and SMN2 Δ7 transcript levels.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1343,
+          "end": 1553,
+          "text": "At a risdiplam concentration of 0.18 μM, the relative SMN2 full-length transcript levels reached a maximum, with a mean 2.5-fold increase observed for both Evrysdi ® (Roche, Basel, Switzerland) and Vapromin ® .",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1554,
+          "end": 1781,
+          "text": "In primary fibroblasts derived from three SMA patients, the 2 SD quality range for Evrysdi ® (Roche, Basel, Switzerland) was 98.0-106.7% (σ(log RP) = 0.0092), and the activities of all Vapromin ® batches fell within this range.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1782,
+          "end": 1957,
+          "text": "Using the reporter cell line, the quality range for Evrysdi ® (Roche, Basel, Switzerland) was 88.32-117.3% (σ = 0.0309), and the Vapromin ® values also fell within this range.",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1958,
+          "end": 2140,
+          "text": "Conclusions : This study experimentally confirmed that the in vitro biological activity of the generic drug Vapromin ® is comparable to that of Evrysdi ® (Roche, Basel, Switzerland).",
+          "hazard_codes": []
+        },
+        {
+          "index": 13,
+          "start": 2141,
+          "end": 2229,
+          "text": "Further research should be conducted to confirm bioequivalence between the two products.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42104248",
+      "pmcid": "PMC13321646",
+      "doi": "10.1186/s12883-026-04946-x",
+      "title": "Exploring the phenotypic and genotypic spectrum of spinal muscular atrophy in Bangladeshi children.",
+      "journal": "BMC neurology",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Spinal muscular atrophy (SMA) is a monogenic neuromuscular disorder caused by SMN1 gene deletion and classified by clinical severity. The objective of this study was to evaluate the genotypic and phenotypic spectrum in SMA in Bangladeshi children.This cross-sectional prospective study was conducted in Pediatric Neurology Department, National Institute of Neurosciences and Hospital of Bangladesh from January 2019 and December 2022. A total of sixty four cases with clinically suspected SMA were enrolled. Genetic confirmation was done using MLPA.Genetic confirmation was achieved in 48 (75%) patients. Homozygous deletion of SMN1 exons 7 and 8 was detected in 44 (68.75%) cases, while isolated exon 7 deletion was found in 4 (6.25%) cases. No deletion was identified in 16 (25%) cases. Among genetically confirmed patients, SMA type I was most common (54%), followed by type II (40%) and type III (6%). The mean age of onset was significantly earlier in SMA type I compared with types II and III (p < 0.05). A significant inverse correlation was observed between SMN2 copy number and disease severity (Spearman's rho = 0.825, p < 0.001). Most type I patients had two SMN2 copies, whereas type II and III patients predominantly had three or more copies. Respiratory complications and mortality were predominantly in type I patients. Two patients received risdiplam and two underwent gene replacement therapy (onasemnogene abeparvovec).In conclusion, A significant genotype-phenotype correlation exists between SMN2 copy number and clinical severity among Bangladeshi children with SMA. Limited access to disease-modifying therapy highlights the need for early diagnosis and improved treatment accessibility in resource-limited settings.",
+      "abstract_sha256": "4c10fe2fc1cac741107a67ecb9294e0f3c0f8b24a07c7b51d9a4551699d878fe",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 133,
+          "text": "Spinal muscular atrophy (SMA) is a monogenic neuromuscular disorder caused by SMN1 gene deletion and classified by clinical severity.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 134,
+          "end": 434,
+          "text": "The objective of this study was to evaluate the genotypic and phenotypic spectrum in SMA in Bangladeshi children.This cross-sectional prospective study was conducted in Pediatric Neurology Department, National Institute of Neurosciences and Hospital of Bangladesh from January 2019 and December 2022.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 435,
+          "end": 507,
+          "text": "A total of sixty four cases with clinically suspected SMA were enrolled.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 508,
+          "end": 604,
+          "text": "Genetic confirmation was done using MLPA.Genetic confirmation was achieved in 48 (75%) patients.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 605,
+          "end": 742,
+          "text": "Homozygous deletion of SMN1 exons 7 and 8 was detected in 44 (68.75%) cases, while isolated exon 7 deletion was found in 4 (6.25%) cases.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 743,
+          "end": 788,
+          "text": "No deletion was identified in 16 (25%) cases.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 789,
+          "end": 905,
+          "text": "Among genetically confirmed patients, SMA type I was most common (54%), followed by type II (40%) and type III (6%).",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 906,
+          "end": 1010,
+          "text": "The mean age of onset was significantly earlier in SMA type I compared with types II and III (p < 0.05).",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1011,
+          "end": 1140,
+          "text": "A significant inverse correlation was observed between SMN2 copy number and disease severity (Spearman's rho = 0.825, p < 0.001).",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1141,
+          "end": 1255,
+          "text": "Most type I patients had two SMN2 copies, whereas type II and III patients predominantly had three or more copies.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1256,
+          "end": 1334,
+          "text": "Respiratory complications and mortality were predominantly in type I patients.",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1335,
+          "end": 1587,
+          "text": "Two patients received risdiplam and two underwent gene replacement therapy (onasemnogene abeparvovec).In conclusion, A significant genotype-phenotype correlation exists between SMN2 copy number and clinical severity among Bangladeshi children with SMA.",
+          "hazard_codes": []
+        },
+        {
+          "index": 13,
+          "start": 1588,
+          "end": 1738,
+          "text": "Limited access to disease-modifying therapy highlights the need for early diagnosis and improved treatment accessibility in resource-limited settings.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "41122778",
+      "pmcid": "PMC12621252",
+      "doi": "10.1021/acs.jmedchem.5c01609",
+      "title": "A Chemically Induced CRISPR/dCas13<sup>FCPF</sup> Platform for Precise and Programmable RNA Regulation.",
+      "journal": "Journal of medicinal chemistry",
+      "pub_year": 2025,
+      "is_open_access": true,
+      "abstract_text": "Alternative splicing enhances proteomic diversity, yet its dysregulation drives cancer, neurodegeneration, and inherited disease. Small-molecule splicing modulators, while clinically validated, like risdiplam, often lack locus specificity, producing off-target effects. CRISPR/Cas13 enables programmable transcript-level targeting, but dCas13 fusion effectors are bulky and can hamper delivery and RNA homeostasis. Building on our previous Chem-CRISPR/dCas9 FCPF system for epigenome editing, we now introduce Chem-CRISPR/dCas13 FCPF , a modular platform that covalently tethers a perfluorobiphenyl-tagged small molecule to dCas13 via a four-residue FCPF π-clamp tag. Guided by crRNAs, dRfxCas13d FCPF recruits a risdiplam-derived conjugate to the SMN2 exon 7 splice region, inducing exon inclusion at ligand doses ∼500-fold lower than those of free risdiplam and with no detectable effects at known risdiplam-sensitive transcripts in our assays. The approach generalizes to additional transcripts by crRNA redesign. By coupling CRISPR addressability with dose-sparing chemical action, Chem-CRISPR/dCas13 FCPF establishes a proximity-induced, chemically controllable route to precise RNA modulation suitable for therapeutic exploration.",
+      "abstract_sha256": "7abccfd222da8143a8c65732b92d17f85e6e346abdfbe516e66bd42b3babdc1c",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 129,
+          "text": "Alternative splicing enhances proteomic diversity, yet its dysregulation drives cancer, neurodegeneration, and inherited disease.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 130,
+          "end": 269,
+          "text": "Small-molecule splicing modulators, while clinically validated, like risdiplam, often lack locus specificity, producing off-target effects.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 270,
+          "end": 414,
+          "text": "CRISPR/Cas13 enables programmable transcript-level targeting, but dCas13 fusion effectors are bulky and can hamper delivery and RNA homeostasis.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 415,
+          "end": 667,
+          "text": "Building on our previous Chem-CRISPR/dCas9 FCPF system for epigenome editing, we now introduce Chem-CRISPR/dCas13 FCPF , a modular platform that covalently tethers a perfluorobiphenyl-tagged small molecule to dCas13 via a four-residue FCPF π-clamp tag.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 668,
+          "end": 946,
+          "text": "Guided by crRNAs, dRfxCas13d FCPF recruits a risdiplam-derived conjugate to the SMN2 exon 7 splice region, inducing exon inclusion at ligand doses ∼500-fold lower than those of free risdiplam and with no detectable effects at known risdiplam-sensitive transcripts in our assays.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 947,
+          "end": 1016,
+          "text": "The approach generalizes to additional transcripts by crRNA redesign.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1017,
+          "end": 1236,
+          "text": "By coupling CRISPR addressability with dose-sparing chemical action, Chem-CRISPR/dCas13 FCPF establishes a proximity-induced, chemically controllable route to precise RNA modulation suitable for therapeutic exploration.",
+          "hazard_codes": []
+        }
+      ]
+    }
+  ],
+  "pack_sha256": "eb145a5df45e14f52fbdd3023ca13e06987372b77bbd36157da5fba3ab4a8726"
+}

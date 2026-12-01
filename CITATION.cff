@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software or benchmark, please cite it as below."
+type: software
+title: "TargetDossier-Bench: Agentic Drug Target Validation Dossier System & 3-Vendor Grounded Benchmark"
+abstract: >-
+  End-to-end drug target validation dossier generator and 3-vendor LLM benchmark
+  integrating SHA-256-pinned public biomedical databases (OpenTargets, gnomAD,
+  Human Protein Atlas, UniProt, STRING, Europe PMC) with EvidPort verbatim quote
+  gates and BioAI Evidence Validator (BEV027) semantic support checking.
+authors:
+  - family-names: Sun
+    given-names: Ningyu
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/NingyuSUN/target-dossier-bench"
+keywords:
+  - drug-target-validation
+  - bioinformatics
+  - provenance
+  - llm-benchmark
+  - pharma-rd
+  - ai4science

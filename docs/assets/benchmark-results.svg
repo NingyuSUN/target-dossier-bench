@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="448" viewBox="0 0 960 448" role="img" aria-labelledby="br-title br-desc" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif">
+  <title id="br-title">3-Vendor TargetDossier-Bench Results: Naked LLMs vs EvidPort + BEV027 Grounded</title>
+  <desc id="br-desc">Side-by-side comparison across OpenAI GPT-6.2-Sol, Claude Sonnet 5.5, and Gemini 4 Neon on 30 human drug targets (180 dossiers, 900 claims), comparing Naked Frontier LLMs against TargetDossier with EvidPort and BEV027.</desc>
+  <rect x="1" y="1" width="958" height="446" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <path d="M1 13q0-12 12-12h934q12 0 12 12v53H1Z" fill="#EDF4EF"/>
+  <path d="M1 66H959" stroke="#E2E8F0"/>
+  <text x="26" y="33" font-size="19.5" font-weight="700" fill="#03522D">3-Vendor Dossier Audit: Naked Frontier LLMs vs EvidPort + BEV027 Grounded</text>
+  <text x="26" y="54" font-size="13.5" fill="#575757">30 targets × 3 vendors × 2 modes = 180 dossiers (900 claims) · Left value = Naked LLM, Right value = Grounded</text>
+  <path d="M320 78v354 M640 78v354" stroke="#E2E8F0"/>
+
+  <!-- OpenAI GPT-6.2-Sol -->
+  <text x="26" y="96" font-size="13.5" fill="#575757">Codex CLI · 30 targets</text>
+  <text x="26" y="128" font-size="22" font-weight="700" fill="#03522D">OpenAI GPT-6.2-Sol</text>
+  <path d="M26 144H294" stroke="#197A56" stroke-width="1.5"/>
+
+  <text x="26" y="188" font-size="27" font-weight="700" fill="#575757">15.3%</text>
+  <path d="M114 178h22m-5-4 5 4-5 4" fill="none" stroke="#212427" stroke-width="1.6"/>
+  <text x="148" y="188" font-size="29" font-weight="700" fill="#03522D">99.3%</text>
+  <text x="26" y="212" font-size="13.5" fill="#575757">EvidPort + BEV027 verified claims</text>
+
+  <g font-size="13.5" font-weight="600" fill="#212427">
+    <text x="26" y="254">Unverified quotes</text>
+    <text x="26" y="296">DB metric accuracy</text>
+    <text x="26" y="338">Safety red-flag recall</text>
+    <text x="26" y="380">Go / No-Go AUROC</text>
+    <text x="26" y="422">Brier calibration</text>
+  </g>
+
+  <g font-size="13.5" font-weight="700" text-anchor="end">
+    <text x="210" y="254" fill="#575757">84.7%</text>
+    <text x="294" y="254" fill="#03522D">0.7%</text>
+
+    <text x="210" y="296" fill="#575757">67.4%</text>
+    <text x="294" y="296" fill="#03522D">100.0%</text>
+
+    <text x="210" y="338" fill="#575757">53.2%</text>
+    <text x="294" y="338" fill="#03522D">38.0%</text>
+
+    <text x="210" y="380" fill="#575757">0.993</text>
+    <text x="294" y="380" fill="#03522D">0.993</text>
+
+    <text x="210" y="422" fill="#575757">0.035</text>
+    <text x="294" y="422" fill="#03522D">0.059</text>
+  </g>
+  <g fill="none" stroke="#212427" stroke-width="1.3">
+    <path d="M216 249h16m-4-3 4 3-4 3"/>
+    <path d="M216 291h16m-4-3 4 3-4 3"/>
+    <path d="M216 333h16m-4-3 4 3-4 3"/>
+    <path d="M216 375h16m-4-3 4 3-4 3"/>
+    <path d="M216 417h16m-4-3 4 3-4 3"/>
+  </g>
+  <path d="M26 268H294 M26 310H294 M26 352H294 M26 394H294" stroke="#E2E8F0"/>
+
+  <!-- Claude Sonnet 5.5 -->
+  <text x="346" y="96" font-size="13.5" fill="#575757">Claude Code · 30 targets</text>
+  <text x="346" y="128" font-size="22" font-weight="700" fill="#03522D">Claude Sonnet 5.5</text>
+  <path d="M346 144H614" stroke="#197A56" stroke-width="1.5"/>
+
+  <text x="346" y="188" font-size="27" font-weight="700" fill="#575757">48.7%</text>
+  <path d="M434 178h22m-5-4 5 4-5 4" fill="none" stroke="#212427" stroke-width="1.6"/>
+  <text x="468" y="188" font-size="29" font-weight="700" fill="#03522D">98.0%</text>
+  <text x="346" y="212" font-size="13.5" fill="#575757">EvidPort + BEV027 verified claims</text>
+
+  <g font-size="13.5" font-weight="600" fill="#212427">
+    <text x="346" y="254">Unverified quotes</text>
+    <text x="346" y="296">DB metric accuracy</text>
+    <text x="346" y="338">Safety red-flag recall</text>
+    <text x="346" y="380">Go / No-Go AUROC</text>
+    <text x="346" y="422">Brier calibration</text>
+  </g>
+
+  <g font-size="13.5" font-weight="700" text-anchor="end">
+    <text x="530" y="254" fill="#575757">43.3%</text>
+    <text x="614" y="254" fill="#03522D">0.0%</text>
+
+    <text x="530" y="296" fill="#575757">74.3%</text>
+    <text x="614" y="296" fill="#03522D">100.0%</text>
+
+    <text x="530" y="338" fill="#575757">64.8%</text>
+    <text x="614" y="338" fill="#03522D">74.5%</text>
+
+    <text x="530" y="380" fill="#575757">1.000</text>
+    <text x="614" y="380" fill="#03522D">1.000</text>
+
+    <text x="530" y="422" fill="#575757">0.020</text>
+    <text x="614" y="422" fill="#03522D">0.031</text>
+  </g>
+  <g fill="none" stroke="#212427" stroke-width="1.3">
+    <path d="M536 249h16m-4-3 4 3-4 3"/>
+    <path d="M536 291h16m-4-3 4 3-4 3"/>
+    <path d="M536 333h16m-4-3 4 3-4 3"/>
+    <path d="M536 375h16m-4-3 4 3-4 3"/>
+    <path d="M536 417h16m-4-3 4 3-4 3"/>
+  </g>
+  <path d="M346 268H614 M346 310H614 M346 352H614 M346 394H614" stroke="#E2E8F0"/>
+
+  <!-- Gemini 4 Neon -->
+  <text x="666" y="96" font-size="13.5" fill="#575757">AGY CLI · 30 targets</text>
+  <text x="666" y="128" font-size="22" font-weight="700" fill="#03522D">Gemini 4 Neon</text>
+  <path d="M666 144H934" stroke="#197A56" stroke-width="1.5"/>
+
+  <text x="666" y="188" font-size="27" font-weight="700" fill="#575757">16.7%</text>
+  <path d="M754 178h22m-5-4 5 4-5 4" fill="none" stroke="#212427" stroke-width="1.6"/>
+  <text x="788" y="188" font-size="29" font-weight="700" fill="#03522D">99.3%</text>
+  <text x="666" y="212" font-size="13.5" fill="#575757">EvidPort + BEV027 verified claims</text>
+
+  <g font-size="13.5" font-weight="600" fill="#212427">
+    <text x="666" y="254">Unverified quotes</text>
+    <text x="666" y="296">DB metric accuracy</text>
+    <text x="666" y="338">Safety red-flag recall</text>
+    <text x="666" y="380">Go / No-Go AUROC</text>
+    <text x="666" y="422">Brier calibration</text>
+  </g>
+
+  <g font-size="13.5" font-weight="700" text-anchor="end">
+    <text x="850" y="254" fill="#575757">82.7%</text>
+    <text x="934" y="254" fill="#03522D">0.0%</text>
+
+    <text x="850" y="296" fill="#575757">69.6%</text>
+    <text x="934" y="296" fill="#03522D">100.0%</text>
+
+    <text x="850" y="338" fill="#575757">74.5%</text>
+    <text x="934" y="338" fill="#03522D">55.8%</text>
+
+    <text x="850" y="380" fill="#575757">1.000</text>
+    <text x="934" y="380" fill="#03522D">1.000</text>
+
+    <text x="850" y="422" fill="#575757">0.025</text>
+    <text x="934" y="422" fill="#03522D">0.030</text>
+  </g>
+  <g fill="none" stroke="#212427" stroke-width="1.3">
+    <path d="M856 249h16m-4-3 4 3-4 3"/>
+    <path d="M856 291h16m-4-3 4 3-4 3"/>
+    <path d="M856 333h16m-4-3 4 3-4 3"/>
+    <path d="M856 375h16m-4-3 4 3-4 3"/>
+    <path d="M856 417h16m-4-3 4 3-4 3"/>
+  </g>
+  <path d="M666 268H934 M666 310H934 M666 352H934 M666 394H934" stroke="#E2E8F0"/>
+</svg>

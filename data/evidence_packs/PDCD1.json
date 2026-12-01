@@ -1,0 +1,1123 @@
+{
+  "symbol": "PDCD1",
+  "approved_name": "programmed cell death 1",
+  "ensembl_id": "ENSG00000188389",
+  "uniprot_id": "Q15116",
+  "therapeutic_area": "Oncology",
+  "primary_disease_id": "MONDO_0005105",
+  "primary_disease_name": "melanoma",
+  "clinical_context": "Evaluate PD-1 (PDCD1) immune checkpoint blockade in advanced melanoma and solid tumors.",
+  "opentargets": {
+    "overall_association_score": 0.6279,
+    "genetic_association_score": 0.0,
+    "datatype_scores": {
+      "literature": 0.9888,
+      "clinical": 0.9834
+    },
+    "top_associated_diseases": [
+      {
+        "disease_id": "MONDO_0005233",
+        "disease_name": "non-small cell lung carcinoma",
+        "score": 0.6282
+      },
+      {
+        "disease_id": "MONDO_0005105",
+        "disease_name": "melanoma",
+        "score": 0.6279
+      },
+      {
+        "disease_id": "MONDO_0005086",
+        "disease_name": "renal cell carcinoma",
+        "score": 0.6147
+      },
+      {
+        "disease_id": "MONDO_0005580",
+        "disease_name": "esophageal squamous cell carcinoma",
+        "score": 0.607
+      },
+      {
+        "disease_id": "MONDO_0005070",
+        "disease_name": "neoplasm",
+        "score": 0.6044
+      }
+    ],
+    "tractability": {
+      "small_molecule": true,
+      "antibody": true,
+      "protac": true,
+      "other_modalities": true,
+      "active_labels": [
+        "SM:Structure with Ligand",
+        "SM:High-Quality Ligand",
+        "AB:Approved Drug",
+        "AB:UniProt loc high conf",
+        "AB:GO CC high conf",
+        "AB:UniProt SigP or TMHMM",
+        "PR:Literature",
+        "PR:UniProt Ubiquitination",
+        "PR:Small Molecule Binder",
+        "OC:Advanced Clinical"
+      ]
+    },
+    "safety_liabilities": [],
+    "drug_warnings": [],
+    "has_safety_signal": true,
+    "known_drugs_count": 26,
+    "max_clinical_phase": 4,
+    "raw_opentargets_max_phase": 4,
+    "clinical_candidates": [
+      {
+        "drug_name": "DOSTARLIMAB",
+        "chembl_id": "CHEMBL4298124",
+        "drug_type": "Antibody",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Lack of financial support"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "The study will not resume based on the results of a planned interim analysis that showed futility"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "Difficulty of enrollment"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Trial terminated by GSK for strategic reasons, after all participants completed treatment. This decision was not based on a safety concern"
+          }
+        ]
+      },
+      {
+        "drug_name": "RETIFANLIMAB",
+        "chembl_id": "CHEMBL4298037",
+        "drug_type": "Antibody",
+        "max_stage": "APPROVAL",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Sponsor Strategic/Business Decision"
+          },
+          {
+            "stage": "PHASE_2_3",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Study_Design"
+            ],
+            "why_stopped": "Change in study design"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Business Decision. No safety concerns contributed to this decision."
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Safety_Sideeffects"
+            ],
+            "why_stopped": "Based on internal review of safety data"
+          }
+        ]
+      },
+      {
+        "drug_name": "TORIPALIMAB",
+        "chembl_id": "CHEMBL4297843",
+        "drug_type": "Antibody",
+        "max_stage": "APPROVAL",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "SUSPENDED",
+            "categories": [
+              "Study_Design"
+            ],
+            "why_stopped": "trial handovered to another sponser."
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Invalid_Reason"
+            ],
+            "why_stopped": "This study was not conducted"
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "IDMC recommended to terminate the study since Interim analysis showed that the experimental group had significant superiority over the control group in TTP and OS (p<0.001), meetin"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "The study strategy was adjusted, and the company decided to terminate the study early"
+          }
+        ]
+      },
+      {
+        "drug_name": "PEMBROLIZUMAB",
+        "chembl_id": "CHEMBL3137343",
+        "drug_type": "Antibody",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "The study was terminated early due to business reasons"
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "The study was terminated early due to business reasons"
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Business Reasons"
+          }
+        ]
+      },
+      {
+        "drug_name": "CEMIPLIMAB",
+        "chembl_id": "CHEMBL4297723",
+        "drug_type": "Antibody",
+        "max_stage": "APPROVAL",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Business decision"
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "SUSPENDED",
+            "categories": [
+              "Uncategorised"
+            ],
+            "why_stopped": "Other - Other"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "Closed the trial for infeasibility due to slow accrual"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Business decision"
+          }
+        ]
+      },
+      {
+        "drug_name": "CAMRELIZUMAB",
+        "chembl_id": "CHEMBL4297715",
+        "drug_type": "Antibody",
+        "max_stage": "PHASE_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Sponsor R & D Strategy Adjustment"
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Terminated by Sponsor"
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Sponsor R & D Strategy Adjustment"
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Sponsor R & D Strategy Adjustment"
+          }
+        ]
+      },
+      {
+        "drug_name": "SINTILIMAB",
+        "chembl_id": "CHEMBL4297829",
+        "drug_type": "Antibody",
+        "max_stage": "PHASE_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Due to the company's development strategy adjustment, Innovent Biologics has decided not to continue this study after consultation with investigators"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "The study was terminated early due to company decision"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "changes in the R&D strategy"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "The sponsor's R&D strategy is adjusted."
+          }
+        ]
+      },
+      {
+        "drug_name": "ZIMBERELIMAB",
+        "chembl_id": "CHEMBL4297856",
+        "drug_type": "Antibody",
+        "max_stage": "PHASE_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Sponsor decision to terminate study"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "The study was terminated for strategic reasons, not due to any safety concerns."
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "SUSPENDED",
+            "categories": [
+              "Another_Study"
+            ],
+            "why_stopped": "Gilead's ongoing evaluation of the wider Zimberelimab and Domvanalimab programme, following the outcomes of the STAR-221 study and the discontinuation of EDGE-Gastric studies. No s"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "The interim analysis of the STAR-221 study showed that the domvanalimab combination did not improve overall survival compared to standard of care.\n\nNo new relevant safety concerns "
+          }
+        ]
+      },
+      {
+        "drug_name": "BALSTILIMAB",
+        "chembl_id": "CHEMBL4297877",
+        "drug_type": "Antibody",
+        "max_stage": "PHASE_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Strategic Business Decision"
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Pharmaceutical Sponsor discontinued trial financial support"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Sponsor strategic decision"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Study_Staff_Moved"
+            ],
+            "why_stopped": "PI left the institution"
+          }
+        ]
+      },
+      {
+        "drug_name": "PENPULIMAB",
+        "chembl_id": "CHEMBL4297571",
+        "drug_type": "Antibody",
+        "max_stage": "PHASE_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "corporate strategy adjustment"
+          },
+          {
+            "stage": "PHASE_1_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "This study was closed due to business reasons. Closure was not prompted by any safety or efficacy concerns."
+          },
+          {
+            "stage": "PHASE_1",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "This study was closed due to business reasons. Closure was not prompted by any safety or efficacy concerns"
+          },
+          {
+            "stage": "PHASE_1",
+            "status": "TERMINATED",
+            "categories": [
+              "Another_Study"
+            ],
+            "why_stopped": "Based on the current status of the same target research and the company's overall layout in the field of tumors, the early termination was determined after full communication with "
+          }
+        ]
+      }
+    ],
+    "clinical_trials": [],
+    "source_sha256": "1a031357709bd1d358ba9c989ece83b7ae81197fec37ca30d7cc6b0b3189a017"
+  },
+  "gnomad": {
+    "pli": 0.2384,
+    "loeuf": 0.7192,
+    "missense_z": 1.8127,
+    "oe_lof": 0.424,
+    "constraint_source": "gnomAD_v4",
+    "high_lof_intolerance": false,
+    "source_sha256": "2894c40e1357386fa529f2387a0bf51793658b9c24d3ec719f398c4d8bac70d2"
+  },
+  "expression": {
+    "rna_tissue_specificity": "Tissue enhanced",
+    "rna_tissue_distribution": "Detected in some",
+    "protein_classes": [
+      "CD markers",
+      "Disease related genes",
+      "FDA approved drug targets",
+      "Human disease related genes",
+      "Predicted intracellular proteins",
+      "Predicted membrane proteins",
+      "Transporters"
+    ],
+    "subcellular_locations": [],
+    "vital_organ_tpm": {
+      "heart": 6.4,
+      "liver": 0.27,
+      "small_intestine": 4.0,
+      "kidney": 0.53,
+      "brain": 0.45,
+      "bone_marrow_blood": 12.97,
+      "lung": 3.37
+    },
+    "vital_organ_proteomics": {},
+    "vital_organ_red_flags": [],
+    "source_sha256": "81c19da62b37451277364251044c49c42eef458323db0ec5d98ee81fc7a1e757"
+  },
+  "mechanism": {
+    "function_summary": "Inhibitory receptor on antigen activated T-cells that plays a critical role in induction and maintenance of immune tolerance to self (PubMed:21276005, PubMed:31754127, PubMed:32184441, PubMed:37208329). Delivers inhibitory signals upon binding to ligands CD274/PDCD1L1 and CD273/PDCD1LG2 (PubMed:21276005, PubMed:26602187). Following T-cell receptor (TCR) engagement, PDCD1 associates with TCR-CD3 in the immunological synapse and directly inhibits T-cell activation (PubMed:32184441). Suppresses T-cell activation through the recruitment of PTPN11/SHP-2: following ligand-binding, PDCD1 is phosphorylated within the ITSM motif, leading to the recrui",
+    "reactome_pathways": [
+      {
+        "pathway_id": "R-HSA-9679191",
+        "name": "Potential therapeutics for SARS",
+        "top_level": "Disease"
+      },
+      {
+        "pathway_id": "R-HSA-389948",
+        "name": "Co-inhibition by PD-1",
+        "top_level": "Immune System"
+      },
+      {
+        "pathway_id": "R-HSA-9931295",
+        "name": "PD-L1(CD274) glycosylation and translocation to plasma membrane",
+        "top_level": "Immune System"
+      }
+    ],
+    "string_interactors": [
+      {
+        "partner_symbol": "CD274",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "PDCD1LG2",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "PTPN11",
+        "score": 0.994
+      },
+      {
+        "partner_symbol": "CTLA4",
+        "score": 0.986
+      },
+      {
+        "partner_symbol": "CD4",
+        "score": 0.969
+      },
+      {
+        "partner_symbol": "PTPN6",
+        "score": 0.961
+      }
+    ],
+    "source_sha256": "779096bd3ff31c8981e39a7ef0d0b22662f107e2efb1b5b1515faee5f6e6a990"
+  },
+  "literature": [
+    {
+      "pmid": "42805115",
+      "pmcid": "PMC13639593",
+      "doi": "10.1016/j.tranon.2026.103059",
+      "title": "Adjuvant anti-TIGIT plus anti-PD-1 in melanoma: A necessary failure that clarifies the path forward.",
+      "journal": "Translational oncology",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "The phase 3 KEYVIBE-010 trial investigated adjuvant vibostolimab (anti-TIGIT) plus pembrolizumab versus pembrolizumab alone in resected stage IIB-IV melanoma. At the first interim analysis, the combination met futility criteria, with a recurrence-free survival hazard ratio of 1.25 (95% CI 0.9-1.8), indicating worse outcomes. Serious adverse events (11%vs. 4%) and grade ≥3 immune-mediated events (12%vs. 4%) were higher with the combination, including two treatment-related deaths in the combination arm and one in the pembrolizumab arm. Despite promising early-phase signals, this rigorous, double-blind, active-comparator trial confirms that adding TIGIT blockade does not improve efficacy and increases toxicity. Pembrolizumab monotherapy remains a standard-of-care option in the adjuvant setting, though other established regimens (e.g., nivolumab, dabrafenib/trametinib) apply to specific subgroups. The trial highlights the need for active comparators, futility boundaries, and predictive biomarkers in future adjuvant immunotherapy studies.",
+      "abstract_sha256": "887e073e74d5c05458d92f9323d9cbeb6b5068aff6e68245183b29874764185a",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 158,
+          "text": "The phase 3 KEYVIBE-010 trial investigated adjuvant vibostolimab (anti-TIGIT) plus pembrolizumab versus pembrolizumab alone in resected stage IIB-IV melanoma.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 159,
+          "end": 326,
+          "text": "At the first interim analysis, the combination met futility criteria, with a recurrence-free survival hazard ratio of 1.25 (95% CI 0.9-1.8), indicating worse outcomes.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 327,
+          "end": 539,
+          "text": "Serious adverse events (11%vs. 4%) and grade ≥3 immune-mediated events (12%vs. 4%) were higher with the combination, including two treatment-related deaths in the combination arm and one in the pembrolizumab arm.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 540,
+          "end": 717,
+          "text": "Despite promising early-phase signals, this rigorous, double-blind, active-comparator trial confirms that adding TIGIT blockade does not improve efficacy and increases toxicity.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 718,
+          "end": 906,
+          "text": "Pembrolizumab monotherapy remains a standard-of-care option in the adjuvant setting, though other established regimens (e.g., nivolumab, dabrafenib/trametinib) apply to specific subgroups.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 907,
+          "end": 1049,
+          "text": "The trial highlights the need for active comparators, futility boundaries, and predictive biomarkers in future adjuvant immunotherapy studies.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42973940",
+      "pmcid": "PMC13725748",
+      "doi": "10.3892/mco.2026.2982",
+      "title": "Bladder metastasis from cutaneous melanoma during adjuvant immunotherapy: A case report and literature review.",
+      "journal": "Molecular and clinical oncology",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Cutaneous melanoma is among the most common malignancies in the United States and accounts for ~5% of all cancers. Melanoma preferentially metastasizes to lymph nodes, lungs, liver and brain, while bladder involvement is rare and associated with poor prognosis. The present study reports a 79-year-old woman with stage III, operable, BRAF wild-type melanoma of the back, treated with surgical excision and adjuvant immunotherapy. During adjuvant pembrolizumab treatment, a first solitary pulmonary relapse was observed. The metastasis was amenable to surgical resection, and the patient continued immunotherapy. Subsequently, recurrent haematuria led to the identification of a bladder lesion, which was removed via transurethral resection and the pathological evaluation confirmed metastatic melanoma. Following this second relapse, restaging imaging documented systemic disease progression involving lymph nodes, liver and bone. The patient then initiated first-line treatment with nivolumab and ipilimumab, achieving an ongoing clinical and radiological partial response. This study highlights several clinically relevant aspects: The potential role of local treatment strategies for oligoprogressive disease in prolonging the benefit of immunotherapy, the rare occurrence of bladder metastasis during adjuvant pembrolizumab, and the activity of combined cytotoxic T-lymphocyte-associated protein 4/programmed cell death protein 1 (PD-1) blockade even after progression on prior anti-PD-1 therapy. Early recognition of atypical metastatic sites and multidisciplinary management may contribute to prolonged disease control in selected patients with metastatic melanoma.",
+      "abstract_sha256": "d540e17059ef3024ffb15a9977f5ad00daf20458d92c587e561576e1f707401c",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 114,
+          "text": "Cutaneous melanoma is among the most common malignancies in the United States and accounts for ~5% of all cancers.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 115,
+          "end": 261,
+          "text": "Melanoma preferentially metastasizes to lymph nodes, lungs, liver and brain, while bladder involvement is rare and associated with poor prognosis.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 262,
+          "end": 429,
+          "text": "The present study reports a 79-year-old woman with stage III, operable, BRAF wild-type melanoma of the back, treated with surgical excision and adjuvant immunotherapy.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 430,
+          "end": 519,
+          "text": "During adjuvant pembrolizumab treatment, a first solitary pulmonary relapse was observed.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 520,
+          "end": 611,
+          "text": "The metastasis was amenable to surgical resection, and the patient continued immunotherapy.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 612,
+          "end": 802,
+          "text": "Subsequently, recurrent haematuria led to the identification of a bladder lesion, which was removed via transurethral resection and the pathological evaluation confirmed metastatic melanoma.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 803,
+          "end": 930,
+          "text": "Following this second relapse, restaging imaging documented systemic disease progression involving lymph nodes, liver and bone.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 931,
+          "end": 1074,
+          "text": "The patient then initiated first-line treatment with nivolumab and ipilimumab, achieving an ongoing clinical and radiological partial response.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1075,
+          "end": 1500,
+          "text": "This study highlights several clinically relevant aspects: The potential role of local treatment strategies for oligoprogressive disease in prolonging the benefit of immunotherapy, the rare occurrence of bladder metastasis during adjuvant pembrolizumab, and the activity of combined cytotoxic T-lymphocyte-associated protein 4/programmed cell death protein 1 (PD-1) blockade even after progression on prior anti-PD-1 therapy.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1501,
+          "end": 1671,
+          "text": "Early recognition of atypical metastatic sites and multidisciplinary management may contribute to prolonged disease control in selected patients with metastatic melanoma.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42101794",
+      "pmcid": "PMC13222263",
+      "doi": "10.1007/s11523-026-01221-4",
+      "title": "Indirect Comparison of the Efficacy of Pembrolizumab Versus Nivolumab as Adjuvant Options for Stage IIB/IIC Melanoma.",
+      "journal": "Targeted oncology",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Background Adjuvant anti-PD-1 therapy improves outcomes in resected stage IIB/IIC melanoma at high risk of recurrence; however, no randomized head-to-head trial has directly compared pembrolizumab with nivolumab. Objective The objective was to compare the efficacy of pembrolizumab and nivolumab as adjuvant therapies in resected stage IIB/IIC melanoma using an indirect treatment comparison (ITC). Patients and methods An anchored Bucher ITC was performed linking the results of KEYNOTE-716 and the CheckMate-76K trials. Primary analyses used the most recent follow-up hazard ratios (HRs), with secondary analyses based on the original trial publications. Results The ITC showed no statistically significant differences between pembrolizumab and nivolumab for recurrence-free survival (RFS; HR 0.97, 95% confidence intervals (CI) 0.69-1.35) or distant metastasis-free survival (DMFS; HR 0.81, 95% CI 0.54-1.21). Subgroup analyses for RFS were also nonsignificant: stage IIB HR 0.97, 95% CI 0.62-1.50; stage IIC HR 1.00, 95% CI 0.61-1.65; age Conclusions This ITC demonstrated no statistically significant differences between pembrolizumab and nivolumab for RFS or DMFS in resected stage IIB/IIC melanoma, with consistently null findings across subgroup analyses. Longer follow-up attenuated earlier numerical trends, with effect estimates converging toward unity.",
+      "abstract_sha256": "d9301230c014f1dd488aa1fd0e55163600ed67730b1d1083d05956a613453de4",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 212,
+          "text": "Background Adjuvant anti-PD-1 therapy improves outcomes in resected stage IIB/IIC melanoma at high risk of recurrence; however, no randomized head-to-head trial has directly compared pembrolizumab with nivolumab.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 213,
+          "end": 398,
+          "text": "Objective The objective was to compare the efficacy of pembrolizumab and nivolumab as adjuvant therapies in resected stage IIB/IIC melanoma using an indirect treatment comparison (ITC).",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 399,
+          "end": 521,
+          "text": "Patients and methods An anchored Bucher ITC was performed linking the results of KEYNOTE-716 and the CheckMate-76K trials.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 522,
+          "end": 656,
+          "text": "Primary analyses used the most recent follow-up hazard ratios (HRs), with secondary analyses based on the original trial publications.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 657,
+          "end": 912,
+          "text": "Results The ITC showed no statistically significant differences between pembrolizumab and nivolumab for recurrence-free survival (RFS; HR 0.97, 95% confidence intervals (CI) 0.69-1.35) or distant metastasis-free survival (DMFS; HR 0.81, 95% CI 0.54-1.21).",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 913,
+          "end": 1263,
+          "text": "Subgroup analyses for RFS were also nonsignificant: stage IIB HR 0.97, 95% CI 0.62-1.50; stage IIC HR 1.00, 95% CI 0.61-1.65; age Conclusions This ITC demonstrated no statistically significant differences between pembrolizumab and nivolumab for RFS or DMFS in resected stage IIB/IIC melanoma, with consistently null findings across subgroup analyses.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1264,
+          "end": 1364,
+          "text": "Longer follow-up attenuated earlier numerical trends, with effect estimates converging toward unity.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "35053465",
+      "pmcid": "PMC8773840",
+      "doi": "10.3390/cancers14020302",
+      "title": "Biomarkers Associated with Immune-Related Adverse Events under Checkpoint Inhibitors in Metastatic Melanoma.",
+      "journal": "Cancers",
+      "pub_year": 2022,
+      "is_open_access": true,
+      "abstract_text": "Immune checkpoint inhibitors (ICI) have revolutionized the therapeutic landscape of metastatic melanoma. However, ICI are often associated with immune-related adverse events (IRAE) such as colitis, hepatitis, pancreatitis, hypophysitis, pneumonitis, thyroiditis, exanthema, nephritis, myositis, encephalitis, or myocarditis. Biomarkers associated with the occurrence of IRAE would be desirable. In the literature, there is only little data available and furthermore mostly speculative, especially in view of genetic alterations. Our major aim was to check for possible associations between NGS-based genetic alterations and IRAE. We therefore analyzed 95 melanoma patients with ICI and evaluated their NGS results. We checked the data in view of potential associations between copy number variations (CNVs), small variations (VARs), human leucocyte antigen (HLA), sex, blood count parameters, pre-existing autoimmune diseases and the occurrence of IRAE. We conducted a literature research on genetic alterations hypothesized to be associated with the occurrence of IRAE. In total, we identified 39 genes that have been discussed as hypothetical biomarkers. We compared the list of these 39 genes with the tumor panel that our patients had received and focused our study on those 16 genes that were also included in the tumor panel used for NGS. Therefore, we focused our analyses on the following genes: AIRE , TERT , SH2B3 , LRRK2 , IKZF1 , SMAD3 , JAK2 , PRDM1 , CTLA4 , TSHR , FAN1 , SLCO1B1 , PDCD1 , IL1RN , CD274 , UNG . We obtained relevant results: female sex was significantly associated with the development of hepatitis, combined immunotherapy with colitis, increased total and relative monocytes at therapy initiation were significantly associated with the development of pancreatitis, the same, pre-existing autoimmune diseases. Further significant associations were as follows: HLA homozygosity (hepatitis), and VARs on SMAD3 (pancreatitis). Regarding CNVs, significant markers included PRDM1 deletions and IL1RN (IRAE), CD274 duplications and SLCO1B1 (hepatitis), PRDM1 and CD274 (encephalitis), and PRDM1 , CD274 , TSHR , and FAN1 (myositis). Myositis and encephalitis, both, were associated with alterations of PRDM1 and CD274 , which might explain their joined appearance in clinical practice. The association between HLA homozygosity and IRAE was clarified by finding HLA-A homozygosity as determining factor. We identified several genetic alterations hypothesized in the literature to be associated with the development of IRAE and found significant results concerning pre-existing autoimmune diseases and specific blood count parameters. Our findings can help to better understand the development of IRAE in melanoma patients. NGS might be a useful screening tool, however, our findings have yet to be confirmed in larger studies.",
+      "abstract_sha256": "cd6af484aebe039f0af9dda24e3f3aaf5d09f6279fd680186759b805c34f6f76",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 104,
+          "text": "Immune checkpoint inhibitors (ICI) have revolutionized the therapeutic landscape of metastatic melanoma.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 105,
+          "end": 324,
+          "text": "However, ICI are often associated with immune-related adverse events (IRAE) such as colitis, hepatitis, pancreatitis, hypophysitis, pneumonitis, thyroiditis, exanthema, nephritis, myositis, encephalitis, or myocarditis.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 325,
+          "end": 394,
+          "text": "Biomarkers associated with the occurrence of IRAE would be desirable.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 395,
+          "end": 528,
+          "text": "In the literature, there is only little data available and furthermore mostly speculative, especially in view of genetic alterations.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 529,
+          "end": 629,
+          "text": "Our major aim was to check for possible associations between NGS-based genetic alterations and IRAE.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 630,
+          "end": 714,
+          "text": "We therefore analyzed 95 melanoma patients with ICI and evaluated their NGS results.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 715,
+          "end": 953,
+          "text": "We checked the data in view of potential associations between copy number variations (CNVs), small variations (VARs), human leucocyte antigen (HLA), sex, blood count parameters, pre-existing autoimmune diseases and the occurrence of IRAE.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 954,
+          "end": 1070,
+          "text": "We conducted a literature research on genetic alterations hypothesized to be associated with the occurrence of IRAE.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1071,
+          "end": 1156,
+          "text": "In total, we identified 39 genes that have been discussed as hypothetical biomarkers.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1157,
+          "end": 1344,
+          "text": "We compared the list of these 39 genes with the tumor panel that our patients had received and focused our study on those 16 genes that were also included in the tumor panel used for NGS.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1345,
+          "end": 1526,
+          "text": "Therefore, we focused our analyses on the following genes: AIRE , TERT , SH2B3 , LRRK2 , IKZF1 , SMAD3 , JAK2 , PRDM1 , CTLA4 , TSHR , FAN1 , SLCO1B1 , PDCD1 , IL1RN , CD274 , UNG .",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1527,
+          "end": 1841,
+          "text": "We obtained relevant results: female sex was significantly associated with the development of hepatitis, combined immunotherapy with colitis, increased total and relative monocytes at therapy initiation were significantly associated with the development of pancreatitis, the same, pre-existing autoimmune diseases.",
+          "hazard_codes": []
+        },
+        {
+          "index": 13,
+          "start": 1842,
+          "end": 1955,
+          "text": "Further significant associations were as follows: HLA homozygosity (hepatitis), and VARs on SMAD3 (pancreatitis).",
+          "hazard_codes": []
+        },
+        {
+          "index": 14,
+          "start": 1956,
+          "end": 2158,
+          "text": "Regarding CNVs, significant markers included PRDM1 deletions and IL1RN (IRAE), CD274 duplications and SLCO1B1 (hepatitis), PRDM1 and CD274 (encephalitis), and PRDM1 , CD274 , TSHR , and FAN1 (myositis).",
+          "hazard_codes": []
+        },
+        {
+          "index": 15,
+          "start": 2159,
+          "end": 2311,
+          "text": "Myositis and encephalitis, both, were associated with alterations of PRDM1 and CD274 , which might explain their joined appearance in clinical practice.",
+          "hazard_codes": []
+        },
+        {
+          "index": 16,
+          "start": 2312,
+          "end": 2428,
+          "text": "The association between HLA homozygosity and IRAE was clarified by finding HLA-A homozygosity as determining factor.",
+          "hazard_codes": []
+        },
+        {
+          "index": 17,
+          "start": 2429,
+          "end": 2658,
+          "text": "We identified several genetic alterations hypothesized in the literature to be associated with the development of IRAE and found significant results concerning pre-existing autoimmune diseases and specific blood count parameters.",
+          "hazard_codes": []
+        },
+        {
+          "index": 18,
+          "start": 2659,
+          "end": 2747,
+          "text": "Our findings can help to better understand the development of IRAE in melanoma patients.",
+          "hazard_codes": []
+        },
+        {
+          "index": 19,
+          "start": 2748,
+          "end": 2851,
+          "text": "NGS might be a useful screening tool, however, our findings have yet to be confirmed in larger studies.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "30836329",
+      "pmcid": "PMC6432978",
+      "doi": "10.1530/edm-18-0153",
+      "title": "A case of pembrolizumab-induced severe DKA and hypothyroidism in a patient with metastatic melanoma.",
+      "journal": "Endocrinology, diabetes & metabolism case reports",
+      "pub_year": 2019,
+      "is_open_access": true,
+      "abstract_text": "Immune checkpoint inhibitors (ICIs) have revolutionised cancer therapy and improved outcomes for patients with advanced disease. Pembrolizumab, a monoclonal antibody that acts as a programmed cell death 1 (PD-1(PDCD1)) inhibitor, has been approved for the treatment of advanced melanoma and other solid tumours. Immune-related adverse events (irAEs) including endocrinopathies have been well described with this and other PD-1 inhibitors. While hypothyroidism and hyperthyroidism, and less commonly hypophysitis, are the most common endocrinopathies occurring in patients treated with pembrolizumab, the incidence of type 1 diabetes mellitus (T1DM) was low in clinical trials. We report a case of pembrolizumab-induced primary hypothyroidism and T1DM presenting with severe diabetic ketoacidosis (DKA). A 52-year-old male patient was treated with pembrolizumab for metastatic melanoma. He presented to the emergency department with a 1-day history of nausea and vomiting 2 weeks after his seventh dose of pembrolizumab, having complained of polyuria and polydipsia for 2 months before presentation. He had been diagnosed with thyroid peroxidase (TPO) antibody-negative hypothyroidism, requiring thyroxine replacement, shortly after his fifth dose. Testing revealed a severe DKA (pH: 6.99, glucose: 38.6 mmol/L, capillary ketones: 4.9 and anion gap: 34.7). He was treated in the intensive care unit as per the institutional protocol, and subsequently transitioned to subcutaneous basal-bolus insulin. After his diabetes and thyroid stabilised, pembrolizumab was recommenced to treat his advanced melanoma given his excellent response. This case highlights the importance of blood glucose monitoring as an integral part of cancer treatment protocols composed of pembrolizumab and other ICIs. Learning points: The incidence of T1DM with pembrolizumab treatment is being increasingly recognised and reported, and DKA is a common initial presentation. Physicians should counsel patients about this potential irAE and educate them about the symptoms of hyperglycaemia and DKA. The ESMO guidelines recommend regular monitoring of blood glucose in patients treated with ICIs, a recommendation needs to be incorporated into cancer treatment protocols for pembrolizumab and other ICIs in order to detect hyperglycaemia early and prevent DKA.",
+      "abstract_sha256": "b43d7b6256198589e9440ba58aa174334a368cf2b12619473b6cf9290bc91143",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 128,
+          "text": "Immune checkpoint inhibitors (ICIs) have revolutionised cancer therapy and improved outcomes for patients with advanced disease.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 129,
+          "end": 311,
+          "text": "Pembrolizumab, a monoclonal antibody that acts as a programmed cell death 1 (PD-1(PDCD1)) inhibitor, has been approved for the treatment of advanced melanoma and other solid tumours.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 312,
+          "end": 438,
+          "text": "Immune-related adverse events (irAEs) including endocrinopathies have been well described with this and other PD-1 inhibitors.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 439,
+          "end": 676,
+          "text": "While hypothyroidism and hyperthyroidism, and less commonly hypophysitis, are the most common endocrinopathies occurring in patients treated with pembrolizumab, the incidence of type 1 diabetes mellitus (T1DM) was low in clinical trials.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 677,
+          "end": 802,
+          "text": "We report a case of pembrolizumab-induced primary hypothyroidism and T1DM presenting with severe diabetic ketoacidosis (DKA).",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 803,
+          "end": 885,
+          "text": "A 52-year-old male patient was treated with pembrolizumab for metastatic melanoma.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 886,
+          "end": 1098,
+          "text": "He presented to the emergency department with a 1-day history of nausea and vomiting 2 weeks after his seventh dose of pembrolizumab, having complained of polyuria and polydipsia for 2 months before presentation.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1099,
+          "end": 1247,
+          "text": "He had been diagnosed with thyroid peroxidase (TPO) antibody-negative hypothyroidism, requiring thyroxine replacement, shortly after his fifth dose.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1248,
+          "end": 1355,
+          "text": "Testing revealed a severe DKA (pH: 6.99, glucose: 38.6 mmol/L, capillary ketones: 4.9 and anion gap: 34.7).",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1356,
+          "end": 1499,
+          "text": "He was treated in the intensive care unit as per the institutional protocol, and subsequently transitioned to subcutaneous basal-bolus insulin.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1500,
+          "end": 1633,
+          "text": "After his diabetes and thyroid stabilised, pembrolizumab was recommenced to treat his advanced melanoma given his excellent response.",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1634,
+          "end": 1789,
+          "text": "This case highlights the importance of blood glucose monitoring as an integral part of cancer treatment protocols composed of pembrolizumab and other ICIs.",
+          "hazard_codes": []
+        },
+        {
+          "index": 13,
+          "start": 1790,
+          "end": 1946,
+          "text": "Learning points: The incidence of T1DM with pembrolizumab treatment is being increasingly recognised and reported, and DKA is a common initial presentation.",
+          "hazard_codes": []
+        },
+        {
+          "index": 14,
+          "start": 1947,
+          "end": 2070,
+          "text": "Physicians should counsel patients about this potential irAE and educate them about the symptoms of hyperglycaemia and DKA.",
+          "hazard_codes": []
+        },
+        {
+          "index": 15,
+          "start": 2071,
+          "end": 2331,
+          "text": "The ESMO guidelines recommend regular monitoring of blood glucose in patients treated with ICIs, a recommendation needs to be incorporated into cancer treatment protocols for pembrolizumab and other ICIs in order to detect hyperglycaemia early and prevent DKA.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "40869918",
+      "pmcid": "PMC12385812",
+      "doi": "10.3390/genes16080866",
+      "title": "Association Study of PDCD1 Gene Variants and Its Gene Expression with Cutaneous Melanoma in a Mexican Population.",
+      "journal": "Genes",
+      "pub_year": 2025,
+      "is_open_access": true,
+      "abstract_text": "Background/Objectives : Melanoma is an aggressive skin cancer influenced by genetic and immunological factors. The PDCD1 gene encodes PD-1, a receptor involved in immune evasion and therapeutic response. This study aimed to evaluate the association of PDCD1 variants (rs2227982, rs36084323, rs7421861) and its relative gene expression with melanoma in a Mexican population. Methods : An analytical cross-sectional study was conducted with 262 samples: 131 from melanoma patients (newly diagnosed and treatment-naïve) and 131 from cancer-free controls. Genotyping was performed using real-time PCR. PDCD1 expression was assessed by qPCR, normalized with GAPDH , using the 2 -ΔΔCt method and the Pfaffl model. Statistical comparisons included allele/genotype frequencies, expression levels, and clinicopathological associations. Results : No significant association was found between the studied PDCD1 variants and melanoma susceptibility. However, PDCD1 was significantly overexpressed in melanoma samples (2.42-fold increase; p p Conclusions : Although PDCD1 variants showed no association with melanoma risk, the gene's overexpression highlights its potential relevance in melanoma immunobiology. These findings contribute to the molecular characterization of melanoma in the Mexican population and support future research on PDCD1 as an immunological biomarker.",
+      "abstract_sha256": "0ab837034b0fc3dba54962805acfaf649e8a48a3976c6a59f65efb2ee1304ebc",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 110,
+          "text": "Background/Objectives : Melanoma is an aggressive skin cancer influenced by genetic and immunological factors.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 111,
+          "end": 203,
+          "text": "The PDCD1 gene encodes PD-1, a receptor involved in immune evasion and therapeutic response.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 204,
+          "end": 373,
+          "text": "This study aimed to evaluate the association of PDCD1 variants (rs2227982, rs36084323, rs7421861) and its relative gene expression with melanoma in a Mexican population.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 374,
+          "end": 551,
+          "text": "Methods : An analytical cross-sectional study was conducted with 262 samples: 131 from melanoma patients (newly diagnosed and treatment-naïve) and 131 from cancer-free controls.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 552,
+          "end": 597,
+          "text": "Genotyping was performed using real-time PCR.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 598,
+          "end": 707,
+          "text": "PDCD1 expression was assessed by qPCR, normalized with GAPDH , using the 2 -ΔΔCt method and the Pfaffl model.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 708,
+          "end": 826,
+          "text": "Statistical comparisons included allele/genotype frequencies, expression levels, and clinicopathological associations.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 827,
+          "end": 937,
+          "text": "Results : No significant association was found between the studied PDCD1 variants and melanoma susceptibility.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 938,
+          "end": 1197,
+          "text": "However, PDCD1 was significantly overexpressed in melanoma samples (2.42-fold increase; p p Conclusions : Although PDCD1 variants showed no association with melanoma risk, the gene's overexpression highlights its potential relevance in melanoma immunobiology.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1198,
+          "end": 1363,
+          "text": "These findings contribute to the molecular characterization of melanoma in the Mexican population and support future research on PDCD1 as an immunological biomarker.",
+          "hazard_codes": []
+        }
+      ]
+    }
+  ],
+  "pack_sha256": "f4854e21f29e1a3ea39a85cb208d93a96327cbea516c71cf360f0c6533d3b928"
+}

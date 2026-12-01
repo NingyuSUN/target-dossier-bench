@@ -1,0 +1,925 @@
+{
+  "symbol": "IDO1",
+  "approved_name": "indoleamine 2,3-dioxygenase 1",
+  "ensembl_id": "ENSG00000131203",
+  "uniprot_id": "P14902",
+  "therapeutic_area": "Oncology",
+  "primary_disease_id": "MONDO_0005105",
+  "primary_disease_name": "melanoma",
+  "clinical_context": "Evaluate selective IDO1 enzymatic inhibition combined with PD-1 blockade in advanced melanoma.",
+  "opentargets": {
+    "overall_association_score": 0.3911,
+    "genetic_association_score": 0.0,
+    "datatype_scores": {
+      "literature": 0.945,
+      "genetic_association": 0.0,
+      "clinical": 0.5961
+    },
+    "top_associated_diseases": [
+      {
+        "disease_id": "MONDO_0005070",
+        "disease_name": "neoplasm",
+        "score": 0.4181
+      },
+      {
+        "disease_id": "MONDO_0005105",
+        "disease_name": "melanoma",
+        "score": 0.3911
+      },
+      {
+        "disease_id": "MONDO_0010150",
+        "disease_name": "head and neck squamous cell carcinoma",
+        "score": 0.3888
+      },
+      {
+        "disease_id": "MONDO_0005233",
+        "disease_name": "non-small cell lung carcinoma",
+        "score": 0.37
+      },
+      {
+        "disease_id": "MONDO_0040679",
+        "disease_name": "urothelial carcinoma",
+        "score": 0.3298
+      }
+    ],
+    "tractability": {
+      "small_molecule": true,
+      "antibody": false,
+      "protac": true,
+      "other_modalities": false,
+      "active_labels": [
+        "SM:Advanced Clinical",
+        "SM:Structure with Ligand",
+        "SM:High-Quality Ligand",
+        "SM:High-Quality Pocket",
+        "SM:Druggable Family",
+        "PR:Literature",
+        "PR:Small Molecule Binder"
+      ]
+    },
+    "safety_liabilities": [
+      {
+        "event": "moderate or severe depression",
+        "datasource": "ClinPGx",
+        "biosamples": [],
+        "effects": []
+      }
+    ],
+    "drug_warnings": [],
+    "has_safety_signal": true,
+    "known_drugs_count": 2,
+    "max_clinical_phase": 3,
+    "raw_opentargets_max_phase": 4,
+    "clinical_candidates": [
+      {
+        "drug_name": "LINRODOSTAT",
+        "chembl_id": "CHEMBL4297598",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Business objectives have changed."
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Business objectives have changed."
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment",
+              "Study_Design"
+            ],
+            "why_stopped": "The standard of care for the patient population changed and we were unable to accrue any longer."
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "Insufficient Enrollment"
+          }
+        ]
+      },
+      {
+        "drug_name": "EPACADOSTAT",
+        "chembl_id": "CHEMBL3545369",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Invalid_Reason"
+            ],
+            "why_stopped": "Study was cancelled prior to enrolling any patients."
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Study halted prematurely and will not resume; participants are no longer being examined or receiving intervention."
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment",
+              "Negative"
+            ],
+            "why_stopped": "Study was terminated by the sponsor for lack of evidence of superiority and slow study accrual."
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Invalid_Reason"
+            ],
+            "why_stopped": "PI did not attempt to open the study."
+          }
+        ]
+      }
+    ],
+    "clinical_trials": [
+      {
+        "nct_id": "NCT03335540",
+        "title": "An Adaptive Study to Match Patients With Solid Tumors to Various Immunotherapy Combinations Based Upon a Broad Biomarker Assessment",
+        "phases": [
+          "PHASE1"
+        ],
+        "overall_status": "COMPLETED",
+        "why_stopped": ""
+      },
+      {
+        "nct_id": "NCT03459222",
+        "title": "An Investigational Study of Immunotherapy Combinations in Participants With Solid Cancers That Are Advanced or Have Spread",
+        "phases": [
+          "PHASE1",
+          "PHASE2"
+        ],
+        "overall_status": "COMPLETED",
+        "why_stopped": ""
+      },
+      {
+        "nct_id": "NCT03432676",
+        "title": "Epacadostat and Pembrolizumab in Treating Participants With Advanced Pancreatic Cancer",
+        "phases": [
+          "PHASE2"
+        ],
+        "overall_status": "WITHDRAWN",
+        "why_stopped": "Incyte (supporter of the study) is no longer going to support the study."
+      },
+      {
+        "nct_id": "NCT03414229",
+        "title": "A Study of Epacadostat, an IDO1 Inhibitor, in Combination With Pembrolizumab in Patients With Metastatic and/or Locally Advanced Sarcoma",
+        "phases": [
+          "PHASE2"
+        ],
+        "overall_status": "ACTIVE_NOT_RECRUITING",
+        "why_stopped": ""
+      },
+      {
+        "nct_id": "NCT03343613",
+        "title": "A Study of LY3381916 Alone or in Combination With LY3300054 in Participants With Solid Tumors",
+        "phases": [
+          "PHASE1"
+        ],
+        "overall_status": "TERMINATED",
+        "why_stopped": "Study terminated due to strategic business decision by Eli Lilly and Company."
+      },
+      {
+        "nct_id": "NCT04047706",
+        "title": "Nivolumab, BMS-986205, and Radiation Therapy With or Without Temozolomide in Treating Patients With Newly Diagnosed Glioblastoma",
+        "phases": [
+          "PHASE1"
+        ],
+        "overall_status": "ACTIVE_NOT_RECRUITING",
+        "why_stopped": ""
+      }
+    ],
+    "source_sha256": "181d56535e9453150610a65cd64f44c2dd83306800d392f852aa3eeff78ffec8"
+  },
+  "gnomad": {
+    "pli": 0.0,
+    "loeuf": 1.1967,
+    "missense_z": -0.4637,
+    "oe_lof": 0.9026,
+    "constraint_source": "gnomAD_v4",
+    "high_lof_intolerance": false,
+    "source_sha256": "6517962eef8e9d3f1c47fca2cb7f7de5c1d976ee76a5848b8c05af7003904cb6"
+  },
+  "expression": {
+    "rna_tissue_specificity": "Tissue enhanced",
+    "rna_tissue_distribution": "Detected in many",
+    "protein_classes": [
+      "Cancer-related genes",
+      "Enzymes",
+      "Metabolic proteins",
+      "Predicted intracellular proteins"
+    ],
+    "subcellular_locations": [
+      "Microtubules",
+      "Cytokinetic bridge",
+      "Mitotic spindle",
+      "Primary cilium",
+      "Basal body"
+    ],
+    "vital_organ_tpm": {
+      "liver": 0.07,
+      "small_intestine": 5.2,
+      "kidney": 0.38,
+      "brain": 0.01,
+      "bone_marrow_blood": 3.54,
+      "heart": 0.25,
+      "lung": 15.1
+    },
+    "vital_organ_proteomics": {
+      "bone_marrow_blood": 26077.74,
+      "liver": 54059.6
+    },
+    "vital_organ_red_flags": [],
+    "source_sha256": "b737b069f54f4969201d54e512e7e93405e8a4ab21f144df763543ea597d2343"
+  },
+  "mechanism": {
+    "function_summary": "Catalyzes the first and rate limiting step of the catabolism of the essential amino acid tryptophan along the kynurenine pathway (PubMed:17671174, PubMed:18026683). Involved in the peripheral immune tolerance, contributing to maintain homeostasis by preventing autoimmunity or immunopathology that would result from uncontrolled and overreacting immune responses (PubMed:25691885). Tryptophan shortage inhibits T lymphocytes division and accumulation of tryptophan catabolites induces T-cell apoptosis and differentiation of regulatory T-cells (PubMed:25691885). Acts as a suppressor of anti-tumor immunity (PubMed:14502282, PubMed:23103127, PubMed:2",
+    "reactome_pathways": [
+      {
+        "pathway_id": "R-HSA-71240",
+        "name": "Tryptophan catabolism",
+        "top_level": "Metabolism"
+      }
+    ],
+    "string_interactors": [
+      {
+        "partner_symbol": "TDO2",
+        "score": 0.99
+      },
+      {
+        "partner_symbol": "KYNU",
+        "score": 0.982
+      },
+      {
+        "partner_symbol": "AFMID",
+        "score": 0.97
+      },
+      {
+        "partner_symbol": "TPH1",
+        "score": 0.958
+      },
+      {
+        "partner_symbol": "IDO2",
+        "score": 0.957
+      },
+      {
+        "partner_symbol": "CYP1B1",
+        "score": 0.955
+      }
+    ],
+    "source_sha256": "c5b4b2601e11d605673b296a714a03e6ffafe824ca779ec95cbb7a5af7320a04"
+  },
+  "literature": [
+    {
+      "pmid": "39054485",
+      "pmcid": "PMC11270759",
+      "doi": "10.1186/s12885-023-11213-6",
+      "title": "Epacadostat plus pembrolizumab versus placebo plus pembrolizumab for advanced urothelial carcinoma: results from the randomized phase III ECHO-303/KEYNOTE-698 study.",
+      "journal": "BMC cancer",
+      "pub_year": 2024,
+      "is_open_access": true,
+      "abstract_text": "Background Indoleamine 2,3-dioxygenase 1 (IDO1) levels correlate with poor outcomes in urothelial carcinoma (UC). IDO1 and programmed death-ligand 1 (PD-L1) are often co-expressed. Epacadostat is a potent and highly selective inhibitor of IDO1. In a subgroup analysis of patients with advanced UC participating in a phase I/II study, epacadostat-pembrolizumab treatment produced an objective response rate (ORR) of 35%. Methods ECHO-303/KEYNOTE-698 was a double-blinded, randomized phase III study of adults with metastatic or unresectable locally advanced UC with recurrence or progression following first-line platinum-based chemotherapy. Participants were randomized to epacadostat 100 mg twice daily (BID) plus pembrolizumab or placebo plus pembrolizumab until completion of 35 pembrolizumab infusions, disease progression, or unacceptable toxicity. The primary endpoint was investigator-assessed ORR per Response Evaluation Criteria in Solid Tumors version 1.1. Results Target enrollment was 648 patients; enrollment was halted early based on efficacy results from the phase III ECHO-301/KEYNOTE-252 study in metastatic melanoma. Forty-two patients were randomized to each treatment arm. Median duration of follow-up was 62 days in each arm. The investigator-assessed ORR (unconfirmed) was 26.2% (95% CI 16.35-48.11) for epacadostat plus pembrolizumab and 11.9% (95% CI 4.67-29.50) for placebo plus pembrolizumab. Two complete responses were reported, both in the placebo-plus-pembrolizumab arm. Circulating kynurenine levels increased from C1D1 to C2D1 in the placebo-plus-pembrolizumab arm and numerically decreased in the epacadostat-plus-pembrolizumab arm. The safety profile of epacadostat plus pembrolizumab was similar to that of pembrolizumab monotherapy, although a numerically greater proportion of patients in the combination vs. control arm experienced treatment-related grade ≥ 3 adverse events (16.7% vs. 7.3%). One patient in each arm died due to cardiovascular events, which were not deemed drug-related. No new safety concerns were identified for either agent. Conclusions Epacadostat plus pembrolizumab demonstrated anti-tumor activity and was generally tolerable as second-line treatment of patients with unresectable locally advanced or recurrent/progressive metastatic UC. Epacadostat 100 mg BID, when administered with pembrolizumab, did not normalize circulating kynurenine in most patients. Further study of combined IDO1/PD-L1 inhibition in this patient population, particularly with epacadostat doses that result in durable normalization of circulating kynurenine, may be warranted. Trial registration ClinicalTrials.gov, NCT03374488. Registered 12/15/2017.",
+      "abstract_sha256": "e4bcc323f810be24fbe6da66692a92794b3bef209643b4a51c37418d5dca49b8",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 113,
+          "text": "Background Indoleamine 2,3-dioxygenase 1 (IDO1) levels correlate with poor outcomes in urothelial carcinoma (UC).",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 114,
+          "end": 180,
+          "text": "IDO1 and programmed death-ligand 1 (PD-L1) are often co-expressed.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 181,
+          "end": 244,
+          "text": "Epacadostat is a potent and highly selective inhibitor of IDO1.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 245,
+          "end": 419,
+          "text": "In a subgroup analysis of patients with advanced UC participating in a phase I/II study, epacadostat-pembrolizumab treatment produced an objective response rate (ORR) of 35%.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 420,
+          "end": 640,
+          "text": "Methods ECHO-303/KEYNOTE-698 was a double-blinded, randomized phase III study of adults with metastatic or unresectable locally advanced UC with recurrence or progression following first-line platinum-based chemotherapy.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 641,
+          "end": 853,
+          "text": "Participants were randomized to epacadostat 100 mg twice daily (BID) plus pembrolizumab or placebo plus pembrolizumab until completion of 35 pembrolizumab infusions, disease progression, or unacceptable toxicity.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 854,
+          "end": 966,
+          "text": "The primary endpoint was investigator-assessed ORR per Response Evaluation Criteria in Solid Tumors version 1.1.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 967,
+          "end": 1134,
+          "text": "Results Target enrollment was 648 patients; enrollment was halted early based on efficacy results from the phase III ECHO-301/KEYNOTE-252 study in metastatic melanoma.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1135,
+          "end": 1192,
+          "text": "Forty-two patients were randomized to each treatment arm.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1193,
+          "end": 1246,
+          "text": "Median duration of follow-up was 62 days in each arm.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1247,
+          "end": 1418,
+          "text": "The investigator-assessed ORR (unconfirmed) was 26.2% (95% CI 16.35-48.11) for epacadostat plus pembrolizumab and 11.9% (95% CI 4.67-29.50) for placebo plus pembrolizumab.",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1419,
+          "end": 1500,
+          "text": "Two complete responses were reported, both in the placebo-plus-pembrolizumab arm.",
+          "hazard_codes": []
+        },
+        {
+          "index": 13,
+          "start": 1501,
+          "end": 1665,
+          "text": "Circulating kynurenine levels increased from C1D1 to C2D1 in the placebo-plus-pembrolizumab arm and numerically decreased in the epacadostat-plus-pembrolizumab arm.",
+          "hazard_codes": []
+        },
+        {
+          "index": 14,
+          "start": 1666,
+          "end": 1930,
+          "text": "The safety profile of epacadostat plus pembrolizumab was similar to that of pembrolizumab monotherapy, although a numerically greater proportion of patients in the combination vs. control arm experienced treatment-related grade ≥ 3 adverse events (16.7% vs. 7.3%).",
+          "hazard_codes": []
+        },
+        {
+          "index": 15,
+          "start": 1931,
+          "end": 2025,
+          "text": "One patient in each arm died due to cardiovascular events, which were not deemed drug-related.",
+          "hazard_codes": []
+        },
+        {
+          "index": 16,
+          "start": 2026,
+          "end": 2082,
+          "text": "No new safety concerns were identified for either agent.",
+          "hazard_codes": []
+        },
+        {
+          "index": 17,
+          "start": 2083,
+          "end": 2298,
+          "text": "Conclusions Epacadostat plus pembrolizumab demonstrated anti-tumor activity and was generally tolerable as second-line treatment of patients with unresectable locally advanced or recurrent/progressive metastatic UC.",
+          "hazard_codes": []
+        },
+        {
+          "index": 18,
+          "start": 2299,
+          "end": 2419,
+          "text": "Epacadostat 100 mg BID, when administered with pembrolizumab, did not normalize circulating kynurenine in most patients.",
+          "hazard_codes": []
+        },
+        {
+          "index": 19,
+          "start": 2420,
+          "end": 2613,
+          "text": "Further study of combined IDO1/PD-L1 inhibition in this patient population, particularly with epacadostat doses that result in durable normalization of circulating kynurenine, may be warranted.",
+          "hazard_codes": []
+        },
+        {
+          "index": 20,
+          "start": 2614,
+          "end": 2665,
+          "text": "Trial registration ClinicalTrials.gov, NCT03374488.",
+          "hazard_codes": []
+        },
+        {
+          "index": 21,
+          "start": 2666,
+          "end": 2688,
+          "text": "Registered 12/15/2017.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "39054491",
+      "pmcid": "PMC11270764",
+      "doi": "10.1186/s12885-023-10727-3",
+      "title": "Pembrolizumab plus either epacadostat or placebo for cisplatin-ineligible urothelial carcinoma: results from the ECHO-307/KEYNOTE-672 study.",
+      "journal": "BMC cancer",
+      "pub_year": 2024,
+      "is_open_access": true,
+      "abstract_text": "Background Indoleamine 2,3- dioxygenase 1 (IDO1) is an immunosuppressive enzyme that has been correlated with shorter disease-specific survival in patients with urothelial carcinoma (UC). IDO1 may counteract the antitumor effects of immune checkpoint inhibitors. Epacadostat is a potent and highly selective inhibitor of IDO1. In the phase I/II ECHO-202/KEYNOTE-037 study, epacadostat plus pembrolizumab resulted in a preliminary objective response rate (ORR) of 35% in a cohort of patients with advanced UC. Methods ECHO-307/KEYNOTE-672 was a double-blinded, randomized, phase III study. Eligible adults had confirmed locally advanced/unresectable or metastatic UC of the urinary tract and were ineligible to receive cisplatin-based chemotherapy. Participants were randomly assigned (1:1) to receive epacadostat (100 mg twice daily) plus pembrolizumab (200 mg every 3 weeks) or placebo plus pembrolizumab for up to 35 pembrolizumab infusions. The primary endpoint was investigator-assessed ORR per Response Evaluation Criteria in Solid Tumors (version 1.1). Results A total of 93 patients were randomized (epacadostat plus pembrolizumab, n = 44; placebo plus pembrolizumab, n = 49). Enrollment was stopped early due to emerging data from the phase III ECHO-301/KEYNOTE-252 study. The median duration of follow-up was 64 days in both arms. Based on all available data at cutoff, ORR (unconfirmed) was 31.8% (95% CI, 22.46-55.24%) for epacadostat plus pembrolizumab and 24.5% (95% CI, 15.33-43.67%) for placebo plus pembrolizumab. Circulating kynurenine levels numerically increased from C1D1 to C2D1 in the placebo-plus-pembrolizumab arm and decreased in the epacadostat-plus-pembrolizumab arm. Epacadostat-plus-pembrolizumab combination treatment was well tolerated with a safety profile similar to the placebo arm. Treatment discontinuations due to treatment-related adverse events were more frequent with epacadostat (11.6% vs. 4.1%). Conclusions Treatment with epacadostat plus pembrolizumab resulted in a similar ORR and safety profile as placebo plus pembrolizumab in cisplatin-ineligible patients with previously untreated locally advanced/unresectable or metastatic UC. At a dose of 100 mg twice daily, epacadostat did not appear to completely normalize circulating kynurenine levels when administered with pembrolizumab. Larger studies with longer follow-up and possibly testing higher doses of epacadostat, potentially in different therapy settings, may be warranted. Trial registration ClinicalTrials.gov identifier: NCT03361865, retrospectively registered December 5, 2017.",
+      "abstract_sha256": "405769f26ecfdc83097125fc813419f84e175612250fd0fda8a820ff9d56221b",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 187,
+          "text": "Background Indoleamine 2,3- dioxygenase 1 (IDO1) is an immunosuppressive enzyme that has been correlated with shorter disease-specific survival in patients with urothelial carcinoma (UC).",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 188,
+          "end": 262,
+          "text": "IDO1 may counteract the antitumor effects of immune checkpoint inhibitors.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 263,
+          "end": 326,
+          "text": "Epacadostat is a potent and highly selective inhibitor of IDO1.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 327,
+          "end": 508,
+          "text": "In the phase I/II ECHO-202/KEYNOTE-037 study, epacadostat plus pembrolizumab resulted in a preliminary objective response rate (ORR) of 35% in a cohort of patients with advanced UC.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 509,
+          "end": 588,
+          "text": "Methods ECHO-307/KEYNOTE-672 was a double-blinded, randomized, phase III study.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 589,
+          "end": 747,
+          "text": "Eligible adults had confirmed locally advanced/unresectable or metastatic UC of the urinary tract and were ineligible to receive cisplatin-based chemotherapy.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 748,
+          "end": 943,
+          "text": "Participants were randomly assigned (1:1) to receive epacadostat (100 mg twice daily) plus pembrolizumab (200 mg every 3 weeks) or placebo plus pembrolizumab for up to 35 pembrolizumab infusions.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 944,
+          "end": 1058,
+          "text": "The primary endpoint was investigator-assessed ORR per Response Evaluation Criteria in Solid Tumors (version 1.1).",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1059,
+          "end": 1183,
+          "text": "Results A total of 93 patients were randomized (epacadostat plus pembrolizumab, n = 44; placebo plus pembrolizumab, n = 49).",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1184,
+          "end": 1280,
+          "text": "Enrollment was stopped early due to emerging data from the phase III ECHO-301/KEYNOTE-252 study.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1281,
+          "end": 1339,
+          "text": "The median duration of follow-up was 64 days in both arms.",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1340,
+          "end": 1529,
+          "text": "Based on all available data at cutoff, ORR (unconfirmed) was 31.8% (95% CI, 22.46-55.24%) for epacadostat plus pembrolizumab and 24.5% (95% CI, 15.33-43.67%) for placebo plus pembrolizumab.",
+          "hazard_codes": []
+        },
+        {
+          "index": 13,
+          "start": 1530,
+          "end": 1694,
+          "text": "Circulating kynurenine levels numerically increased from C1D1 to C2D1 in the placebo-plus-pembrolizumab arm and decreased in the epacadostat-plus-pembrolizumab arm.",
+          "hazard_codes": []
+        },
+        {
+          "index": 14,
+          "start": 1695,
+          "end": 1816,
+          "text": "Epacadostat-plus-pembrolizumab combination treatment was well tolerated with a safety profile similar to the placebo arm.",
+          "hazard_codes": []
+        },
+        {
+          "index": 15,
+          "start": 1817,
+          "end": 1937,
+          "text": "Treatment discontinuations due to treatment-related adverse events were more frequent with epacadostat (11.6% vs. 4.1%).",
+          "hazard_codes": []
+        },
+        {
+          "index": 16,
+          "start": 1938,
+          "end": 2177,
+          "text": "Conclusions Treatment with epacadostat plus pembrolizumab resulted in a similar ORR and safety profile as placebo plus pembrolizumab in cisplatin-ineligible patients with previously untreated locally advanced/unresectable or metastatic UC.",
+          "hazard_codes": []
+        },
+        {
+          "index": 17,
+          "start": 2178,
+          "end": 2329,
+          "text": "At a dose of 100 mg twice daily, epacadostat did not appear to completely normalize circulating kynurenine levels when administered with pembrolizumab.",
+          "hazard_codes": []
+        },
+        {
+          "index": 18,
+          "start": 2330,
+          "end": 2477,
+          "text": "Larger studies with longer follow-up and possibly testing higher doses of epacadostat, potentially in different therapy settings, may be warranted.",
+          "hazard_codes": []
+        },
+        {
+          "index": 19,
+          "start": 2478,
+          "end": 2585,
+          "text": "Trial registration ClinicalTrials.gov identifier: NCT03361865, retrospectively registered December 5, 2017.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "39962447",
+      "pmcid": "PMC11834474",
+      "doi": "10.1186/s12964-025-02101-6",
+      "title": "Cooperative Hedgehog/GLI and JAK/STAT signaling drives immunosuppressive tryptophan/kynurenine metabolism via synergistic induction of IDO1 in skin cancer.",
+      "journal": "Cell communication and signaling : CCS",
+      "pub_year": 2025,
+      "is_open_access": true,
+      "abstract_text": "Background Pharmacological targeting of Hedgehog (HH)/GLI has proven effective for certain blood, brain and skin cancers including basal cell carcinoma (BCC). However, limited response rates and the development of drug resistance call for improved anti-HH therapies that take synergistic crosstalk mechanisms and immune evasion strategies into account. In previous work, we demonstrated that cooperation of HH/GLI and Interleukin 6 (IL6)/STAT3 signaling drives BCC growth. Whether synergistic HH-IL6 signaling promotes BCC via the activation of immune evasion mechanisms remained unclear. Methods HH-IL6 regulated immunosuppressive genes such as indoleamine 2,3-dioxygenase 1 (IDO1) were identified by gene expression profiling. IDO1 expression was evaluated in human BCC and melanoma models by qPCR and Western blot analyses. The cis-regulatory region of IDO1 was interrogated for HH-IL6-regulated GLI and STAT transcription factor binding and epigenetic modifications by targeted chromatin-immunoprecipitation and bisulfite pyrosequencing. Functional analyses of the immunosuppressive effects of IDO1 involved HPLC-MS measurements of its metabolites and the assessment of T cell proliferation via flow cytometry. Bioinformatic analyses of GLI-STAT cooperation were conducted on published bulk and single-cell RNA-seq data of human BCC and melanoma patients. Results We identified IDO1 as a target gene of cooperative GLI-STAT activity in BCC and melanoma. GLI1 and STAT3 transcription factors synergistically enhanced IDO1 expression by jointly binding to the cis-regulatory region of IDO1 and by increasing active chromatin marks at the histone level. In human melanoma cells, inhibition of GLI1 expression prevented the induction of IDO1 expression in response to IL6/STAT3 and IFNγ/STAT1 signaling. Pharmacological targeting of HH/GLI signaling reduced IDO1 expression, resulting in decreased production of the immunosuppressive metabolite kynurenine. Further, inhibition of GLI1 enhanced the efficacy of the selective IDO1 inhibitor epacadostat and rescued T cell proliferation by attenuating IDO1/kynurenine-mediated immunosuppression. Elevated expression of IDO1 correlated with active HH/GLI and JAK/STAT signaling in skin cancer patients supporting the clinical relevance of the mechanistic data presented. Conclusions These results identify the immunosuppressive IDO1-kynurenine pathway as a novel pro-tumorigenic target of oncogenic GLI and STAT1/STAT3 cooperation. Our data suggest simultaneous pharmacological targeting of these signaling axes as rational combination therapy in melanoma and non-melanoma skin cancers.",
+      "abstract_sha256": "876e0fdc80004059f5687bd39ee66e44d1f7aab48c34d007f50eca0d7c60757d",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 158,
+          "text": "Background Pharmacological targeting of Hedgehog (HH)/GLI has proven effective for certain blood, brain and skin cancers including basal cell carcinoma (BCC).",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 159,
+          "end": 352,
+          "text": "However, limited response rates and the development of drug resistance call for improved anti-HH therapies that take synergistic crosstalk mechanisms and immune evasion strategies into account.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 353,
+          "end": 472,
+          "text": "In previous work, we demonstrated that cooperation of HH/GLI and Interleukin 6 (IL6)/STAT3 signaling drives BCC growth.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 473,
+          "end": 588,
+          "text": "Whether synergistic HH-IL6 signaling promotes BCC via the activation of immune evasion mechanisms remained unclear.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 589,
+          "end": 728,
+          "text": "Methods HH-IL6 regulated immunosuppressive genes such as indoleamine 2,3-dioxygenase 1 (IDO1) were identified by gene expression profiling.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 729,
+          "end": 826,
+          "text": "IDO1 expression was evaluated in human BCC and melanoma models by qPCR and Western blot analyses.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 827,
+          "end": 1041,
+          "text": "The cis-regulatory region of IDO1 was interrogated for HH-IL6-regulated GLI and STAT transcription factor binding and epigenetic modifications by targeted chromatin-immunoprecipitation and bisulfite pyrosequencing.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1042,
+          "end": 1214,
+          "text": "Functional analyses of the immunosuppressive effects of IDO1 involved HPLC-MS measurements of its metabolites and the assessment of T cell proliferation via flow cytometry.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1215,
+          "end": 1359,
+          "text": "Bioinformatic analyses of GLI-STAT cooperation were conducted on published bulk and single-cell RNA-seq data of human BCC and melanoma patients.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1360,
+          "end": 1457,
+          "text": "Results We identified IDO1 as a target gene of cooperative GLI-STAT activity in BCC and melanoma.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1458,
+          "end": 1654,
+          "text": "GLI1 and STAT3 transcription factors synergistically enhanced IDO1 expression by jointly binding to the cis-regulatory region of IDO1 and by increasing active chromatin marks at the histone level.",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1655,
+          "end": 1803,
+          "text": "In human melanoma cells, inhibition of GLI1 expression prevented the induction of IDO1 expression in response to IL6/STAT3 and IFNγ/STAT1 signaling.",
+          "hazard_codes": []
+        },
+        {
+          "index": 13,
+          "start": 1804,
+          "end": 1956,
+          "text": "Pharmacological targeting of HH/GLI signaling reduced IDO1 expression, resulting in decreased production of the immunosuppressive metabolite kynurenine.",
+          "hazard_codes": []
+        },
+        {
+          "index": 14,
+          "start": 1957,
+          "end": 2142,
+          "text": "Further, inhibition of GLI1 enhanced the efficacy of the selective IDO1 inhibitor epacadostat and rescued T cell proliferation by attenuating IDO1/kynurenine-mediated immunosuppression.",
+          "hazard_codes": []
+        },
+        {
+          "index": 15,
+          "start": 2143,
+          "end": 2316,
+          "text": "Elevated expression of IDO1 correlated with active HH/GLI and JAK/STAT signaling in skin cancer patients supporting the clinical relevance of the mechanistic data presented.",
+          "hazard_codes": []
+        },
+        {
+          "index": 16,
+          "start": 2317,
+          "end": 2477,
+          "text": "Conclusions These results identify the immunosuppressive IDO1-kynurenine pathway as a novel pro-tumorigenic target of oncogenic GLI and STAT1/STAT3 cooperation.",
+          "hazard_codes": []
+        },
+        {
+          "index": 17,
+          "start": 2478,
+          "end": 2632,
+          "text": "Our data suggest simultaneous pharmacological targeting of these signaling axes as rational combination therapy in melanoma and non-melanoma skin cancers.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "33828565",
+      "pmcid": "PMC8019778",
+      "doi": "10.3389/fimmu.2021.661357",
+      "title": "Indoleamine 2,3-Dioxygenase 1 Inhibitor-Loaded Nanosheets Enhance CAR-T Cell Function in Esophageal Squamous Cell Carcinoma.",
+      "journal": "Frontiers in immunology",
+      "pub_year": 2021,
+      "is_open_access": true,
+      "abstract_text": "In chimeric antigen receptor (CAR)-T cell therapy, the role and mechanism of indoleamine 2, 3 dioxygenase 1 (IDO1) in enhancing antitumor immunity require further study. IDO1 is one of the most important immunosuppressive proteins in esophageal squamous cell carcinoma (ESCC). However, the IDO1 inhibitor, epacadostat, has failed in phase III clinical trials; its limited capacity to inhibit IDO1 expression at tumor sites was regarded as a key reason for clinical failure. In this study, we innovatively loaded the IDO1 inhibitor into hyaluronic acid-modified nanomaterial graphene oxide (HA-GO) and explored its potential efficacy in combination with CAR-T cell therapy. We found that inhibition of the antitumor effect of CAR-T cells in ESCC was dependent on the IDO1 metabolite kynurenine. Kynurenine could suppress CAR-T cell cytokine secretion and cytotoxic activity. Inhibiting IDO1 activity significantly enhanced the antitumor effect of CAR-T cells in vitro and in vivo . Our findings suggested that IDO1 inhibitor-loaded nanosheets could enhance the antitumor effect of CAR-T cells compared with free IDO1 inhibitor. Nanosheet-loading therefore provides a promising approach for improving CAR-T cell therapeutic efficacy in solid tumors.",
+      "abstract_sha256": "e0098931ae46c8d9a9cd20eb395b9cbad13830fba8bd8354f40a8b586e7bdb63",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 169,
+          "text": "In chimeric antigen receptor (CAR)-T cell therapy, the role and mechanism of indoleamine 2, 3 dioxygenase 1 (IDO1) in enhancing antitumor immunity require further study.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 170,
+          "end": 276,
+          "text": "IDO1 is one of the most important immunosuppressive proteins in esophageal squamous cell carcinoma (ESCC).",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 277,
+          "end": 473,
+          "text": "However, the IDO1 inhibitor, epacadostat, has failed in phase III clinical trials; its limited capacity to inhibit IDO1 expression at tumor sites was regarded as a key reason for clinical failure.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 474,
+          "end": 672,
+          "text": "In this study, we innovatively loaded the IDO1 inhibitor into hyaluronic acid-modified nanomaterial graphene oxide (HA-GO) and explored its potential efficacy in combination with CAR-T cell therapy.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 673,
+          "end": 793,
+          "text": "We found that inhibition of the antitumor effect of CAR-T cells in ESCC was dependent on the IDO1 metabolite kynurenine.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 794,
+          "end": 873,
+          "text": "Kynurenine could suppress CAR-T cell cytokine secretion and cytotoxic activity.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 874,
+          "end": 980,
+          "text": "Inhibiting IDO1 activity significantly enhanced the antitumor effect of CAR-T cells in vitro and in vivo .",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 981,
+          "end": 1126,
+          "text": "Our findings suggested that IDO1 inhibitor-loaded nanosheets could enhance the antitumor effect of CAR-T cells compared with free IDO1 inhibitor.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1127,
+          "end": 1247,
+          "text": "Nanosheet-loading therefore provides a promising approach for improving CAR-T cell therapeutic efficacy in solid tumors.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "35173722",
+      "pmcid": "PMC8841724",
+      "doi": "10.3389/fimmu.2022.807271",
+      "title": "Targeting Tryptophan Catabolism in Cancer Immunotherapy Era: Challenges and Perspectives.",
+      "journal": "Frontiers in immunology",
+      "pub_year": 2022,
+      "is_open_access": true,
+      "abstract_text": "Metabolism of tryptophan (Trp), an essential amino acid, represent a major metabolic pathway that both promotes tumor cell intrinsic malignant properties as well as restricts antitumour immunity, thus emerging as a drug development target for cancer immunotherapy. Three cytosolic enzymes, namely indoleamine 2,3-dioxygenase 1 (IDO1), IDO2 and tryptophan 2,3-dioxygenase (TDO2), catalyzes the first-rate limiting step of the degradation of Trp to kynurenine (Kyn) and modulates immunity toward immunosuppression mainly through the aryl hydrocarbon receptor (AhR) activation in numerous types of cancer. By restoring antitumor immune responses and synergizing with other immunotherapies, the encouraging preclinical data of IDO1 inhibitors has dramatically failed to translate into clinical success when combined with immune checkpoints inhibitors, reigniting the debate of combinatorial approach. In this review, we i) provide comprehensive evidences on immunomodulatory role of the Trp catabolism metabolites that highlight this pathway as relevant target in immuno-oncology, ii)ii) discuss underwhelming results from clinical trials investigating efficacy of IDO1 inhibitors and underlying mechanisms that might have contributed to this failure, and finally, iii) discuss the current state-of-art surrounding alternative approaches of innovative antitumor immunotherapies that target molecules of Trp catabolism as well as challenges and perspectives in the era of immunotherapy.",
+      "abstract_sha256": "898501eea3a8748a2d42efc674affd8c4192f3069f8175da6f109623cb99ceaf",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 264,
+          "text": "Metabolism of tryptophan (Trp), an essential amino acid, represent a major metabolic pathway that both promotes tumor cell intrinsic malignant properties as well as restricts antitumour immunity, thus emerging as a drug development target for cancer immunotherapy.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 265,
+          "end": 602,
+          "text": "Three cytosolic enzymes, namely indoleamine 2,3-dioxygenase 1 (IDO1), IDO2 and tryptophan 2,3-dioxygenase (TDO2), catalyzes the first-rate limiting step of the degradation of Trp to kynurenine (Kyn) and modulates immunity toward immunosuppression mainly through the aryl hydrocarbon receptor (AhR) activation in numerous types of cancer.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 603,
+          "end": 896,
+          "text": "By restoring antitumor immune responses and synergizing with other immunotherapies, the encouraging preclinical data of IDO1 inhibitors has dramatically failed to translate into clinical success when combined with immune checkpoints inhibitors, reigniting the debate of combinatorial approach.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 897,
+          "end": 1481,
+          "text": "In this review, we i) provide comprehensive evidences on immunomodulatory role of the Trp catabolism metabolites that highlight this pathway as relevant target in immuno-oncology, ii)ii) discuss underwhelming results from clinical trials investigating efficacy of IDO1 inhibitors and underlying mechanisms that might have contributed to this failure, and finally, iii) discuss the current state-of-art surrounding alternative approaches of innovative antitumor immunotherapies that target molecules of Trp catabolism as well as challenges and perspectives in the era of immunotherapy.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "33410234",
+      "pmcid": "PMC7935775",
+      "doi": "10.1111/cas.14797",
+      "title": "Tryptophan 2,3-dioxygenase in tumor cells is associated with resistance to immunotherapy in renal cell carcinoma.",
+      "journal": "Cancer science",
+      "pub_year": 2021,
+      "is_open_access": true,
+      "abstract_text": "Indoleamine 2,3-dioxygenase 1 (IDO1) is a key enzyme associated with immunomodulation through its regulation of the tryptophan-kynurenine (Kyn) pathway in advanced cancers, including metastatic renal cell carcinoma (mRCC). However, the failure of IDO1 inhibitors when used in combination with immune checkpoint inhibitors (ICIs), as observed in clinical trials, raises a number of questions. This study aimed to investigate the association of tryptophan 2,3-dioxygenase (TDO) and IDO1 with cancer development and resistance to immunotherapy in patients with RCC. In our analysis of RCC tissue samples, tissue Kyn levels were elevated in advanced-stage RCC and correlated well with TDO expression levels in RCC tumor cells. In patients with mRCC, TDO rather than IDO1 was expressed in RCC tumor cells, showing a strong association with Kyn expression. Furthermore, immunohistochemical staining of TDO was strongly associated with the staining intensity of forkhead box P3, as well as ICI therapy response and survival in patients with mRCC. Our study is the first to show that TDO expression in tumor tissues is associated with progression and survival, confirming its potential as a predictive biomarker of primary resistance to immunotherapy in patients with mRCC. Our findings suggest that strategies aimed at inhibiting TDO, rather than IDO1, in combination with ICI therapy may aid in the control of mRCC progression.",
+      "abstract_sha256": "d81c0cd3cd0f8abc445e399fcfaf16cf34b76d90d5b9f50eed459adc07fab9c2",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 222,
+          "text": "Indoleamine 2,3-dioxygenase 1 (IDO1) is a key enzyme associated with immunomodulation through its regulation of the tryptophan-kynurenine (Kyn) pathway in advanced cancers, including metastatic renal cell carcinoma (mRCC).",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 223,
+          "end": 391,
+          "text": "However, the failure of IDO1 inhibitors when used in combination with immune checkpoint inhibitors (ICIs), as observed in clinical trials, raises a number of questions.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 392,
+          "end": 562,
+          "text": "This study aimed to investigate the association of tryptophan 2,3-dioxygenase (TDO) and IDO1 with cancer development and resistance to immunotherapy in patients with RCC.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 563,
+          "end": 722,
+          "text": "In our analysis of RCC tissue samples, tissue Kyn levels were elevated in advanced-stage RCC and correlated well with TDO expression levels in RCC tumor cells.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 723,
+          "end": 850,
+          "text": "In patients with mRCC, TDO rather than IDO1 was expressed in RCC tumor cells, showing a strong association with Kyn expression.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 851,
+          "end": 1039,
+          "text": "Furthermore, immunohistochemical staining of TDO was strongly associated with the staining intensity of forkhead box P3, as well as ICI therapy response and survival in patients with mRCC.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1040,
+          "end": 1265,
+          "text": "Our study is the first to show that TDO expression in tumor tissues is associated with progression and survival, confirming its potential as a predictive biomarker of primary resistance to immunotherapy in patients with mRCC.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1266,
+          "end": 1421,
+          "text": "Our findings suggest that strategies aimed at inhibiting TDO, rather than IDO1, in combination with ICI therapy may aid in the control of mRCC progression.",
+          "hazard_codes": []
+        }
+      ]
+    }
+  ],
+  "pack_sha256": "a338314f649749c62c912a9f400c1ef70c9230240e040beb4a8d763b035d9d33"
+}

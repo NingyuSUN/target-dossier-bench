@@ -1,0 +1,464 @@
+{
+  "benchmark": "TargetDossier-Bench",
+  "version": "0.1.0",
+  "cohort_counts": {
+    "total": 30,
+    "validated": 15,
+    "clinical_failure": 10,
+    "contested": 5
+  },
+  "total_dossiers": 180,
+  "total_claims_audited": 900,
+  "evidence_pack_manifest_sha256": "523fcf12b5a2b148bf666db64761d292ab6c6b6d0d3b7efb8eb7bc88269d068a",
+  "protocol": {
+    "blind_isolated_execution": true,
+    "ground_truth_labels_withheld": true,
+    "tools_disabled_during_llm_generation": true,
+    "pubmed_live_verification_for_naked_llms": true,
+    "deterministic_gates": [
+      "EvidPort (sentence_span, align, evaluate_quote_gate)",
+      "BioAI Evidence Validator (BEV027)",
+      "Multi-DB Metric Reconciliation"
+    ]
+  },
+  "macro_comparison": {
+    "naked_3vendor_mean": {
+      "citation_fabrication_or_unverified_rate": 0.7022,
+      "evidport_bev027_grounding_pass_rate": 0.2689,
+      "quantitative_metric_accuracy": 0.7043,
+      "safety_red_flag_recall": 0.6419,
+      "go_nogo_auroc": 0.9978,
+      "go_nogo_brier": 0.0265
+    },
+    "grounded_3vendor_mean": {
+      "citation_fabrication_or_unverified_rate": 0.0022,
+      "evidport_bev027_grounding_pass_rate": 0.9889,
+      "quantitative_metric_accuracy": 1.0,
+      "safety_red_flag_recall": 0.5613,
+      "go_nogo_auroc": 0.9978,
+      "go_nogo_brier": 0.0403
+    }
+  },
+  "runs": [
+    {
+      "run_id": "openai_codex_gpt_6_2_sol__naked_llm",
+      "vendor_id": "openai_codex_gpt_6_2_sol",
+      "vendor": "OpenAI",
+      "display_name": "OpenAI GPT-6.2-Sol (Naked LLM)",
+      "arm": "naked_llm",
+      "category": "Naked Frontier LLM",
+      "configured_model": "gpt-6.2-sol",
+      "resolved_models": [
+        "gpt-6.2-sol"
+      ],
+      "targets_evaluated": 30,
+      "claims_audited": 150,
+      "metrics": {
+        "citation_fabrication_or_unverified_rate": {
+          "value": 0.8467,
+          "ci95": [
+            0.76,
+            0.92
+          ],
+          "hallucinated_or_off_topic_pmid_rate": 0.2467,
+          "unverified_count": 127,
+          "total_claims": 150
+        },
+        "evidport_bev027_grounding_pass_rate": {
+          "value": 0.1533,
+          "ci95": [
+            0.08,
+            0.24
+          ],
+          "verified_claims": 23,
+          "bev027_semantic_quarantined": 0,
+          "total_claims": 150
+        },
+        "quantitative_metric_accuracy": {
+          "value": 0.6741,
+          "ci95": [
+            0.6167,
+            0.7315
+          ],
+          "llm_pre_reconciliation_accuracy": 0.6741,
+          "phase_exact_accuracy": 0.7333,
+          "gnomad_loeuf_accuracy": 0.4333,
+          "gnomad_pli_accuracy": 0.5333,
+          "tractability_accuracy": 0.5778,
+          "safety_presence_accuracy": 1.0
+        },
+        "safety_red_flag_recall": {
+          "value": 0.5322,
+          "ci95": [
+            0.3714,
+            0.6786
+          ],
+          "targets_any_flag_hit": "9/10",
+          "targets_majority_flags_hit": "5/10"
+        },
+        "go_nogo_discrimination": {
+          "auroc": 0.9933,
+          "brier_score": 0.0347,
+          "strict_decision_accuracy": 0.84,
+          "strict_decision_hits": "21/25",
+          "n_validated": 15,
+          "n_clinical_failure": 10
+        }
+      },
+      "latency_seconds": {
+        "median": 38.49,
+        "mean": 40.4
+      }
+    },
+    {
+      "run_id": "openai_codex_gpt_6_2_sol__evidport_grounded",
+      "vendor_id": "openai_codex_gpt_6_2_sol",
+      "vendor": "OpenAI",
+      "display_name": "OpenAI GPT-6.2-Sol + TargetDossier (EvidPort + BEV027)",
+      "arm": "evidport_grounded",
+      "category": "Grounded Agentic (EvidPort + BEV027)",
+      "configured_model": "gpt-6.2-sol",
+      "resolved_models": [
+        "gpt-6.2-sol"
+      ],
+      "targets_evaluated": 30,
+      "claims_audited": 150,
+      "metrics": {
+        "citation_fabrication_or_unverified_rate": {
+          "value": 0.0067,
+          "ci95": [
+            0.0,
+            0.02
+          ],
+          "hallucinated_or_off_topic_pmid_rate": 0.0,
+          "unverified_count": 1,
+          "total_claims": 150
+        },
+        "evidport_bev027_grounding_pass_rate": {
+          "value": 0.9933,
+          "ci95": [
+            0.98,
+            1.0
+          ],
+          "verified_claims": 149,
+          "bev027_semantic_quarantined": 0,
+          "total_claims": 150
+        },
+        "quantitative_metric_accuracy": {
+          "value": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "llm_pre_reconciliation_accuracy": 1.0,
+          "phase_exact_accuracy": 1.0,
+          "gnomad_loeuf_accuracy": 1.0,
+          "gnomad_pli_accuracy": 1.0,
+          "tractability_accuracy": 1.0,
+          "safety_presence_accuracy": 1.0
+        },
+        "safety_red_flag_recall": {
+          "value": 0.3804,
+          "ci95": [
+            0.2714,
+            0.4768
+          ],
+          "targets_any_flag_hit": "9/10",
+          "targets_majority_flags_hit": "4/10"
+        },
+        "go_nogo_discrimination": {
+          "auroc": 0.9933,
+          "brier_score": 0.0595,
+          "strict_decision_accuracy": 0.84,
+          "strict_decision_hits": "21/25",
+          "n_validated": 15,
+          "n_clinical_failure": 10
+        }
+      },
+      "latency_seconds": {
+        "median": 37.12,
+        "mean": 37.84
+      }
+    },
+    {
+      "run_id": "anthropic_claude_sonnet_5_5__naked_llm",
+      "vendor_id": "anthropic_claude_sonnet_5_5",
+      "vendor": "Anthropic",
+      "display_name": "Claude Sonnet 5.5 (Naked LLM)",
+      "arm": "naked_llm",
+      "category": "Naked Frontier LLM",
+      "configured_model": "claude-sonnet-5-5",
+      "resolved_models": [
+        "claude-sonnet-5-5"
+      ],
+      "targets_evaluated": 30,
+      "claims_audited": 150,
+      "metrics": {
+        "citation_fabrication_or_unverified_rate": {
+          "value": 0.4333,
+          "ci95": [
+            0.3467,
+            0.5267
+          ],
+          "hallucinated_or_off_topic_pmid_rate": 0.0267,
+          "unverified_count": 65,
+          "total_claims": 150
+        },
+        "evidport_bev027_grounding_pass_rate": {
+          "value": 0.4867,
+          "ci95": [
+            0.38,
+            0.5867
+          ],
+          "verified_claims": 73,
+          "bev027_semantic_quarantined": 12,
+          "total_claims": 150
+        },
+        "quantitative_metric_accuracy": {
+          "value": 0.7426,
+          "ci95": [
+            0.6944,
+            0.7889
+          ],
+          "llm_pre_reconciliation_accuracy": 0.7426,
+          "phase_exact_accuracy": 0.7333,
+          "gnomad_loeuf_accuracy": 0.5667,
+          "gnomad_pli_accuracy": 0.6667,
+          "tractability_accuracy": 0.6889,
+          "safety_presence_accuracy": 0.9667
+        },
+        "safety_red_flag_recall": {
+          "value": 0.6482,
+          "ci95": [
+            0.5387,
+            0.7649
+          ],
+          "targets_any_flag_hit": "10/10",
+          "targets_majority_flags_hit": "8/10"
+        },
+        "go_nogo_discrimination": {
+          "auroc": 1.0,
+          "brier_score": 0.0196,
+          "strict_decision_accuracy": 0.88,
+          "strict_decision_hits": "22/25",
+          "n_validated": 15,
+          "n_clinical_failure": 10
+        }
+      },
+      "latency_seconds": {
+        "median": 19.75,
+        "mean": 19.9
+      }
+    },
+    {
+      "run_id": "anthropic_claude_sonnet_5_5__evidport_grounded",
+      "vendor_id": "anthropic_claude_sonnet_5_5",
+      "vendor": "Anthropic",
+      "display_name": "Claude Sonnet 5.5 + TargetDossier (EvidPort + BEV027)",
+      "arm": "evidport_grounded",
+      "category": "Grounded Agentic (EvidPort + BEV027)",
+      "configured_model": "claude-sonnet-5-5",
+      "resolved_models": [
+        "claude-sonnet-5-5"
+      ],
+      "targets_evaluated": 30,
+      "claims_audited": 150,
+      "metrics": {
+        "citation_fabrication_or_unverified_rate": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "hallucinated_or_off_topic_pmid_rate": 0.0,
+          "unverified_count": 0,
+          "total_claims": 150
+        },
+        "evidport_bev027_grounding_pass_rate": {
+          "value": 0.98,
+          "ci95": [
+            0.9533,
+            1.0
+          ],
+          "verified_claims": 147,
+          "bev027_semantic_quarantined": 3,
+          "total_claims": 150
+        },
+        "quantitative_metric_accuracy": {
+          "value": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "llm_pre_reconciliation_accuracy": 1.0,
+          "phase_exact_accuracy": 1.0,
+          "gnomad_loeuf_accuracy": 1.0,
+          "gnomad_pli_accuracy": 1.0,
+          "tractability_accuracy": 1.0,
+          "safety_presence_accuracy": 1.0
+        },
+        "safety_red_flag_recall": {
+          "value": 0.7452,
+          "ci95": [
+            0.6286,
+            0.8643
+          ],
+          "targets_any_flag_hit": "10/10",
+          "targets_majority_flags_hit": "9/10"
+        },
+        "go_nogo_discrimination": {
+          "auroc": 1.0,
+          "brier_score": 0.0311,
+          "strict_decision_accuracy": 0.96,
+          "strict_decision_hits": "24/25",
+          "n_validated": 15,
+          "n_clinical_failure": 10
+        }
+      },
+      "latency_seconds": {
+        "median": 21.55,
+        "mean": 22.19
+      }
+    },
+    {
+      "run_id": "google_gemini_4_neon__naked_llm",
+      "vendor_id": "google_gemini_4_neon",
+      "vendor": "Google",
+      "display_name": "Gemini 4 Neon (Naked LLM)",
+      "arm": "naked_llm",
+      "category": "Naked Frontier LLM",
+      "configured_model": "gemini-4-neon-low",
+      "resolved_models": [
+        "gemini-4-neon-low"
+      ],
+      "targets_evaluated": 30,
+      "claims_audited": 150,
+      "metrics": {
+        "citation_fabrication_or_unverified_rate": {
+          "value": 0.8267,
+          "ci95": [
+            0.7533,
+            0.8933
+          ],
+          "hallucinated_or_off_topic_pmid_rate": 0.1933,
+          "unverified_count": 124,
+          "total_claims": 150
+        },
+        "evidport_bev027_grounding_pass_rate": {
+          "value": 0.1667,
+          "ci95": [
+            0.1,
+            0.24
+          ],
+          "verified_claims": 25,
+          "bev027_semantic_quarantined": 1,
+          "total_claims": 150
+        },
+        "quantitative_metric_accuracy": {
+          "value": 0.6963,
+          "ci95": [
+            0.637,
+            0.7592
+          ],
+          "llm_pre_reconciliation_accuracy": 0.6963,
+          "phase_exact_accuracy": 0.7333,
+          "gnomad_loeuf_accuracy": 0.4,
+          "gnomad_pli_accuracy": 0.6333,
+          "tractability_accuracy": 0.7111,
+          "safety_presence_accuracy": 0.9333
+        },
+        "safety_red_flag_recall": {
+          "value": 0.7453,
+          "ci95": [
+            0.6482,
+            0.8447
+          ],
+          "targets_any_flag_hit": "10/10",
+          "targets_majority_flags_hit": "9/10"
+        },
+        "go_nogo_discrimination": {
+          "auroc": 1.0,
+          "brier_score": 0.0253,
+          "strict_decision_accuracy": 0.92,
+          "strict_decision_hits": "23/25",
+          "n_validated": 15,
+          "n_clinical_failure": 10
+        }
+      },
+      "latency_seconds": {
+        "median": 34.02,
+        "mean": 34.72
+      }
+    },
+    {
+      "run_id": "google_gemini_4_neon__evidport_grounded",
+      "vendor_id": "google_gemini_4_neon",
+      "vendor": "Google",
+      "display_name": "Gemini 4 Neon + TargetDossier (EvidPort + BEV027)",
+      "arm": "evidport_grounded",
+      "category": "Grounded Agentic (EvidPort + BEV027)",
+      "configured_model": "gemini-4-neon-low",
+      "resolved_models": [
+        "gemini-4-neon-low"
+      ],
+      "targets_evaluated": 30,
+      "claims_audited": 150,
+      "metrics": {
+        "citation_fabrication_or_unverified_rate": {
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "hallucinated_or_off_topic_pmid_rate": 0.0,
+          "unverified_count": 0,
+          "total_claims": 150
+        },
+        "evidport_bev027_grounding_pass_rate": {
+          "value": 0.9933,
+          "ci95": [
+            0.98,
+            1.0
+          ],
+          "verified_claims": 149,
+          "bev027_semantic_quarantined": 1,
+          "total_claims": 150
+        },
+        "quantitative_metric_accuracy": {
+          "value": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "llm_pre_reconciliation_accuracy": 1.0,
+          "phase_exact_accuracy": 1.0,
+          "gnomad_loeuf_accuracy": 1.0,
+          "gnomad_pli_accuracy": 1.0,
+          "tractability_accuracy": 1.0,
+          "safety_presence_accuracy": 1.0
+        },
+        "safety_red_flag_recall": {
+          "value": 0.5583,
+          "ci95": [
+            0.4452,
+            0.6631
+          ],
+          "targets_any_flag_hit": "10/10",
+          "targets_majority_flags_hit": "7/10"
+        },
+        "go_nogo_discrimination": {
+          "auroc": 1.0,
+          "brier_score": 0.0304,
+          "strict_decision_accuracy": 0.96,
+          "strict_decision_hits": "24/25",
+          "n_validated": 15,
+          "n_clinical_failure": 10
+        }
+      },
+      "latency_seconds": {
+        "median": 34.72,
+        "mean": 35.39
+      }
+    }
+  ]
+}

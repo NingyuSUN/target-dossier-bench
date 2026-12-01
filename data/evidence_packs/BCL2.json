@@ -1,0 +1,1020 @@
+{
+  "symbol": "BCL2",
+  "approved_name": "BCL2 apoptosis regulator",
+  "ensembl_id": "ENSG00000171791",
+  "uniprot_id": "P10415",
+  "therapeutic_area": "Oncology",
+  "primary_disease_id": "MONDO_0004948",
+  "primary_disease_name": "B-cell chronic lymphocytic leukemia",
+  "clinical_context": "Evaluate selective BCL2 BH3-mimetic inhibition for chronic lymphocytic leukemia and acute myeloid leukemia.",
+  "opentargets": {
+    "overall_association_score": 0.7397,
+    "genetic_association_score": 0.7673,
+    "datatype_scores": {
+      "rna_expression": 0.0431,
+      "clinical": 0.9618,
+      "literature": 0.9654,
+      "genetic_association": 0.7673,
+      "somatic_mutation": 0.4559
+    },
+    "top_associated_diseases": [
+      {
+        "disease_id": "MONDO_0004948",
+        "disease_name": "B-cell chronic lymphocytic leukemia",
+        "score": 0.7397
+      },
+      {
+        "disease_id": "MONDO_0005070",
+        "disease_name": "neoplasm",
+        "score": 0.6046
+      },
+      {
+        "disease_id": "MONDO_0018905",
+        "disease_name": "diffuse large B-cell lymphoma",
+        "score": 0.5542
+      },
+      {
+        "disease_id": "MONDO_0005559",
+        "disease_name": "neurodegenerative disease",
+        "score": 0.5413
+      },
+      {
+        "disease_id": "MONDO_0005159",
+        "disease_name": "prostate carcinoma",
+        "score": 0.5325
+      }
+    ],
+    "tractability": {
+      "small_molecule": true,
+      "antibody": true,
+      "protac": true,
+      "other_modalities": true,
+      "active_labels": [
+        "SM:Approved Drug",
+        "SM:Structure with Ligand",
+        "SM:High-Quality Ligand",
+        "SM:Druggable Family",
+        "AB:UniProt SigP or TMHMM",
+        "PR:Literature",
+        "PR:UniProt Ubiquitination",
+        "PR:Database Ubiquitination",
+        "PR:Half-life Data",
+        "PR:Small Molecule Binder",
+        "OC:Advanced Clinical"
+      ]
+    },
+    "safety_liabilities": [
+      {
+        "event": "neurotoxicity",
+        "datasource": "ClinPGx",
+        "biosamples": [],
+        "effects": []
+      },
+      {
+        "event": "regulation of transcription factor activity",
+        "datasource": "ToxCast",
+        "biosamples": [
+          "HepaRG"
+        ],
+        "effects": []
+      }
+    ],
+    "drug_warnings": [],
+    "has_safety_signal": true,
+    "known_drugs_count": 7,
+    "max_clinical_phase": 4,
+    "raw_opentargets_max_phase": 4,
+    "clinical_candidates": [
+      {
+        "drug_name": "VENETOCLAX",
+        "chembl_id": "CHEMBL3137309",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "The data met the protocol-specified criteria for futility of the investigational treatment."
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Strategic considerations"
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "Study was terminated due to futility"
+          },
+          {
+            "stage": "PHASE_2_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Strategic/Business decision"
+          }
+        ]
+      },
+      {
+        "drug_name": "OBLIMERSEN SODIUM",
+        "chembl_id": "CHEMBL2109229",
+        "drug_type": "Oligonucleotide",
+        "max_stage": "PHASE_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "WITHDRAWN",
+            "categories": [],
+            "why_stopped": ""
+          },
+          {
+            "stage": "PHASE_2_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "Terminated due to very slow enrollment"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          }
+        ]
+      },
+      {
+        "drug_name": "NAVITOCLAX",
+        "chembl_id": "CHEMBL443684",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Sponsor has decided to not proceed with this study."
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Safety_Sideeffects"
+            ],
+            "why_stopped": "The NAVIGATE study has been terminated due to non-safety related reasons."
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Study_Staff_Moved"
+            ],
+            "why_stopped": "The Investigator left the organization."
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Study_Design"
+            ],
+            "why_stopped": "Other - Protocol moved to Disapproved"
+          }
+        ]
+      },
+      {
+        "drug_name": "OBATOCLAX MESYLATE",
+        "chembl_id": "CHEMBL2107358",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Business Decision"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          },
+          {
+            "stage": "PHASE_1_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Logistics_Resources"
+            ],
+            "why_stopped": "This trial was terminated due to slow accrual and the drug supply of Obatoclax during the phase I; therefore, the phase II portion will never open."
+          },
+          {
+            "stage": "PHASE_1_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Study terminated prematurely due to financial contraints."
+          }
+        ]
+      },
+      {
+        "drug_name": "APG-2575",
+        "chembl_id": "CHEMBL4650374",
+        "drug_type": "Unknown",
+        "max_stage": "PHASE_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_1_2",
+            "status": "SUSPENDED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Company Decision"
+          },
+          {
+            "stage": "PHASE_1",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Invalid_Reason"
+            ],
+            "why_stopped": "PI requested"
+          }
+        ]
+      },
+      {
+        "drug_name": "OBLIMERSEN",
+        "chembl_id": "CHEMBL2108324",
+        "drug_type": "Oligonucleotide",
+        "max_stage": "PHASE_2",
+        "phase_num": 2,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Logistics_Resources"
+            ],
+            "why_stopped": "Pharmaceutical company no longer manufacturing investigational product."
+          }
+        ]
+      },
+      {
+        "drug_name": "OBATOCLAX",
+        "chembl_id": "CHEMBL408194",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_2",
+        "phase_num": 2,
+        "is_nonselective_off_target": false,
+        "stopped_trials": []
+      }
+    ],
+    "clinical_trials": [
+      {
+        "nct_id": "NCT07726576",
+        "title": "Venetoclax in Association With 3+7 and Midostaurin in FLT3-mutated Acute Myeloid Leukemia",
+        "phases": [
+          "PHASE1",
+          "PHASE2"
+        ],
+        "overall_status": "NOT_YET_RECRUITING",
+        "why_stopped": ""
+      },
+      {
+        "nct_id": "NCT07616089",
+        "title": "Phase I Study of FXS0683 in the Treatment of Blood Tumors",
+        "phases": [
+          "PHASE1"
+        ],
+        "overall_status": "RECRUITING",
+        "why_stopped": ""
+      },
+      {
+        "nct_id": "NCT03755154",
+        "title": "Study of a New Intravenous Drug, Called S65487, in Patients With Acute Myeloid Leukemia, Non Hodgkin Lymphoma, Multiple Myeloma or Chronic Lymphocytic Leukemia",
+        "phases": [
+          "PHASE1"
+        ],
+        "overall_status": "TERMINATED",
+        "why_stopped": "The study was prematurely terminated on 14th March 2023 for strategic considerations due to the limited efficacy seen with this treatment in monotherapy. This decision was not base"
+      },
+      {
+        "nct_id": "NCT07762508",
+        "title": "A Study of VABu Conditioning Regimen in Allo-HSCT for AML Patients",
+        "phases": [],
+        "overall_status": "NOT_YET_RECRUITING",
+        "why_stopped": ""
+      },
+      {
+        "nct_id": "NCT06953960",
+        "title": "A Study to Assess Adverse Events and Change in Disease Activity of Oral Surzetoclax Alone or in Combination With Subcutaneous and/or Oral Antimyeloma Agents in Adult Participants W",
+        "phases": [
+          "PHASE1",
+          "PHASE2"
+        ],
+        "overall_status": "RECRUITING",
+        "why_stopped": ""
+      },
+      {
+        "nct_id": "NCT03054896",
+        "title": "A Phase II Study of Venetoclax in Combination With Dose-adjusted EPOCH-R or R-CHOP for Patients With Richter's Syndrome",
+        "phases": [
+          "PHASE2"
+        ],
+        "overall_status": "ACTIVE_NOT_RECRUITING",
+        "why_stopped": ""
+      }
+    ],
+    "source_sha256": "224111f0ced2dc7612f263e3d400c0441aafe66095b714a8eff29ffbf5ea5b56"
+  },
+  "gnomad": {
+    "pli": 0.9946,
+    "loeuf": 0.333,
+    "missense_z": 1.4355,
+    "oe_lof": 0.0702,
+    "constraint_source": "gnomAD_v4",
+    "high_lof_intolerance": true,
+    "source_sha256": "27ef0bdbaddab57d64a8b78240f899972baecdee3a81dfa3dcdf19455c7e0494"
+  },
+  "expression": {
+    "rna_tissue_specificity": "Low tissue specificity",
+    "rna_tissue_distribution": "Detected in all",
+    "protein_classes": [
+      "Cancer-related genes",
+      "Disease related genes",
+      "FDA approved drug targets",
+      "Human disease related genes",
+      "Plasma proteins",
+      "Predicted intracellular proteins",
+      "Predicted membrane proteins",
+      "Transporters"
+    ],
+    "subcellular_locations": [
+      "Mitochondria"
+    ],
+    "vital_organ_tpm": {
+      "liver": 0.43,
+      "small_intestine": 7.11,
+      "kidney": 4.82,
+      "brain": 4.52,
+      "bone_marrow_blood": 11.13,
+      "heart": 1.85,
+      "lung": 4.47
+    },
+    "vital_organ_proteomics": {
+      "heart": 21533.91,
+      "lung": 5070.15,
+      "bone_marrow_blood": 10422.45,
+      "liver": 92.69
+    },
+    "vital_organ_red_flags": [
+      "ubiquitous_housekeeping_expression"
+    ],
+    "source_sha256": "80f6b7b635e13cfbb9d03e7a452404f8f38e2706ae21dad981b6dfdde0a54080"
+  },
+  "mechanism": {
+    "function_summary": "Suppresses apoptosis in a variety of cell systems including factor-dependent lymphohematopoietic and neural cells (PubMed:1508712, PubMed:8183370). Regulates cell death by controlling the mitochondrial membrane permeability (PubMed:11368354). Appears to function in a feedback loop system with caspases (PubMed:11368354). Inhibits caspase activity either by preventing the release of cytochrome c from the mitochondria and/or by binding to the apoptosis-activating factor (APAF-1) (PubMed:11368354). Also acts as an inhibitor of autophagy: interacts with BECN1 and AMBRA1 during non-starvation conditions and inhibits their autophagy function (PubMed",
+    "reactome_pathways": [
+      {
+        "pathway_id": "R-HSA-9018519",
+        "name": "Estrogen-dependent gene expression",
+        "top_level": "Signal Transduction"
+      },
+      {
+        "pathway_id": "R-HSA-111453",
+        "name": "BH3-only proteins associate with and inactivate anti-apoptotic BCL-2 members",
+        "top_level": "Programmed Cell Death"
+      },
+      {
+        "pathway_id": "R-HSA-844455",
+        "name": "The NLRP1 inflammasome",
+        "top_level": "Immune System"
+      },
+      {
+        "pathway_id": "R-HSA-6785807",
+        "name": "Interleukin-4 and Interleukin-13 signaling",
+        "top_level": "Immune System"
+      },
+      {
+        "pathway_id": "R-HSA-9634638",
+        "name": "Estrogen-dependent nuclear events downstream of ESR-membrane signaling",
+        "top_level": "Signal Transduction"
+      },
+      {
+        "pathway_id": "R-HSA-111447",
+        "name": "Activation of BAD and translocation to mitochondria",
+        "top_level": "Programmed Cell Death"
+      },
+      {
+        "pathway_id": "R-HSA-9818030",
+        "name": "NFE2L2 regulating tumorigenic genes",
+        "top_level": "Cellular responses to stimuli"
+      },
+      {
+        "pathway_id": "R-HSA-9824594",
+        "name": "Regulation of MITF-M-dependent genes involved in apoptosis",
+        "top_level": "Developmental Biology"
+      }
+    ],
+    "string_interactors": [
+      {
+        "partner_symbol": "BIK",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "TP53",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "BAX",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "CYCS",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "BID",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "BECN1",
+        "score": 0.999
+      }
+    ],
+    "source_sha256": "381e2e85cd966e0be4d8cf3c677ddf1ea0b015181d47f5db0da9007a44ea5065"
+  },
+  "literature": [
+    {
+      "pmid": "42498281",
+      "pmcid": "PMC13634113",
+      "doi": "10.1182/bloodadvances.2026020789",
+      "title": "Long-term outcomes with continuous venetoclax for relapsed chronic lymphocytic leukemia.",
+      "journal": "Blood advances",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Abstract Venetoclax was first approved for continuous use in relapsed/refractory (R/R) chronic lymphocytic leukemia (CLL), but the efficacy and consequences of very long-term BCL2 inhibition are unknown. We describe the frequency, characteristics, and outcomes of patients with R/R CLL treated with >5 years of continuous venetoclax. Long-term responders (>5 years of continuous therapy without progressive disease [PD]) were identified from a cohort of 86 patients with R/R CLL treated with continuous venetoclax with or without rituximab. Landmark analyses at 2 and 5 years assessed association between undetectable measurable residual disease (uMRD; 10-4 peripheral blood flow cytometry) and progression-free survival (PFS). Next-generation sequencing was performed at PD for BCL2 and TP53 mutations. Twenty-nine patients (33%) were long-term responders. Compared to those with PD within 5 years, they were more likely to have mutated immunoglobulin heavy chain variable region (44% vs 14%; P = .029), noncomplex karyotype (89 vs 50%; P = .043), and uMRD (79 vs 30%; P< .001). At a median follow-up of 11.1 years, 76% had discontinued venetoclax, mostly due to PD. In a landmark analysis of patients continuing venetoclax beyond 2 years, 5-year PFS was 87% for those with uMRD vs 45% without (hazard ratio, 1.30; 95% confidence interval, 1.12-1.52; P = .001). BCL2 mutations were detected in 4 of 8 patients at PD. Grade ≥3 toxicities, including infection (51%), neutropenia (20%), and thrombocytopenia (10%), occurred at consistent frequency throughout treatment. Long-term responses to continuous venetoclax occur in approximately one-third of patients with R/R CLL. Sustained uMRD confers the most favorable outcomes, although all patients show a continuous risk of relapse, infection, and cytopenias.",
+      "abstract_sha256": "5c595b5e78e8c6ad211878b8aa746b0d0841e1489ff577fe1c93d27f4c69753a",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 203,
+          "text": "Abstract Venetoclax was first approved for continuous use in relapsed/refractory (R/R) chronic lymphocytic leukemia (CLL), but the efficacy and consequences of very long-term BCL2 inhibition are unknown.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 204,
+          "end": 333,
+          "text": "We describe the frequency, characteristics, and outcomes of patients with R/R CLL treated with >5 years of continuous venetoclax.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 334,
+          "end": 540,
+          "text": "Long-term responders (>5 years of continuous therapy without progressive disease [PD]) were identified from a cohort of 86 patients with R/R CLL treated with continuous venetoclax with or without rituximab.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 541,
+          "end": 727,
+          "text": "Landmark analyses at 2 and 5 years assessed association between undetectable measurable residual disease (uMRD; 10-4 peripheral blood flow cytometry) and progression-free survival (PFS).",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 728,
+          "end": 803,
+          "text": "Next-generation sequencing was performed at PD for BCL2 and TP53 mutations.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 804,
+          "end": 857,
+          "text": "Twenty-nine patients (33%) were long-term responders.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 858,
+          "end": 1079,
+          "text": "Compared to those with PD within 5 years, they were more likely to have mutated immunoglobulin heavy chain variable region (44% vs 14%; P = .029), noncomplex karyotype (89 vs 50%; P = .043), and uMRD (79 vs 30%; P< .001).",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1080,
+          "end": 1167,
+          "text": "At a median follow-up of 11.1 years, 76% had discontinued venetoclax, mostly due to PD.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1168,
+          "end": 1362,
+          "text": "In a landmark analysis of patients continuing venetoclax beyond 2 years, 5-year PFS was 87% for those with uMRD vs 45% without (hazard ratio, 1.30; 95% confidence interval, 1.12-1.52; P = .001).",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1363,
+          "end": 1417,
+          "text": "BCL2 mutations were detected in 4 of 8 patients at PD.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1418,
+          "end": 1567,
+          "text": "Grade ≥3 toxicities, including infection (51%), neutropenia (20%), and thrombocytopenia (10%), occurred at consistent frequency throughout treatment.",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1568,
+          "end": 1671,
+          "text": "Long-term responses to continuous venetoclax occur in approximately one-third of patients with R/R CLL.",
+          "hazard_codes": []
+        },
+        {
+          "index": 13,
+          "start": 1672,
+          "end": 1807,
+          "text": "Sustained uMRD confers the most favorable outcomes, although all patients show a continuous risk of relapse, infection, and cytopenias.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "41843779",
+      "pmcid": "PMC13194621",
+      "doi": "10.1182/bloodadvances.2026019871",
+      "title": "Venetoclax retreatment in chronic lymphocytic leukemia is biologically rational and clinically effective.",
+      "journal": "Blood advances",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Abstract Venetoclax therapy has evolved from continuous monotherapy to fixed-duration (FD) and minimal residual disease (MRD)-guided combination regimens in frontline and relapsed/refractory chronic lymphocytic leukemia. Compared with continuous therapy, FD regimens are associated with a lower incidence of emergence of BCL2 mutations and distinct mechanisms of relapse, supporting the rationale for investigating venetoclax-based combination retreatment strategies. In this review, we summarize the key studies for venetoclax rechallenge and discuss the available clinical evidence. To date, 10 abstracts or published articles have reported on venetoclax retreatment, including continuous monotherapy or with FD/MRD-guided combinations with anti-CD20 monoclonal antibodies (rituximab and obinutuzumab) or covalent Bruton tyrosine kinase inhibitors (ibrutinib and acalabrutinib). Patient and disease characteristics were heterogeneous across studies, with a substantial proportion of patients with high-risk disease (IGHV-unmutated or del17p/TP53 mutations). The median time off venetoclax following initial therapy ranged from 9 to 90 months. The reported overall response rates to retreatment ranged from 72% to 100%, and undetectable MRD rates in peripheral blood from 32% to 92%. Median progression-free survival, when available, ranged from 23 to 58 months. Optimal patient selection remains to be defined, but the depth of the initial venetoclax response and time to progression from last venetoclax exposure may predict rechallenge efficacy and are incorporated in new clinical trial criteria allowing previous FD venetoclax treatment.",
+      "abstract_sha256": "2c1feff5269c3f9ce6d1a5a4f5926b38cc37422146ad301a6ddc6d2a04f5b591",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 220,
+          "text": "Abstract Venetoclax therapy has evolved from continuous monotherapy to fixed-duration (FD) and minimal residual disease (MRD)-guided combination regimens in frontline and relapsed/refractory chronic lymphocytic leukemia.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 221,
+          "end": 467,
+          "text": "Compared with continuous therapy, FD regimens are associated with a lower incidence of emergence of BCL2 mutations and distinct mechanisms of relapse, supporting the rationale for investigating venetoclax-based combination retreatment strategies.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 468,
+          "end": 584,
+          "text": "In this review, we summarize the key studies for venetoclax rechallenge and discuss the available clinical evidence.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 585,
+          "end": 880,
+          "text": "To date, 10 abstracts or published articles have reported on venetoclax retreatment, including continuous monotherapy or with FD/MRD-guided combinations with anti-CD20 monoclonal antibodies (rituximab and obinutuzumab) or covalent Bruton tyrosine kinase inhibitors (ibrutinib and acalabrutinib).",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 881,
+          "end": 1059,
+          "text": "Patient and disease characteristics were heterogeneous across studies, with a substantial proportion of patients with high-risk disease (IGHV-unmutated or del17p/TP53 mutations).",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 1060,
+          "end": 1144,
+          "text": "The median time off venetoclax following initial therapy ranged from 9 to 90 months.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1145,
+          "end": 1284,
+          "text": "The reported overall response rates to retreatment ranged from 72% to 100%, and undetectable MRD rates in peripheral blood from 32% to 92%.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1285,
+          "end": 1363,
+          "text": "Median progression-free survival, when available, ranged from 23 to 58 months.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1364,
+          "end": 1643,
+          "text": "Optimal patient selection remains to be defined, but the depth of the initial venetoclax response and time to progression from last venetoclax exposure may predict rechallenge efficacy and are incorporated in new clinical trial criteria allowing previous FD venetoclax treatment.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42893094",
+      "pmcid": "PMC13675858",
+      "doi": "10.1016/j.lrr.2026.100614",
+      "title": "Prolonged, transplant-free remission with tagraxofusp in combination with venetoclax for transplant-ineligible blastic plasmacytoid dendritic cell neoplasm.",
+      "journal": "Leukemia research reports",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Blastic plasmacytoid dendritic cell neoplasm (BPDCN) is a rare, aggressive hematologic malignancy predominantly affecting older adults. While the CD123-directed agent tagraxofusp has improved outcomes, durable long-term survival is typically limited to patients eligible for transplant, leaving effective transplant-free treatment strategies as an urgent unmet need. Here, we report the case of an 84-year-old woman with concurrent Rai stage 0 chronic lymphocytic leukemia (CLL) who presented with skin-limited BPDCN and was treated with tagraxofusp and venetoclax combination therapy. The patient achieved a clinical complete remission exceeding four years, with only mild capillary leak syndrome during cycle one of tagraxofusp as well as intermittent grade 1 neutropenia as toxicities. To our knowledge, this represents the longest reported duration of tagraxofusp-based therapy in BPDCN. This outcome aligns with emerging evidence supporting synergy between CD123-targeted therapies and BCL2 inhibition, including recent data from a tagraxofusp-azacitidine-venetoclax triplet regimen demonstrating improved outcomes compared to tagraxofusp monotherapy. This case suggests that combination therapy strategies may enable prolonged, transplant-free remission in BPDCN, a finding of particular significance given the older, often transplant-ineligible population disproportionately affected by this disease.",
+      "abstract_sha256": "5a1e63879553659bb81f498e5261181f4ed4949cc8758a18b580ef59dbba51e3",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 135,
+          "text": "Blastic plasmacytoid dendritic cell neoplasm (BPDCN) is a rare, aggressive hematologic malignancy predominantly affecting older adults.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 136,
+          "end": 366,
+          "text": "While the CD123-directed agent tagraxofusp has improved outcomes, durable long-term survival is typically limited to patients eligible for transplant, leaving effective transplant-free treatment strategies as an urgent unmet need.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 367,
+          "end": 585,
+          "text": "Here, we report the case of an 84-year-old woman with concurrent Rai stage 0 chronic lymphocytic leukemia (CLL) who presented with skin-limited BPDCN and was treated with tagraxofusp and venetoclax combination therapy.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 586,
+          "end": 788,
+          "text": "The patient achieved a clinical complete remission exceeding four years, with only mild capillary leak syndrome during cycle one of tagraxofusp as well as intermittent grade 1 neutropenia as toxicities.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 789,
+          "end": 891,
+          "text": "To our knowledge, this represents the longest reported duration of tagraxofusp-based therapy in BPDCN.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 892,
+          "end": 1156,
+          "text": "This outcome aligns with emerging evidence supporting synergy between CD123-targeted therapies and BCL2 inhibition, including recent data from a tagraxofusp-azacitidine-venetoclax triplet regimen demonstrating improved outcomes compared to tagraxofusp monotherapy.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1157,
+          "end": 1407,
+          "text": "This case suggests that combination therapy strategies may enable prolonged, transplant-free remission in BPDCN, a finding of particular significance given the older, often transplant-ineligible population disproportionately affected by this disease.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42335220",
+      "pmcid": "PMC13558240",
+      "doi": "10.1182/bloodadvances.2026020392",
+      "title": "Safe Accelerated Venetoclax Escalation: a phase 1b study of obinutuzumab plus venetoclax with daily ramp-up in CLL.",
+      "journal": "Blood advances",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Abstract Although venetoclax-based regimens are highly effective for patients with chronic lymphocytic leukemia (CLL), initiation is complex because of the requirement of a 5-week dose ramp-up used to mitigate the risk of tumor lysis syndrome (TLS). We report the results of the first prospective study of venetoclax initiation using an accelerated 5-day inpatient dose ramp-up in CLL. Forty patients were treated, including 15 (37.5%) with relapsed or refractory disease and 13 (32.5%) with medium (n = 11 [27.5%]) or high (n = 2 [5%]) TLS risk at enrollment. All except 1 (97.5%) received obinutuzumab in combination with venetoclax. All patients completed an accelerated daily venetoclax ramp-up from 20 to 400 mg in the inpatient setting. None had clinical TLS. One (2.5%) patient with Bruton tyrosine kinase inhibitor-refractory CLL and high TLS risk developed laboratory TLS after the 200 mg dose of venetoclax, which normalized within a day with a 1-day dose hold and supportive care. The median inpatient time was 7 days. In intention-to-treat analyses of efficacy at 3 months, the overall response rate was 78.0%. Our data support the feasibility of accelerated venetoclax ramp-up in select patients in experienced centers and warrant further exploration of this approach in broader clinical settings. This trial was registered at www.clinicaltrials.gov as NCT04843904.",
+      "abstract_sha256": "46aefe20d790b216b185bee5c363deeab7caca1df69cf791251a83b7c52cd8e2",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 249,
+          "text": "Abstract Although venetoclax-based regimens are highly effective for patients with chronic lymphocytic leukemia (CLL), initiation is complex because of the requirement of a 5-week dose ramp-up used to mitigate the risk of tumor lysis syndrome (TLS).",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 250,
+          "end": 385,
+          "text": "We report the results of the first prospective study of venetoclax initiation using an accelerated 5-day inpatient dose ramp-up in CLL.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 386,
+          "end": 560,
+          "text": "Forty patients were treated, including 15 (37.5%) with relapsed or refractory disease and 13 (32.5%) with medium (n = 11 [27.5%]) or high (n = 2 [5%]) TLS risk at enrollment.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 561,
+          "end": 635,
+          "text": "All except 1 (97.5%) received obinutuzumab in combination with venetoclax.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 636,
+          "end": 742,
+          "text": "All patients completed an accelerated daily venetoclax ramp-up from 20 to 400 mg in the inpatient setting.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 743,
+          "end": 765,
+          "text": "None had clinical TLS.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 766,
+          "end": 991,
+          "text": "One (2.5%) patient with Bruton tyrosine kinase inhibitor-refractory CLL and high TLS risk developed laboratory TLS after the 200 mg dose of venetoclax, which normalized within a day with a 1-day dose hold and supportive care.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 992,
+          "end": 1029,
+          "text": "The median inpatient time was 7 days.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1030,
+          "end": 1122,
+          "text": "In intention-to-treat analyses of efficacy at 3 months, the overall response rate was 78.0%.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1123,
+          "end": 1310,
+          "text": "Our data support the feasibility of accelerated venetoclax ramp-up in select patients in experienced centers and warrant further exploration of this approach in broader clinical settings.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1311,
+          "end": 1378,
+          "text": "This trial was registered at www.clinicaltrials.gov as NCT04843904.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42974127",
+      "pmcid": "PMC13726510",
+      "doi": "10.2147/dddt.s627579",
+      "title": "Personalized Prediction of Venetoclax-Associated Tumor Lysis Syndrome in Acute Myeloid Leukemia Using Drug Exposure, Genetic Polymorphisms, and Clinical-Laboratory Characteristics.",
+      "journal": "Drug design, development and therapy",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Background Tumor lysis syndrome (TLS) is a life-threatening complication of venetoclax (VEN) for acute myeloid leukemia (AML). Existing TLS risk tools were developed for CLL/SLL and need validation in AML. This study aims to integrate drug exposure, genetic polymorphisms and clinical indicators to build a personalized machine learning model for TLS risk in AML patients on VEN, and establish a standardized management flowchart. Methods 186 AML patients on VEN therapy were prospectively enrolled. Key predictors were identified via univariate and multivariate regression. Four algorithms-logistic regression (LR), random forest (RF), support vector machine (SVM), and XGBoost-were compared to select the optimal predictive model. Model performance was evaluated using area under the curve (AUC), sensitivity, specificity, F1 score, calibration curves, and decision curve analysis (DCA). SHAP interpretability analysis was employed to reveal feature contributions. Finally, an online TLS risk calculator was developed, and a standardized management workflow was established. Results Among 186 patients, 39 (21.0%) developed TLS. The final model included four core covariates: VEN peak plasma concentration (Cmax), VEGFA rs3025039 genotype, ECOG performance status, elevated baseline WBC count. Among algorithms, XGBoost performed best, with validation set AUC=0.861, accuracy=0.811, specificity=0.831, sensitivity=0.7, F1=0.667, and Brier score=0.124, indicating good calibration. DCA and PRC curves confirmed high clinical utility. Based on this model, an online TLS calculator for risk stratification and personalized intervention, as well as a standardized management protocol, was successfully developed. Conclusion The interpretable XGBoost model developed in this study can effectively predict TLS risk associated with VEN therapy in AML patients. The online prediction tool developed based on this model facilitates precise risk stratification, helping to avoid overtreatment of low-risk patients while optimizing resource allocation and significantly improving the safety of targeted therapy for AML.",
+      "abstract_sha256": "2ff3fa8b01e0cb2d1133dbd53c9cd319666320b23b0ff2e6cf32ba1a4bcfcbcd",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 126,
+          "text": "Background Tumor lysis syndrome (TLS) is a life-threatening complication of venetoclax (VEN) for acute myeloid leukemia (AML).",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 127,
+          "end": 205,
+          "text": "Existing TLS risk tools were developed for CLL/SLL and need validation in AML.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 206,
+          "end": 430,
+          "text": "This study aims to integrate drug exposure, genetic polymorphisms and clinical indicators to build a personalized machine learning model for TLS risk in AML patients on VEN, and establish a standardized management flowchart.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 431,
+          "end": 499,
+          "text": "Methods 186 AML patients on VEN therapy were prospectively enrolled.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 500,
+          "end": 574,
+          "text": "Key predictors were identified via univariate and multivariate regression.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 575,
+          "end": 732,
+          "text": "Four algorithms-logistic regression (LR), random forest (RF), support vector machine (SVM), and XGBoost-were compared to select the optimal predictive model.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 733,
+          "end": 889,
+          "text": "Model performance was evaluated using area under the curve (AUC), sensitivity, specificity, F1 score, calibration curves, and decision curve analysis (DCA).",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 890,
+          "end": 966,
+          "text": "SHAP interpretability analysis was employed to reveal feature contributions.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 967,
+          "end": 1076,
+          "text": "Finally, an online TLS risk calculator was developed, and a standardized management workflow was established.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1077,
+          "end": 1130,
+          "text": "Results Among 186 patients, 39 (21.0%) developed TLS.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1131,
+          "end": 1295,
+          "text": "The final model included four core covariates: VEN peak plasma concentration (Cmax), VEGFA rs3025039 genotype, ECOG performance status, elevated baseline WBC count.",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1296,
+          "end": 1482,
+          "text": "Among algorithms, XGBoost performed best, with validation set AUC=0.861, accuracy=0.811, specificity=0.831, sensitivity=0.7, F1=0.667, and Brier score=0.124, indicating good calibration.",
+          "hazard_codes": []
+        },
+        {
+          "index": 13,
+          "start": 1483,
+          "end": 1534,
+          "text": "DCA and PRC curves confirmed high clinical utility.",
+          "hazard_codes": []
+        },
+        {
+          "index": 14,
+          "start": 1535,
+          "end": 1710,
+          "text": "Based on this model, an online TLS calculator for risk stratification and personalized intervention, as well as a standardized management protocol, was successfully developed.",
+          "hazard_codes": []
+        },
+        {
+          "index": 15,
+          "start": 1711,
+          "end": 1855,
+          "text": "Conclusion The interpretable XGBoost model developed in this study can effectively predict TLS risk associated with VEN therapy in AML patients.",
+          "hazard_codes": []
+        },
+        {
+          "index": 16,
+          "start": 1856,
+          "end": 2110,
+          "text": "The online prediction tool developed based on this model facilitates precise risk stratification, helping to avoid overtreatment of low-risk patients while optimizing resource allocation and significantly improving the safety of targeted therapy for AML.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42244155",
+      "pmcid": "PMC13238555",
+      "doi": "10.1002/cam4.72022",
+      "title": "Acalabrutinib Versus Venetoclax Plus Obinutuzumab in Treatment-Naive Chronic Lymphocytic Leukemia: A Real-World Propensity Score-Matched Study.",
+      "journal": "Cancer medicine",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Background Therapy for chronic lymphocytic leukemia (CLL) has shifted from chemoimmunotherapy to targeted agents such as Bruton's tyrosine kinase (BTK) inhibitors and BCL-2 inhibitors. Approved first-line options include acalabrutinib, a second-generation BTK inhibitor, and the fixed-duration combination venetoclax-obinutuzumab, yet real-world head-to-head data are scarce. Methods Using the TriNetX global federated health database, we retrospectively compared outcomes in treatment-naïve patients with TP53-unmutated CLL who received either regimen as initial therapy. After applying eligibility criteria and 1:1 propensity score matching, 669 matched pairs were analyzed. The primary endpoint was time to next treatment (TTNT); secondary endpoints included overall survival (OS) and adverse events. Results The results showed that patients treated with venetoclax plus obinutuzumab had a significantly longer TTNT (median not reached vs. 47.7 months) and improved 4-year OS. Across all subgroups, the venetoclax-based regimen performed better. Cytopenias and infections were more common with venetoclax-obinutuzumab-neutropenia 54.3% versus 33.3%, thrombocytopenia 45.9% versus 31.9%, febrile neutropenia 7.1% versus 3.4%, and tumor lysis syndrome 6.3% versus 2.3%. Acalabrutinib caused fewer severe hematologic toxicities. Conclusion In real-world practice, venetoclax plus obinutuzumab was associated with longer TTNT and improved OS compared to acalabrutinib as first-line therapy in patients with TP53 wild-type CLL.",
+      "abstract_sha256": "76f14d39a494445f5e74fc2b395bc184e715e82f6c2fc787b74d398aa1e3153a",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 184,
+          "text": "Background Therapy for chronic lymphocytic leukemia (CLL) has shifted from chemoimmunotherapy to targeted agents such as Bruton's tyrosine kinase (BTK) inhibitors and BCL-2 inhibitors.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 185,
+          "end": 375,
+          "text": "Approved first-line options include acalabrutinib, a second-generation BTK inhibitor, and the fixed-duration combination venetoclax-obinutuzumab, yet real-world head-to-head data are scarce.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 376,
+          "end": 572,
+          "text": "Methods Using the TriNetX global federated health database, we retrospectively compared outcomes in treatment-naïve patients with TP53-unmutated CLL who received either regimen as initial therapy.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 573,
+          "end": 676,
+          "text": "After applying eligibility criteria and 1:1 propensity score matching, 669 matched pairs were analyzed.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 677,
+          "end": 803,
+          "text": "The primary endpoint was time to next treatment (TTNT); secondary endpoints included overall survival (OS) and adverse events.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 804,
+          "end": 979,
+          "text": "Results The results showed that patients treated with venetoclax plus obinutuzumab had a significantly longer TTNT (median not reached vs. 47.7 months) and improved 4-year OS.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 980,
+          "end": 1048,
+          "text": "Across all subgroups, the venetoclax-based regimen performed better.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1049,
+          "end": 1270,
+          "text": "Cytopenias and infections were more common with venetoclax-obinutuzumab-neutropenia 54.3% versus 33.3%, thrombocytopenia 45.9% versus 31.9%, febrile neutropenia 7.1% versus 3.4%, and tumor lysis syndrome 6.3% versus 2.3%.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1271,
+          "end": 1328,
+          "text": "Acalabrutinib caused fewer severe hematologic toxicities.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1329,
+          "end": 1525,
+          "text": "Conclusion In real-world practice, venetoclax plus obinutuzumab was associated with longer TTNT and improved OS compared to acalabrutinib as first-line therapy in patients with TP53 wild-type CLL.",
+          "hazard_codes": []
+        }
+      ]
+    }
+  ],
+  "pack_sha256": "86fac07ca831e150619aa49df87822abad71996704ada55d1b3ba2906833518d"
+}

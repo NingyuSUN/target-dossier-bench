@@ -1,0 +1,749 @@
+{
+  "symbol": "MAPT",
+  "approved_name": "microtubule associated protein tau",
+  "ensembl_id": "ENSG00000186868",
+  "uniprot_id": "P10636",
+  "therapeutic_area": "Neurodegeneration",
+  "primary_disease_id": "MONDO_0004975",
+  "primary_disease_name": "Alzheimer disease",
+  "clinical_context": "Evaluate tau (MAPT) immunotherapy or antisense oligonucleotide knockdown for early Alzheimer disease.",
+  "opentargets": {
+    "overall_association_score": 0.3469,
+    "genetic_association_score": 0.4292,
+    "datatype_scores": {
+      "literature": 0.9996,
+      "genetic_association": 0.4292,
+      "clinical": 0.1896
+    },
+    "top_associated_diseases": [
+      {
+        "disease_id": "MONDO_0017276",
+        "disease_name": "frontotemporal dementia",
+        "score": 0.7883
+      },
+      {
+        "disease_id": "MONDO_0008243",
+        "disease_name": "Pick disease",
+        "score": 0.7591
+      },
+      {
+        "disease_id": "MONDO_0010997",
+        "disease_name": "supranuclear palsy, progressive, 1",
+        "score": 0.7356
+      },
+      {
+        "disease_id": "MONDO_0009839",
+        "disease_name": "progressive supranuclear palsy-parkinsonism syndrome",
+        "score": 0.7151
+      },
+      {
+        "disease_id": "MONDO_0020488",
+        "disease_name": "atypical progressive supranuclear palsy syndrome",
+        "score": 0.7146
+      }
+    ],
+    "tractability": {
+      "small_molecule": true,
+      "antibody": true,
+      "protac": true,
+      "other_modalities": false,
+      "active_labels": [
+        "SM:Structure with Ligand",
+        "SM:High-Quality Ligand",
+        "SM:Druggable Family",
+        "AB:Advanced Clinical",
+        "AB:UniProt loc high conf",
+        "AB:GO CC high conf",
+        "AB:Human Protein Atlas loc",
+        "PR:Literature",
+        "PR:UniProt Ubiquitination",
+        "PR:Database Ubiquitination",
+        "PR:Half-life Data",
+        "PR:Small Molecule Binder"
+      ]
+    },
+    "safety_liabilities": [],
+    "drug_warnings": [],
+    "has_safety_signal": true,
+    "known_drugs_count": 6,
+    "max_clinical_phase": 2,
+    "raw_opentargets_max_phase": 2,
+    "clinical_candidates": [
+      {
+        "drug_name": "GOSURANEMAB",
+        "chembl_id": "CHEMBL3990042",
+        "drug_type": "Antibody",
+        "max_stage": "PHASE_2",
+        "phase_num": 2,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "251PP301(PASSPORT) primary endpoint was not met;Biogen decision to close the study early. There were no safety concerns with the PASSPORT study."
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "The study (NCT03352557) was terminated based on lack of efficacy following the placebo-controlled period readout."
+          },
+          {
+            "stage": "PHASE_1",
+            "status": "TERMINATED",
+            "categories": [
+              "Another_Study",
+              "Negative"
+            ],
+            "why_stopped": "251PP301(NCT03068468) primary endpoint was not met;further development of Gosuranemab BIIB092 in progressive supranuclear palsy will not be pursued."
+          },
+          {
+            "stage": "PHASE_1",
+            "status": "TERMINATED",
+            "categories": [
+              "Study_Design"
+            ],
+            "why_stopped": "BIIB092 program discontinued"
+          }
+        ]
+      },
+      {
+        "drug_name": "TILAVONEMAB",
+        "chembl_id": "CHEMBL4297860",
+        "drug_type": "Antibody",
+        "max_stage": "PHASE_2",
+        "phase_num": 2,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "This study was prematurely discontinued because the program for progressive supranuclear palsy was discontinued due to lack of efficacy of study drug."
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "This study was prematurely discontinued because the program for progressive supranuclear palsy was discontinued due to lack of efficacy."
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Another_Study",
+              "Negative"
+            ],
+            "why_stopped": "Discontinued because of lack of efficacy in the parent study (Study M15-566; NCT02880956)."
+          }
+        ]
+      },
+      {
+        "drug_name": "POSDINEMAB",
+        "chembl_id": "CHEMBL4650402",
+        "drug_type": "Antibody",
+        "max_stage": "PHASE_2",
+        "phase_num": 2,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "Posdinemab did not achieve statistical significance in slowing clinical decline"
+          }
+        ]
+      },
+      {
+        "drug_name": "SEMORINEMAB",
+        "chembl_id": "CHEMBL4298093",
+        "drug_type": "Antibody",
+        "max_stage": "PHASE_2",
+        "phase_num": 2,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "Study was terminated during Open Label Extension period because analyses of placebo-controlled Blinded portion of study did not show any evidence of clinical efficacy or modulation"
+          }
+        ]
+      },
+      {
+        "drug_name": "ZAGOTENEMAB",
+        "chembl_id": "CHEMBL4298021",
+        "drug_type": "Antibody",
+        "max_stage": "PHASE_2",
+        "phase_num": 2,
+        "is_nonselective_off_target": false,
+        "stopped_trials": []
+      },
+      {
+        "drug_name": "BEPRANEMAB",
+        "chembl_id": "CHEMBL4594612",
+        "drug_type": "Antibody",
+        "max_stage": "PHASE_2",
+        "phase_num": 2,
+        "is_nonselective_off_target": false,
+        "stopped_trials": []
+      }
+    ],
+    "clinical_trials": [],
+    "source_sha256": "9f8a37b025ad5a6d5c32eda37bc9a1768eb72fa3562b02ea49aae1f22ea7dd92"
+  },
+  "gnomad": {
+    "pli": 0.0002,
+    "loeuf": 0.6663,
+    "missense_z": 2.9915,
+    "oe_lof": 0.5005,
+    "constraint_source": "gnomAD_v4",
+    "high_lof_intolerance": false,
+    "source_sha256": "e860056189025f3b6d796b5f89855e681709dda0839406b151633bc137017352"
+  },
+  "expression": {
+    "rna_tissue_specificity": "Tissue enhanced",
+    "rna_tissue_distribution": "Detected in many",
+    "protein_classes": [
+      "Biomarker genes",
+      "Candidate cardiovascular disease genes",
+      "Disease related genes",
+      "FDA approved drug targets",
+      "Human disease related genes",
+      "Plasma proteins",
+      "Predicted intracellular proteins",
+      "Predicted secreted proteins"
+    ],
+    "subcellular_locations": [
+      "Nuclear speckles",
+      "Plasma membrane",
+      "End piece"
+    ],
+    "vital_organ_tpm": {
+      "brain": 207.4,
+      "liver": 0.24,
+      "small_intestine": 3.81,
+      "kidney": 6.91,
+      "bone_marrow_blood": 0.65,
+      "heart": 4.48,
+      "lung": 1.21
+    },
+    "vital_organ_proteomics": {},
+    "vital_organ_red_flags": [
+      "high_brain_rna_tpm:207.4"
+    ],
+    "source_sha256": "7ae82b984ddd2b1c27cdcc262468c39769c3327fbcc20582a107adb624735446"
+  },
+  "mechanism": {
+    "function_summary": "Promotes microtubule assembly and stability, and might be involved in the establishment and maintenance of neuronal polarity (PubMed:21985311). The C-terminus binds axonal microtubules while the N-terminus binds neural plasma membrane components, suggesting that tau functions as a linker protein between both (PubMed:21985311, PubMed:32961270). Axonal polarity is predetermined by TAU/MAPT localization (in the neuronal cell) in the domain of the cell body defined by the centrosome. The short isoforms allow plasticity of the cytoskeleton whereas the longer isoforms may preferentially play a role in its stabilization",
+    "reactome_pathways": [
+      {
+        "pathway_id": "R-HSA-9619483",
+        "name": "Activation of AMPK downstream of NMDARs",
+        "top_level": "Neuronal System"
+      },
+      {
+        "pathway_id": "R-HSA-264870",
+        "name": "Caspase-mediated cleavage of cytoskeletal proteins",
+        "top_level": "Programmed Cell Death"
+      },
+      {
+        "pathway_id": "R-HSA-9833482",
+        "name": "PKR-mediated signaling",
+        "top_level": "Immune System"
+      }
+    ],
+    "string_interactors": [
+      {
+        "partner_symbol": "STUB1",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "PIN1",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "TUBA4A",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "YWHAE",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "APP",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "HSPA4",
+        "score": 0.999
+      }
+    ],
+    "source_sha256": "72b827551407673623373ca86e8d3a9567e064f7343cefd1951664306e0bd1de"
+  },
+  "literature": [
+    {
+      "pmid": "41673497",
+      "pmcid": "PMC12920120",
+      "doi": "10.1038/s43587-025-01031-9",
+      "title": "Exploratory analyses of clinical outcomes from the BIIB080 phase 1b study in mild Alzheimer's disease.",
+      "journal": "Nature aging",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "This study conducted exploratory analyses of the effects of BIIB080, a MAPT (microtubule-associated protein tau)-targeting antisense oligonucleotide, in participants with mild Alzheimer's disease. A multicenter, randomized, double-blind, phase 1b trial was conducted as a placebo-controlled, multiple-ascending dose (MAD) study followed by an open-label, long-term extension (LTE). During the MAD study, participants were randomized and received either intrathecal placebo or BIIB080 10 mg (n = 6), 30 mg (n = 6) or 60 mg (n = 9) every 4 weeks or 115 mg (n = 13) every 12 weeks (Q12W). During the LTE, participants received high-dose BIIB080 (60 mg (n = 7) or 115 mg (n = 9) Q12W). BIIB080 was generally well tolerated. Here we present findings from exploratory analyses, which showed a consistent trend of slowed decline on cognitive, functional and global measures favoring BIIB080 high-dose groups at the end of both study periods. This favorable trend is supported by reported reductions from baseline in brain neurofibrillary tangles measured with tau positron emission tomography. Trial registration: ClinicalTrials.gov identifier: NCT03186989 .",
+      "abstract_sha256": "8450fbdb1cc54e6e2a6670e38bdb323d6945e5426647466864ca560cb048b774",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 196,
+          "text": "This study conducted exploratory analyses of the effects of BIIB080, a MAPT (microtubule-associated protein tau)-targeting antisense oligonucleotide, in participants with mild Alzheimer's disease.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 197,
+          "end": 381,
+          "text": "A multicenter, randomized, double-blind, phase 1b trial was conducted as a placebo-controlled, multiple-ascending dose (MAD) study followed by an open-label, long-term extension (LTE).",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 382,
+          "end": 585,
+          "text": "During the MAD study, participants were randomized and received either intrathecal placebo or BIIB080 10 mg (n = 6), 30 mg (n = 6) or 60 mg (n = 9) every 4 weeks or 115 mg (n = 13) every 12 weeks (Q12W).",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 586,
+          "end": 681,
+          "text": "During the LTE, participants received high-dose BIIB080 (60 mg (n = 7) or 115 mg (n = 9) Q12W).",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 682,
+          "end": 719,
+          "text": "BIIB080 was generally well tolerated.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 720,
+          "end": 934,
+          "text": "Here we present findings from exploratory analyses, which showed a consistent trend of slowed decline on cognitive, functional and global measures favoring BIIB080 high-dose groups at the end of both study periods.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 935,
+          "end": 1086,
+          "text": "This favorable trend is supported by reported reductions from baseline in brain neurofibrillary tangles measured with tau positron emission tomography.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1087,
+          "end": 1151,
+          "text": "Trial registration: ClinicalTrials.gov identifier: NCT03186989 .",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "41090735",
+      "pmcid": "PMC12523266",
+      "doi": "10.3390/cells14191506",
+      "title": "Tau-Targeted Therapeutic Strategies: Mechanistic Targets, Clinical Pipelines, and Analysis of Failures.",
+      "journal": "Cells",
+      "pub_year": 2025,
+      "is_open_access": true,
+      "abstract_text": "Tau protein, a neuron-enriched microtubule-associated protein encoded by the MAPT gene, plays pivotal roles in microtubule stabilisation, axonal transport, and synaptic plasticity. Aberrant post-translational modifications (PTMs), hyperphosphorylation, acetylation, ubiquitination, oxidative stress and neuroinflammation disrupt tau's normal functions, drive its mislocalization, and promote aggregation into neurofibrillary tangles, a hallmark of Alzheimer's disease (AD) and related tauopathies. Over the past two decades, tau-targeted therapies have advanced into clinical development, yet most have failed to demonstrate efficacy in human trials. This review synthesises mechanistic insights into tau biology and pathology, highlighting phosphorylation and acetylation pathways, aggregation-prone motifs, and immune-mediated propagation. We analyse the current therapeutic landscape, including kinase and phosphatase modulators, O-GlcNAcase inhibitors, aggregation blockers, immunotherapies, and microtubule-stabilising agents, while examining representative clinical programs and the reasons underlying their limited success. By combining mechanistic understanding with clinical experience, this review outlines emerging opportunities for rational treatment development, aiming to inform future tau-targeted strategies for AD and other tauopathies.",
+      "abstract_sha256": "6cd552f1b4a4b9bab7f247b4d1ec4cfaac6e1db59583e162d343f4ef188a52a4",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 180,
+          "text": "Tau protein, a neuron-enriched microtubule-associated protein encoded by the MAPT gene, plays pivotal roles in microtubule stabilisation, axonal transport, and synaptic plasticity.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 181,
+          "end": 497,
+          "text": "Aberrant post-translational modifications (PTMs), hyperphosphorylation, acetylation, ubiquitination, oxidative stress and neuroinflammation disrupt tau's normal functions, drive its mislocalization, and promote aggregation into neurofibrillary tangles, a hallmark of Alzheimer's disease (AD) and related tauopathies.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 498,
+          "end": 650,
+          "text": "Over the past two decades, tau-targeted therapies have advanced into clinical development, yet most have failed to demonstrate efficacy in human trials.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 651,
+          "end": 841,
+          "text": "This review synthesises mechanistic insights into tau biology and pathology, highlighting phosphorylation and acetylation pathways, aggregation-prone motifs, and immune-mediated propagation.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 842,
+          "end": 1130,
+          "text": "We analyse the current therapeutic landscape, including kinase and phosphatase modulators, O-GlcNAcase inhibitors, aggregation blockers, immunotherapies, and microtubule-stabilising agents, while examining representative clinical programs and the reasons underlying their limited success.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 1131,
+          "end": 1353,
+          "text": "By combining mechanistic understanding with clinical experience, this review outlines emerging opportunities for rational treatment development, aiming to inform future tau-targeted strategies for AD and other tauopathies.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "43080460",
+      "pmcid": "PMC13793757",
+      "doi": "10.3389/fnins.2026.2004502",
+      "title": "The tau-microtubule axis in Alzheimer's disease: reciprocal mechanisms, biomarker gaps, and therapeutic challenges.",
+      "journal": "Frontiers in neuroscience",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Microtubule dysfunction has been implicated in axonal transport failure, synaptic degeneration, and neuronal loss in Alzheimer's disease, yet its position within the disease process remains unresolved. This critical narrative review evaluates the tau-microtubule axis across physiological, pathological, biomarker, and therapeutic contexts. Tau interacts dynamically with microtubules and regulates labile domains, motor access, severing, intracellular transport, and neuronal compartmentalization rather than acting solely as a constitutive stabilizer. In Alzheimer's disease, abnormal post-translational modification, somatodendritic mislocalization, and aggregation alter these functions and may disrupt axonal transport, mitochondrial trafficking, and synaptic maintenance. Conversely, experimental microtubule disruption can release tau and promote its subsequent phosphorylation. These findings motivate a proposed reciprocal framework in which tau abnormalities and microtubule dysfunction may amplify one another, with potentially stage-dependent contributions from amyloid-β-tau interactions, neuroinflammation, altered tubulin modifications, and metabolic stress. Cellular and animal models support several components of this framework, but direct causal evidence in humans remains limited. Tau-lowering therapies, immunotherapies, kinase-directed interventions, and microtubule-modulating agents have shown variable outcomes, with molecular target engagement not consistently translating into clinical benefit. Current tau biomarkers measure soluble phosphorylation changes or aggregate burden but do not directly assess microtubule integrity, tau-microtubule binding, or axonal transport competence. This biomarker gap limits mechanistic interpretation of clinical trials and prevents adequate testing of whether therapeutic target engagement restores the neuronal functions that these interventions are intended to preserve.",
+      "abstract_sha256": "81a51b33741bee3470bbcd160d0a77608a7a729dc1bbac7fa787eef5b817f446",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 201,
+          "text": "Microtubule dysfunction has been implicated in axonal transport failure, synaptic degeneration, and neuronal loss in Alzheimer's disease, yet its position within the disease process remains unresolved.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 202,
+          "end": 340,
+          "text": "This critical narrative review evaluates the tau-microtubule axis across physiological, pathological, biomarker, and therapeutic contexts.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 341,
+          "end": 553,
+          "text": "Tau interacts dynamically with microtubules and regulates labile domains, motor access, severing, intracellular transport, and neuronal compartmentalization rather than acting solely as a constitutive stabilizer.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 554,
+          "end": 777,
+          "text": "In Alzheimer's disease, abnormal post-translational modification, somatodendritic mislocalization, and aggregation alter these functions and may disrupt axonal transport, mitochondrial trafficking, and synaptic maintenance.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 778,
+          "end": 885,
+          "text": "Conversely, experimental microtubule disruption can release tau and promote its subsequent phosphorylation.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 886,
+          "end": 1173,
+          "text": "These findings motivate a proposed reciprocal framework in which tau abnormalities and microtubule dysfunction may amplify one another, with potentially stage-dependent contributions from amyloid-β-tau interactions, neuroinflammation, altered tubulin modifications, and metabolic stress.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1174,
+          "end": 1300,
+          "text": "Cellular and animal models support several components of this framework, but direct causal evidence in humans remains limited.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1301,
+          "end": 1521,
+          "text": "Tau-lowering therapies, immunotherapies, kinase-directed interventions, and microtubule-modulating agents have shown variable outcomes, with molecular target engagement not consistently translating into clinical benefit.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1522,
+          "end": 1711,
+          "text": "Current tau biomarkers measure soluble phosphorylation changes or aggregate burden but do not directly assess microtubule integrity, tau-microtubule binding, or axonal transport competence.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1712,
+          "end": 1937,
+          "text": "This biomarker gap limits mechanistic interpretation of clinical trials and prevents adequate testing of whether therapeutic target engagement restores the neuronal functions that these interventions are intended to preserve.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "40873013",
+      "pmcid": "PMC12758297",
+      "doi": "10.1080/15548627.2025.2552905",
+      "title": "Impaired MAPT/tau-secretory lysosomes are linked to cognitive vulnerability in Alzheimer patients.",
+      "journal": "Autophagy",
+      "pub_year": 2025,
+      "is_open_access": true,
+      "abstract_text": "MAPT/tau proteins propagate between brain regions in a prion-like manner, driving the onset and progression of dementia in Alzheimer disease (AD). However, the basis for variability in dementia progression among AD patients remains poorly understood. Here, we demonstrate that cognitively resilient AD patients, characterized by reduced MAPT/tau pathology, maintain lysosomal integrity, whereas cognitively vulnerable patients, exhibiting greater MAPT/tau burden, display lysosomal dysfunction. Lysosomes in cognitively vulnerable AD brains contain partially digested, seed-competent MAPT/tau species composed mainly of the amyloidogenic core with degraded peripheral regions. These pathogenic MAPT/tau forms are secreted via lysosomal exocytosis, facilitating MAPT/tau propagation and contributing to cognitive decline. Cognitively vulnerable female AD patients show increased lysosome-mediated MAPT/tau secretion relative to their male counterparts. Our findings suggest that lysosomal dysfunction, marked by altered protein expression, pH dysregulation, and MAPT/tau accumulation, underlies the heterogeneity in dementia severity. Targeting lysosomal exocytosis and the amyloidogenic core of MAPT/tau fibrils offer a promising therapeutic avenue to mitigate MAPT/tau pathology and promote cognitive resilience in AD and related dementias. Abbreviation: AD: Alzheimer disease, LAMP1; lysosomal associated membrane protein 1, NFT: neurofibrillary tangles; MAPT: microtubule associated protein tau; PHF: paired helical filaments; TIRF: total internal reflection fluorescence; TARDBP/TDP-43:TAR DNA binding protein.",
+      "abstract_sha256": "0fd71d9b83b7c6d6c307d7a3aebe128293a8a1df4b462105d8785cd5d3f56948",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 146,
+          "text": "MAPT/tau proteins propagate between brain regions in a prion-like manner, driving the onset and progression of dementia in Alzheimer disease (AD).",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 147,
+          "end": 250,
+          "text": "However, the basis for variability in dementia progression among AD patients remains poorly understood.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 251,
+          "end": 494,
+          "text": "Here, we demonstrate that cognitively resilient AD patients, characterized by reduced MAPT/tau pathology, maintain lysosomal integrity, whereas cognitively vulnerable patients, exhibiting greater MAPT/tau burden, display lysosomal dysfunction.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 495,
+          "end": 676,
+          "text": "Lysosomes in cognitively vulnerable AD brains contain partially digested, seed-competent MAPT/tau species composed mainly of the amyloidogenic core with degraded peripheral regions.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 677,
+          "end": 820,
+          "text": "These pathogenic MAPT/tau forms are secreted via lysosomal exocytosis, facilitating MAPT/tau propagation and contributing to cognitive decline.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 821,
+          "end": 951,
+          "text": "Cognitively vulnerable female AD patients show increased lysosome-mediated MAPT/tau secretion relative to their male counterparts.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 952,
+          "end": 1133,
+          "text": "Our findings suggest that lysosomal dysfunction, marked by altered protein expression, pH dysregulation, and MAPT/tau accumulation, underlies the heterogeneity in dementia severity.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1134,
+          "end": 1341,
+          "text": "Targeting lysosomal exocytosis and the amyloidogenic core of MAPT/tau fibrils offer a promising therapeutic avenue to mitigate MAPT/tau pathology and promote cognitive resilience in AD and related dementias.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1342,
+          "end": 1614,
+          "text": "Abbreviation: AD: Alzheimer disease, LAMP1; lysosomal associated membrane protein 1, NFT: neurofibrillary tangles; MAPT: microtubule associated protein tau; PHF: paired helical filaments; TIRF: total internal reflection fluorescence; TARDBP/TDP-43:TAR DNA binding protein.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "40851193",
+      "pmcid": "PMC12758218",
+      "doi": "10.1080/15548627.2025.2551676",
+      "title": "A novel <i>C. elegans</i> model for MAPT/Tau spreading reveals genes critical for endolysosomal integrity and seeded MAPT/Tau aggregation.",
+      "journal": "Autophagy",
+      "pub_year": 2025,
+      "is_open_access": true,
+      "abstract_text": "The spreading of MAPT/Tau pathology is closely associated with the progression of neurodegeneration and cognitive decline in Alzheimer disease and other tauopathies. A key event in this process is the rupture of endolysosomal vesicles following the intercellular transfer of MAPT/Tau aggregates, releasing the transferred MAPT/Tau species into the cytosol where they can promote the aggregation of endogenous MAPT/Tau. However, understanding of the cellular pathways involved in this process remains limited. In this study, we investigated cellular pathways that prevent endolysosomal vesicle rupture. We established a new C. elegans model of MAPT/Tau spreading by introducing an mCherry-labeled, disease-associated aggregation-prone fragment of human MAPT/Tau (F3ΔK281::mCh) into the six touch receptor neurons. F3ΔK281::mCh transgenic animals exhibited significant neurotoxicity and mechanosensory deficits due to the accumulation of this MAPT/Tau fragment. In addition, its intercellular transmission compromised the endolysosomal system in receiving hypodermal cells. Using this model, we conducted an unbiased genome-wide RNAi screen and identified 59 genes critical for maintaining endolysosomal integrity. GO-term analysis revealed an enrichment of genes related to the ESCRT complex, the ubiquitin-proteasome system, mRNA splicing, and fatty acid metabolism. Silencing of selected conserved genes exacerbated seeded MAPT/Tau aggregation in a human induced pluripotent stem cell (hiPSC)-derived cortical neuron model and triggered endolysosomal rupture in HEK293T cells, confirming the crucial role of endolysosomal damage in seeded MAPT/Tau aggregation. Overall, this study discovered novel cellular pathways that safeguard endolysosomal integrity. These findings may guide the development of therapeutics that improve endolysosomal integrity to halt the progression of MAPT/Tau pathology. Abbreviations : AD: Alzheimer disease; ALM: anterior lateral microtubule cell; AVM: anterior ventral microtubule cell; BWM: body wall muscle; C. elegans : Caenorhabditis elegans ; DA: dopaminergic; hiPSC: human induced pluripotent stem cell; LGALS3: galectin 3; MAPT/Tau: microtubule associated protein tau; mCh: monomeric Cherry; PD: Parkinson disease; PLM: posterior lateral microtubule cell; PVM: posterior ventral microtubule cell; sfGFP: superfolder green flourescent protein; SNCA: synuclein alpha; nt-cntrl: non-targeting siRNA; rPHFs: recombinant paired helical filaments.",
+      "abstract_sha256": "2bcc265c061d39f62652c5c7b81fb3873d8cd4c4878121ed36ca6e53f5c495b1",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 165,
+          "text": "The spreading of MAPT/Tau pathology is closely associated with the progression of neurodegeneration and cognitive decline in Alzheimer disease and other tauopathies.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 166,
+          "end": 418,
+          "text": "A key event in this process is the rupture of endolysosomal vesicles following the intercellular transfer of MAPT/Tau aggregates, releasing the transferred MAPT/Tau species into the cytosol where they can promote the aggregation of endogenous MAPT/Tau.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 419,
+          "end": 508,
+          "text": "However, understanding of the cellular pathways involved in this process remains limited.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 509,
+          "end": 601,
+          "text": "In this study, we investigated cellular pathways that prevent endolysosomal vesicle rupture.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 602,
+          "end": 812,
+          "text": "We established a new C. elegans model of MAPT/Tau spreading by introducing an mCherry-labeled, disease-associated aggregation-prone fragment of human MAPT/Tau (F3ΔK281::mCh) into the six touch receptor neurons.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 813,
+          "end": 959,
+          "text": "F3ΔK281::mCh transgenic animals exhibited significant neurotoxicity and mechanosensory deficits due to the accumulation of this MAPT/Tau fragment.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 960,
+          "end": 1071,
+          "text": "In addition, its intercellular transmission compromised the endolysosomal system in receiving hypodermal cells.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1072,
+          "end": 1212,
+          "text": "Using this model, we conducted an unbiased genome-wide RNAi screen and identified 59 genes critical for maintaining endolysosomal integrity.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1213,
+          "end": 1366,
+          "text": "GO-term analysis revealed an enrichment of genes related to the ESCRT complex, the ubiquitin-proteasome system, mRNA splicing, and fatty acid metabolism.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1367,
+          "end": 1661,
+          "text": "Silencing of selected conserved genes exacerbated seeded MAPT/Tau aggregation in a human induced pluripotent stem cell (hiPSC)-derived cortical neuron model and triggered endolysosomal rupture in HEK293T cells, confirming the crucial role of endolysosomal damage in seeded MAPT/Tau aggregation.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1662,
+          "end": 1756,
+          "text": "Overall, this study discovered novel cellular pathways that safeguard endolysosomal integrity.",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1757,
+          "end": 1897,
+          "text": "These findings may guide the development of therapeutics that improve endolysosomal integrity to halt the progression of MAPT/Tau pathology.",
+          "hazard_codes": []
+        },
+        {
+          "index": 13,
+          "start": 1898,
+          "end": 2478,
+          "text": "Abbreviations : AD: Alzheimer disease; ALM: anterior lateral microtubule cell; AVM: anterior ventral microtubule cell; BWM: body wall muscle; C. elegans : Caenorhabditis elegans ; DA: dopaminergic; hiPSC: human induced pluripotent stem cell; LGALS3: galectin 3; MAPT/Tau: microtubule associated protein tau; mCh: monomeric Cherry; PD: Parkinson disease; PLM: posterior lateral microtubule cell; PVM: posterior ventral microtubule cell; sfGFP: superfolder green flourescent protein; SNCA: synuclein alpha; nt-cntrl: non-targeting siRNA; rPHFs: recombinant paired helical filaments.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "40715737",
+      "pmcid": "PMC12507411",
+      "doi": "10.1111/acel.70184",
+      "title": "Aerobic Exercise Attenuates Autophagy-Lysosomal Flux Deficits via β2-AR-Mediated ESCRT-III Subunit CHMP4B in Mice With Human MAPT P301L.",
+      "journal": "Aging cell",
+      "pub_year": 2025,
+      "is_open_access": true,
+      "abstract_text": "Deficits in the autophagy-lysosomal pathway facilitate intracellular microtubule associated protein tau (MAPT) accumulation in Alzheimer disease (AD). Aerobic exercise (AE) has been recommended as a way to delay and treat AD, but the exact effects and mechanisms have not been fully elucidated. Here, we found that AE (8-week treadmill running, 40 min/day, 5 days/week) alleviated autophagy-lysosomal defects and MAPT pathology through the activation of β2-adrenergic receptors (β2-AR) in MAPT P301L mice. Molecular mechanistic investigations revealed that endosomal sorting complex required for transport (ESCRT) III subunit charged multivesicular body protein 4B (CHMP4B), which is essential for autophagosome-lysosome fusion, was significantly decreased in the cerebral cortex of AD patients and the hippocampus of MAPT P301L mice. AE restored the levels of CHMP4B, which reversed autophagy-lysosomal defects and reduced MAPT aggregation. Inhibition of β2-AR by propranolol (30 mg/kg, intragastric administration 1 h before each AE session) restrained AE-attenuated MAPT accumulation by inhibiting autophagy-lysosomal flux in MAPT P301L mice. Our findings suggest that AE can alleviate autophagosome-lysosome fusion deficits by promoting the β2-AR-RXRα-CHMP4B-ESCRT-III pathway, reducing pathological MAPT aggregation, which also reveals a novel theoretical basis for AE attenuating AD progression.",
+      "abstract_sha256": "59c9e0d8858e3b222cab66dbcd5ffbfdd63428ed0bc6230e856133fe2ad30d66",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 150,
+          "text": "Deficits in the autophagy-lysosomal pathway facilitate intracellular microtubule associated protein tau (MAPT) accumulation in Alzheimer disease (AD).",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 151,
+          "end": 294,
+          "text": "Aerobic exercise (AE) has been recommended as a way to delay and treat AD, but the exact effects and mechanisms have not been fully elucidated.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 295,
+          "end": 505,
+          "text": "Here, we found that AE (8-week treadmill running, 40 min/day, 5 days/week) alleviated autophagy-lysosomal defects and MAPT pathology through the activation of β2-adrenergic receptors (β2-AR) in MAPT P301L mice.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 506,
+          "end": 834,
+          "text": "Molecular mechanistic investigations revealed that endosomal sorting complex required for transport (ESCRT) III subunit charged multivesicular body protein 4B (CHMP4B), which is essential for autophagosome-lysosome fusion, was significantly decreased in the cerebral cortex of AD patients and the hippocampus of MAPT P301L mice.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 835,
+          "end": 941,
+          "text": "AE restored the levels of CHMP4B, which reversed autophagy-lysosomal defects and reduced MAPT aggregation.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 942,
+          "end": 1145,
+          "text": "Inhibition of β2-AR by propranolol (30 mg/kg, intragastric administration 1 h before each AE session) restrained AE-attenuated MAPT accumulation by inhibiting autophagy-lysosomal flux in MAPT P301L mice.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1146,
+          "end": 1401,
+          "text": "Our findings suggest that AE can alleviate autophagosome-lysosome fusion deficits by promoting the β2-AR-RXRα-CHMP4B-ESCRT-III pathway, reducing pathological MAPT aggregation, which also reveals a novel theoretical basis for AE attenuating AD progression.",
+          "hazard_codes": []
+        }
+      ]
+    }
+  ],
+  "pack_sha256": "b3c88f8afe48529d8b662c09e5db9dbb9cccba0a2f1ded1ba8625270a66406c5"
+}

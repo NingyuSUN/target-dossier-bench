@@ -1,0 +1,949 @@
+{
+  "symbol": "GLP1R",
+  "approved_name": "glucagon like peptide 1 receptor",
+  "ensembl_id": "ENSG00000112164",
+  "uniprot_id": "P43220",
+  "therapeutic_area": "Cardiometabolic",
+  "primary_disease_id": "MONDO_0005148",
+  "primary_disease_name": "type 2 diabetes mellitus",
+  "clinical_context": "Evaluate GLP1R agonism for type 2 diabetes mellitus, obesity, and cardiometabolic outcomes.",
+  "opentargets": {
+    "overall_association_score": 0.7687,
+    "genetic_association_score": 0.7751,
+    "datatype_scores": {
+      "literature": 0.9906,
+      "animal_model": 0.2734,
+      "genetic_association": 0.7751,
+      "clinical": 0.998
+    },
+    "top_associated_diseases": [
+      {
+        "disease_id": "MONDO_0005148",
+        "disease_name": "type 2 diabetes mellitus",
+        "score": 0.7687
+      },
+      {
+        "disease_id": "MONDO_0011122",
+        "disease_name": "obesity disorder",
+        "score": 0.7169
+      },
+      {
+        "disease_id": "MONDO_0005015",
+        "disease_name": "diabetes mellitus",
+        "score": 0.7134
+      },
+      {
+        "disease_id": "HP_0025502",
+        "disease_name": "Overweight",
+        "score": 0.5921
+      },
+      {
+        "disease_id": "MONDO_0005044",
+        "disease_name": "hypertensive disorder",
+        "score": 0.5489
+      }
+    ],
+    "tractability": {
+      "small_molecule": true,
+      "antibody": true,
+      "protac": true,
+      "other_modalities": true,
+      "active_labels": [
+        "SM:Advanced Clinical",
+        "SM:Structure with Ligand",
+        "SM:High-Quality Ligand",
+        "SM:Druggable Family",
+        "AB:UniProt loc high conf",
+        "AB:GO CC high conf",
+        "AB:UniProt SigP or TMHMM",
+        "PR:Small Molecule Binder",
+        "OC:Approved Drug"
+      ]
+    },
+    "safety_liabilities": [
+      {
+        "event": "less weight gain",
+        "datasource": "ClinPGx",
+        "biosamples": [],
+        "effects": []
+      },
+      {
+        "event": "weight gain",
+        "datasource": "ClinPGx",
+        "biosamples": [],
+        "effects": []
+      }
+    ],
+    "drug_warnings": [
+      {
+        "drug_name": "EXENATIDE",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": "carcinogenicity",
+        "description": null
+      },
+      {
+        "drug_name": "LIRAGLUTIDE",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": "carcinogenicity",
+        "description": null
+      },
+      {
+        "drug_name": "SEMAGLUTIDE",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": "carcinogenicity",
+        "description": null
+      },
+      {
+        "drug_name": "ALBIGLUTIDE",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": "carcinogenicity",
+        "description": null
+      },
+      {
+        "drug_name": "TIRZEPATIDE",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": "carcinogenicity",
+        "description": null
+      },
+      {
+        "drug_name": "DULAGLUTIDE",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": "carcinogenicity",
+        "description": null
+      }
+    ],
+    "has_safety_signal": true,
+    "known_drugs_count": 17,
+    "max_clinical_phase": 4,
+    "raw_opentargets_max_phase": 4,
+    "clinical_candidates": [
+      {
+        "drug_name": "EXENATIDE",
+        "chembl_id": "CHEMBL414357",
+        "drug_type": "Protein",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_4",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "Early termination due to insufficient enrollment."
+          },
+          {
+            "stage": "PHASE_4",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "Inability to enroll due to the widespread use of both classes of drugs in patients with T2DM, including those on concomitant insulin therapy."
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "WITHDRAWN",
+            "categories": [],
+            "why_stopped": ""
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "WITHDRAWN",
+            "categories": [],
+            "why_stopped": ""
+          }
+        ]
+      },
+      {
+        "drug_name": "LIRAGLUTIDE",
+        "chembl_id": "CHEMBL4084119",
+        "drug_type": "Protein",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_4",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "Lack of patients with the criteria established in the protocol."
+          },
+          {
+            "stage": "PHASE_4",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "Terminated because of insufficient number of subjects included."
+          },
+          {
+            "stage": "PHASE_4",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Investigator decided not to move forward with study prior to study start date"
+          },
+          {
+            "stage": "PHASE_4",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "Exploratory protocol, convincing results, robust analysis"
+          }
+        ]
+      },
+      {
+        "drug_name": "SEMAGLUTIDE",
+        "chembl_id": "CHEMBL2108724",
+        "drug_type": "Protein",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_4",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "Poor enrollment"
+          },
+          {
+            "stage": "PHASE_4",
+            "status": "TERMINATED",
+            "categories": [
+              "Study_Staff_Moved"
+            ],
+            "why_stopped": "Principal Investigator no longer at study site."
+          },
+          {
+            "stage": "PHASE_4",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "lack of funding"
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Covid19"
+            ],
+            "why_stopped": "COVID19 impact on this trial was evaluated and a delay of at least 6-9 months was expected. In parallel, the development of a new type of pen injector, which was an important part "
+          }
+        ]
+      },
+      {
+        "drug_name": "TIRZEPATIDE",
+        "chembl_id": "CHEMBL4297839",
+        "drug_type": "Protein",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_4",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "The study was discontinued prematurely for administrative reasons"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Safety_Sideeffects"
+            ],
+            "why_stopped": "Dosing of both study drugs has been discontinued due to observation of liver transaminitis without clinically significant symptoms in some subjects receiving azelaprag. All partici"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Study terminated for strategic business reasons"
+          }
+        ]
+      },
+      {
+        "drug_name": "DULAGLUTIDE",
+        "chembl_id": "CHEMBL2108027",
+        "drug_type": "Protein",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Sponsor decision to cancel TRIAL, not related to safety concern."
+          }
+        ]
+      },
+      {
+        "drug_name": "EFPEGLENATIDE",
+        "chembl_id": "CHEMBL4650470",
+        "drug_type": "Protein",
+        "max_stage": "PHASE_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Sponsor decision to cancel TRIAL, not related to safety concern."
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Sponsor decision to cancel TRIAL, not related to safety concern"
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Sponsor decision to cancel TRIAL, not related to safety concern"
+          }
+        ]
+      },
+      {
+        "drug_name": "AVEXITIDE",
+        "chembl_id": "CHEMBL4297949",
+        "drug_type": "Protein",
+        "max_stage": "PHASE_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2",
+            "status": "WITHDRAWN",
+            "categories": [],
+            "why_stopped": ""
+          },
+          {
+            "stage": "PHASE_1_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Another_Study",
+              "Study_Design"
+            ],
+            "why_stopped": "Study stopped prematurely to test a new formulation of Exendin (9-39)"
+          },
+          {
+            "stage": "PHASE_1",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          }
+        ]
+      },
+      {
+        "drug_name": "TASPOGLUTIDE",
+        "chembl_id": "CHEMBL2107860",
+        "drug_type": "Protein",
+        "max_stage": "PHASE_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Safety_Sideeffects"
+            ],
+            "why_stopped": "high discontinuation rates mainly due to GI tolerability and implementation of risk mitigation plan to address hypersensitivity reactions"
+          }
+        ]
+      },
+      {
+        "drug_name": "RETATRUTIDE",
+        "chembl_id": "CHEMBL5095485",
+        "drug_type": "Protein",
+        "max_stage": "PHASE_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": []
+      },
+      {
+        "drug_name": "SURVODUTIDE",
+        "chembl_id": "CHEMBL5314776",
+        "drug_type": "Protein",
+        "max_stage": "PHASE_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": []
+      }
+    ],
+    "clinical_trials": [],
+    "source_sha256": "65e48cbf37ad72e0ef47f1485998f0a7cf13a48dfc32cde03293be9eb9524383"
+  },
+  "gnomad": {
+    "pli": 0.0031,
+    "loeuf": 0.628,
+    "missense_z": 1.6247,
+    "oe_lof": 0.4675,
+    "constraint_source": "gnomAD_v4",
+    "high_lof_intolerance": false,
+    "source_sha256": "37def1a5891f8b5a70111ed43291cd9b7b9c4e7f8a5b2904d902db29dab19ebe"
+  },
+  "expression": {
+    "rna_tissue_specificity": "Tissue enhanced",
+    "rna_tissue_distribution": "Detected in some",
+    "protein_classes": [
+      "FDA approved drug targets",
+      "G-protein coupled receptors",
+      "Predicted membrane proteins",
+      "Transporters"
+    ],
+    "subcellular_locations": [
+      "Nuclear bodies",
+      "Golgi apparatus",
+      "Plasma membrane",
+      "Centrosome"
+    ],
+    "vital_organ_tpm": {
+      "liver": 0.01,
+      "small_intestine": 0.12,
+      "kidney": 0.14,
+      "brain": 1.49,
+      "bone_marrow_blood": 0.06,
+      "heart": 2.05,
+      "lung": 0.47
+    },
+    "vital_organ_proteomics": {},
+    "vital_organ_red_flags": [],
+    "source_sha256": "8af7557caf72ceb26bb76276a3064e2fadf4e27582ac4cb4be302a69588006f2"
+  },
+  "mechanism": {
+    "function_summary": "G protein-coupled receptor for glucagon-like peptide 1 (GLP-1) (PubMed:19861722, PubMed:26308095, PubMed:27196125, PubMed:28514449, PubMed:7517895, PubMed:8216285, PubMed:8405712). Ligand binding triggers activation of a signaling cascade that leads to the activation of adenylyl cyclase and increased intracellular cAMP levels (PubMed:19861722, PubMed:26308095, PubMed:27196125, PubMed:28514449, PubMed:7517895, PubMed:8216285, PubMed:8405712). Plays a role in regulating insulin secretion in response to GLP-1 (By similarity)",
+    "reactome_pathways": [
+      {
+        "pathway_id": "R-HSA-420092",
+        "name": "Glucagon-type ligand receptors",
+        "top_level": "Signal Transduction"
+      },
+      {
+        "pathway_id": "R-HSA-418555",
+        "name": "G alpha (s) signalling events",
+        "top_level": "Signal Transduction"
+      },
+      {
+        "pathway_id": "R-HSA-381676",
+        "name": "Glucagon-like Peptide-1 (GLP1) regulates insulin secretion",
+        "top_level": "Metabolism"
+      }
+    ],
+    "string_interactors": [
+      {
+        "partner_symbol": "GCG",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "GNG2",
+        "score": 0.992
+      },
+      {
+        "partner_symbol": "GNB1",
+        "score": 0.99
+      },
+      {
+        "partner_symbol": "GIP",
+        "score": 0.985
+      },
+      {
+        "partner_symbol": "DPP4",
+        "score": 0.967
+      },
+      {
+        "partner_symbol": "GNAS",
+        "score": 0.962
+      }
+    ],
+    "source_sha256": "fc26af6ecd5dcf6cc41719619d2e65d3e017b634bc04180e1ecaac56b6b0ee61"
+  },
+  "literature": [
+    {
+      "pmid": "42964480",
+      "pmcid": "PMC13720596",
+      "doi": "10.3389/fendo.2026.1977433",
+      "title": "Beyond glycemic control: cardiovascular and kidney benefits of GLP-1 receptor agonists and the dual GIP/GLP-1 receptor agonist tirzepatide: a narrative review.",
+      "journal": "Frontiers in endocrinology",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Cardiovascular-kidney-metabolic (CKM) syndrome reflects the complex interplay among cardiovascular disease, chronic kidney disease, type 2 diabetes, and obesity. GLP-1 receptor agonists and tirzepatide have emerged as important therapeutic options within CKM syndrome, although the strength and maturity of evidence differ across individual agents and cardiovascular and kidney outcomes. This narrative review summarizes current evidence on the cardiovascular and kidney effects of GLP-1 receptor agonists and the dual GIP/GLP-1 receptor agonist tirzepatide. Large randomized controlled trials have established reductions in major adverse cardiovascular events with several GLP-1 receptor agonists, while dedicated evidence for clinically meaningful chronic kidney disease progression is currently strongest for semaglutide. Cardiovascular benefits of semaglutide have also been demonstrated in individuals with overweight or obesity without type 2 diabetes, supporting effects beyond glucose lowering. Tirzepatide provides substantial improvements in glycemic control and body weight, with expanding evidence supporting cardiovascular benefit, including particularly encouraging findings in obesity-related heart failure with preserved ejection fraction. In contrast, its kidney evidence remains less mature and is derived predominantly from secondary and post-hoc analyses rather than from a dedicated kidney outcome trial. Collectively, these findings support a phenotype-oriented and multimodal role for incretin-based therapies in CKM syndrome management while highlighting important differences in the maturity of outcome evidence.",
+      "abstract_sha256": "1648d67a7a29c10af19376c9918fc58e16d0ba1262514277663de068342886f6",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 161,
+          "text": "Cardiovascular-kidney-metabolic (CKM) syndrome reflects the complex interplay among cardiovascular disease, chronic kidney disease, type 2 diabetes, and obesity.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 162,
+          "end": 387,
+          "text": "GLP-1 receptor agonists and tirzepatide have emerged as important therapeutic options within CKM syndrome, although the strength and maturity of evidence differ across individual agents and cardiovascular and kidney outcomes.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 388,
+          "end": 558,
+          "text": "This narrative review summarizes current evidence on the cardiovascular and kidney effects of GLP-1 receptor agonists and the dual GIP/GLP-1 receptor agonist tirzepatide.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 559,
+          "end": 824,
+          "text": "Large randomized controlled trials have established reductions in major adverse cardiovascular events with several GLP-1 receptor agonists, while dedicated evidence for clinically meaningful chronic kidney disease progression is currently strongest for semaglutide.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 825,
+          "end": 1002,
+          "text": "Cardiovascular benefits of semaglutide have also been demonstrated in individuals with overweight or obesity without type 2 diabetes, supporting effects beyond glucose lowering.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 1003,
+          "end": 1255,
+          "text": "Tirzepatide provides substantial improvements in glycemic control and body weight, with expanding evidence supporting cardiovascular benefit, including particularly encouraging findings in obesity-related heart failure with preserved ejection fraction.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1256,
+          "end": 1425,
+          "text": "In contrast, its kidney evidence remains less mature and is derived predominantly from secondary and post-hoc analyses rather than from a dedicated kidney outcome trial.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1426,
+          "end": 1637,
+          "text": "Collectively, these findings support a phenotype-oriented and multimodal role for incretin-based therapies in CKM syndrome management while highlighting important differences in the maturity of outcome evidence.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "31643889",
+      "pmcid": null,
+      "doi": null,
+      "title": "Semaglutide",
+      "journal": "PubMed",
+      "pub_year": 2012,
+      "is_open_access": true,
+      "abstract_text": "Semaglutide is a recombinant DNA-produced polypeptide analogue of human glucagon-like peptide-1 (GLP-1) which is used in the therapy of type 2 diabetes and as a weight loss agent as well as in the prevention of the long-term complications of diabetes and obesity such obstructive sleep apnea, nonalcoholic steatohepatitis with fibrosis, and major cardiovascular and renal adverse outcomes and events. Semaglutide is associated with a low rate of mild serum aminotransferase elevations during therapy and has been linked to rare instances of clinically apparent liver injury that can be severe and even fatal.",
+      "abstract_sha256": "6e297db36298ce572db99c99c5114d0c1f3f200f4410bdc1603daf1196468eec",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 400,
+          "text": "Semaglutide is a recombinant DNA-produced polypeptide analogue of human glucagon-like peptide-1 (GLP-1) which is used in the therapy of type 2 diabetes and as a weight loss agent as well as in the prevention of the long-term complications of diabetes and obesity such obstructive sleep apnea, nonalcoholic steatohepatitis with fibrosis, and major cardiovascular and renal adverse outcomes and events.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 401,
+          "end": 608,
+          "text": "Semaglutide is associated with a low rate of mild serum aminotransferase elevations during therapy and has been linked to rare instances of clinically apparent liver injury that can be severe and even fatal.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42819943",
+      "pmcid": "PMC13625624",
+      "doi": "10.3389/fcvm.2026.1926629",
+      "title": "Cardiovascular protection beyond glucose lowering: GLP-1 receptor agonists and dual GIP/GLP-1 receptor agonism in contemporary cardiology.",
+      "journal": "Frontiers in cardiovascular medicine",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Glucagon-like peptide-1 receptor agonists (GLP-1RAs) and the dual glucose-dependent insulinotropic polypeptide (GIP)/GLP-1 receptor agonist tirzepatide have expanded from glucose-lowering therapy into cardiovascular medicine. In type 2 diabetes, several long-acting GLP-1RAs reduce major adverse cardiovascular events (MACE). SELECT extended this benefit to adults with established cardiovascular disease and overweight or obesity without diabetes, while SOUL demonstrated MACE reduction with oral semaglutide. SURPASS-CVOT established cardiovascular noninferiority of tirzepatide to dulaglutide but did not demonstrate superiority. Obesity-related heart failure with preserved ejection fraction (HFpEF) has emerged as a particularly responsive phenotype: semaglutide improves symptoms and physical function, whereas tirzepatide also reduces worsening heart failure events. FLOW further supports kidney and cardiovascular protection with semaglutide in type 2 diabetes and chronic kidney disease. Randomised human studies support effects on adiposity, haemodynamic burden, inflammation and cardiorenal outcomes, whereas endothelial, coronary microvascular and direct myocardial mechanisms remain less clinically validated. This Review integrates the current evidence, distinguishes randomised outcomes from observational and mechanistic signals, and provides a practical phenotype-directed treatment algorithm incorporating atherosclerotic cardiovascular disease, obesity, type 2 diabetes, chronic kidney disease, HFpEF, sodium-glucose cotransporter 2 inhibitor use and patient-specific treatment constraints. Current practice should be guided by indication-specific outcome evidence rather than weight-loss magnitude or indirect cross-trial comparisons.",
+      "abstract_sha256": "ef7c66ca2a4762a812063537e49292484423d0a44e1f2ad0e1ff9983787578e9",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 225,
+          "text": "Glucagon-like peptide-1 receptor agonists (GLP-1RAs) and the dual glucose-dependent insulinotropic polypeptide (GIP)/GLP-1 receptor agonist tirzepatide have expanded from glucose-lowering therapy into cardiovascular medicine.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 226,
+          "end": 325,
+          "text": "In type 2 diabetes, several long-acting GLP-1RAs reduce major adverse cardiovascular events (MACE).",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 326,
+          "end": 510,
+          "text": "SELECT extended this benefit to adults with established cardiovascular disease and overweight or obesity without diabetes, while SOUL demonstrated MACE reduction with oral semaglutide.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 511,
+          "end": 632,
+          "text": "SURPASS-CVOT established cardiovascular noninferiority of tirzepatide to dulaglutide but did not demonstrate superiority.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 633,
+          "end": 873,
+          "text": "Obesity-related heart failure with preserved ejection fraction (HFpEF) has emerged as a particularly responsive phenotype: semaglutide improves symptoms and physical function, whereas tirzepatide also reduces worsening heart failure events.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 874,
+          "end": 996,
+          "text": "FLOW further supports kidney and cardiovascular protection with semaglutide in type 2 diabetes and chronic kidney disease.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 997,
+          "end": 1222,
+          "text": "Randomised human studies support effects on adiposity, haemodynamic burden, inflammation and cardiorenal outcomes, whereas endothelial, coronary microvascular and direct myocardial mechanisms remain less clinically validated.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1223,
+          "end": 1609,
+          "text": "This Review integrates the current evidence, distinguishes randomised outcomes from observational and mechanistic signals, and provides a practical phenotype-directed treatment algorithm incorporating atherosclerotic cardiovascular disease, obesity, type 2 diabetes, chronic kidney disease, HFpEF, sodium-glucose cotransporter 2 inhibitor use and patient-specific treatment constraints.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1610,
+          "end": 1754,
+          "text": "Current practice should be guided by indication-specific outcome evidence rather than weight-loss magnitude or indirect cross-trial comparisons.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "43069990",
+      "pmcid": "PMC13789501",
+      "doi": "10.3389/fgene.2026.1954956",
+      "title": "Genetically-proxied GLP1R agonism and cardiometabolic outcomes in East Asian Biobank populations.",
+      "journal": "Frontiers in genetics",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Introduction Glucagon-like peptide-1 receptor (GLP1R) agonists consistently improve glycaemic control and induce clinically meaningful weight loss, with established cardioprotective effects despite increasing resting heart rate. Mendelian randomization (MR) offers a genetic approach to assess potential causal effects of GLP1R agonism on metabolic and cardiovascular outcomes. However, previous MR studies were conducted in European populations and have relied on genetic instruments weighted by type 2 diabetes risk which may not capture all the effects of targeting GLP1R. Methods Here, we sought to develop genetic instruments for GLP1R agonism using the largest available genome-wide association studies in East Asians for type 2 diabetes, BMI, and resting heart rate. We selected genome-wide significant ( p -8 ), independent ( r 2 GLP1R locus and examined overall and sex-stratified associations with glycaemic traits, adiposity measures, resting heart rate, and cardiovascular outcomes using individual-level data in up to 242,000 individuals from the China Kadoorie Biobank (CKB) and BioBank Japan (BBJ). Results A single variant, rs742762, was genome-wide significant for type 2 diabetes in East Asians. This instrument (rs742762-C) was associated with lower risk of type 2 diabetes, as well as with lower glucose levels, but had no association with BMI, waist circumference or other adiposity measures. Nor were there associations with resting heart rate, or cardiovascular outcomes (after correction for multiple testing). Conclusion These findings underscore the limitations of diabetes-based genetic instruments for GLP1R agonism in East Asian populations and highlight the need for alternative strategies to capture its wider biological effects, particularly related to adiposity traits. Developing more robust instruments will be essential for advancing genetic studies of GLP1R-targeted therapies in diverse populations.",
+      "abstract_sha256": "73698ae60413e065ad8e2882dc847fe3b357eec372f1e59023ca709f6cbc6ee1",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 228,
+          "text": "Introduction Glucagon-like peptide-1 receptor (GLP1R) agonists consistently improve glycaemic control and induce clinically meaningful weight loss, with established cardioprotective effects despite increasing resting heart rate.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 229,
+          "end": 377,
+          "text": "Mendelian randomization (MR) offers a genetic approach to assess potential causal effects of GLP1R agonism on metabolic and cardiovascular outcomes.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 378,
+          "end": 575,
+          "text": "However, previous MR studies were conducted in European populations and have relied on genetic instruments weighted by type 2 diabetes risk which may not capture all the effects of targeting GLP1R.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 576,
+          "end": 773,
+          "text": "Methods Here, we sought to develop genetic instruments for GLP1R agonism using the largest available genome-wide association studies in East Asians for type 2 diabetes, BMI, and resting heart rate.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 774,
+          "end": 1113,
+          "text": "We selected genome-wide significant ( p -8 ), independent ( r 2 GLP1R locus and examined overall and sex-stratified associations with glycaemic traits, adiposity measures, resting heart rate, and cardiovascular outcomes using individual-level data in up to 242,000 individuals from the China Kadoorie Biobank (CKB) and BioBank Japan (BBJ).",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 1114,
+          "end": 1213,
+          "text": "Results A single variant, rs742762, was genome-wide significant for type 2 diabetes in East Asians.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1214,
+          "end": 1413,
+          "text": "This instrument (rs742762-C) was associated with lower risk of type 2 diabetes, as well as with lower glucose levels, but had no association with BMI, waist circumference or other adiposity measures.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1414,
+          "end": 1534,
+          "text": "Nor were there associations with resting heart rate, or cardiovascular outcomes (after correction for multiple testing).",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1535,
+          "end": 1802,
+          "text": "Conclusion These findings underscore the limitations of diabetes-based genetic instruments for GLP1R agonism in East Asian populations and highlight the need for alternative strategies to capture its wider biological effects, particularly related to adiposity traits.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1803,
+          "end": 1937,
+          "text": "Developing more robust instruments will be essential for advancing genetic studies of GLP1R-targeted therapies in diverse populations.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "41825483",
+      "pmcid": "PMC13043000",
+      "doi": "10.1093/eschf/xvag077",
+      "title": "Genetic evidence for GLP1R agonists in non-ischaemic heart failure.",
+      "journal": "ESC heart failure",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Background Glucagon-like peptide-1 receptor (GLP1R) agonists reduce cardiovascular events in patients with obesity and diabetes, and recent trials demonstrate symptomatic and functional benefits in heart failure with preserved ejection fraction (HFpEF). Whether these benefits reflect glycaemic control, weight reduction, or additional mechanisms remains uncertain. Methods We performed drug-target Mendelian randomization (MR) using genetic variants in the GLP1R-locus to proxy GLP1R activation. MR estimates for GLP1R agonism were scaled to per 0.1 log-odds lower liability to type 2 diabetes (T2DM) and compared with general type 2 diabetes (T2DM) or body mass index (BMI) lowering effects. Summary statistics were obtained from the largest available GWAS of HF, non-ischaemic HF (ni-HF), ni-HFpEF, ni-HFrEF, and atrial fibrillation (AF). Primary inverse-variance weighted analysis was adjusted for multiple testing and validated via weighted median and MR-Egger sensitivity analyses. Results Genetically proxied GLP1R activation was associated with lower risk of overall HF [OR 0.96 (95% CI 0.95-0.98), P & .0002], ni-HF [0.94 (0.91-0.96), P & .0001], and ni-HFpEF [0.82 (0.74-0.90), P & .0001] per 0.1 log-odds lower T2DM liability. The GLP1R-proxied effects were greater than those expected from glycaemic lowering alone and were of comparable magnitude to those from BMI reduction. Associations for ni-HFrEF were directionally adverse but not significant. AF showed a nominal, exploratory association consistent with BMI lowering and driven by a single cis-BMI variant. Conclusions This study provides genetic support for a protective association between GLP1R activation and HF, particularly ni-HFpEF, with effects beyond glycaemia. The magnitude and subtype specificity are consistent with contemporary trial evidence and support further evaluation of GLP1R agonism in cardio-metabolic HFpEF.",
+      "abstract_sha256": "7ed54f82477b87dbd57401b828954db49d4e4540be8d2f0cd2ccba91febf6b2e",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 253,
+          "text": "Background Glucagon-like peptide-1 receptor (GLP1R) agonists reduce cardiovascular events in patients with obesity and diabetes, and recent trials demonstrate symptomatic and functional benefits in heart failure with preserved ejection fraction (HFpEF).",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 254,
+          "end": 365,
+          "text": "Whether these benefits reflect glycaemic control, weight reduction, or additional mechanisms remains uncertain.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 366,
+          "end": 496,
+          "text": "Methods We performed drug-target Mendelian randomization (MR) using genetic variants in the GLP1R-locus to proxy GLP1R activation.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 497,
+          "end": 693,
+          "text": "MR estimates for GLP1R agonism were scaled to per 0.1 log-odds lower liability to type 2 diabetes (T2DM) and compared with general type 2 diabetes (T2DM) or body mass index (BMI) lowering effects.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 694,
+          "end": 841,
+          "text": "Summary statistics were obtained from the largest available GWAS of HF, non-ischaemic HF (ni-HF), ni-HFpEF, ni-HFrEF, and atrial fibrillation (AF).",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 842,
+          "end": 987,
+          "text": "Primary inverse-variance weighted analysis was adjusted for multiple testing and validated via weighted median and MR-Egger sensitivity analyses.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 988,
+          "end": 1237,
+          "text": "Results Genetically proxied GLP1R activation was associated with lower risk of overall HF [OR 0.96 (95% CI 0.95-0.98), P & .0002], ni-HF [0.94 (0.91-0.96), P & .0001], and ni-HFpEF [0.82 (0.74-0.90), P & .0001] per 0.1 log-odds lower T2DM liability.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1238,
+          "end": 1388,
+          "text": "The GLP1R-proxied effects were greater than those expected from glycaemic lowering alone and were of comparable magnitude to those from BMI reduction.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1389,
+          "end": 1462,
+          "text": "Associations for ni-HFrEF were directionally adverse but not significant.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1463,
+          "end": 1576,
+          "text": "AF showed a nominal, exploratory association consistent with BMI lowering and driven by a single cis-BMI variant.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1577,
+          "end": 1740,
+          "text": "Conclusions This study provides genetic support for a protective association between GLP1R activation and HF, particularly ni-HFpEF, with effects beyond glycaemia.",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1741,
+          "end": 1901,
+          "text": "The magnitude and subtype specificity are consistent with contemporary trial evidence and support further evaluation of GLP1R agonism in cardio-metabolic HFpEF.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42440238",
+      "pmcid": "PMC13627211",
+      "doi": "10.1007/s40618-026-02976-3",
+      "title": "Comparative effectiveness of subcutaneous GLP-1 receptor agonists versus SGLT2 inhibitors on metabolic and hepatic outcomes in T2DM with MASLD: a propensity score-matched study.",
+      "journal": "Journal of endocrinological investigation",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Aims Metabolic dysfunction-associated steatotic liver disease (MASLD) frequently coexists with type 2 diabetes mellitus (T2DM), complicating its management. In this population, we aimed to compare the effectiveness of subcutaneous GLP-1 receptor agonists (scGLP-1RA) to SGLT2 inhibitors (SGLT2i) on metabolic and hepatic parameters, while investigating the influence of GLP1R and PNPLA3 genetic variants on treatment response. Methods This retrospective study included patients with T2DM starting scGLP-1RA or SGLT2i, balanced through Propensity Score Matching (PSM) to account for baseline clinical differences. Clinical and biochemical data were compared at baseline and after one year of treatment. Genotyping was performed for PNPLA3 (rs738409) and GLP1R (rs761387, rs6923761) polymorphisms. Multivariable linear regression was used to identify independent predictors of HbA1c, BMI, and transaminase reduction. Results Both drug classes significantly improved glycemic control and BMI. However, scGLP-1RA demonstrated superior efficacy in HbA1c and BMI reduction compared to SGLT2i (β = -0.349, p = 0.001; β = -0.711, p = 0.045). In MASLD subgroups (baseline ALT > 35 U/L or hepatic steatosis), only scGLP-1RA led to a significant reduction in ALT levels (p = 0.02). Multivariable analysis identified the GLP1R rs761387 G allele as an independent predictor of a blunted glycemic response (β = -0.277, p = 0.018). Conclusions In a real-world setting, scGLP-1RA showed higher potency than SGLT2i on metabolic and hepatic parameters. These findings support the preferential use of scGLP-1RA in patients with T2DM and MASLD and are consistent with current international recommendations. The association between GLP1R rs761387 variant and HbA1c reduction sheds light on the impact of this variant on treatment response. Further studies are needed to validate this genetic predictor in broader populations.",
+      "abstract_sha256": "257566cf831fc9099a8aa02e5661dfaf8658fd342f37c7d569d5e4e7802997a0",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 156,
+          "text": "Aims Metabolic dysfunction-associated steatotic liver disease (MASLD) frequently coexists with type 2 diabetes mellitus (T2DM), complicating its management.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 157,
+          "end": 426,
+          "text": "In this population, we aimed to compare the effectiveness of subcutaneous GLP-1 receptor agonists (scGLP-1RA) to SGLT2 inhibitors (SGLT2i) on metabolic and hepatic parameters, while investigating the influence of GLP1R and PNPLA3 genetic variants on treatment response.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 427,
+          "end": 612,
+          "text": "Methods This retrospective study included patients with T2DM starting scGLP-1RA or SGLT2i, balanced through Propensity Score Matching (PSM) to account for baseline clinical differences.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 613,
+          "end": 701,
+          "text": "Clinical and biochemical data were compared at baseline and after one year of treatment.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 702,
+          "end": 795,
+          "text": "Genotyping was performed for PNPLA3 (rs738409) and GLP1R (rs761387, rs6923761) polymorphisms.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 796,
+          "end": 914,
+          "text": "Multivariable linear regression was used to identify independent predictors of HbA1c, BMI, and transaminase reduction.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 915,
+          "end": 989,
+          "text": "Results Both drug classes significantly improved glycemic control and BMI.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 990,
+          "end": 1133,
+          "text": "However, scGLP-1RA demonstrated superior efficacy in HbA1c and BMI reduction compared to SGLT2i (β = -0.349, p = 0.001; β = -0.711, p = 0.045).",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1134,
+          "end": 1270,
+          "text": "In MASLD subgroups (baseline ALT > 35 U/L or hepatic steatosis), only scGLP-1RA led to a significant reduction in ALT levels (p = 0.02).",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1271,
+          "end": 1416,
+          "text": "Multivariable analysis identified the GLP1R rs761387 G allele as an independent predictor of a blunted glycemic response (β = -0.277, p = 0.018).",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1417,
+          "end": 1534,
+          "text": "Conclusions In a real-world setting, scGLP-1RA showed higher potency than SGLT2i on metabolic and hepatic parameters.",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1535,
+          "end": 1686,
+          "text": "These findings support the preferential use of scGLP-1RA in patients with T2DM and MASLD and are consistent with current international recommendations.",
+          "hazard_codes": []
+        },
+        {
+          "index": 13,
+          "start": 1687,
+          "end": 1818,
+          "text": "The association between GLP1R rs761387 variant and HbA1c reduction sheds light on the impact of this variant on treatment response.",
+          "hazard_codes": []
+        },
+        {
+          "index": 14,
+          "start": 1819,
+          "end": 1904,
+          "text": "Further studies are needed to validate this genetic predictor in broader populations.",
+          "hazard_codes": []
+        }
+      ]
+    }
+  ],
+  "pack_sha256": "b84c1f2ddb782842e9fed23f52e838baf4b85e2524b759b59a3968be9424be4e"
+}

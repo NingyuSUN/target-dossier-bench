@@ -1,0 +1,764 @@
+{
+  "symbol": "DGAT1",
+  "approved_name": "diacylglycerol O-acyltransferase 1",
+  "ensembl_id": "ENSG00000185000",
+  "uniprot_id": "O75907",
+  "therapeutic_area": "Cardiometabolic",
+  "primary_disease_id": "MONDO_0011122",
+  "primary_disease_name": "obesity disorder",
+  "clinical_context": "Evaluate systemic oral DGAT1 inhibition for obesity, type 2 diabetes, and severe hypertriglyceridemia.",
+  "opentargets": {
+    "overall_association_score": 0.0562,
+    "genetic_association_score": 0.0,
+    "datatype_scores": {
+      "literature": 0.3864,
+      "clinical": 0.0608
+    },
+    "top_associated_diseases": [
+      {
+        "disease_id": "MONDO_0014375",
+        "disease_name": "congenital diarrhea 7 with exudative enteropathy",
+        "score": 0.7355
+      },
+      {
+        "disease_id": "MONDO_0001673",
+        "disease_name": "diarrheal disease",
+        "score": 0.5768
+      },
+      {
+        "disease_id": "MONDO_0003847",
+        "disease_name": "hereditary disease",
+        "score": 0.4147
+      },
+      {
+        "disease_id": "MONDO_0018637",
+        "disease_name": "familial chylomicronemia syndrome",
+        "score": 0.3505
+      },
+      {
+        "disease_id": "MONDO_0005347",
+        "disease_name": "hypertriglyceridemia",
+        "score": 0.2865
+      }
+    ],
+    "tractability": {
+      "small_molecule": true,
+      "antibody": true,
+      "protac": true,
+      "other_modalities": false,
+      "active_labels": [
+        "SM:Advanced Clinical",
+        "SM:Structure with Ligand",
+        "SM:High-Quality Ligand",
+        "SM:Druggable Family",
+        "AB:GO CC high conf",
+        "AB:UniProt SigP or TMHMM",
+        "PR:Half-life Data",
+        "PR:Small Molecule Binder"
+      ]
+    },
+    "safety_liabilities": [],
+    "drug_warnings": [],
+    "has_safety_signal": true,
+    "known_drugs_count": 2,
+    "max_clinical_phase": 3,
+    "raw_opentargets_max_phase": 3,
+    "clinical_candidates": [
+      {
+        "drug_name": "PRADIGASTAT",
+        "chembl_id": "CHEMBL2364624",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "Interim analysis suggested that size of benefit anticipated from continued participation of patients in Part B no longer supported trial extension beyond Part A"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "Terminated early due to futility"
+          }
+        ]
+      },
+      {
+        "drug_name": "AZD-7687",
+        "chembl_id": "CHEMBL4297354",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_1",
+        "phase_num": 1,
+        "is_nonselective_off_target": false,
+        "stopped_trials": []
+      }
+    ],
+    "clinical_trials": [],
+    "source_sha256": "bdfaebb5b93b35d55618744f8e8640bd5319a0113323ec4a1f092a7319309ec3"
+  },
+  "gnomad": {
+    "pli": 0.0,
+    "loeuf": 1.0246,
+    "missense_z": 1.2855,
+    "oe_lof": 0.8264,
+    "constraint_source": "gnomAD_v4",
+    "high_lof_intolerance": false,
+    "source_sha256": "7746a730f969e7bff0b53f613036b683bcd1b3c467134b75953e168f761f2cbc"
+  },
+  "expression": {
+    "rna_tissue_specificity": "Low tissue specificity",
+    "rna_tissue_distribution": "Detected in many",
+    "protein_classes": [
+      "Disease related genes",
+      "Enzymes",
+      "Human disease related genes",
+      "Metabolic proteins",
+      "Potential drug targets",
+      "Predicted membrane proteins",
+      "Transporters"
+    ],
+    "subcellular_locations": [
+      "Nucleoli",
+      "Nucleoli rim",
+      "Endoplasmic reticulum"
+    ],
+    "vital_organ_tpm": {
+      "liver": 32.01,
+      "small_intestine": 126.58,
+      "kidney": 39.76,
+      "brain": 65.97,
+      "bone_marrow_blood": 52.14,
+      "heart": 22.87,
+      "lung": 42.64
+    },
+    "vital_organ_proteomics": {
+      "heart": 4353.82,
+      "brain": 17085.68,
+      "lung": 9992.89,
+      "bone_marrow_blood": 10901.29,
+      "liver": 10613.4,
+      "kidney": 2305.76
+    },
+    "vital_organ_red_flags": [
+      "high_brain_rna_tpm:65.97",
+      "high_liver_rna_tpm:32.01",
+      "high_bone_marrow_blood_rna_tpm:52.14",
+      "high_small_intestine_rna_tpm:126.58",
+      "high_lung_rna_tpm:42.64",
+      "high_kidney_rna_tpm:39.76",
+      "ubiquitous_housekeeping_expression"
+    ],
+    "source_sha256": "b4b37ab321e113c6400415445dc11728e8a2d3dd49712161f329cd33c4d7b8f6"
+  },
+  "mechanism": {
+    "function_summary": "Catalyzes the terminal and only committed step in triacylglycerol synthesis by using diacylglycerol and fatty acyl CoA as substrates (PubMed:16214399, PubMed:18768481, PubMed:28420705, PubMed:32433610, PubMed:32433611, PubMed:9756920). Highly expressed in epithelial cells of the small intestine and its activity is essential for the absorption of dietary fats (PubMed:18768481). In liver, plays a role in esterifying exogenous fatty acids to glycerol, and is required to synthesize fat for storage (PubMed:16214399). Also present in female mammary glands, where it produces fat in the milk (By similarity). May be involved in VLDL (very low density ",
+    "reactome_pathways": [
+      {
+        "pathway_id": "R-HSA-6798695",
+        "name": "Neutrophil degranulation",
+        "top_level": "Immune System"
+      },
+      {
+        "pathway_id": "R-HSA-75109",
+        "name": "Triglyceride biosynthesis",
+        "top_level": "Metabolism"
+      },
+      {
+        "pathway_id": "R-HSA-1482883",
+        "name": "Acyl chain remodeling of DAG and TAG",
+        "top_level": "Metabolism"
+      }
+    ],
+    "string_interactors": [
+      {
+        "partner_symbol": "DGAT2",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "MOGAT1",
+        "score": 0.995
+      },
+      {
+        "partner_symbol": "MOGAT2",
+        "score": 0.993
+      },
+      {
+        "partner_symbol": "MOGAT3",
+        "score": 0.989
+      },
+      {
+        "partner_symbol": "PLPP2",
+        "score": 0.969
+      },
+      {
+        "partner_symbol": "LRAT",
+        "score": 0.963
+      }
+    ],
+    "source_sha256": "60532783e3fd6e124905ec08bb97329dfbe309e426dfa1442633e454aaab3594"
+  },
+  "literature": [
+    {
+      "pmid": "32786057",
+      "pmcid": "PMC7422801",
+      "doi": "10.14814/phy2.14542",
+      "title": "Diacylglycerol acyltransferase 1/2 inhibition induces dysregulation of fatty acid metabolism and leads to intestinal barrier failure and diarrhea in mice.",
+      "journal": "Physiological reports",
+      "pub_year": 2020,
+      "is_open_access": true,
+      "abstract_text": "The intestinal metabolism and transport of triacylglycerol (TAG) play a critical role in dietary TAG absorption, and defects in the process are associated with congenital diarrhea. The final reaction in TAG synthesis is catalyzed by diacylglycerol acyltransferase (DGAT1 and DGAT2), which uses activated fatty acids (FA) as substrates. Loss-of-function mutations in DGAT1 cause watery diarrhea in humans, but mechanisms underlying the relationship between altered DGAT activity and diarrhea remain largely unclear. Here, the effects of DGAT1 and DGAT2 inhibition, alone or in combination, on dietary TAG absorption and diarrhea in mice were investigated by using a selective DGAT1 inhibitor (PF-04620110) and DGAT2 inhibitor (PF-06424439). Simultaneous administration of a single dosing of these inhibitors drastically decreased intestinal TAG secretion into the blood circulatory system and TAG accumulation in the duodenum at 60 min after lipid gavage. Under 60% high-fat diet (HFD) feeding, their repeated simultaneous administration for 2 days induced severe watery diarrhea and occasionally led to death. The diarrhea was accompanied by enhanced fecal FA excretion, intestinal injury and barrier failure. DGAT1 or DGAT2 inhibition alone did not induce the phenotypic changes observed in DGAT1/2 inhibitor-treated mice. The results demonstrate that DGAT1/2 inhibition alters TAG absorption and results in watery diarrhea in mice. DGAT1/2 inhibition-induced diarrhea may be caused by intestinal barrier dysfunction due to dysregulation of the cytotoxic FA metabolism. These findings suggest that DGAT-mediated intestinal TAG synthesis is a vital step for maintaining intestinal barrier integrity under HFD feeding.",
+      "abstract_sha256": "4e035482f96c9c6ac884e95e23893f45445bdf85bb94449332e500d3d401fca3",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 180,
+          "text": "The intestinal metabolism and transport of triacylglycerol (TAG) play a critical role in dietary TAG absorption, and defects in the process are associated with congenital diarrhea.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 181,
+          "end": 335,
+          "text": "The final reaction in TAG synthesis is catalyzed by diacylglycerol acyltransferase (DGAT1 and DGAT2), which uses activated fatty acids (FA) as substrates.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 336,
+          "end": 514,
+          "text": "Loss-of-function mutations in DGAT1 cause watery diarrhea in humans, but mechanisms underlying the relationship between altered DGAT activity and diarrhea remain largely unclear.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 515,
+          "end": 739,
+          "text": "Here, the effects of DGAT1 and DGAT2 inhibition, alone or in combination, on dietary TAG absorption and diarrhea in mice were investigated by using a selective DGAT1 inhibitor (PF-04620110) and DGAT2 inhibitor (PF-06424439).",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 740,
+          "end": 954,
+          "text": "Simultaneous administration of a single dosing of these inhibitors drastically decreased intestinal TAG secretion into the blood circulatory system and TAG accumulation in the duodenum at 60 min after lipid gavage.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 955,
+          "end": 1109,
+          "text": "Under 60% high-fat diet (HFD) feeding, their repeated simultaneous administration for 2 days induced severe watery diarrhea and occasionally led to death.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1110,
+          "end": 1209,
+          "text": "The diarrhea was accompanied by enhanced fecal FA excretion, intestinal injury and barrier failure.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1210,
+          "end": 1323,
+          "text": "DGAT1 or DGAT2 inhibition alone did not induce the phenotypic changes observed in DGAT1/2 inhibitor-treated mice.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1324,
+          "end": 1433,
+          "text": "The results demonstrate that DGAT1/2 inhibition alters TAG absorption and results in watery diarrhea in mice.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1434,
+          "end": 1570,
+          "text": "DGAT1/2 inhibition-induced diarrhea may be caused by intestinal barrier dysfunction due to dysregulation of the cytotoxic FA metabolism.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1571,
+          "end": 1717,
+          "text": "These findings suggest that DGAT-mediated intestinal TAG synthesis is a vital step for maintaining intestinal barrier integrity under HFD feeding.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42205726",
+      "pmcid": "PMC13201459",
+      "doi": "10.3389/fped.2026.1829390",
+      "title": "Case Report: DGAT1 deficiency in three infants including a novel missense variant: structural insights and comparison with reported cases.",
+      "journal": "Frontiers in pediatrics",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Introduction DGAT1 deficiency is a rare cause of congenital diarrhea and protein-losing enteropathy, with only 39 reported cases and limited characterization of missense variants. This study integrates molecular interpretation with clinical data to refine genotype-phenotype correlations. Case description Three Palestinian infants with DGAT1 deficiency were analyzed, and a structured literature search was conducted. The diagnosis was established by whole-exome sequencing, with confirmatory Sanger sequencing. A novel variant underwent segregation testing, conservation assessment, and three-dimensional protein modeling using cryo-electron microscopy structures. All patients presented with congenital diarrhea, hypoalbuminemia, and severe growth faltering. Two known loss-of-function variants (c.1183C>T; p.Arg395Ter and c.895-1G>A) and one novel homozygous missense variant (c.820C>T; p.Arg274Trp) were identified. Structural modeling localized the residue to the substrate tunnel, where substitution of arginine with tryptophan is predicted to disrupt acyl-CoA entry into the catalytic chamber. Literature comparison suggests a partial residual function consistent with later presentation. All patients improved with low-fat, amino acid-based nutrition. Conclusion These findings expand the DGAT1 mutational spectrum and support the potential value of structure-informed analysis in the interpretation of rare missense variants, while highlighting the importance of early recognition and targeted nutritional therapy.",
+      "abstract_sha256": "e8fddb792dbb11612090d13042e9aa31a8334dda13528f52d928deae39c874d0",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 179,
+          "text": "Introduction DGAT1 deficiency is a rare cause of congenital diarrhea and protein-losing enteropathy, with only 39 reported cases and limited characterization of missense variants.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 180,
+          "end": 288,
+          "text": "This study integrates molecular interpretation with clinical data to refine genotype-phenotype correlations.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 289,
+          "end": 418,
+          "text": "Case description Three Palestinian infants with DGAT1 deficiency were analyzed, and a structured literature search was conducted.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 419,
+          "end": 512,
+          "text": "The diagnosis was established by whole-exome sequencing, with confirmatory Sanger sequencing.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 513,
+          "end": 666,
+          "text": "A novel variant underwent segregation testing, conservation assessment, and three-dimensional protein modeling using cryo-electron microscopy structures.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 667,
+          "end": 761,
+          "text": "All patients presented with congenital diarrhea, hypoalbuminemia, and severe growth faltering.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 762,
+          "end": 920,
+          "text": "Two known loss-of-function variants (c.1183C>T; p.Arg395Ter and c.895-1G>A) and one novel homozygous missense variant (c.820C>T; p.Arg274Trp) were identified.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 921,
+          "end": 1101,
+          "text": "Structural modeling localized the residue to the substrate tunnel, where substitution of arginine with tryptophan is predicted to disrupt acyl-CoA entry into the catalytic chamber.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1102,
+          "end": 1196,
+          "text": "Literature comparison suggests a partial residual function consistent with later presentation.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1197,
+          "end": 1260,
+          "text": "All patients improved with low-fat, amino acid-based nutrition.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1261,
+          "end": 1524,
+          "text": "Conclusion These findings expand the DGAT1 mutational spectrum and support the potential value of structure-informed analysis in the interpretation of rare missense variants, while highlighting the importance of early recognition and targeted nutritional therapy.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42910381",
+      "pmcid": "PMC13686755",
+      "doi": "10.1093/gastro/goag087",
+      "title": "Phenotypic and genotypic characterization of DGAT1 deficiency in pediatric patients with congenital diarrhea and enteropathy.",
+      "journal": "Gastroenterology report",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Background Diacylglycerol O-acyltransferase 1 (DGAT1) deficiency is a rare autosomal recessive disorder that disrupts intestinal triglyceride metabolism, leading to congenital diarrhea and enteropathy. This study aimed to characterize the phenotypic and genotypic spectrum of DGAT1 deficiency, evaluate the genotype-phenotype correlations, and assess outcomes following nutritional interventions. Methods We retrospectively analyzed 12 pediatric patients with DGAT1 deficiency diagnosed between 2016 and 2025. Clinical data, genetic profiles, management, and outcomes were collected. Whole-exome sequencing with Sanger validation was performed, and pathogenicity was classified according to the American College of Medical Genetics and Genomics criteria. A systematic review identified 58 previously reported patients. Kaplan-Meier survival analysis evaluated survival, and Fisher's exact test assessed associations between specific genetic variants and treatment responses. Results Among 70 patients, 84.3% presented in the neonatal period. The most frequent symptoms were diarrhea (90.0%), vomiting (81.4%), and failure to thrive (84.3%), with hypoalbuminemia observed in 87.1%. Splice-site variants were most prevalent (37.2%) with distinct ethnic distributions. Homozygous variants, especially missense mutations, were associated with more severe manifestations and poorer survival compared with compound heterozygous or splice-site variants ( P = 0.0203). All nine deaths occurred in patients under 2 years of age. A fat-restricted diet significantly improved survival, while recurrent infections were linked to poor outcomes ( P P = 0.0497). Conclusions DGAT1 deficiency typically presents with early-onset refractory diarrhea and nutritional complications. Early genetic testing and prompt initiation of a fat-restricted diet within the first 2 years of life markedly improve survival and long-term outcomes.",
+      "abstract_sha256": "f45a3fd34103308d595261fb12e787dc8de7dc95757e002428f0b486806fb71a",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 201,
+          "text": "Background Diacylglycerol O-acyltransferase 1 (DGAT1) deficiency is a rare autosomal recessive disorder that disrupts intestinal triglyceride metabolism, leading to congenital diarrhea and enteropathy.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 202,
+          "end": 396,
+          "text": "This study aimed to characterize the phenotypic and genotypic spectrum of DGAT1 deficiency, evaluate the genotype-phenotype correlations, and assess outcomes following nutritional interventions.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 397,
+          "end": 509,
+          "text": "Methods We retrospectively analyzed 12 pediatric patients with DGAT1 deficiency diagnosed between 2016 and 2025.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 510,
+          "end": 583,
+          "text": "Clinical data, genetic profiles, management, and outcomes were collected.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 584,
+          "end": 754,
+          "text": "Whole-exome sequencing with Sanger validation was performed, and pathogenicity was classified according to the American College of Medical Genetics and Genomics criteria.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 755,
+          "end": 818,
+          "text": "A systematic review identified 58 previously reported patients.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 819,
+          "end": 974,
+          "text": "Kaplan-Meier survival analysis evaluated survival, and Fisher's exact test assessed associations between specific genetic variants and treatment responses.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 975,
+          "end": 1041,
+          "text": "Results Among 70 patients, 84.3% presented in the neonatal period.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1042,
+          "end": 1180,
+          "text": "The most frequent symptoms were diarrhea (90.0%), vomiting (81.4%), and failure to thrive (84.3%), with hypoalbuminemia observed in 87.1%.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1181,
+          "end": 1265,
+          "text": "Splice-site variants were most prevalent (37.2%) with distinct ethnic distributions.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1266,
+          "end": 1460,
+          "text": "Homozygous variants, especially missense mutations, were associated with more severe manifestations and poorer survival compared with compound heterozygous or splice-site variants ( P = 0.0203).",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1461,
+          "end": 1519,
+          "text": "All nine deaths occurred in patients under 2 years of age.",
+          "hazard_codes": []
+        },
+        {
+          "index": 13,
+          "start": 1520,
+          "end": 1647,
+          "text": "A fat-restricted diet significantly improved survival, while recurrent infections were linked to poor outcomes ( P P = 0.0497).",
+          "hazard_codes": []
+        },
+        {
+          "index": 14,
+          "start": 1648,
+          "end": 1763,
+          "text": "Conclusions DGAT1 deficiency typically presents with early-onset refractory diarrhea and nutritional complications.",
+          "hazard_codes": []
+        },
+        {
+          "index": 15,
+          "start": 1764,
+          "end": 1915,
+          "text": "Early genetic testing and prompt initiation of a fat-restricted diet within the first 2 years of life markedly improve survival and long-term outcomes.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "40868152",
+      "pmcid": "PMC12383479",
+      "doi": "10.3390/biomedicines13081897",
+      "title": "Combined Genetic and Transcriptional Study Unveils the Role of <i>DGAT1</i> Gene Mutations in Congenital Diarrhea.",
+      "journal": "Biomedicines",
+      "pub_year": 2025,
+      "is_open_access": true,
+      "abstract_text": "Background : Congenital diarrhea is persistent diarrhea that manifests during the neonatal period. Mutations in DGAT1 , which is crucial for triglyceride synthesis and lipid absorption in the small intestine, are causal factors for congenital diarrhea. In this study, we aimed to determine the value of tissue RNA sequencing (RNA-seq) for assisting with the clinical diagnosis of some genetic variants of uncertain significance. Methods : We clinically evaluated a patient with watery diarrhea, vomiting, severe malnutrition, and total parenteral nutrition dependence. Possible pathogenic variants were detected using whole-exome sequencing (WES). RNA-seq was utilized to explore the transcriptional alterations in DGAT1 variants identified by WES with unknown clinical significance, according to the American College of Medical Genetics guidelines. Systemic examinations, including endoscopic and histopathological examinations of the intestinal mucosa, were conducted to rule out other potential diagnoses. Results : We successfully diagnosed a patient with congenital diarrhea and protein-losing enteropathy caused by a DGAT1 mutation and reviewed the literature of 19 cases of children with DGAT defects. The missense mutation c.620A>G, p.Lys207Arg located in exon 15, and the intronic mutation c.1249-6T>G in DGAT1 were identified by WES. RNA-seq revealed two aberrant splicing events in the DGAT1 gene of the patient's small intestinal tissue. Both variants lead to loss-of-function consequences and are classified as pathogenic variants of congenital diarrhea. Conclusions : Rare DGAT1 variants were identified as pathogenic evidence of congenital diarrhea, and the detection of tissue-specific mRNA splicing and transcriptional effects can provide auxiliary evidence.",
+      "abstract_sha256": "82da7e71911e3da56fb856ba6a7c32c54080bb248b877cd11e6922f9ba8265de",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 98,
+          "text": "Background : Congenital diarrhea is persistent diarrhea that manifests during the neonatal period.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 99,
+          "end": 252,
+          "text": "Mutations in DGAT1 , which is crucial for triglyceride synthesis and lipid absorption in the small intestine, are causal factors for congenital diarrhea.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 253,
+          "end": 428,
+          "text": "In this study, we aimed to determine the value of tissue RNA sequencing (RNA-seq) for assisting with the clinical diagnosis of some genetic variants of uncertain significance.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 429,
+          "end": 568,
+          "text": "Methods : We clinically evaluated a patient with watery diarrhea, vomiting, severe malnutrition, and total parenteral nutrition dependence.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 569,
+          "end": 647,
+          "text": "Possible pathogenic variants were detected using whole-exome sequencing (WES).",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 648,
+          "end": 849,
+          "text": "RNA-seq was utilized to explore the transcriptional alterations in DGAT1 variants identified by WES with unknown clinical significance, according to the American College of Medical Genetics guidelines.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 850,
+          "end": 1008,
+          "text": "Systemic examinations, including endoscopic and histopathological examinations of the intestinal mucosa, were conducted to rule out other potential diagnoses.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1009,
+          "end": 1208,
+          "text": "Results : We successfully diagnosed a patient with congenital diarrhea and protein-losing enteropathy caused by a DGAT1 mutation and reviewed the literature of 19 cases of children with DGAT defects.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1209,
+          "end": 1343,
+          "text": "The missense mutation c.620A>G, p.Lys207Arg located in exon 15, and the intronic mutation c.1249-6T>G in DGAT1 were identified by WES.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1344,
+          "end": 1449,
+          "text": "RNA-seq revealed two aberrant splicing events in the DGAT1 gene of the patient's small intestinal tissue.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1450,
+          "end": 1567,
+          "text": "Both variants lead to loss-of-function consequences and are classified as pathogenic variants of congenital diarrhea.",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1568,
+          "end": 1775,
+          "text": "Conclusions : Rare DGAT1 variants were identified as pathogenic evidence of congenital diarrhea, and the detection of tissue-specific mRNA splicing and transcriptional effects can provide auxiliary evidence.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42645756",
+      "pmcid": null,
+      "doi": "10.1007/s40618-026-02991-4",
+      "title": "Global landscape of clinical trials and therapeutic targets in metabolic dysfunction-associated steatotic liver disease: an integrative multi-omics analysis.",
+      "journal": "Journal of endocrinological investigation",
+      "pub_year": 2026,
+      "is_open_access": false,
+      "abstract_text": "Purpose To integrate global clinical trial data and multi-omics evidence in metabolic dysfunction-associated steatotic liver disease (MASLD) and evaluate therapeutic strategies, target distribution, tissue-specific safety profiles, and expression patterns across disease stages. Methods MASLD-related trials registered between 1998 and May 2025 were retrieved from the Informa Database and analyzed by phase, intervention type, molecular target, and geographic distribution. Normal tissue expression of clinically relevant targets was assessed using HPA-RNA, HPA-Protein, and GTEx-RNA datasets to infer potential systemic safety. Bulk transcriptomic and single-cell RNA sequencing datasets from GEO were integrated to characterize target expression associated with disease and specific cell types during progression from metabolic dysfunction-associated steatohepatitis (MASH) to hepatocellular carcinoma (HCC). Results MASLD clinical trials increased markedly after 2010 but showed substantial imbalance across regions, phases, and intervention modalities. Pharmacological strategies predominated, with increasing emphasis on integrated regulation of metabolic, inflammatory, and fibrotic processes rather than single metabolic pathways. Multi-omics profiling revealed that many frequently investigated targets were also expressed in extrahepatic tissues and showed notable discordance between RNA and protein expression, suggesting heterogeneous systemic safety profiles. By integrating tissue specificity, expression changes related to disease, protein expression evidence, druggability, and translational evidence, AGTR1, DGAT1, FGFR4, KHK, NPC1L1, and PNPLA3 were prioritized as candidate targets. Single-cell analyses further indicated remodeling across disease stages and cell types, including enrichment of DGAT1 in immune cells during MASH and predominant KHK expression in hepatocytes with renewed elevation at the tumor stage. Conclusions This study links the global MASLD clinical trial landscape with multi-omics target characterization and identifies candidate targets with translational potential, providing a framework for target prioritization, safety assessment, and precision therapeutic development in MASLD.",
+      "abstract_sha256": "386815cc46a334d5575749bf66fee3a00924179d0bebcc2932f5c2d2775feb7d",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 278,
+          "text": "Purpose To integrate global clinical trial data and multi-omics evidence in metabolic dysfunction-associated steatotic liver disease (MASLD) and evaluate therapeutic strategies, target distribution, tissue-specific safety profiles, and expression patterns across disease stages.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 279,
+          "end": 474,
+          "text": "Methods MASLD-related trials registered between 1998 and May 2025 were retrieved from the Informa Database and analyzed by phase, intervention type, molecular target, and geographic distribution.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 475,
+          "end": 629,
+          "text": "Normal tissue expression of clinically relevant targets was assessed using HPA-RNA, HPA-Protein, and GTEx-RNA datasets to infer potential systemic safety.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 630,
+          "end": 911,
+          "text": "Bulk transcriptomic and single-cell RNA sequencing datasets from GEO were integrated to characterize target expression associated with disease and specific cell types during progression from metabolic dysfunction-associated steatohepatitis (MASH) to hepatocellular carcinoma (HCC).",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 912,
+          "end": 1057,
+          "text": "Results MASLD clinical trials increased markedly after 2010 but showed substantial imbalance across regions, phases, and intervention modalities.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 1058,
+          "end": 1238,
+          "text": "Pharmacological strategies predominated, with increasing emphasis on integrated regulation of metabolic, inflammatory, and fibrotic processes rather than single metabolic pathways.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1239,
+          "end": 1473,
+          "text": "Multi-omics profiling revealed that many frequently investigated targets were also expressed in extrahepatic tissues and showed notable discordance between RNA and protein expression, suggesting heterogeneous systemic safety profiles.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1474,
+          "end": 1702,
+          "text": "By integrating tissue specificity, expression changes related to disease, protein expression evidence, druggability, and translational evidence, AGTR1, DGAT1, FGFR4, KHK, NPC1L1, and PNPLA3 were prioritized as candidate targets.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1703,
+          "end": 1937,
+          "text": "Single-cell analyses further indicated remodeling across disease stages and cell types, including enrichment of DGAT1 in immune cells during MASH and predominant KHK expression in hepatocytes with renewed elevation at the tumor stage.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1938,
+          "end": 2228,
+          "text": "Conclusions This study links the global MASLD clinical trial landscape with multi-omics target characterization and identifies candidate targets with translational potential, providing a framework for target prioritization, safety assessment, and precision therapeutic development in MASLD.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "41297288",
+      "pmcid": null,
+      "doi": "10.1016/j.ecoenv.2025.119465",
+      "title": "JMJD6-DGAT1 axis-mediated lipogenesis is involved in arsenic-induced oncogenic phenotypes of uroepithelial cells.",
+      "journal": "Ecotoxicology and environmental safety",
+      "pub_year": 2025,
+      "is_open_access": false,
+      "abstract_text": "Arsenic is a widespread global pollutant, and its exposure increases the risk of bladder cancer. However, the exact mechanism involved is still unclear. Here, we explored the mechanisms of arsenic-induced lipid metabolism reprogramming in malignant phenotypes, focusing on the regulatory role of acylglycerol-acyltransferase 1 (DGAT1), a key enzyme in the final step of triglyceride synthesis. The effects of continuous exposure to arsenic for 12 weeks on the lipid metabolism were assessed in vivo. We observed that arsenic exposure increased lipogenesis and upregulated DGAT1 expression in rat uroepithelial cells. In vitro studies showed that chronic exposure to arsenic upregulated DGAT1 to store de novo synthesized-fatty acid into triglycerides and lipid droplets. Under arsenic exposure, inhibition of DGAT1 led to excessive fatty acid into the mitochondria for β-oxidation, inducing ferroptosis and suppressing cell proliferation. Additionally, we identified that Jumonji domain-containing 6 (JMJD6) as a key transcriptional regulator of DGAT1 and highlighted the role of JMJD6 in regulating DGAT1 in lipid metabolism remodeling during arsenic-induced malignant phenotype of uroepithelial cells. This study provides new clue for the mechanisms of arsenic carcinogenesis and proposes a reliable reference for mitigating arsenic toxicity.",
+      "abstract_sha256": "3fb8d126243d699dce0feca192ee02a185e051c439461e851a4942dafe67a5e8",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 96,
+          "text": "Arsenic is a widespread global pollutant, and its exposure increases the risk of bladder cancer.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 97,
+          "end": 152,
+          "text": "However, the exact mechanism involved is still unclear.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 153,
+          "end": 393,
+          "text": "Here, we explored the mechanisms of arsenic-induced lipid metabolism reprogramming in malignant phenotypes, focusing on the regulatory role of acylglycerol-acyltransferase 1 (DGAT1), a key enzyme in the final step of triglyceride synthesis.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 394,
+          "end": 499,
+          "text": "The effects of continuous exposure to arsenic for 12 weeks on the lipid metabolism were assessed in vivo.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 500,
+          "end": 616,
+          "text": "We observed that arsenic exposure increased lipogenesis and upregulated DGAT1 expression in rat uroepithelial cells.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 617,
+          "end": 770,
+          "text": "In vitro studies showed that chronic exposure to arsenic upregulated DGAT1 to store de novo synthesized-fatty acid into triglycerides and lipid droplets.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 771,
+          "end": 938,
+          "text": "Under arsenic exposure, inhibition of DGAT1 led to excessive fatty acid into the mitochondria for β-oxidation, inducing ferroptosis and suppressing cell proliferation.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 939,
+          "end": 1203,
+          "text": "Additionally, we identified that Jumonji domain-containing 6 (JMJD6) as a key transcriptional regulator of DGAT1 and highlighted the role of JMJD6 in regulating DGAT1 in lipid metabolism remodeling during arsenic-induced malignant phenotype of uroepithelial cells.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1204,
+          "end": 1344,
+          "text": "This study provides new clue for the mechanisms of arsenic carcinogenesis and proposes a reliable reference for mitigating arsenic toxicity.",
+          "hazard_codes": []
+        }
+      ]
+    }
+  ],
+  "pack_sha256": "0977be894d3461f5dca80f956539995dfe5d6efdc5fcd5da7fb51cc8c905eb54"
+}

@@ -1,0 +1,997 @@
+{
+  "symbol": "BTK",
+  "approved_name": "Bruton tyrosine kinase",
+  "ensembl_id": "ENSG00000010671",
+  "uniprot_id": "Q06187",
+  "therapeutic_area": "Oncology",
+  "primary_disease_id": "MONDO_0004948",
+  "primary_disease_name": "B-cell chronic lymphocytic leukemia",
+  "clinical_context": "Evaluate BTK inhibition for B-cell chronic lymphocytic leukemia and mantle cell lymphoma.",
+  "opentargets": {
+    "overall_association_score": 0.7187,
+    "genetic_association_score": 0.6079,
+    "datatype_scores": {
+      "literature": 0.9725,
+      "affected_pathway": 0.6079,
+      "somatic_mutation": 0.6079,
+      "clinical": 0.9843
+    },
+    "top_associated_diseases": [
+      {
+        "disease_id": "MONDO_0010421",
+        "disease_name": "Bruton-type agammaglobulinemia",
+        "score": 0.857
+      },
+      {
+        "disease_id": "MONDO_0010615",
+        "disease_name": "isolated growth hormone deficiency type III",
+        "score": 0.7329
+      },
+      {
+        "disease_id": "MONDO_0004948",
+        "disease_name": "B-cell chronic lymphocytic leukemia",
+        "score": 0.7187
+      },
+      {
+        "disease_id": "MONDO_0000050",
+        "disease_name": "isolated congenital growth hormone deficiency",
+        "score": 0.718
+      },
+      {
+        "disease_id": "MONDO_0018876",
+        "disease_name": "mantle cell lymphoma",
+        "score": 0.6929
+      }
+    ],
+    "tractability": {
+      "small_molecule": true,
+      "antibody": true,
+      "protac": true,
+      "other_modalities": false,
+      "active_labels": [
+        "SM:Approved Drug",
+        "SM:Structure with Ligand",
+        "SM:High-Quality Ligand",
+        "SM:High-Quality Pocket",
+        "SM:Druggable Family",
+        "AB:UniProt loc high conf",
+        "AB:GO CC high conf",
+        "AB:Human Protein Atlas loc",
+        "PR:Phase 1 Clinical",
+        "PR:Literature",
+        "PR:Database Ubiquitination",
+        "PR:Half-life Data"
+      ]
+    },
+    "safety_liabilities": [
+      {
+        "event": "regulation of catalytic activity",
+        "datasource": "ToxCast",
+        "biosamples": [],
+        "effects": []
+      }
+    ],
+    "drug_warnings": [
+      {
+        "drug_name": "RITLECITINIB",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": "cardiotoxicity",
+        "description": null
+      },
+      {
+        "drug_name": "RITLECITINIB",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": "infectious disease",
+        "description": null
+      },
+      {
+        "drug_name": "RITLECITINIB",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": "vascular toxicity",
+        "description": null
+      },
+      {
+        "drug_name": "RITLECITINIB",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": "carcinogenicity",
+        "description": null
+      },
+      {
+        "drug_name": "RITLECITINIB TOSYLATE",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": "cardiotoxicity",
+        "description": null
+      },
+      {
+        "drug_name": "RITLECITINIB TOSYLATE",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": "infectious disease",
+        "description": null
+      },
+      {
+        "drug_name": "RITLECITINIB TOSYLATE",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": "vascular toxicity",
+        "description": null
+      },
+      {
+        "drug_name": "RITLECITINIB TOSYLATE",
+        "warning_type": "Black Box Warning",
+        "toxicity_class": "carcinogenicity",
+        "description": null
+      }
+    ],
+    "has_safety_signal": true,
+    "known_drugs_count": 24,
+    "max_clinical_phase": 4,
+    "raw_opentargets_max_phase": 4,
+    "clinical_candidates": [
+      {
+        "drug_name": "ACALABRUTINIB",
+        "chembl_id": "CHEMBL3707348",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "WITHDRAWN",
+            "categories": [],
+            "why_stopped": ""
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Sponsor Decision"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Investigator Decision"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "Slow accrual"
+          }
+        ]
+      },
+      {
+        "drug_name": "ZANUBRUTINIB",
+        "chembl_id": "CHEMBL3936761",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2",
+            "status": "SUSPENDED",
+            "categories": [
+              "Uncategorised"
+            ],
+            "why_stopped": "Data in analysis"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "Difficult in participant recruiting"
+          },
+          {
+            "stage": "PHASE_1",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "discontinuation of zandelisib program"
+          },
+          {
+            "stage": "PHASE_1",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "Slow enrollment"
+          }
+        ]
+      },
+      {
+        "drug_name": "IBRUTINIB",
+        "chembl_id": "CHEMBL1873475",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative",
+              "Safety_Sideeffects"
+            ],
+            "why_stopped": "IDMC recommended that enrolment be stoped, as the EFS hazard ratio and associated p-value crossed the futility boundary specified in protocol (July 2020)."
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "WITHDRAWN",
+            "categories": [],
+            "why_stopped": ""
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Due to a strategic reprioritization based on the rapidly changing clinical and commercial landscape for Bruton's tyrosine kinase inhibitors (BTK inhibitors)"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "Slow accrual."
+          }
+        ]
+      },
+      {
+        "drug_name": "PIRTOBRUTINIB",
+        "chembl_id": "CHEMBL4650485",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Sponsor Decision: The trial has been withdrawn with no plans to continue development."
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "AstraZeneca has made the decision to cancel the trial."
+          },
+          {
+            "stage": "PHASE_1_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment",
+              "Negative"
+            ],
+            "why_stopped": "<75% participation"
+          }
+        ]
+      },
+      {
+        "drug_name": "RITLECITINIB",
+        "chembl_id": "CHEMBL4085457",
+        "drug_type": "Small molecule",
+        "max_stage": "APPROVAL",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "For business reasons"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "No significant improvement in disease as graded by our assessments."
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Sponsor terminated study"
+          }
+        ]
+      },
+      {
+        "drug_name": "TIRABRUTINIB",
+        "chembl_id": "CHEMBL4071161",
+        "drug_type": "Small molecule",
+        "max_stage": "APPROVAL",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Development program terminated"
+          },
+          {
+            "stage": "PHASE_1",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "The goal of the study was to improve tolerability while maintaining or increasing efficacy. The results of this study showed no efficacy advantage although the combinations were we"
+          }
+        ]
+      },
+      {
+        "drug_name": "RITLECITINIB TOSYLATE",
+        "chembl_id": "CHEMBL5314649",
+        "drug_type": "Small molecule",
+        "max_stage": "APPROVAL",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": []
+      },
+      {
+        "drug_name": "ACALABRUTINIB MALEATE",
+        "chembl_id": "CHEMBL4594293",
+        "drug_type": "Small molecule",
+        "max_stage": "APPROVAL",
+        "phase_num": 4,
+        "is_nonselective_off_target": false,
+        "stopped_trials": []
+      },
+      {
+        "drug_name": "EVOBRUTINIB",
+        "chembl_id": "CHEMBL4072833",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Another_Study"
+            ],
+            "why_stopped": "Following analysis of open label extension (OLE) data from RMS phase 2 study (MS200527- 0086), it was determined that a change in active comparator warranted in phase 3 RMS compris"
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Another_Study"
+            ],
+            "why_stopped": "Following analysis of open label extension (OLE) data from RMS phase 2 study (MS200527- 0086), it was determined that a change in active comparator warranted in phase 3 RMS compris"
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Another_Study"
+            ],
+            "why_stopped": "Primary analysis of the RMS phase 3 study (MS200527_0080) resulted in the early termination of the study."
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Another_Study"
+            ],
+            "why_stopped": "Primary analysis of the RMS phase 3 study (MS200527_0082) resulted in the early termination of the study."
+          }
+        ]
+      },
+      {
+        "drug_name": "ABIVERTINIB",
+        "chembl_id": "CHEMBL4297865",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "WITHDRAWN",
+            "categories": [
+              "Study_Design"
+            ],
+            "why_stopped": "Considiering to change the Chemotherapy into Gefitinib"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "SUSPENDED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Sorrento Therapeutics filed for chapter 11 bankruptcy."
+          }
+        ]
+      }
+    ],
+    "clinical_trials": [
+      {
+        "nct_id": "NCT04528667",
+        "title": "Study of the Safety and Efficacy of STI-5656 (Abivertinib Maleate) in Subjects Hospitalized Due to COVID-19",
+        "phases": [
+          "PHASE2"
+        ],
+        "overall_status": "COMPLETED",
+        "why_stopped": ""
+      },
+      {
+        "nct_id": "NCT03189524",
+        "title": "A Study to Investigate Zanubrutinib in Chinese Participants With B-cell Lymphoma",
+        "phases": [
+          "PHASE1"
+        ],
+        "overall_status": "COMPLETED",
+        "why_stopped": ""
+      },
+      {
+        "nct_id": "NCT02269085",
+        "title": "Trial of PCI-32765 (BTK Inhibitor) in Combination With Carfilzomib in Relapse/Refractory Mantle Cell Lymphoma",
+        "phases": [
+          "PHASE1"
+        ],
+        "overall_status": "TERMINATED",
+        "why_stopped": "slow accrual"
+      },
+      {
+        "nct_id": "NCT07122609",
+        "title": "Pirtobrutinib in Combination With Rituximab, Gemcitabine, Oxaliplatin With or Without Polatuzumab Vedotin in Covalent BTK Inhibitor-Pretreated Relapsed/Refractory Diffuse Large B-C",
+        "phases": [
+          "PHASE2"
+        ],
+        "overall_status": "NOT_YET_RECRUITING",
+        "why_stopped": ""
+      }
+    ],
+    "source_sha256": "dc08825513c25065336ef2242ba63643a1f72bce34c2d4c513b449b374384760"
+  },
+  "gnomad": {
+    "pli": 1.0,
+    "loeuf": 0.1831,
+    "missense_z": 5.8518,
+    "oe_lof": 0.0871,
+    "constraint_source": "gnomAD_v4",
+    "high_lof_intolerance": true,
+    "source_sha256": "c7375bfaaf5dd3b7dbff3b695777ec4ecdae8c119b378f2ce997f4a479e467a3"
+  },
+  "expression": {
+    "rna_tissue_specificity": "Tissue enhanced",
+    "rna_tissue_distribution": "Detected in many",
+    "protein_classes": [
+      "Cancer-related genes",
+      "Disease related genes",
+      "Enzymes",
+      "FDA approved drug targets",
+      "Human disease related genes",
+      "Plasma proteins",
+      "Predicted intracellular proteins"
+    ],
+    "subcellular_locations": [
+      "Plasma membrane",
+      "Cytosol"
+    ],
+    "vital_organ_tpm": {
+      "liver": 0.72,
+      "small_intestine": 9.89,
+      "kidney": 0.75,
+      "brain": 4.74,
+      "bone_marrow_blood": 53.32,
+      "heart": 0.88,
+      "lung": 17.9
+    },
+    "vital_organ_proteomics": {
+      "heart": 265.64,
+      "brain": 8293.67,
+      "lung": 54712.22,
+      "bone_marrow_blood": 157591.25,
+      "liver": 3202.05,
+      "small_intestine": 12426.73,
+      "kidney": 1759.55
+    },
+    "vital_organ_red_flags": [
+      "high_bone_marrow_blood_rna_tpm:53.32"
+    ],
+    "source_sha256": "5886192818644135b8bd708e3038c67a0cc5dcbc4b474b7f820aeecf4aed8121"
+  },
+  "mechanism": {
+    "function_summary": "Non-receptor tyrosine kinase indispensable for B lymphocyte development, differentiation and signaling (PubMed:19290921). Binding of antigen to the B-cell antigen receptor (BCR) triggers signaling that ultimately leads to B-cell activation (PubMed:19290921). After BCR engagement and activation at the plasma membrane, phosphorylates PLCG2 at several sites, igniting the downstream signaling pathway through calcium mobilization, followed by activation of the protein kinase C (PKC) family members (PubMed:11606584). PLCG2 phosphorylation is performed in close cooperation with the adapter protein B-cell linker protein BLNK (PubMed:11606584). BTK ac",
+    "reactome_pathways": [
+      {
+        "pathway_id": "R-HSA-2029482",
+        "name": "Regulation of actin dynamics for phagocytic cup formation",
+        "top_level": "Immune System"
+      },
+      {
+        "pathway_id": "R-HSA-5602498",
+        "name": "MyD88 deficiency (TLR2/4)",
+        "top_level": "Disease"
+      },
+      {
+        "pathway_id": "R-HSA-166058",
+        "name": "MyD88:MAL(TIRAP) cascade initiated on plasma membrane",
+        "top_level": "Immune System"
+      },
+      {
+        "pathway_id": "R-HSA-9679191",
+        "name": "Potential therapeutics for SARS",
+        "top_level": "Disease"
+      },
+      {
+        "pathway_id": "R-HSA-2871809",
+        "name": "FCERI mediated Ca+2 mobilization",
+        "top_level": "Immune System"
+      },
+      {
+        "pathway_id": "R-HSA-416476",
+        "name": "G alpha (q) signalling events",
+        "top_level": "Signal Transduction"
+      },
+      {
+        "pathway_id": "R-HSA-2424491",
+        "name": "DAP12 signaling",
+        "top_level": "Immune System"
+      },
+      {
+        "pathway_id": "R-HSA-1236974",
+        "name": "ER-Phagosome pathway",
+        "top_level": "Immune System"
+      }
+    ],
+    "string_interactors": [
+      {
+        "partner_symbol": "BLNK",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "GTF2I",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "PLCG2",
+        "score": 0.998
+      },
+      {
+        "partner_symbol": "SYK",
+        "score": 0.992
+      },
+      {
+        "partner_symbol": "PIK3CA",
+        "score": 0.985
+      },
+      {
+        "partner_symbol": "LYN",
+        "score": 0.983
+      }
+    ],
+    "source_sha256": "7102f9cf0218077746f4deb456ad837a679899ca3c5be47260682c9ede6feeae"
+  },
+  "literature": [
+    {
+      "pmid": "42192981",
+      "pmcid": "PMC13204235",
+      "doi": "10.3390/cancers18101621",
+      "title": "The Immunologic Paradox of BTK Inhibitors in Chronic Lymphocytic Leukemia: Selectivity, Hypogammaglobulinemia, and Infection Risk.",
+      "journal": "Cancers",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Bruton's tyrosine kinase (BTK) inhibitors have revolutionized B-cell malignancy treatment but paradoxically increase infection susceptibility. Covalent BTK inhibitors (Ibrutinib, Acalabrutinib, Zanubrutinib) induce sustained BTK blockade but disrupt immune homeostasis through off-target effects on T-cell and myeloid signaling, contributing to hypogammaglobulinemia and increased risk of bacterial, viral, and opportunistic fungal infections. Non-covalent inhibitors (Pirtobrutinib) and emerging BTK degraders offer more selective inhibition, preserving T-cell function and potentially mitigating infection risk, though their long-term immunological impact requires further study. Infection susceptibility varies across BTK inhibitor generations, reflecting differences in kinase selectivity, modulation of humoral and cellular immunity, and disease-intrinsic immune dysfunction in chronic lymphocytic leukemia. This review examines the mechanistic basis of BTK inhibitor-associated immune dysfunction, compares generational differences in selectivity and safety profiles, and provides evidence-based recommendations for infection risk mitigation in clinical practice.",
+      "abstract_sha256": "7feeec33720b7758b5c693f95794b5c19af9511e6a9fe920648298b151946e8e",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 142,
+          "text": "Bruton's tyrosine kinase (BTK) inhibitors have revolutionized B-cell malignancy treatment but paradoxically increase infection susceptibility.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 143,
+          "end": 443,
+          "text": "Covalent BTK inhibitors (Ibrutinib, Acalabrutinib, Zanubrutinib) induce sustained BTK blockade but disrupt immune homeostasis through off-target effects on T-cell and myeloid signaling, contributing to hypogammaglobulinemia and increased risk of bacterial, viral, and opportunistic fungal infections.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 444,
+          "end": 681,
+          "text": "Non-covalent inhibitors (Pirtobrutinib) and emerging BTK degraders offer more selective inhibition, preserving T-cell function and potentially mitigating infection risk, though their long-term immunological impact requires further study.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 682,
+          "end": 912,
+          "text": "Infection susceptibility varies across BTK inhibitor generations, reflecting differences in kinase selectivity, modulation of humoral and cellular immunity, and disease-intrinsic immune dysfunction in chronic lymphocytic leukemia.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 913,
+          "end": 1169,
+          "text": "This review examines the mechanistic basis of BTK inhibitor-associated immune dysfunction, compares generational differences in selectivity and safety profiles, and provides evidence-based recommendations for infection risk mitigation in clinical practice.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42274978",
+      "pmcid": "PMC13499877",
+      "doi": "10.1007/s12325-026-03661-w",
+      "title": "Indirect Comparison of the Efficacy of Zanubrutinib vs Ibrutinib and Acalabrutinib in Treatment-Naive Chronic Lymphocytic Leukemia: 6-Year Follow-Up.",
+      "journal": "Advances in therapy",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Introduction Zanubrutinib, acalabrutinib, and ibrutinib each demonstrated improved investigator-assessed progression-free survival (PFS-INV) and overall survival (OS) versus chemotherapy-based regimens in treatment-naive chronic lymphocytic leukemia (CLL) in the phase 3 trials SEQUOIA (NCT03336333), ELEVATE-TN (NCT02475681), and RESONATE-2 (NCT01722487), respectively. In the absence of head-to-head studies, this analysis compared the efficacy of zanubrutinib vs ibrutinib and vs acalabrutinib in treatment-naive CLL via indirect naive comparisons. Methods Eligibility criteria were aligned to improve cross-trial comparability. The zanubrutinib vs ibrutinib comparison included COVID-19-adjusted PFS-INV and OS in arm A of SEQUOIA (n = 241; median follow-up, 73.4 months) and the ibrutinib arm of RESONATE-2 (n = 136; median follow-up, 88.5 months). The zanubrutinib vs acalabrutinib comparison included PFS-INV and OS in subgroups of patients without del(17p) and/or TP53 mutations from arm A of SEQUOIA (n = 215; median follow-up, 73.6 months) and the acalabrutinib arm of ELEVATE-TN (n = 156; median follow-up, 74.5 months). Results Baseline characteristics were similar for each comparison. Zanubrutinib significantly prolonged PFS-INV (hazard ratio [HR], 0.65; 95% CI, 0.44-0.97; P = 0.0330) and showed a trend toward improved OS (HR, 0.60; 95% CI, 0.36-1.01; P = 0.0532) vs ibrutinib. At the 72-month landmark, PFS-INV and OS rates were significantly higher with zanubrutinib vs ibrutinib, with a risk difference of 15.3% (95% CI, 8.3-22.2%) for PFS and 9.9% (95% CI, 3.0-16.7%) for OS. Compared with acalabrutinib, zanubrutinib trended toward improved PFS-INV (HR, 0.76; 95% CI, 0.52-1.11; P = 0.1553) and OS (HR, 0.66; 95% CI, 0.41-1.06; P = 0.0836). The 72-month landmark PFS-INV and OS rates were significantly higher with zanubrutinib vs acalabrutinib, with a risk difference of 9.9% (95% CI, 3.0-16.9%) for PFS-INV and 8.8% (95% CI, 2.0-15.5%) for OS. Conclusion These findings inform the long-term comparative efficacy of Bruton tyrosine kinase inhibitors and suggest that zanubrutinib may confer sustained PFS and OS benefits compared with ibrutinib and acalabrutinib in similar treatment-naive CLL populations. Graphical abstract and video available for this article. Overview of the Comparative Efficacy of Covalent BTK Inhibitors in Treatment-Naïve CLL/SLL With Six-Year Follow-Up (MP4 345006 kb).",
+      "abstract_sha256": "e006756dd4b6fcacd484da3baacd60640a697e58e69d834c620cc39bc204aefd",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 370,
+          "text": "Introduction Zanubrutinib, acalabrutinib, and ibrutinib each demonstrated improved investigator-assessed progression-free survival (PFS-INV) and overall survival (OS) versus chemotherapy-based regimens in treatment-naive chronic lymphocytic leukemia (CLL) in the phase 3 trials SEQUOIA (NCT03336333), ELEVATE-TN (NCT02475681), and RESONATE-2 (NCT01722487), respectively.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 371,
+          "end": 551,
+          "text": "In the absence of head-to-head studies, this analysis compared the efficacy of zanubrutinib vs ibrutinib and vs acalabrutinib in treatment-naive CLL via indirect naive comparisons.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 552,
+          "end": 631,
+          "text": "Methods Eligibility criteria were aligned to improve cross-trial comparability.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 632,
+          "end": 853,
+          "text": "The zanubrutinib vs ibrutinib comparison included COVID-19-adjusted PFS-INV and OS in arm A of SEQUOIA (n = 241; median follow-up, 73.4 months) and the ibrutinib arm of RESONATE-2 (n = 136; median follow-up, 88.5 months).",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 854,
+          "end": 1131,
+          "text": "The zanubrutinib vs acalabrutinib comparison included PFS-INV and OS in subgroups of patients without del(17p) and/or TP53 mutations from arm A of SEQUOIA (n = 215; median follow-up, 73.6 months) and the acalabrutinib arm of ELEVATE-TN (n = 156; median follow-up, 74.5 months).",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 1132,
+          "end": 1198,
+          "text": "Results Baseline characteristics were similar for each comparison.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1199,
+          "end": 1394,
+          "text": "Zanubrutinib significantly prolonged PFS-INV (hazard ratio [HR], 0.65; 95% CI, 0.44-0.97; P = 0.0330) and showed a trend toward improved OS (HR, 0.60; 95% CI, 0.36-1.01; P = 0.0532) vs ibrutinib.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1395,
+          "end": 1596,
+          "text": "At the 72-month landmark, PFS-INV and OS rates were significantly higher with zanubrutinib vs ibrutinib, with a risk difference of 15.3% (95% CI, 8.3-22.2%) for PFS and 9.9% (95% CI, 3.0-16.7%) for OS.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1597,
+          "end": 1762,
+          "text": "Compared with acalabrutinib, zanubrutinib trended toward improved PFS-INV (HR, 0.76; 95% CI, 0.52-1.11; P = 0.1553) and OS (HR, 0.66; 95% CI, 0.41-1.06; P = 0.0836).",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1763,
+          "end": 1967,
+          "text": "The 72-month landmark PFS-INV and OS rates were significantly higher with zanubrutinib vs acalabrutinib, with a risk difference of 9.9% (95% CI, 3.0-16.9%) for PFS-INV and 8.8% (95% CI, 2.0-15.5%) for OS.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1968,
+          "end": 2229,
+          "text": "Conclusion These findings inform the long-term comparative efficacy of Bruton tyrosine kinase inhibitors and suggest that zanubrutinib may confer sustained PFS and OS benefits compared with ibrutinib and acalabrutinib in similar treatment-naive CLL populations.",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 2230,
+          "end": 2286,
+          "text": "Graphical abstract and video available for this article.",
+          "hazard_codes": []
+        },
+        {
+          "index": 13,
+          "start": 2287,
+          "end": 2418,
+          "text": "Overview of the Comparative Efficacy of Covalent BTK Inhibitors in Treatment-Naïve CLL/SLL With Six-Year Follow-Up (MP4 345006 kb).",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42952733",
+      "pmcid": "PMC13713702",
+      "doi": "10.3389/fimmu.2026.1895825",
+      "title": "Case Report: Zanubrutinib for refractory immune thrombotic thrombocytopenic purpura.",
+      "journal": "Frontiers in immunology",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Immune-mediated thrombotic thrombocytopenic purpura (iTTP) results from severe ADAMTS13 deficiency and may relapse despite modern therapy, with survival exceeding 95% in contemporary cohorts. We report the case of a 43-year-old patient with multiple clinical and ADAMTS13 relapses over 15 years, who developed intolerance or had incomplete responses to several immunosuppressive agents, including anti-CD20 and anti-CD38 therapies. Splenectomy was considered high risk due to significant cardiac comorbidity. Off-label zanubrutinib, a second-generation Bruton tyrosine kinase (BTK) inhibitor licensed locally for chronic lymphocytic leukemia (CLL) was initiated after the sixth relapse, which was a clinical one, simultaneously with plasma exchange (PEX) and corticosteroids. Following initiation, ADAMTS13 activity rose, platelet counts normalized, and the patient has remained in clinical remission for 20 months under zanubrutinib. This case illustrates the feasibility of BTK inhibition in selected, treatment-limited iTTP.",
+      "abstract_sha256": "0007f02e2f3724671b24cb9fe4118c2acafd1f0aa04a37db273e1ee02fb09ad6",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 191,
+          "text": "Immune-mediated thrombotic thrombocytopenic purpura (iTTP) results from severe ADAMTS13 deficiency and may relapse despite modern therapy, with survival exceeding 95% in contemporary cohorts.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 192,
+          "end": 431,
+          "text": "We report the case of a 43-year-old patient with multiple clinical and ADAMTS13 relapses over 15 years, who developed intolerance or had incomplete responses to several immunosuppressive agents, including anti-CD20 and anti-CD38 therapies.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 432,
+          "end": 508,
+          "text": "Splenectomy was considered high risk due to significant cardiac comorbidity.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 509,
+          "end": 775,
+          "text": "Off-label zanubrutinib, a second-generation Bruton tyrosine kinase (BTK) inhibitor licensed locally for chronic lymphocytic leukemia (CLL) was initiated after the sixth relapse, which was a clinical one, simultaneously with plasma exchange (PEX) and corticosteroids.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 776,
+          "end": 934,
+          "text": "Following initiation, ADAMTS13 activity rose, platelet counts normalized, and the patient has remained in clinical remission for 20 months under zanubrutinib.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 935,
+          "end": 1027,
+          "text": "This case illustrates the feasibility of BTK inhibition in selected, treatment-limited iTTP.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42903336",
+      "pmcid": "PMC13681179",
+      "doi": "10.1155/crh/1249723",
+      "title": "Pirtobrutinib for the Treatment of Therapy-Resistant Chronic Lymphatic Leukemia With CNS Localization.",
+      "journal": "Case reports in hematology",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "During the last decade, many new treatment options for chronic lymphatic leukemia (CLL) have become available, one of them being covalent-binding Bruton's tyrosine kinase inhibitors (cBTK inhibitors [cBTKis]). There are currently three cBTKis approved for treatment of CLL/SLL: acalabrutinib, ibrutinib, and zanubrutinib. In relapsed and heavily pretreated patients, BTK inhibitors achieve a median PFS of 4 years, and in frontline, around 80% of CLL patients are still in remission and alive after 4 years of treatment with BTK inhibitors. Despite their efficacy, 40% of patients have to discontinue BTK inhibitors because of side effects or treatment resistance. We present the efficacy of the novel noncovalent BTKi in a patient with CLL who developed covalent BTKi-resistant disease with CNS localization. Pirtobrutinib appears to be effective in patients with ibrutinib resistance, even with CNS localization. Clinical responses may take several months to become evident.",
+      "abstract_sha256": "5d31dec29034a23bf7bac168ca7da40d74a0724182768cd8736ecd321b4f4f18",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 209,
+          "text": "During the last decade, many new treatment options for chronic lymphatic leukemia (CLL) have become available, one of them being covalent-binding Bruton's tyrosine kinase inhibitors (cBTK inhibitors [cBTKis]).",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 210,
+          "end": 321,
+          "text": "There are currently three cBTKis approved for treatment of CLL/SLL: acalabrutinib, ibrutinib, and zanubrutinib.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 322,
+          "end": 540,
+          "text": "In relapsed and heavily pretreated patients, BTK inhibitors achieve a median PFS of 4 years, and in frontline, around 80% of CLL patients are still in remission and alive after 4 years of treatment with BTK inhibitors.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 541,
+          "end": 664,
+          "text": "Despite their efficacy, 40% of patients have to discontinue BTK inhibitors because of side effects or treatment resistance.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 665,
+          "end": 809,
+          "text": "We present the efficacy of the novel noncovalent BTKi in a patient with CLL who developed covalent BTKi-resistant disease with CNS localization.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 810,
+          "end": 914,
+          "text": "Pirtobrutinib appears to be effective in patients with ibrutinib resistance, even with CNS localization.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 915,
+          "end": 976,
+          "text": "Clinical responses may take several months to become evident.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42678527",
+      "pmcid": "PMC13534206",
+      "doi": "10.1007/s00277-026-07264-x",
+      "title": "Sequencing asymmetry: the case for caution before first-line pirtobrutinib in chronic lymphocytic leukemia.",
+      "journal": "Annals of hematology",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "The phase III BRUIN CLL-313 and CLL-314 trials have established pirtobrutinib, a noncovalent Bruton tyrosine kinase (BTK) inhibitor, as a candidate for first-line therapy in chronic lymphocytic leukemia (CLL), and all-lines regulatory approval has now been granted in the European Union. We highlight an untested asymmetry: after failure of covalent BTK inhibitors, pirtobrutinib retains phase III-validated activity, whereas resistance to first-line pirtobrutinib can arise through kinase-domain mutations (e.g., A428D, L528W) that confer in vitro cross-resistance to covalent agents, the class that currently anchors relapse management. No clinical data exist on covalent BTK inhibitors after pirtobrutinib failure. We argue that, until reverse-sequence data emerge, a cautious approach that retains the clinically validated covalent-first sequence is reasonable for patients expected to need multiple lines of therapy, and we suggest mutation testing at progression, registry tracking of post-pirtobrutinib outcomes, and explicit discussion of sequencing in forthcoming guideline updates.",
+      "abstract_sha256": "8d804f6c6f48afcba53137635e6d97572327d2a0d5a6c638654a2dc6301a2238",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 287,
+          "text": "The phase III BRUIN CLL-313 and CLL-314 trials have established pirtobrutinib, a noncovalent Bruton tyrosine kinase (BTK) inhibitor, as a candidate for first-line therapy in chronic lymphocytic leukemia (CLL), and all-lines regulatory approval has now been granted in the European Union.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 288,
+          "end": 638,
+          "text": "We highlight an untested asymmetry: after failure of covalent BTK inhibitors, pirtobrutinib retains phase III-validated activity, whereas resistance to first-line pirtobrutinib can arise through kinase-domain mutations (e.g., A428D, L528W) that confer in vitro cross-resistance to covalent agents, the class that currently anchors relapse management.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 639,
+          "end": 717,
+          "text": "No clinical data exist on covalent BTK inhibitors after pirtobrutinib failure.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 718,
+          "end": 1091,
+          "text": "We argue that, until reverse-sequence data emerge, a cautious approach that retains the clinically validated covalent-first sequence is reasonable for patients expected to need multiple lines of therapy, and we suggest mutation testing at progression, registry tracking of post-pirtobrutinib outcomes, and explicit discussion of sequencing in forthcoming guideline updates.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42098067",
+      "pmcid": "PMC13319122",
+      "doi": "10.1038/s41408-026-01509-8",
+      "title": "Docirbrutinib is a pan-mutant BTK inhibitor and inhibits B-cell receptor signaling in chronic lymphocytic leukemia cells in preclinical and early clinical investigations.",
+      "journal": "Blood cancer journal",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "BTK inhibitors (BTKi) have become standard of care for treatment of patients with chronic lymphocytic leukemia (CLL). Covalent BTKi (cBTKi) such as ibrutinib, acalabrutinib, and zanubrutinib are effective but alterations in the kinase domain at C481 or BTK gatekeeper residue T474 mutations result in development of resistance. Noncovalent BTK inhibitors (ncBTKi) such as pirtobrutinib are effective in patients with C481x mutations developed through use of cBTKi. However, resistance to ncBTKi can occur owing to second site aberrations in BTK, generating novel mutations such as L528x and T316x. Sometimes, CLL cells with double BTK mutations are also observed. These BTK aberrations underscore a need for new inhibitors that target pan-BTK-mutants. We evaluated the efficacy of a new ncBTKi, docirbrutinib (AS-1763), against 14 BTK mutants, including C481S, T474x, and L528x, as well as gatekeeper and kinase domain double mutants, using biochemical assays, cell-line models, and primary CLL lymphocytes. Docirbrutinib potently inhibited BTK autophosphorylation and mutant BTK-driven cell proliferation, with greater effects than ibrutinib and pirtobrutinib against certain mutants. In treatment-naïve and relapsed/refractory CLL samples, docirbrutinib disrupted B-cell receptor signaling and sensitized cells to apoptosis induced by venetoclax and AZD5991. In a dose-escalation trial (NCT05602363), docirbrutinib decreased CCL3/CCL4 biomarkers and inhibited the B-cell receptor pathway signaling in longitudinal samples from patients with relapsed/refractory CLL. These findings establish docirbrutinib as a pan-mutant ncBTKi with potential to improve outcomes for CLL patients, including those with disease resistant to cBTKi and other ncBTKi.",
+      "abstract_sha256": "55de0090d021f0294588399faced845d9ce3080b1ea5097620e8cc80d7155dd1",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 117,
+          "text": "BTK inhibitors (BTKi) have become standard of care for treatment of patients with chronic lymphocytic leukemia (CLL).",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 118,
+          "end": 327,
+          "text": "Covalent BTKi (cBTKi) such as ibrutinib, acalabrutinib, and zanubrutinib are effective but alterations in the kinase domain at C481 or BTK gatekeeper residue T474 mutations result in development of resistance.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 328,
+          "end": 464,
+          "text": "Noncovalent BTK inhibitors (ncBTKi) such as pirtobrutinib are effective in patients with C481x mutations developed through use of cBTKi.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 465,
+          "end": 597,
+          "text": "However, resistance to ncBTKi can occur owing to second site aberrations in BTK, generating novel mutations such as L528x and T316x.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 598,
+          "end": 663,
+          "text": "Sometimes, CLL cells with double BTK mutations are also observed.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 664,
+          "end": 751,
+          "text": "These BTK aberrations underscore a need for new inhibitors that target pan-BTK-mutants.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 752,
+          "end": 1007,
+          "text": "We evaluated the efficacy of a new ncBTKi, docirbrutinib (AS-1763), against 14 BTK mutants, including C481S, T474x, and L528x, as well as gatekeeper and kinase domain double mutants, using biochemical assays, cell-line models, and primary CLL lymphocytes.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1008,
+          "end": 1185,
+          "text": "Docirbrutinib potently inhibited BTK autophosphorylation and mutant BTK-driven cell proliferation, with greater effects than ibrutinib and pirtobrutinib against certain mutants.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1186,
+          "end": 1360,
+          "text": "In treatment-naïve and relapsed/refractory CLL samples, docirbrutinib disrupted B-cell receptor signaling and sensitized cells to apoptosis induced by venetoclax and AZD5991.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1361,
+          "end": 1567,
+          "text": "In a dose-escalation trial (NCT05602363), docirbrutinib decreased CCL3/CCL4 biomarkers and inhibited the B-cell receptor pathway signaling in longitudinal samples from patients with relapsed/refractory CLL.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1568,
+          "end": 1748,
+          "text": "These findings establish docirbrutinib as a pan-mutant ncBTKi with potential to improve outcomes for CLL patients, including those with disease resistant to cBTKi and other ncBTKi.",
+          "hazard_codes": []
+        }
+      ]
+    }
+  ],
+  "pack_sha256": "f4b89708dd240a3a9e2593fee4b5b693e7f80242fe2141572100cbdeb6d37e20"
+}

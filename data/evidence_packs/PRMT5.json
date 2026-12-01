@@ -1,0 +1,705 @@
+{
+  "symbol": "PRMT5",
+  "approved_name": "protein arginine methyltransferase 5",
+  "ensembl_id": "ENSG00000100462",
+  "uniprot_id": "O14744",
+  "therapeutic_area": "Oncology",
+  "primary_disease_id": "MONDO_0005233",
+  "primary_disease_name": "non-small cell lung carcinoma",
+  "clinical_context": "Evaluate MTA-cooperative PRMT5 inhibition in MTAP-deleted non-small cell lung carcinoma and solid tumors.",
+  "opentargets": {
+    "overall_association_score": 0.1068,
+    "genetic_association_score": 0.0,
+    "datatype_scores": {
+      "literature": 0.8788
+    },
+    "top_associated_diseases": [
+      {
+        "disease_id": "MONDO_0005559",
+        "disease_name": "neurodegenerative disease",
+        "score": 0.2073
+      },
+      {
+        "disease_id": "MONDO_0007254",
+        "disease_name": "breast cancer",
+        "score": 0.1396
+      },
+      {
+        "disease_id": "MONDO_0005070",
+        "disease_name": "neoplasm",
+        "score": 0.1194
+      },
+      {
+        "disease_id": "MONDO_0007256",
+        "disease_name": "hepatocellular carcinoma",
+        "score": 0.1169
+      },
+      {
+        "disease_id": "MONDO_0024331",
+        "disease_name": "colorectal carcinoma",
+        "score": 0.1161
+      }
+    ],
+    "tractability": {
+      "small_molecule": true,
+      "antibody": false,
+      "protac": true,
+      "other_modalities": false,
+      "active_labels": [
+        "SM:Advanced Clinical",
+        "SM:Structure with Ligand",
+        "SM:High-Quality Ligand",
+        "PR:Database Ubiquitination",
+        "PR:Half-life Data",
+        "PR:Small Molecule Binder"
+      ]
+    },
+    "safety_liabilities": [],
+    "drug_warnings": [],
+    "has_safety_signal": true,
+    "known_drugs_count": 1,
+    "max_clinical_phase": 2,
+    "raw_opentargets_max_phase": 2,
+    "clinical_candidates": [
+      {
+        "drug_name": "PEMRAMETOSTAT",
+        "chembl_id": "CHEMBL4466233",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_2",
+        "phase_num": 2,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_1_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Regulatory"
+            ],
+            "why_stopped": "Trial terminated due to internal review of clinical data in context of indication under investigation"
+          }
+        ]
+      }
+    ],
+    "clinical_trials": [
+      {
+        "nct_id": "NCT06810544",
+        "title": "Safety and Tolerability of TNG456 Alone and in Combination With Abemaciclib in Patients With Solid Tumors With MTAP Loss",
+        "phases": [
+          "PHASE1",
+          "PHASE2"
+        ],
+        "overall_status": "RECRUITING",
+        "why_stopped": ""
+      },
+      {
+        "nct_id": "NCT06589596",
+        "title": "An Investigational Study of BGB-58067 As a Single Agent and in Combination With Anticancer Agents in Participants With Advanced Solid Tumors",
+        "phases": [
+          "PHASE1"
+        ],
+        "overall_status": "RECRUITING",
+        "why_stopped": ""
+      },
+      {
+        "nct_id": "NCT04676516",
+        "title": "A Phase II Window of Opportunity Trial of PRMT5 Inhibitor, GSK3326595, in Early Stage Breast Cancer",
+        "phases": [
+          "PHASE2"
+        ],
+        "overall_status": "COMPLETED",
+        "why_stopped": ""
+      },
+      {
+        "nct_id": "NCT06922591",
+        "title": "Study to Evaluate the Safety, Tolerability & Efficacy of TNG462 in Combination in PDAC & NSCLC Patients",
+        "phases": [
+          "PHASE1",
+          "PHASE2"
+        ],
+        "overall_status": "RECRUITING",
+        "why_stopped": ""
+      },
+      {
+        "nct_id": "NCT05732831",
+        "title": "Safety and Tolerability of TNG462 in Patients With MTAP-deleted Solid Tumors",
+        "phases": [
+          "PHASE1",
+          "PHASE2"
+        ],
+        "overall_status": "RECRUITING",
+        "why_stopped": ""
+      },
+      {
+        "nct_id": "NCT03854227",
+        "title": "A Dose Escalation Study Of PF-06939999 In Participants With Advanced Or Metastatic Solid Tumors",
+        "phases": [
+          "PHASE1"
+        ],
+        "overall_status": "TERMINATED",
+        "why_stopped": "The study has been terminated based on a strategic evaluation within the current Pfizer oncology portfolio. This decision is not due to any safety concerns or requests from any reg"
+      }
+    ],
+    "source_sha256": "0db052bc11c312bd1544d5798822de4a94bd09de7801e1130c5a0afba2e39907"
+  },
+  "gnomad": {
+    "pli": 1.0,
+    "loeuf": 0.2751,
+    "missense_z": 4.831,
+    "oe_lof": 0.1787,
+    "constraint_source": "gnomAD_v4",
+    "high_lof_intolerance": true,
+    "source_sha256": "321ab803fc1d94d11c71a04a44e58eeff316064cb9a57226abc7654dcd07b6a4"
+  },
+  "expression": {
+    "rna_tissue_specificity": "Low tissue specificity",
+    "rna_tissue_distribution": "Detected in all",
+    "protein_classes": [
+      "Enzymes",
+      "Essential proteins",
+      "Housekeeping proteins",
+      "Plasma proteins",
+      "Predicted intracellular proteins"
+    ],
+    "subcellular_locations": [
+      "Nucleoplasm",
+      "Cytosol"
+    ],
+    "vital_organ_tpm": {
+      "liver": 7.82,
+      "small_intestine": 23.81,
+      "kidney": 25.61,
+      "brain": 26.45,
+      "bone_marrow_blood": 23.75,
+      "heart": 14.99,
+      "lung": 25.08
+    },
+    "vital_organ_proteomics": {
+      "heart": 36291.71,
+      "brain": 53141.49,
+      "lung": 99492.37,
+      "bone_marrow_blood": 86842.49,
+      "liver": 41334.4,
+      "kidney": 16621.95
+    },
+    "vital_organ_red_flags": [
+      "high_brain_rna_tpm:26.45",
+      "high_lung_rna_tpm:25.08",
+      "high_kidney_rna_tpm:25.61",
+      "ubiquitous_housekeeping_expression"
+    ],
+    "source_sha256": "dc7041b1abeecc20687d1a0f7ce1d7fc18f8d7f59ef1ff7c86cebb6777160213"
+  },
+  "mechanism": {
+    "function_summary": "Arginine methyltransferase that can both catalyze the formation of omega-N monomethylarginine (MMA) and symmetrical dimethylarginine (sDMA), with a preference for the formation of MMA (PubMed:10531356, PubMed:11152681, PubMed:11747828, PubMed:12411503, PubMed:15737618, PubMed:17709427, PubMed:20159986, PubMed:20810653, PubMed:21081503, PubMed:21258366, PubMed:21917714, PubMed:22269951, PubMed:33762328). Specifically mediates the symmetrical dimethylation of arginine residues in the small nuclear ribonucleoproteins Sm D1 (SNRPD1) and Sm D3 (SNRPD3); such methylation being required for the assembly and biogenesis of snRNP core particles (PubMed",
+    "reactome_pathways": [
+      {
+        "pathway_id": "R-HSA-191859",
+        "name": "snRNP Assembly",
+        "top_level": "Metabolism of RNA"
+      },
+      {
+        "pathway_id": "R-HSA-3214858",
+        "name": "RMTs methylate histone arginines",
+        "top_level": "Chromatin organization"
+      },
+      {
+        "pathway_id": "R-HSA-6804760",
+        "name": "Regulation of TP53 Activity through Methylation",
+        "top_level": "Gene expression (Transcription)"
+      }
+    ],
+    "string_interactors": [
+      {
+        "partner_symbol": "WDR77",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "H4C6",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "COPRS",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "SF3A3",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "RIOK1",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "CLNS1A",
+        "score": 0.999
+      }
+    ],
+    "source_sha256": "a3887a82dd979c54335453970bf042574a38adca98a8ed2d99d76efdeeb10721"
+  },
+  "literature": [
+    {
+      "pmid": "42650864",
+      "pmcid": "PMC13510389",
+      "doi": "10.3390/biom16081198",
+      "title": "Acquired Resistance to the PRMT5 Inhibitor Confers Collateral Sensitivity to MEK Inhibition in <i>MTAP</i>-Null Non-Small Cell Lung Cancer.",
+      "journal": "Biomolecules",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Protein arginine methyltransferase 5 (PRMT5) is a synthetic lethal target in methylthioadenosine phosphorylase-deleted ( MTAP -null) cancers. Second-generation methylthioadenosine (MTA)-cooperative PRMT5 inhibitors preferentially target MTAP -null cells while largely sparing MTAP -wildtype ( MTAP -WT) cells, thereby improving tumor selectivity over first-generation PRMT5 inhibitors. Despite encouraging efficacy and safety signals in early clinical studies, the modest objective response rates (ORRs) observed with these inhibitors suggest that intrinsic or acquired resistance may limit their clinical benefit. Here, we investigated acquired resistance to the MTA-cooperative PRMT5 inhibitor BMS-986504/MRTX1719 in MTAP -null non-small cell lung cancer (NSCLC) cells and sought to identify therapeutic vulnerabilities that emerge upon resistance. Using multiple in vitro-derived resistant models, we found that acquired resistance was accompanied by cross-resistance to mechanistically distinct PRMT5 inhibitors. Notably, this phenotype was not fully explained by altered PRMT5 activity or changes in MTA levels. High-throughput drug screening of paired sensitive and resistant cells revealed increased sensitivity to MEK inhibitors following acquisition of MRTX1719 resistance in KRAS -wildtype NSCLC cells. Consistently, resistant cells exhibited rewired MAPK-related transcriptional programs. Together, these findings identify MEK inhibition as a reproducible collateral vulnerability associated with acquired MRTX1719 resistance in MTAP -null NSCLC models and support further evaluation of MEK inhibition as a potential treatment-switching strategy following resistance.",
+      "abstract_sha256": "e4dadadaf42e1ce7795fa650be14b97eeb9f8f1345209f8fc2583a4b094a783c",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 141,
+          "text": "Protein arginine methyltransferase 5 (PRMT5) is a synthetic lethal target in methylthioadenosine phosphorylase-deleted ( MTAP -null) cancers.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 142,
+          "end": 385,
+          "text": "Second-generation methylthioadenosine (MTA)-cooperative PRMT5 inhibitors preferentially target MTAP -null cells while largely sparing MTAP -wildtype ( MTAP -WT) cells, thereby improving tumor selectivity over first-generation PRMT5 inhibitors.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 386,
+          "end": 614,
+          "text": "Despite encouraging efficacy and safety signals in early clinical studies, the modest objective response rates (ORRs) observed with these inhibitors suggest that intrinsic or acquired resistance may limit their clinical benefit.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 615,
+          "end": 850,
+          "text": "Here, we investigated acquired resistance to the MTA-cooperative PRMT5 inhibitor BMS-986504/MRTX1719 in MTAP -null non-small cell lung cancer (NSCLC) cells and sought to identify therapeutic vulnerabilities that emerge upon resistance.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 851,
+          "end": 1016,
+          "text": "Using multiple in vitro-derived resistant models, we found that acquired resistance was accompanied by cross-resistance to mechanistically distinct PRMT5 inhibitors.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 1017,
+          "end": 1116,
+          "text": "Notably, this phenotype was not fully explained by altered PRMT5 activity or changes in MTA levels.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1117,
+          "end": 1312,
+          "text": "High-throughput drug screening of paired sensitive and resistant cells revealed increased sensitivity to MEK inhibitors following acquisition of MRTX1719 resistance in KRAS -wildtype NSCLC cells.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1313,
+          "end": 1399,
+          "text": "Consistently, resistant cells exhibited rewired MAPK-related transcriptional programs.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1400,
+          "end": 1678,
+          "text": "Together, these findings identify MEK inhibition as a reproducible collateral vulnerability associated with acquired MRTX1719 resistance in MTAP -null NSCLC models and support further evaluation of MEK inhibition as a potential treatment-switching strategy following resistance.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "41512197",
+      "pmcid": "PMC13044523",
+      "doi": "10.1158/0008-5472.can-25-2126",
+      "title": "MTAP Deletion in Oncogenesis: A Synthetic Lethality Scenario.",
+      "journal": "Cancer research",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Homozygous deletions in the gene encoding methylthioadenosine phosphorylase (MTAP) occur in ∼10% of patients with cancer, including up to 45% in some tumor types, and may be associated with poor prognosis. MTAP deficiency causes accumulation of its catabolic target methylthioadenosine (MTA) that outcompetes S-adenosyl methionine (SAM) for binding to protein arginine methyltransferase 5 (PRMT5), partially inhibiting PRMT5 activity as a posttranslational regulator of a variety of critical cellular functions. Prior anticancer treatments developed to target PRMT5 exhibited high rates of dose-limiting hematologic toxicities because of a lack of selectivity for tumor cells. More recently, several agents have been developed that exploit the vulnerability of MTAP-deleted cancer cells to further inhibition of the PRMT5 pathway, selectively inducing synthetic lethality in those cancer cells. MTA-cooperative PRMT5 inhibitors such as BMS-986504/MRTX1719 and AMG 193 target the PRMT5-MTA complex, whereas inhibitors of the SAM synthetase methionine adenosyl transferase 2A, such as IDE397, deprive PRMT5 of its methyl donor SAM. In this review article, we summarize the mechanisms of action, preclinical data, and clinical data available thus far for these novel classes of oncology precision medicine and discuss potential future directions relevant to MTAP deletion as a promising synthetic lethal vulnerability for cancer therapy.",
+      "abstract_sha256": "7a2c14f57630b2debdc87aa80fa3b072c431c6424092aa91136c557b7bdd8980",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 205,
+          "text": "Homozygous deletions in the gene encoding methylthioadenosine phosphorylase (MTAP) occur in ∼10% of patients with cancer, including up to 45% in some tumor types, and may be associated with poor prognosis.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 206,
+          "end": 511,
+          "text": "MTAP deficiency causes accumulation of its catabolic target methylthioadenosine (MTA) that outcompetes S-adenosyl methionine (SAM) for binding to protein arginine methyltransferase 5 (PRMT5), partially inhibiting PRMT5 activity as a posttranslational regulator of a variety of critical cellular functions.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 512,
+          "end": 676,
+          "text": "Prior anticancer treatments developed to target PRMT5 exhibited high rates of dose-limiting hematologic toxicities because of a lack of selectivity for tumor cells.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 677,
+          "end": 894,
+          "text": "More recently, several agents have been developed that exploit the vulnerability of MTAP-deleted cancer cells to further inhibition of the PRMT5 pathway, selectively inducing synthetic lethality in those cancer cells.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 895,
+          "end": 1129,
+          "text": "MTA-cooperative PRMT5 inhibitors such as BMS-986504/MRTX1719 and AMG 193 target the PRMT5-MTA complex, whereas inhibitors of the SAM synthetase methionine adenosyl transferase 2A, such as IDE397, deprive PRMT5 of its methyl donor SAM.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 1130,
+          "end": 1434,
+          "text": "In this review article, we summarize the mechanisms of action, preclinical data, and clinical data available thus far for these novel classes of oncology precision medicine and discuss potential future directions relevant to MTAP deletion as a promising synthetic lethal vulnerability for cancer therapy.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42921899",
+      "pmcid": "PMC13755876",
+      "doi": "10.1093/oncolo/oyag425",
+      "title": "Targeting the MTAP-PRMT5 axis: from synthetic lethality to emerging therapeutic opportunities.",
+      "journal": "The oncologist",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Homozygous deletion of methylthioadenosine phosphorylase (MTAP), one of the most frequent somatic copy-number alterations in cancer, creates a context of synthetic lethal vulnerability. MTAP loss leads to the accumulation of 5'-methylthioadenosine (MTA), which partly inhibits protein arginine methyltransferase 5 (PRMT5), and induces a dependency on residual PRMT5 activity; a dependency that can be pharmacologically exploited. This review describes the MTAP-PRMT5 synthetic lethal axis from molecular biology to clinical translation. First-generation nonselective PRMT5 inhibitors were limited by hematological toxicity and reduced potency in MTA-rich environments. Second-generation MTA-cooperative inhibitors, which overcome these constraints by selectively stabilizing the inactive PRMT5-MTA complex, are characterized by tumor selectivity. Early-phase clinical data for MTA cooperative PRMT5 inhibitors showed encouraging signals of efficacy with manageable safety profiles in early-phase trials, establishing clinical proof of concept. Various agents have now entered the next steps of clinical development either alone or in combination. In this review we also discuss the biomarker challenges, essential to patient selection, including the limitations of different methods, as well as emerging resistance mechanisms to PRMT5 inhibitors. Molecular testing standardization, pharmacodynamic endpoint integration, and prospective resistance characterization are identified as priorities for next phases of development of PRMT5 inhibition.",
+      "abstract_sha256": "ffb941572543490fc9d6e0f1a1fdc79e905879a994fbb2a34e27b275f9ccbdfb",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 185,
+          "text": "Homozygous deletion of methylthioadenosine phosphorylase (MTAP), one of the most frequent somatic copy-number alterations in cancer, creates a context of synthetic lethal vulnerability.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 186,
+          "end": 429,
+          "text": "MTAP loss leads to the accumulation of 5'-methylthioadenosine (MTA), which partly inhibits protein arginine methyltransferase 5 (PRMT5), and induces a dependency on residual PRMT5 activity; a dependency that can be pharmacologically exploited.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 430,
+          "end": 536,
+          "text": "This review describes the MTAP-PRMT5 synthetic lethal axis from molecular biology to clinical translation.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 537,
+          "end": 668,
+          "text": "First-generation nonselective PRMT5 inhibitors were limited by hematological toxicity and reduced potency in MTA-rich environments.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 669,
+          "end": 846,
+          "text": "Second-generation MTA-cooperative inhibitors, which overcome these constraints by selectively stabilizing the inactive PRMT5-MTA complex, are characterized by tumor selectivity.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 847,
+          "end": 1043,
+          "text": "Early-phase clinical data for MTA cooperative PRMT5 inhibitors showed encouraging signals of efficacy with manageable safety profiles in early-phase trials, establishing clinical proof of concept.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1044,
+          "end": 1146,
+          "text": "Various agents have now entered the next steps of clinical development either alone or in combination.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1147,
+          "end": 1346,
+          "text": "In this review we also discuss the biomarker challenges, essential to patient selection, including the limitations of different methods, as well as emerging resistance mechanisms to PRMT5 inhibitors.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1347,
+          "end": 1544,
+          "text": "Molecular testing standardization, pharmacodynamic endpoint integration, and prospective resistance characterization are identified as priorities for next phases of development of PRMT5 inhibition.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42774986",
+      "pmcid": "PMC13594947",
+      "doi": "10.1016/j.jmccpl.2026.100863",
+      "title": "Systemic administration of the PRMT5 inhibitor GSK3326595 does not induce overt cardiotoxicity in the murine heart.",
+      "journal": "Journal of molecular and cellular cardiology plus",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Protein Arginine Methyltransferase (PRMT5) has emerged as a promising target for antineoplastic strategies. Given its oncogenic properties in promoting tumorigenesis and metastasis of several cancer entities, pharmacological approaches to inhibit the enzymatic activity of PRMT5 (PRMT5i) have gained particular attention. Among others, GSK3326595 is currently evaluated in clinical studies for the treatment of hematological malignancies. However, besides the pathophysiological relevance, PRMT5 is a ubiquitously expressed enzyme with essential cellular functions. Previous studies uncovered a substantial role in cardiomyocytes along with heart failure caused by loss of PRMT5 raising the question if PRMT5i may exert adverse effects on the cardiovascular system. Thus, we conducted comprehensive pharmacokinetic profiling of GSK3326595 in mice. We found that systemic administration leads to a homogenous distribution across organs and tissues. While major depression of hematopoiesis could be detected, we did not find detrimental impact on systolic function, cardiac morphology and homeostasis indicating differential pharmacodynamics on proliferating and postmitotic cells. In conclusion, systemic treatment with GSK3326595 shows no overt effects on the murine heart under the conditions tested in this study.",
+      "abstract_sha256": "8f47da4f67c6a601c7e42f4b852560d4e69e078419052d4f986130a67919af28",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 107,
+          "text": "Protein Arginine Methyltransferase (PRMT5) has emerged as a promising target for antineoplastic strategies.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 108,
+          "end": 321,
+          "text": "Given its oncogenic properties in promoting tumorigenesis and metastasis of several cancer entities, pharmacological approaches to inhibit the enzymatic activity of PRMT5 (PRMT5i) have gained particular attention.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 322,
+          "end": 438,
+          "text": "Among others, GSK3326595 is currently evaluated in clinical studies for the treatment of hematological malignancies.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 439,
+          "end": 565,
+          "text": "However, besides the pathophysiological relevance, PRMT5 is a ubiquitously expressed enzyme with essential cellular functions.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 566,
+          "end": 765,
+          "text": "Previous studies uncovered a substantial role in cardiomyocytes along with heart failure caused by loss of PRMT5 raising the question if PRMT5i may exert adverse effects on the cardiovascular system.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 766,
+          "end": 847,
+          "text": "Thus, we conducted comprehensive pharmacokinetic profiling of GSK3326595 in mice.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 848,
+          "end": 947,
+          "text": "We found that systemic administration leads to a homogenous distribution across organs and tissues.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 948,
+          "end": 1179,
+          "text": "While major depression of hematopoiesis could be detected, we did not find detrimental impact on systolic function, cardiac morphology and homeostasis indicating differential pharmacodynamics on proliferating and postmitotic cells.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1180,
+          "end": 1315,
+          "text": "In conclusion, systemic treatment with GSK3326595 shows no overt effects on the murine heart under the conditions tested in this study.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "43102925",
+      "pmcid": "PMC13814104",
+      "doi": "10.1126/sciadv.aec9816",
+      "title": "Hyperactive alternative RNA splicing facilitates immune escape in small cell lung cancer.",
+      "journal": "Science advances",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "The mechanisms driving cancer immune escape remain incompletely understood. Our study reveals that alternative RNA splicing is hyperactivated in small cell lung cancer (SCLC), particularly in the classic neuroendocrine subtypes, and is associated with poor prognosis. ASCL1 , a defining transcription factor of SCLC, directly binds to and up-regulates the expression of multiple splicing factors, including PRMT5 . Elevated levels of these splicing factors correlate with an increase in skipped exon (SE) events. Notably, the SEs in SCLC exhibit strong immunogenicity and are linked to immune suppression. Genetic or pharmacological inhibition of PRMT5 significantly suppresses SCLC progression both in vitro and in vivo. Transcriptome analyses demonstrate that PRMT5 deficiency reduces the prevalence of SEs and mutually exclusive exons (MXEs), thereby maintaining exons with high immunogenicity. Consistent with these findings, the clinically safe PRMT5 inhibitor GSK3326595 synergizes with anti-PD1 antibody to treat SCLC by repressing alternative RNA splicing and enhancing immune responses. We conclude that hyperactive alternative RNA splicing, which excludes immunogenic exons, serves as a key mechanism for immune escape in SCLC, highlighting a potential therapeutic vulnerability for this aggressive disease.",
+      "abstract_sha256": "e89b96b5cceee617f336f572f788fc40cba977a47b55800f2db7867d7e79aec8",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 75,
+          "text": "The mechanisms driving cancer immune escape remain incompletely understood.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 76,
+          "end": 267,
+          "text": "Our study reveals that alternative RNA splicing is hyperactivated in small cell lung cancer (SCLC), particularly in the classic neuroendocrine subtypes, and is associated with poor prognosis.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 268,
+          "end": 414,
+          "text": "ASCL1 , a defining transcription factor of SCLC, directly binds to and up-regulates the expression of multiple splicing factors, including PRMT5 .",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 415,
+          "end": 512,
+          "text": "Elevated levels of these splicing factors correlate with an increase in skipped exon (SE) events.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 513,
+          "end": 605,
+          "text": "Notably, the SEs in SCLC exhibit strong immunogenicity and are linked to immune suppression.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 606,
+          "end": 721,
+          "text": "Genetic or pharmacological inhibition of PRMT5 significantly suppresses SCLC progression both in vitro and in vivo.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 722,
+          "end": 897,
+          "text": "Transcriptome analyses demonstrate that PRMT5 deficiency reduces the prevalence of SEs and mutually exclusive exons (MXEs), thereby maintaining exons with high immunogenicity.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 898,
+          "end": 1095,
+          "text": "Consistent with these findings, the clinically safe PRMT5 inhibitor GSK3326595 synergizes with anti-PD1 antibody to treat SCLC by repressing alternative RNA splicing and enhancing immune responses.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1096,
+          "end": 1317,
+          "text": "We conclude that hyperactive alternative RNA splicing, which excludes immunogenic exons, serves as a key mechanism for immune escape in SCLC, highlighting a potential therapeutic vulnerability for this aggressive disease.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42639435",
+      "pmcid": "PMC13501492",
+      "doi": "10.3892/ol.2026.15818",
+      "title": "Flavokawain A inhibits high glucose-induced malignant progression of lung cancer cells by suppressing PRMT5-mediated PTEN neddylation and nuclear translocation.",
+      "journal": "Oncology letters",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "A high-glucose microenvironment is a key feature of tumor metabolic reprogramming that promotes lung cancer cell progression. Previous studies have revealed that protein arginine methyltransferase 5 (PRMT5) is overactivated in various cancers and regulates neddylation of the tumor suppressor phosphatase and tensin homolog (PTEN). This study established a high-glucose (25 mM) in vitro model using human non-small cell lung cancer A549 cells. Cell proliferation, invasion and cell cycle progression were assessed using the cell counting kit-8, Transwell, 5-ethynyl-2'-deoxyuridine and flow cytometry assays. The expression levels of neural precursor cells expressed developmentally downregulated protein 8 (NEDD8) and PTEN in total and nuclear protein fractions were analyzed using Western blotting and PTEN localization was determined using immunofluorescence. Cellular NEDD8 levels were manipulated by overexpressing Flag-NEDD8 and using MLN4924, an inhibitor of NEDD8-activating enzyme. The association between PTEN and NEDD8 was further assessed through co-immunoprecipitation. Finally, the mechanism underlying the action of flavokawain A (FKA) was explored by comparing its effects on high-glucose-induced PTEN neddylation with those of GSK3326595, a selective inhibitor of PRMT5. A high-glucose environment promoted A549 cell proliferation and viability while inhibiting cell apoptosis, accompanied by enhanced neddylation of PTEN and its nuclear translocation. NEDD8 overexpression promoted the nuclear import of PTEN; however, MLN4924 treatment effectively blocked this effect. FKA treatment markedly reduced PRMT5 activity, thereby reducing the neddylation modification of PTEN, limiting the nuclear localization of PTEN, ultimately inhibiting the proliferation and invasion ability of A549 cells and promoting cell apoptosis. Notably, GSK3326595 exhibited an inhibitory effect similar to that of FKA. The results indicated that FKA suppressed high glucose-induced carcinogenic effects by inhibiting PRMT5-mediated PTEN neddylation and subsequent nuclear translocation.",
+      "abstract_sha256": "00307419a2923287f0cf580ddce5d83d545db970debf7189b242e8e749a8a80e",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 125,
+          "text": "A high-glucose microenvironment is a key feature of tumor metabolic reprogramming that promotes lung cancer cell progression.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 126,
+          "end": 331,
+          "text": "Previous studies have revealed that protein arginine methyltransferase 5 (PRMT5) is overactivated in various cancers and regulates neddylation of the tumor suppressor phosphatase and tensin homolog (PTEN).",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 332,
+          "end": 443,
+          "text": "This study established a high-glucose (25 mM) in vitro model using human non-small cell lung cancer A549 cells.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 444,
+          "end": 608,
+          "text": "Cell proliferation, invasion and cell cycle progression were assessed using the cell counting kit-8, Transwell, 5-ethynyl-2'-deoxyuridine and flow cytometry assays.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 609,
+          "end": 862,
+          "text": "The expression levels of neural precursor cells expressed developmentally downregulated protein 8 (NEDD8) and PTEN in total and nuclear protein fractions were analyzed using Western blotting and PTEN localization was determined using immunofluorescence.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 863,
+          "end": 990,
+          "text": "Cellular NEDD8 levels were manipulated by overexpressing Flag-NEDD8 and using MLN4924, an inhibitor of NEDD8-activating enzyme.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 991,
+          "end": 1082,
+          "text": "The association between PTEN and NEDD8 was further assessed through co-immunoprecipitation.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1083,
+          "end": 1287,
+          "text": "Finally, the mechanism underlying the action of flavokawain A (FKA) was explored by comparing its effects on high-glucose-induced PTEN neddylation with those of GSK3326595, a selective inhibitor of PRMT5.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1288,
+          "end": 1469,
+          "text": "A high-glucose environment promoted A549 cell proliferation and viability while inhibiting cell apoptosis, accompanied by enhanced neddylation of PTEN and its nuclear translocation.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1470,
+          "end": 1587,
+          "text": "NEDD8 overexpression promoted the nuclear import of PTEN; however, MLN4924 treatment effectively blocked this effect.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1588,
+          "end": 1837,
+          "text": "FKA treatment markedly reduced PRMT5 activity, thereby reducing the neddylation modification of PTEN, limiting the nuclear localization of PTEN, ultimately inhibiting the proliferation and invasion ability of A549 cells and promoting cell apoptosis.",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1838,
+          "end": 1912,
+          "text": "Notably, GSK3326595 exhibited an inhibitory effect similar to that of FKA.",
+          "hazard_codes": []
+        },
+        {
+          "index": 13,
+          "start": 1913,
+          "end": 2080,
+          "text": "The results indicated that FKA suppressed high glucose-induced carcinogenic effects by inhibiting PRMT5-mediated PTEN neddylation and subsequent nuclear translocation.",
+          "hazard_codes": []
+        }
+      ]
+    }
+  ],
+  "pack_sha256": "90f3b854fb64ef8f329ff3bc4fe536b2b430124e47edf2ed2366789ed9a4fa60"
+}

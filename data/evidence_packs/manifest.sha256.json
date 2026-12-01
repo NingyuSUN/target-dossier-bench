@@ -1,0 +1,426 @@
+{
+  "pack_count": 30,
+  "manifest_sha256": "7373e3c2c13993c7deb293f786459ee370d7ff96dea53ea06b022bf19c08b595",
+  "packs": {
+    "BACE1": {
+      "pack_sha256": "02f851ee2dfc4df79516d02186c32291b85559456d915a153a902e7c20a94e23",
+      "ensembl_id": "ENSG00000186318",
+      "uniprot_id": "P56817",
+      "primary_disease_id": "MONDO_0004975",
+      "literature_pmids": [
+        "31764959",
+        "42256792",
+        "42084750",
+        "39380095",
+        "39757022",
+        "36750595"
+      ]
+    },
+    "BCL2": {
+      "pack_sha256": "86fac07ca831e150619aa49df87822abad71996704ada55d1b3ba2906833518d",
+      "ensembl_id": "ENSG00000171791",
+      "uniprot_id": "P10415",
+      "primary_disease_id": "MONDO_0004948",
+      "literature_pmids": [
+        "42498281",
+        "41843779",
+        "42893094",
+        "42335220",
+        "42974127",
+        "42244155"
+      ]
+    },
+    "BTK": {
+      "pack_sha256": "f4b89708dd240a3a9e2593fee4b5b693e7f80242fe2141572100cbdeb6d37e20",
+      "ensembl_id": "ENSG00000010671",
+      "uniprot_id": "Q06187",
+      "primary_disease_id": "MONDO_0004948",
+      "literature_pmids": [
+        "42192981",
+        "42274978",
+        "42952733",
+        "42903336",
+        "42678527",
+        "42098067"
+      ]
+    },
+    "CETP": {
+      "pack_sha256": "6d559f26cf508a57da9f8c350d937faa8bceafb57355587af386bc994135ce68",
+      "ensembl_id": "ENSG00000087237",
+      "uniprot_id": "P11597",
+      "primary_disease_id": "MONDO_0005010",
+      "literature_pmids": [
+        "42152387",
+        "42547584",
+        "40947782",
+        "41430545",
+        "42407017",
+        "41442665"
+      ]
+    },
+    "CFTR": {
+      "pack_sha256": "763dd0a0079410068f6b8bbc5ef02b95544d88dbfb3faff33c0647e4276f0aa4",
+      "ensembl_id": "ENSG00000001626",
+      "uniprot_id": "P13569",
+      "primary_disease_id": "MONDO_0009061",
+      "literature_pmids": [
+        "32352700",
+        "42835559",
+        "39836862",
+        "43030499",
+        "40943949",
+        "41235117"
+      ]
+    },
+    "CTLA4": {
+      "pack_sha256": "8b4d2b2fbf3e57f4428b139ef531771078355f4b768514090dda8f0e48818938",
+      "ensembl_id": "ENSG00000163599",
+      "uniprot_id": "P16410",
+      "primary_disease_id": "MONDO_0005105",
+      "literature_pmids": [
+        "42640721",
+        "42168665",
+        "42079618",
+        "41952318",
+        "35666292",
+        "33796257"
+      ]
+    },
+    "DGAT1": {
+      "pack_sha256": "0977be894d3461f5dca80f956539995dfe5d6efdc5fcd5da7fb51cc8c905eb54",
+      "ensembl_id": "ENSG00000185000",
+      "uniprot_id": "O75907",
+      "primary_disease_id": "MONDO_0011122",
+      "literature_pmids": [
+        "32786057",
+        "42205726",
+        "42910381",
+        "40868152",
+        "42645756",
+        "41297288"
+      ]
+    },
+    "EGFR": {
+      "pack_sha256": "4e5f3ded2b80052b547da3b709d1dd67c84823bf8181b8aa082bda3e3e30b489",
+      "ensembl_id": "ENSG00000146648",
+      "uniprot_id": "P00533",
+      "primary_disease_id": "MONDO_0005233",
+      "literature_pmids": [
+        "43036259",
+        "42440354",
+        "42840441",
+        "43026801",
+        "43105508",
+        "42577127"
+      ]
+    },
+    "ERBB2": {
+      "pack_sha256": "7c9badf4430dba01a4207da9b06d69536fb9ffe33f7e6ee97095ba1baf93c727",
+      "ensembl_id": "ENSG00000141736",
+      "uniprot_id": "P04626",
+      "primary_disease_id": "MONDO_0007254",
+      "literature_pmids": [
+        "42824666",
+        "42979592",
+        "42842139",
+        "42520572",
+        "42967914",
+        "42116119"
+      ]
+    },
+    "FAAH": {
+      "pack_sha256": "b66ce0188d41464f51ca31ce626a2c93f901ed9a8f7b3296f7a7459fe23b4a61",
+      "ensembl_id": "ENSG00000117480",
+      "uniprot_id": "O00519",
+      "primary_disease_id": "HP_0012531",
+      "literature_pmids": [
+        "42209468",
+        "30113139",
+        "36283077",
+        "42064236",
+        "41965551",
+        "42548995"
+      ]
+    },
+    "GDF15": {
+      "pack_sha256": "cee29b34e1d2be9489df9153b8d2b794f7b5d650b0d649e08cb261e8829b518a",
+      "ensembl_id": "ENSG00000130513",
+      "uniprot_id": "Q99988",
+      "primary_disease_id": "MONDO_0011122",
+      "literature_pmids": [
+        "42104019",
+        "40868185",
+        "41974995",
+        "42188045",
+        "42819803",
+        "43015850"
+      ]
+    },
+    "GLP1R": {
+      "pack_sha256": "b84c1f2ddb782842e9fed23f52e838baf4b85e2524b759b59a3968be9424be4e",
+      "ensembl_id": "ENSG00000112164",
+      "uniprot_id": "P43220",
+      "primary_disease_id": "MONDO_0005148",
+      "literature_pmids": [
+        "42964480",
+        "31643889",
+        "42819943",
+        "43069990",
+        "41825483",
+        "42440238"
+      ]
+    },
+    "HSP90AA1": {
+      "pack_sha256": "5154cb519513d4ff6be33a00b6d266be256010f094c284aba148bf4b3842b73f",
+      "ensembl_id": "ENSG00000080824",
+      "uniprot_id": "P07900",
+      "primary_disease_id": "MONDO_0005233",
+      "literature_pmids": [
+        "42873573",
+        "41896217",
+        "41155259",
+        "32796651",
+        "23580070",
+        "24280702"
+      ]
+    },
+    "IDO1": {
+      "pack_sha256": "a338314f649749c62c912a9f400c1ef70c9230240e040beb4a8d763b035d9d33",
+      "ensembl_id": "ENSG00000131203",
+      "uniprot_id": "P14902",
+      "primary_disease_id": "MONDO_0005105",
+      "literature_pmids": [
+        "39054485",
+        "39054491",
+        "39962447",
+        "33828565",
+        "35173722",
+        "33410234"
+      ]
+    },
+    "IL17A": {
+      "pack_sha256": "c413e25da1baac2df1e3d0df4d350b4b7ab9636dd6392160edc7a3a16cee6d31",
+      "ensembl_id": "ENSG00000112115",
+      "uniprot_id": "Q16552",
+      "primary_disease_id": "MONDO_0005083",
+      "literature_pmids": [
+        "41496152",
+        "41992713",
+        "42204138",
+        "42286536",
+        "40863217",
+        "40785801"
+      ]
+    },
+    "JAK1": {
+      "pack_sha256": "9bdcefc2eac8531efc0e84351c6b2bbe6ee668b391caf695062ff90b9198e4cb",
+      "ensembl_id": "ENSG00000162434",
+      "uniprot_id": "P23458",
+      "primary_disease_id": "MONDO_0008383",
+      "literature_pmids": [
+        "42676558",
+        "42699819",
+        "41910851",
+        "42844553",
+        "42739598",
+        "41662833"
+      ]
+    },
+    "KRAS": {
+      "pack_sha256": "4655cd54a1cfe2f275028f2e51392ca1488c0303fb69230a36bf36c67167ef4d",
+      "ensembl_id": "ENSG00000133703",
+      "uniprot_id": "P01116",
+      "primary_disease_id": "MONDO_0005233",
+      "literature_pmids": [
+        "41340466",
+        "42688109",
+        "42511798",
+        "43023238",
+        "42607542",
+        "42593915"
+      ]
+    },
+    "LRRK2": {
+      "pack_sha256": "ae93966f5efec0977f5c5e88a20e18aff00137b2e07fa11d59e59c412b40add1",
+      "ensembl_id": "ENSG00000188906",
+      "uniprot_id": "Q5S007",
+      "primary_disease_id": "MONDO_0005180",
+      "literature_pmids": [
+        "20301387",
+        "42258190",
+        "42897176",
+        "40315377",
+        "41981587",
+        "42639394"
+      ]
+    },
+    "MAPK14": {
+      "pack_sha256": "b7fd4a9ec7d52a46022fc06c9b14e2f5036e2ca05325cf5f70f086141c2c5fe2",
+      "ensembl_id": "ENSG00000112062",
+      "uniprot_id": "Q16539",
+      "primary_disease_id": "MONDO_0008383",
+      "literature_pmids": [
+        "42563688",
+        "41660627",
+        "42836272",
+        "36604812",
+        "41828326",
+        "38668342"
+      ]
+    },
+    "MAPT": {
+      "pack_sha256": "b3c88f8afe48529d8b662c09e5db9dbb9cccba0a2f1ded1ba8625270a66406c5",
+      "ensembl_id": "ENSG00000186868",
+      "uniprot_id": "P10636",
+      "primary_disease_id": "MONDO_0004975",
+      "literature_pmids": [
+        "41673497",
+        "41090735",
+        "43080460",
+        "40873013",
+        "40851193",
+        "40715737"
+      ]
+    },
+    "MMP9": {
+      "pack_sha256": "46439370c91f75b5552aaf4b531cb9223bfdfc1aec17db63458fb58d5bf8aa7b",
+      "ensembl_id": "ENSG00000100985",
+      "uniprot_id": "P14780",
+      "primary_disease_id": "MONDO_0005036",
+      "literature_pmids": [
+        "42706318",
+        "40409544",
+        "42157512",
+        "14970856",
+        "12107836",
+        "12085177"
+      ]
+    },
+    "NLRP3": {
+      "pack_sha256": "34a66507ff7a580660d65f9dfbf846d3c46341996da5e89c01dd6fdc66ce2d21",
+      "ensembl_id": "ENSG00000162711",
+      "uniprot_id": "Q96P20",
+      "primary_disease_id": "MONDO_0011776",
+      "literature_pmids": [
+        "42422090",
+        "42699060",
+        "42417589",
+        "42939899",
+        "42700769",
+        "42516686"
+      ]
+    },
+    "NR1H3": {
+      "pack_sha256": "b85a8bd16473ad2e836173df997f757b4a62bb71cc28c8f6103f4ab8181ce7dc",
+      "ensembl_id": "ENSG00000025434",
+      "uniprot_id": "Q13133",
+      "primary_disease_id": "MONDO_0005010",
+      "literature_pmids": [
+        "42831303",
+        "41750342",
+        "43090043",
+        "41860051",
+        "42511025",
+        "40944151"
+      ]
+    },
+    "PCSK9": {
+      "pack_sha256": "1eecd5e73a8099d261ad6cd764aacc8b489c167b8a03637e82b19d25325de6a0",
+      "ensembl_id": "ENSG00000169174",
+      "uniprot_id": "Q8NBP7",
+      "primary_disease_id": "MONDO_0005439",
+      "literature_pmids": [
+        "42630166",
+        "42141407",
+        "42428632",
+        "43091994",
+        "43092031",
+        "41010058"
+      ]
+    },
+    "PDCD1": {
+      "pack_sha256": "f4854e21f29e1a3ea39a85cb208d93a96327cbea516c71cf360f0c6533d3b928",
+      "ensembl_id": "ENSG00000188389",
+      "uniprot_id": "Q15116",
+      "primary_disease_id": "MONDO_0005105",
+      "literature_pmids": [
+        "42805115",
+        "42973940",
+        "42101794",
+        "35053465",
+        "30836329",
+        "40869918"
+      ]
+    },
+    "PRMT5": {
+      "pack_sha256": "90f3b854fb64ef8f329ff3bc4fe536b2b430124e47edf2ed2366789ed9a4fa60",
+      "ensembl_id": "ENSG00000100462",
+      "uniprot_id": "O14744",
+      "primary_disease_id": "MONDO_0005233",
+      "literature_pmids": [
+        "42650864",
+        "41512197",
+        "42921899",
+        "42774986",
+        "43102925",
+        "42639435"
+      ]
+    },
+    "SMN2": {
+      "pack_sha256": "eb145a5df45e14f52fbdd3023ca13e06987372b77bbd36157da5fba3ab4a8726",
+      "ensembl_id": "ENSG00000205571",
+      "uniprot_id": "Q16637",
+      "primary_disease_id": "MONDO_0009669",
+      "literature_pmids": [
+        "42626503",
+        "42776081",
+        "42149739",
+        "42792736",
+        "42104248",
+        "41122778"
+      ]
+    },
+    "SNCA": {
+      "pack_sha256": "aefd2dda1f90d16110ca44aed8455b75a34a5792fb658fda2275884ff7fdeda7",
+      "ensembl_id": "ENSG00000145335",
+      "uniprot_id": "P37840",
+      "primary_disease_id": "MONDO_0005180",
+      "literature_pmids": [
+        "42459575",
+        "41703390",
+        "42104724",
+        "42083315",
+        "41235134",
+        "42897176"
+      ]
+    },
+    "TREM2": {
+      "pack_sha256": "8dfc9cba828f2692eebf0e68a3612415d0b8af5ee9eb4054087c7de98209fc7b",
+      "ensembl_id": "ENSG00000095970",
+      "uniprot_id": "Q9NZC2",
+      "primary_disease_id": "MONDO_0004975",
+      "literature_pmids": [
+        "42439628",
+        "41512220",
+        "39817909",
+        "40405265",
+        "40143815",
+        "42084750"
+      ]
+    },
+    "TYK2": {
+      "pack_sha256": "e7f95d3a189067fa4b906bff31ab65ee9dd8917bb75dceaf926b8a0c007d4abe",
+      "ensembl_id": "ENSG00000105397",
+      "uniprot_id": "P29597",
+      "primary_disease_id": "MONDO_0005083",
+      "literature_pmids": [
+        "42228090",
+        "42367726",
+        "41957317",
+        "40823507",
+        "40127268",
+        "30740104"
+      ]
+    }
+  }
+}

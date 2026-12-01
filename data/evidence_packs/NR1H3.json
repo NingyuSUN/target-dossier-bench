@@ -1,0 +1,722 @@
+{
+  "symbol": "NR1H3",
+  "approved_name": "nuclear receptor subfamily 1 group H member 3",
+  "ensembl_id": "ENSG00000025434",
+  "uniprot_id": "Q13133",
+  "therapeutic_area": "Cardiometabolic",
+  "primary_disease_id": "MONDO_0005010",
+  "primary_disease_name": "coronary artery disorder",
+  "clinical_context": "Evaluate LXR-alpha (NR1H3) agonism to promote reverse cholesterol transport in atherosclerosis.",
+  "opentargets": {
+    "overall_association_score": 0.0393,
+    "genetic_association_score": 0.0,
+    "datatype_scores": {
+      "literature": 0.3228
+    },
+    "top_associated_diseases": [
+      {
+        "disease_id": "MONDO_0005041",
+        "disease_name": "glaucoma",
+        "score": 0.3181
+      },
+      {
+        "disease_id": "MONDO_0005005",
+        "disease_name": "clear cell renal carcinoma",
+        "score": 0.289
+      },
+      {
+        "disease_id": "EFO_0000195",
+        "disease_name": "metabolic syndrome",
+        "score": 0.2883
+      },
+      {
+        "disease_id": "MONDO_0001106",
+        "disease_name": "kidney failure",
+        "score": 0.282
+      },
+      {
+        "disease_id": "MONDO_0000568",
+        "disease_name": "autoimmune disorder of central nervous system",
+        "score": 0.2616
+      }
+    ],
+    "tractability": {
+      "small_molecule": true,
+      "antibody": false,
+      "protac": true,
+      "other_modalities": false,
+      "active_labels": [
+        "SM:Advanced Clinical",
+        "SM:Structure with Ligand",
+        "SM:High-Quality Ligand",
+        "SM:High-Quality Pocket",
+        "SM:Druggable Family",
+        "PR:UniProt Ubiquitination",
+        "PR:Database Ubiquitination",
+        "PR:Small Molecule Binder"
+      ]
+    },
+    "safety_liabilities": [
+      {
+        "event": "regulation of transcription factor activity",
+        "datasource": "ToxCast",
+        "biosamples": [
+          "HepG2"
+        ],
+        "effects": []
+      },
+      {
+        "event": "Increased, Liver Steatosis",
+        "datasource": "AOP-Wiki",
+        "biosamples": [],
+        "effects": [
+          "Activation/Increase/Upregulation:None"
+        ]
+      },
+      {
+        "event": "N/A, Liver Steatosis",
+        "datasource": "AOP-Wiki",
+        "biosamples": [],
+        "effects": [
+          "Activation/Increase/Upregulation:None"
+        ]
+      },
+      {
+        "event": "cardiovascular events",
+        "datasource": "ClinPGx",
+        "biosamples": [],
+        "effects": []
+      },
+      {
+        "event": "primary outcome",
+        "datasource": "ClinPGx",
+        "biosamples": [],
+        "effects": []
+      },
+      {
+        "event": "the primary outcome",
+        "datasource": "ClinPGx",
+        "biosamples": [],
+        "effects": []
+      }
+    ],
+    "drug_warnings": [],
+    "has_safety_signal": true,
+    "known_drugs_count": 6,
+    "max_clinical_phase": 2,
+    "raw_opentargets_max_phase": 2,
+    "clinical_candidates": [
+      {
+        "drug_name": "ABEQUOLIXRON",
+        "chembl_id": "CHEMBL573677",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_1_2",
+        "phase_num": 2,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_1",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Sponsor is closing the trial."
+          }
+        ]
+      },
+      {
+        "drug_name": "ROVAZOLAC",
+        "chembl_id": "CHEMBL4297218",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_2",
+        "phase_num": 2,
+        "is_nonselective_off_target": false,
+        "stopped_trials": []
+      },
+      {
+        "drug_name": "BMS-852927",
+        "chembl_id": "CHEMBL3945199",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_1",
+        "phase_num": 1,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_1",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          }
+        ]
+      },
+      {
+        "drug_name": "CS-8080",
+        "chembl_id": "CHEMBL3545238",
+        "drug_type": "Unknown",
+        "max_stage": "PHASE_1",
+        "phase_num": 1,
+        "is_nonselective_off_target": false,
+        "stopped_trials": []
+      },
+      {
+        "drug_name": "HYODEOXYCHOLIC_ACID",
+        "chembl_id": "CHEMBL272621",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_1",
+        "phase_num": 1,
+        "is_nonselective_off_target": false,
+        "stopped_trials": []
+      },
+      {
+        "drug_name": "LXR-623",
+        "chembl_id": "CHEMBL456237",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_1",
+        "phase_num": 1,
+        "is_nonselective_off_target": false,
+        "stopped_trials": []
+      }
+    ],
+    "clinical_trials": [],
+    "source_sha256": "43c848160caaad9d074f862c119eb2521dc15765c6680c1f288c33ae1586117e"
+  },
+  "gnomad": {
+    "pli": 0.5045,
+    "loeuf": 0.5801,
+    "missense_z": 1.9199,
+    "oe_lof": 0.3953,
+    "constraint_source": "gnomAD_v4",
+    "high_lof_intolerance": false,
+    "source_sha256": "b889ee7acaced76701c6dfb4f55038226dc6bbb3dffb10ff1321de5b2ed9b86f"
+  },
+  "expression": {
+    "rna_tissue_specificity": "Low tissue specificity",
+    "rna_tissue_distribution": "Detected in all",
+    "protein_classes": [
+      "Housekeeping proteins",
+      "Nuclear receptors",
+      "Plasma proteins",
+      "Predicted intracellular proteins",
+      "Transcription factors",
+      "Transporters"
+    ],
+    "subcellular_locations": [
+      "Nucleoplasm",
+      "Cytosol"
+    ],
+    "vital_organ_tpm": {
+      "liver": 34.49,
+      "small_intestine": 27.62,
+      "kidney": 18.15,
+      "brain": 6.75,
+      "bone_marrow_blood": 61.34,
+      "heart": 9.44,
+      "lung": 29.33
+    },
+    "vital_organ_proteomics": {},
+    "vital_organ_red_flags": [
+      "high_liver_rna_tpm:34.49",
+      "high_bone_marrow_blood_rna_tpm:61.34",
+      "high_small_intestine_rna_tpm:27.62",
+      "high_lung_rna_tpm:29.33",
+      "ubiquitous_housekeeping_expression"
+    ],
+    "source_sha256": "df75e0888f937a526f38f5de00045011fc9ad429c88f15e99d7219e851d7a90b"
+  },
+  "mechanism": {
+    "function_summary": "Nuclear receptor that exhibits a ligand-dependent transcriptional activation activity (PubMed:19481530, PubMed:25661920, PubMed:37478846). Interaction with retinoic acid receptor (RXR) shifts RXR from its role as a silent DNA-binding partner to an active ligand-binding subunit in mediating retinoid responses through target genes defined by LXRES (PubMed:37478846). LXRES are DR4-type response elements characterized by direct repeats of two similar hexanuclotide half-sites spaced by four nucleotides (By similarity). Plays an important role in the regulation of cholesterol homeostasis, regulating cholesterol uptake through MYLIP-dependent ubiqui",
+    "reactome_pathways": [
+      {
+        "pathway_id": "R-HSA-1989781",
+        "name": "PPARA activates gene expression",
+        "top_level": "Metabolism"
+      },
+      {
+        "pathway_id": "R-HSA-4090294",
+        "name": "SUMOylation of intracellular receptors",
+        "top_level": "Metabolism of proteins"
+      },
+      {
+        "pathway_id": "R-HSA-8866427",
+        "name": "VLDLR internalisation and degradation",
+        "top_level": "Transport of small molecules"
+      },
+      {
+        "pathway_id": "R-HSA-9029558",
+        "name": "NR1H2 & NR1H3 regulate gene expression linked to lipogenesis",
+        "top_level": "Signal Transduction"
+      },
+      {
+        "pathway_id": "R-HSA-9632974",
+        "name": "NR1H2 & NR1H3 regulate gene expression linked to gluconeogenesis",
+        "top_level": "Signal Transduction"
+      },
+      {
+        "pathway_id": "R-HSA-383280",
+        "name": "Nuclear Receptor transcription pathway",
+        "top_level": "Gene expression (Transcription)"
+      },
+      {
+        "pathway_id": "R-HSA-9031528",
+        "name": "NR1H2 & NR1H3 regulate gene expression linked to triglyceride lipolysis in adipose",
+        "top_level": "Signal Transduction"
+      },
+      {
+        "pathway_id": "R-HSA-9031525",
+        "name": "NR1H2 & NR1H3 regulate gene expression to limit cholesterol uptake",
+        "top_level": "Signal Transduction"
+      }
+    ],
+    "string_interactors": [
+      {
+        "partner_symbol": "RXRB",
+        "score": 0.998
+      },
+      {
+        "partner_symbol": "RXRA",
+        "score": 0.997
+      },
+      {
+        "partner_symbol": "RXRG",
+        "score": 0.995
+      },
+      {
+        "partner_symbol": "PPARA",
+        "score": 0.987
+      },
+      {
+        "partner_symbol": "ABCA1",
+        "score": 0.98
+      },
+      {
+        "partner_symbol": "SREBF1",
+        "score": 0.97
+      }
+    ],
+    "source_sha256": "f4f8d008d2bc01d4b20afbf600698ce9a0bd17ac7734080a5e871854be4ed338"
+  },
+  "literature": [
+    {
+      "pmid": "42831303",
+      "pmcid": "PMC13811553",
+      "doi": "10.1093/cvr/cvag214",
+      "title": "Liver X receptor (LXR) signalling in macrophage inflammation and cardiometabolic disease.",
+      "journal": "Cardiovascular research",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Cardiometabolic diseases profoundly remodel tissue immune landscapes, characterized by the accumulation of diverse macrophage subtypes. Among these, lipid-associated macrophages (LAMs) have emerged as an important subset that is frequently observed in cardiometabolically affected tissues. LAMs are defined by a transcriptional profile linked to lipid metabolism and processing. In parallel, the nuclear receptor liver X receptor (LXR) is a key transcription factor that regulates cholesterol efflux, fatty-acid synthesis, as well as inflammation pathways. Through these pathways, LXR agonism has been shown to limit atherosclerosis progression but also to promote hepatic steatosis. Beyond lipid metabolism, LXRs exert important immunoregulatory functions. In murine macrophages, LXR activation consistently dampens inflammatory responses. In contrast, human macrophages show more heterogeneous responses, with several studies indicating that LXRs can also promote pro-inflammatory gene programmes. These species-specific differences highlight a critical gap that currently limits the translation of preclinical findings. In this review, we integrate recent insights into LXRs in LAMs and cardiometabolic disease, emphasizing species-specific differences in macrophage LXR signalling between mice and humans. We discuss the contribution of LXR isoforms and emerging mechanisms by which LXRs influence inflammatory responses, and consider their implications for therapeutic targeting.",
+      "abstract_sha256": "1c4ad611b147113105512d6e8dbc08a43d39f9abd79fd8d08cfe67dbc910964a",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 135,
+          "text": "Cardiometabolic diseases profoundly remodel tissue immune landscapes, characterized by the accumulation of diverse macrophage subtypes.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 136,
+          "end": 289,
+          "text": "Among these, lipid-associated macrophages (LAMs) have emerged as an important subset that is frequently observed in cardiometabolically affected tissues.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 290,
+          "end": 378,
+          "text": "LAMs are defined by a transcriptional profile linked to lipid metabolism and processing.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 379,
+          "end": 556,
+          "text": "In parallel, the nuclear receptor liver X receptor (LXR) is a key transcription factor that regulates cholesterol efflux, fatty-acid synthesis, as well as inflammation pathways.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 557,
+          "end": 683,
+          "text": "Through these pathways, LXR agonism has been shown to limit atherosclerosis progression but also to promote hepatic steatosis.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 684,
+          "end": 757,
+          "text": "Beyond lipid metabolism, LXRs exert important immunoregulatory functions.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 758,
+          "end": 840,
+          "text": "In murine macrophages, LXR activation consistently dampens inflammatory responses.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 841,
+          "end": 999,
+          "text": "In contrast, human macrophages show more heterogeneous responses, with several studies indicating that LXRs can also promote pro-inflammatory gene programmes.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1000,
+          "end": 1122,
+          "text": "These species-specific differences highlight a critical gap that currently limits the translation of preclinical findings.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1123,
+          "end": 1309,
+          "text": "In this review, we integrate recent insights into LXRs in LAMs and cardiometabolic disease, emphasizing species-specific differences in macrophage LXR signalling between mice and humans.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1310,
+          "end": 1484,
+          "text": "We discuss the contribution of LXR isoforms and emerging mechanisms by which LXRs influence inflammatory responses, and consider their implications for therapeutic targeting.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "41750342",
+      "pmcid": "PMC12938653",
+      "doi": "10.3390/biom16020272",
+      "title": "Nuclear Receptor-Targeted Therapies: Reprogramming Metabolism with TRβ, ERRα, and LXR Modulators.",
+      "journal": "Biomolecules",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Metabolic disorders, including metabolic dysfunction-associated fatty liver disease (MAFLD), obesity, and dyslipidemia, impose a substantial and escalating global health burden, highlighting an urgent need for effective pharmacotherapies. Selective modulation of nuclear receptors (NRs) has emerged as a promising strategy to restore metabolic homeostasis. This review focuses on three therapeutically pivotal yet under-explored NRs: thyroid hormone receptor β (TRβ), estrogen-related receptor α (ERRα), and liver X receptor (LXRα/β). We critically examine recent advances in the development of small-molecule modulators for these targets and discuss their translational potential. TRβ agonists, including resmetirom (MGL-3196) and VK2809, have demonstrated compelling efficacy in clinical trials for metabolic dysfunction-associated steatohepatitis (MASH), significantly reducing hepatic steatosis and fibrosis. Next-generation hepatoselective modulators such as TG68 enhance tissue specificity and potency. ERRα, a master regulator of mitochondrial biogenesis and energy metabolism, is targeted by inverse agonists (compound 29 , GSK5182) and agonists (JND003, SLU-PP-915), which show promise in ameliorating insulin resistance and promoting lipid oxidation in preclinical obesity models. LXRs, central players in cholesterol homeostasis, are the focus of innovative drug design aimed at harnessing atheroprotective benefits via LXRβ-selective or partial agonists, thereby circumventing adverse effects on triglyceride synthesis. Collectively, the ongoing development of TRβ, ERRα, and LXR modulators exemplifies a new frontier in precision medicine, offering powerful approaches to reprogram dysregulated metabolic pathways with substantial promise for treating metabolic diseases.",
+      "abstract_sha256": "fb6d136b1a792926c1abcaf7a3aefa7971cdaf9b5ce59a740d933ac51434bbed",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 238,
+          "text": "Metabolic disorders, including metabolic dysfunction-associated fatty liver disease (MAFLD), obesity, and dyslipidemia, impose a substantial and escalating global health burden, highlighting an urgent need for effective pharmacotherapies.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 239,
+          "end": 356,
+          "text": "Selective modulation of nuclear receptors (NRs) has emerged as a promising strategy to restore metabolic homeostasis.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 357,
+          "end": 534,
+          "text": "This review focuses on three therapeutically pivotal yet under-explored NRs: thyroid hormone receptor β (TRβ), estrogen-related receptor α (ERRα), and liver X receptor (LXRα/β).",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 535,
+          "end": 681,
+          "text": "We critically examine recent advances in the development of small-molecule modulators for these targets and discuss their translational potential.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 682,
+          "end": 912,
+          "text": "TRβ agonists, including resmetirom (MGL-3196) and VK2809, have demonstrated compelling efficacy in clinical trials for metabolic dysfunction-associated steatohepatitis (MASH), significantly reducing hepatic steatosis and fibrosis.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 913,
+          "end": 1008,
+          "text": "Next-generation hepatoselective modulators such as TG68 enhance tissue specificity and potency.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1009,
+          "end": 1290,
+          "text": "ERRα, a master regulator of mitochondrial biogenesis and energy metabolism, is targeted by inverse agonists (compound 29 , GSK5182) and agonists (JND003, SLU-PP-915), which show promise in ameliorating insulin resistance and promoting lipid oxidation in preclinical obesity models.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1291,
+          "end": 1531,
+          "text": "LXRs, central players in cholesterol homeostasis, are the focus of innovative drug design aimed at harnessing atheroprotective benefits via LXRβ-selective or partial agonists, thereby circumventing adverse effects on triglyceride synthesis.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1532,
+          "end": 1784,
+          "text": "Collectively, the ongoing development of TRβ, ERRα, and LXR modulators exemplifies a new frontier in precision medicine, offering powerful approaches to reprogram dysregulated metabolic pathways with substantial promise for treating metabolic diseases.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "43090043",
+      "pmcid": "PMC13800818",
+      "doi": "10.3390/biom16111654",
+      "title": "Liver X Receptors in Neurodegenerative Diseases: Mechanisms and Therapeutic Potential.",
+      "journal": "Biomolecules",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Liver X receptors (LXRs), comprising LXRα and LXRβ, are oxysterol-responsive nuclear receptors that regulate cholesterol homeostasis and inflammatory signaling. In the central nervous system (CNS), LXR activity influences amyloid-β metabolism, glial responses, synaptic integrity, myelination, and blood-brain barrier function. This narrative review synthesizes shared and disease-specific mechanisms across neurodegenerative and demyelinating disorders, distinguishing established experimental effects from proposed pathways. We compare representative LXR modulators by receptor and transcriptional selectivity, CNS exposure, efficacy, and safety. Particular attention is given to hepatic lipogenesis caused by systemic LXRα activation and to LXRβ-selective or function-selective ligands, brain-targeted delivery, combination strategies, and biomarker-guided patient stratification. Although preclinical findings support therapeutic potential, clinical efficacy remains unproven. Priorities include cell-type-specific causal validation, quantitative CNS target engagement, and long-term safety assessment.",
+      "abstract_sha256": "548185cd28b5fc94f658f715843bcb323a7478a46da943e5fceccfea4b46b7b4",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 160,
+          "text": "Liver X receptors (LXRs), comprising LXRα and LXRβ, are oxysterol-responsive nuclear receptors that regulate cholesterol homeostasis and inflammatory signaling.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 161,
+          "end": 327,
+          "text": "In the central nervous system (CNS), LXR activity influences amyloid-β metabolism, glial responses, synaptic integrity, myelination, and blood-brain barrier function.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 328,
+          "end": 526,
+          "text": "This narrative review synthesizes shared and disease-specific mechanisms across neurodegenerative and demyelinating disorders, distinguishing established experimental effects from proposed pathways.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 527,
+          "end": 648,
+          "text": "We compare representative LXR modulators by receptor and transcriptional selectivity, CNS exposure, efficacy, and safety.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 649,
+          "end": 883,
+          "text": "Particular attention is given to hepatic lipogenesis caused by systemic LXRα activation and to LXRβ-selective or function-selective ligands, brain-targeted delivery, combination strategies, and biomarker-guided patient stratification.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 884,
+          "end": 980,
+          "text": "Although preclinical findings support therapeutic potential, clinical efficacy remains unproven.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 981,
+          "end": 1106,
+          "text": "Priorities include cell-type-specific causal validation, quantitative CNS target engagement, and long-term safety assessment.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "41860051",
+      "pmcid": "PMC13034517",
+      "doi": "10.3892/mmr.2026.13848",
+      "title": "Role of liver X receptors in the pathogenesis and treatment of chronic liver disease (Review).",
+      "journal": "Molecular medicine reports",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Liver X receptors (LXRs), transcription factors belonging to the nuclear receptor superfamily, exist as two isoforms, LXRα (NR1H3) and LXRβ (NR1H2), that orchestrate cholesterol absorption, transport and excretion. Beyond their canonical roles in lipid homeostasis, LXRs modulate glucose metabolism, inflammatory responses and cellular proliferation. Emerging evidence implicates dysregulated LXRs activity in the pathogenesis of chronic liver diseases (CLDs), including viral hepatitis, metabolic dysfunction‑associated steatotic liver disease and hepatocellular carcinoma. However, the therapeutic potential of LXRs modulation remains paradoxical: While activation mitigates hepatic injury by maintaining cholesterol homeostasis and suppressing inflammation, concurrent upregulation of sterol regulatory element‑binding protein 1c exacerbates lipogenesis, potentially aggravating hepatosteatosis. The present review synthesized current insights into the dual regulatory mechanisms of LXRs in CLDs, critically evaluates their context‑dependent roles and highlights the imperative to balance therapeutic efficacy with metabolic side effects in future drug development.",
+      "abstract_sha256": "cdf620a132b6848a9917be553729e642247c2c3f4bb89c853e56f5c6f1f6d492",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 214,
+          "text": "Liver X receptors (LXRs), transcription factors belonging to the nuclear receptor superfamily, exist as two isoforms, LXRα (NR1H3) and LXRβ (NR1H2), that orchestrate cholesterol absorption, transport and excretion.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 215,
+          "end": 350,
+          "text": "Beyond their canonical roles in lipid homeostasis, LXRs modulate glucose metabolism, inflammatory responses and cellular proliferation.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 351,
+          "end": 574,
+          "text": "Emerging evidence implicates dysregulated LXRs activity in the pathogenesis of chronic liver diseases (CLDs), including viral hepatitis, metabolic dysfunction‑associated steatotic liver disease and hepatocellular carcinoma.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 575,
+          "end": 898,
+          "text": "However, the therapeutic potential of LXRs modulation remains paradoxical: While activation mitigates hepatic injury by maintaining cholesterol homeostasis and suppressing inflammation, concurrent upregulation of sterol regulatory element‑binding protein 1c exacerbates lipogenesis, potentially aggravating hepatosteatosis.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 899,
+          "end": 1168,
+          "text": "The present review synthesized current insights into the dual regulatory mechanisms of LXRs in CLDs, critically evaluates their context‑dependent roles and highlights the imperative to balance therapeutic efficacy with metabolic side effects in future drug development.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42511025",
+      "pmcid": "PMC13405988",
+      "doi": "10.3390/ani16142147",
+      "title": "Protective Effects of <i>Fructus Ligustri Lucidi</i> Fermentation on Fatty Liver Hemorrhagic Syndrome in Laying Hens.",
+      "journal": "Animals : an open access journal from MDPI",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Fructus Ligustri Lucidi (FLL) is a traditional tonic Chinese medicine with a long history of application due to its various pharmacological effects, but there are fewer studies on the use of FLL to alleviate fatty liver in animals. The objective of the current study was to assess the influence of FLL fermentation products on fatty liver hemorrhagic syndrome in hens during the late stages of egg production. The study involved 288 Hy-Line Brown laying hens, aged 500 days, which were randomly allocated into 4 groups, with each group having 6 replicates of 12 chickens. Hens were fed a basal diet (control group, group Ι), a high-energy diet (model group, group II) and a high-energy diet supplemented with 0.05% and 0.1% FLL fermentation product (groups III and IV). The duration of the pre-experiment was 1 week, and the trial period was 12 weeks. The results showed that the addition of FLL fermentation product to high-energy diets significantly increased egg weight and reduced eggshell breakage rate. High-energy diet supplementation with FLL fermentation product increased serum T-AOC and T-SOD activity ( p p ACC , FAS , and SCD in the liver ( p NR1H3 ( p LPK ( p SREBF1 ( p MTTP gene expression ( p < 0.001). It can be concluded that the addition of 0.1% FLL fermentation product can enhance the productivity of laying hens during their late laying phase, increase the antioxidant capacity, inhibit the mRNA expression level of genes related to fat synthesis in the liver, reduce the accumulation of fat, and alleviate the fatty liver of laying hens caused by the high-energy diet.",
+      "abstract_sha256": "6abf6218f6afabab6cbef77c8b54edf686a9fcb89e3d681323693295ca6965e2",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 231,
+          "text": "Fructus Ligustri Lucidi (FLL) is a traditional tonic Chinese medicine with a long history of application due to its various pharmacological effects, but there are fewer studies on the use of FLL to alleviate fatty liver in animals.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 232,
+          "end": 409,
+          "text": "The objective of the current study was to assess the influence of FLL fermentation products on fatty liver hemorrhagic syndrome in hens during the late stages of egg production.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 410,
+          "end": 571,
+          "text": "The study involved 288 Hy-Line Brown laying hens, aged 500 days, which were randomly allocated into 4 groups, with each group having 6 replicates of 12 chickens.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 572,
+          "end": 769,
+          "text": "Hens were fed a basal diet (control group, group Ι), a high-energy diet (model group, group II) and a high-energy diet supplemented with 0.05% and 0.1% FLL fermentation product (groups III and IV).",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 770,
+          "end": 851,
+          "text": "The duration of the pre-experiment was 1 week, and the trial period was 12 weeks.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 852,
+          "end": 1008,
+          "text": "The results showed that the addition of FLL fermentation product to high-energy diets significantly increased egg weight and reduced eggshell breakage rate.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1009,
+          "end": 1219,
+          "text": "High-energy diet supplementation with FLL fermentation product increased serum T-AOC and T-SOD activity ( p p ACC , FAS , and SCD in the liver ( p NR1H3 ( p LPK ( p SREBF1 ( p MTTP gene expression ( p < 0.001).",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1220,
+          "end": 1592,
+          "text": "It can be concluded that the addition of 0.1% FLL fermentation product can enhance the productivity of laying hens during their late laying phase, increase the antioxidant capacity, inhibit the mRNA expression level of genes related to fat synthesis in the liver, reduce the accumulation of fat, and alleviate the fatty liver of laying hens caused by the high-energy diet.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "40944151",
+      "pmcid": "PMC12430389",
+      "doi": "10.3390/nu17172762",
+      "title": "Effects of Fructose on Features of Steatotic Liver Disease in HepG2 Cells.",
+      "journal": "Nutrients",
+      "pub_year": 2025,
+      "is_open_access": true,
+      "abstract_text": "Background/objectives Metabolic (dysfunction)-associated steatotic liver disease (MASLD), the hepatic consequence of metabolic syndrome, affects 30% of the global population. Studies in animals and humans investigating the effect of fructose on MASLD present conflicting findings, while in vitro methods often fail to add meaningful evidence due to acute exposures ( Methods TG concentration was measured after 48 h in response to fructose (20 mM) or glucose (20 mM), with or without a fatty acid mixture (oleic acid/palmitic acid 110 µM/55 µM), in low (5.5 mM)- and high (25.5 mM)-glucose media. To model chronic exposure, cells were maintained in fructose, glucose, or fatty acids for 28 days and the TG concentration was determined every 7 days. The effect of fructose on DNL regulators ( SREBPF1 , NR1H3 , FASN , and ACACA ) was determined using qPCR. Results Neither fructose nor glucose, with or without fatty acids, changed the TG levels in cells at 48 h and the media glucose concentration had no effect on this result. Similarly, fructose did not increase TG levels after 28 days. While fructose and glucose did not affect key DNL genes at 6 h, the fatty acid mixture reduced FASN by 41%. Conclusions This study shows that fructose did not significantly impact TG synthesis or DNL gene expression in the HepG2 cell model. Future studies should consider using primary human hepatocytes or more complex in vitro models.",
+      "abstract_sha256": "69fc8a92fd5c785df9b59acc05906cddb0109d9b69da85b78f0c3c9c17e972ac",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 174,
+          "text": "Background/objectives Metabolic (dysfunction)-associated steatotic liver disease (MASLD), the hepatic consequence of metabolic syndrome, affects 30% of the global population.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 175,
+          "end": 596,
+          "text": "Studies in animals and humans investigating the effect of fructose on MASLD present conflicting findings, while in vitro methods often fail to add meaningful evidence due to acute exposures ( Methods TG concentration was measured after 48 h in response to fructose (20 mM) or glucose (20 mM), with or without a fatty acid mixture (oleic acid/palmitic acid 110 µM/55 µM), in low (5.5 mM)- and high (25.5 mM)-glucose media.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 597,
+          "end": 748,
+          "text": "To model chronic exposure, cells were maintained in fructose, glucose, or fatty acids for 28 days and the TG concentration was determined every 7 days.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 749,
+          "end": 855,
+          "text": "The effect of fructose on DNL regulators ( SREBPF1 , NR1H3 , FASN , and ACACA ) was determined using qPCR.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 856,
+          "end": 1027,
+          "text": "Results Neither fructose nor glucose, with or without fatty acids, changed the TG levels in cells at 48 h and the media glucose concentration had no effect on this result.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 1028,
+          "end": 1089,
+          "text": "Similarly, fructose did not increase TG levels after 28 days.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1090,
+          "end": 1197,
+          "text": "While fructose and glucose did not affect key DNL genes at 6 h, the fatty acid mixture reduced FASN by 41%.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1198,
+          "end": 1330,
+          "text": "Conclusions This study shows that fructose did not significantly impact TG synthesis or DNL gene expression in the HepG2 cell model.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1331,
+          "end": 1426,
+          "text": "Future studies should consider using primary human hepatocytes or more complex in vitro models.",
+          "hazard_codes": []
+        }
+      ]
+    }
+  ],
+  "pack_sha256": "b85a8bd16473ad2e836173df997f757b4a62bb71cc28c8f6103f4ab8181ce7dc"
+}

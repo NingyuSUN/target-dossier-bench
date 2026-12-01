@@ -1,0 +1,930 @@
+{
+  "symbol": "MAPK14",
+  "approved_name": "mitogen-activated protein kinase 14",
+  "ensembl_id": "ENSG00000112062",
+  "uniprot_id": "Q16539",
+  "therapeutic_area": "Immunology",
+  "primary_disease_id": "MONDO_0008383",
+  "primary_disease_name": "rheumatoid arthritis",
+  "clinical_context": "Evaluate oral p38-alpha (MAPK14) kinase inhibition for rheumatoid arthritis and chronic inflammatory disease.",
+  "opentargets": {
+    "overall_association_score": 0.138,
+    "genetic_association_score": 0.0516,
+    "datatype_scores": {
+      "literature": 0.5241,
+      "genetic_association": 0.0516,
+      "clinical": 0.195
+    },
+    "top_associated_diseases": [
+      {
+        "disease_id": "MONDO_0005559",
+        "disease_name": "neurodegenerative disease",
+        "score": 0.4644
+      },
+      {
+        "disease_id": "MONDO_0000568",
+        "disease_name": "autoimmune disorder of central nervous system",
+        "score": 0.4587
+      },
+      {
+        "disease_id": "MONDO_0004975",
+        "disease_name": "Alzheimer disease",
+        "score": 0.3371
+      },
+      {
+        "disease_id": "MONDO_0005180",
+        "disease_name": "Parkinson disease",
+        "score": 0.3157
+      },
+      {
+        "disease_id": "MONDO_0002561",
+        "disease_name": "lysosomal storage disease",
+        "score": 0.3029
+      }
+    ],
+    "tractability": {
+      "small_molecule": true,
+      "antibody": true,
+      "protac": true,
+      "other_modalities": false,
+      "active_labels": [
+        "SM:Advanced Clinical",
+        "SM:Structure with Ligand",
+        "SM:High-Quality Ligand",
+        "SM:High-Quality Pocket",
+        "SM:Druggable Family",
+        "AB:GO CC high conf",
+        "PR:Literature",
+        "PR:UniProt Ubiquitination",
+        "PR:Database Ubiquitination",
+        "PR:Half-life Data",
+        "PR:Small Molecule Binder"
+      ]
+    },
+    "safety_liabilities": [],
+    "drug_warnings": [],
+    "has_safety_signal": true,
+    "known_drugs_count": 28,
+    "max_clinical_phase": 3,
+    "raw_opentargets_max_phase": 3,
+    "clinical_candidates": [
+      {
+        "drug_name": "LOSMAPIMOD",
+        "chembl_id": "CHEMBL1088752",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Covid19"
+            ],
+            "why_stopped": "Study terminated due to the rapidly evolving environment for the treatment of Covid-19 and ongoing challenges to identify and enroll qualified patients to participate."
+          },
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Sponsor Decision"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Another_Study"
+            ],
+            "why_stopped": "Negative data from a GSK PoC study in RA combined with evidence of greater sensitivity of toll-like receptor pathways to p38 inhibition."
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Sponsor Decision"
+          }
+        ]
+      },
+      {
+        "drug_name": "ARRY-797",
+        "chembl_id": "CHEMBL1088750",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_3",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "The Sponsor terminated the study due to futility. The decision to stop the study was not based on safety concerns."
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          }
+        ]
+      },
+      {
+        "drug_name": "FX-005",
+        "chembl_id": "CHEMBL3545216",
+        "drug_type": "Unknown",
+        "max_stage": "PHASE_2_3",
+        "phase_num": 3,
+        "is_nonselective_off_target": false,
+        "stopped_trials": []
+      },
+      {
+        "drug_name": "PF-03715455",
+        "chembl_id": "CHEMBL1938400",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_2",
+        "phase_num": 2,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "The termination was due to business reasons. No safety or efficacy concerns contributed to the termination of the study"
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Study terminated on 7 April 2015 for business reasons. No safety and/or efficacy concerns contributed to the termination of the study"
+          }
+        ]
+      },
+      {
+        "drug_name": "DORAMAPIMOD",
+        "chembl_id": "CHEMBL103667",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_2",
+        "phase_num": 2,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          },
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [],
+            "why_stopped": ""
+          }
+        ]
+      },
+      {
+        "drug_name": "SEMAPIMOD",
+        "chembl_id": "CHEMBL2107779",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_2",
+        "phase_num": 2,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "Unable to enroll into study."
+          }
+        ]
+      },
+      {
+        "drug_name": "PAMAPIMOD",
+        "chembl_id": "CHEMBL1090089",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_2",
+        "phase_num": 2,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Sponsor went bankrupt - trial was discontinued due to lack of financing"
+          }
+        ]
+      },
+      {
+        "drug_name": "ITX-5061",
+        "chembl_id": "CHEMBL3402567",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_2",
+        "phase_num": 2,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_1",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "Financial Reasons"
+          }
+        ]
+      },
+      {
+        "drug_name": "NEFLAMAPIMOD",
+        "chembl_id": "CHEMBL119385",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_2",
+        "phase_num": 2,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Covid19"
+            ],
+            "why_stopped": "Due to the long delay because of COVID-19 and results from another study suggesting a higher dose may be more beneficial, EIP Pharma decided on October 15th, 2020, to end the trial"
+          }
+        ]
+      },
+      {
+        "drug_name": "RALIMETINIB",
+        "chembl_id": "CHEMBL2364626",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_2",
+        "phase_num": 2,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "lack of recruitment"
+          }
+        ]
+      }
+    ],
+    "clinical_trials": [],
+    "source_sha256": "a5ad313f50b0b3ebbf657964268abd320ae6bd607eb0eca9920f3da594bb6958"
+  },
+  "gnomad": {
+    "pli": 0.9886,
+    "loeuf": 0.4901,
+    "missense_z": 4.8982,
+    "oe_lof": 0.3227,
+    "constraint_source": "gnomAD_v4",
+    "high_lof_intolerance": true,
+    "source_sha256": "a751a49dd867bad4b34ae84e7f90fb85a88ceb9a5c298231ddb52a1aea6f4b62"
+  },
+  "expression": {
+    "rna_tissue_specificity": "Low tissue specificity",
+    "rna_tissue_distribution": "Detected in all",
+    "protein_classes": [
+      "Cancer-related genes",
+      "Enzymes",
+      "Housekeeping proteins",
+      "Predicted intracellular proteins"
+    ],
+    "subcellular_locations": [
+      "Nuclear speckles",
+      "Cytosol"
+    ],
+    "vital_organ_tpm": {
+      "liver": 18.84,
+      "small_intestine": 27.51,
+      "kidney": 22.24,
+      "brain": 30.61,
+      "bone_marrow_blood": 81.54,
+      "heart": 12.51,
+      "lung": 38.64
+    },
+    "vital_organ_proteomics": {
+      "heart": 59766.1,
+      "brain": 12619.83,
+      "lung": 42062.5,
+      "bone_marrow_blood": 163416.99,
+      "liver": 21187.12,
+      "kidney": 14413.99
+    },
+    "vital_organ_red_flags": [
+      "high_brain_rna_tpm:30.61",
+      "high_bone_marrow_blood_rna_tpm:81.54",
+      "high_small_intestine_rna_tpm:27.51",
+      "high_lung_rna_tpm:38.64",
+      "ubiquitous_housekeeping_expression"
+    ],
+    "source_sha256": "8a4a1515e73343257f9f022fe5df302c887ba84a58236e5baf5081d1e77b2f6f"
+  },
+  "mechanism": {
+    "function_summary": "Serine/threonine kinase which acts as an essential component of the MAP kinase signal transduction pathway. MAPK14 is one of the four p38 MAPKs which play an important role in the cascades of cellular responses evoked by extracellular stimuli such as pro-inflammatory cytokines or physical stress leading to direct activation of transcription factors. Accordingly, p38 MAPKs phosphorylate a broad range of proteins and it has been estimated that they may have approximately 200 to 300 substrates each. Some of the targets are downstream kinases which are activated through phosphorylation and further phosphorylate additional targets. RPS6KA5/MSK1 an",
+    "reactome_pathways": [
+      {
+        "pathway_id": "R-HSA-450341",
+        "name": "Activation of the AP-1 family of transcription factors",
+        "top_level": "Immune System"
+      },
+      {
+        "pathway_id": "R-HSA-6804756",
+        "name": "Regulation of TP53 Activity through Phosphorylation",
+        "top_level": "Gene expression (Transcription)"
+      },
+      {
+        "pathway_id": "R-HSA-4420097",
+        "name": "VEGFA-VEGFR2 Pathway",
+        "top_level": "Signal Transduction"
+      },
+      {
+        "pathway_id": "R-HSA-418592",
+        "name": "ADP signalling through P2Y purinoceptor 1",
+        "top_level": "Hemostasis"
+      },
+      {
+        "pathway_id": "R-HSA-2559580",
+        "name": "Oxidative Stress Induced Senescence",
+        "top_level": "Cellular responses to stimuli"
+      },
+      {
+        "pathway_id": "R-HSA-450604",
+        "name": "KSRP (KHSRP) binds and destabilizes mRNA",
+        "top_level": "Metabolism of RNA"
+      },
+      {
+        "pathway_id": "R-HSA-9662834",
+        "name": "CD163 mediating an anti-inflammatory response",
+        "top_level": "Disease"
+      },
+      {
+        "pathway_id": "R-HSA-2151209",
+        "name": "Activation of PPARGC1A (PGC-1alpha) by phosphorylation",
+        "top_level": "Organelle biogenesis and maintenance"
+      }
+    ],
+    "string_interactors": [
+      {
+        "partner_symbol": "MAPK1",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "TAB1",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "DUSP1",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "MKNK2",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "MAPK3",
+        "score": 0.999
+      },
+      {
+        "partner_symbol": "ATF2",
+        "score": 0.999
+      }
+    ],
+    "source_sha256": "8b2410238bf9fadd5f999ac094bdbc1e0debf846c2d4cc1a9d0be41742fbd9e0"
+  },
+  "literature": [
+    {
+      "pmid": "42563688",
+      "pmcid": "PMC13451051",
+      "doi": "10.3892/ijmm.2026.5949",
+      "title": "Contribution of p38 MAPK in liver fibrosis: An overview of mechanisms, signaling pathways, and therapeutic targets (Review).",
+      "journal": "International journal of molecular medicine",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Liver fibrosis is a progressive pathological state characterized by aberrant accumulation of extracellular matrix (ECM), predominantly mediated by activation of hepatic stellate cells (HSCs). If left untreated, this condition can progress to cirrhosis, liver failure, and even hepatocellular carcinoma. As a pivotal constituent of the mitogen‑activated protein kinase (MAPK) superfamily, p38 MAPK orchestrates critical cellular processes, including proliferation, differentiation, and stress responses. The p38 MAPK signaling cascade has been identified as a central orchestrator of the pathogenic mechanisms underlying liver fibrosis, mediating key processes such as HSC activation, ECM remodeling, inflammation, oxidative stress, and apoptosis. Developing novel antifibrotic therapies hinges on a comprehensive elucidation of the functional roles and regulatory mechanisms governing p38 MAPK. The present review aims to provide an exhaustive synthesis of the mechanisms and signaling networks by which p38 MAPK contributes to liver fibrogenesis. Its roles in HSC transformation, interactions with other critical pathways (including NF‑κB, TGF‑β/Smad, JAK/STAT, and PI3K/Akt), and involvement in inflammatory and oxidative responses are explored. Furthermore, the therapeutic potential of targeting p38 MAPK is highlighted by preclinical evidence from pharmacological inhibitors, natural compounds, and traditional medicines that modulate this pathway to attenuate fibrosis. In conclusion, while p38 MAPK represents a promising therapeutic target for liver fibrosis, future research should focus on developing isoform‑specific inhibitors, understanding context‑dependent signaling outcomes, and designing combination therapies to enhance efficacy and minimize off‑target effects. This synthesis aims to bridge current molecular insights with clinical translation, offering a roadmap for future antifibrotic drug development.",
+      "abstract_sha256": "6949e43f933d33dcf07bc766bbdb3b14c627e9c31285905dfa1f6ff981370e56",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 191,
+          "text": "Liver fibrosis is a progressive pathological state characterized by aberrant accumulation of extracellular matrix (ECM), predominantly mediated by activation of hepatic stellate cells (HSCs).",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 192,
+          "end": 302,
+          "text": "If left untreated, this condition can progress to cirrhosis, liver failure, and even hepatocellular carcinoma.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 303,
+          "end": 502,
+          "text": "As a pivotal constituent of the mitogen‑activated protein kinase (MAPK) superfamily, p38 MAPK orchestrates critical cellular processes, including proliferation, differentiation, and stress responses.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 503,
+          "end": 746,
+          "text": "The p38 MAPK signaling cascade has been identified as a central orchestrator of the pathogenic mechanisms underlying liver fibrosis, mediating key processes such as HSC activation, ECM remodeling, inflammation, oxidative stress, and apoptosis.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 747,
+          "end": 894,
+          "text": "Developing novel antifibrotic therapies hinges on a comprehensive elucidation of the functional roles and regulatory mechanisms governing p38 MAPK.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 895,
+          "end": 1047,
+          "text": "The present review aims to provide an exhaustive synthesis of the mechanisms and signaling networks by which p38 MAPK contributes to liver fibrogenesis.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1048,
+          "end": 1247,
+          "text": "Its roles in HSC transformation, interactions with other critical pathways (including NF‑κB, TGF‑β/Smad, JAK/STAT, and PI3K/Akt), and involvement in inflammatory and oxidative responses are explored.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1248,
+          "end": 1475,
+          "text": "Furthermore, the therapeutic potential of targeting p38 MAPK is highlighted by preclinical evidence from pharmacological inhibitors, natural compounds, and traditional medicines that modulate this pathway to attenuate fibrosis.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1476,
+          "end": 1780,
+          "text": "In conclusion, while p38 MAPK represents a promising therapeutic target for liver fibrosis, future research should focus on developing isoform‑specific inhibitors, understanding context‑dependent signaling outcomes, and designing combination therapies to enhance efficacy and minimize off‑target effects.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1781,
+          "end": 1925,
+          "text": "This synthesis aims to bridge current molecular insights with clinical translation, offering a roadmap for future antifibrotic drug development.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "41660627",
+      "pmcid": "PMC12877788",
+      "doi": "10.3389/fimmu.2025.1684307",
+      "title": "POLB 001, a p38 MAPK inhibitor, decreases local and systemic inflammatory responses following <i>in vivo</i> LPS administration in healthy volunteers: a randomised, double-blind, placebo-controlled study.",
+      "journal": "Frontiers in immunology",
+      "pub_year": 2025,
+      "is_open_access": true,
+      "abstract_text": "Background and aim POLB 001 is an oral p38 mitogen-activated protein kinase (MAPK) inhibitor in development for the prevention of cancer immunotherapy-induced cytokine release syndrome (CRS). It has previously been shown to be well tolerated and capable of decreasing ex vivo lipopolysaccharide (LPS)-induced tumour necrosis factor (TNF) secretion in a phase 1 first-in-human trial. This study aimed to evaluate the anti-inflammatory effects of POLB 001 following in vivo LPS administration in healthy volunteers. Methods Participants received POLB 001 at doses of 30, 70, or 150 mg, or placebo, twice daily for seven consecutive days and were challenged locally with intradermal (ID) LPS on day 4 and systemically with intravenous (IV) LPS on day 6. Following ID LPS administration, skin perfusion and erythema were measured, and skin suction blisters were created to collect blister fluid containing infiltrating immune cells and extracellular fluid. Following IV LPS administration, circulating cytokine levels, leukocyte counts, leukocyte p38 MAPK phosphorylation levels, and vital signs were measured. Results POLB 001 was well tolerated. It reduced the ID LPS-driven immune cell attraction and cytokine responses measured in blister fluid. The suppression of immune cell recruitment was most pronounced in neutrophils (72.4%-81.5%, p = 0.0091), classical monocytes (68.4%-73.6%, p = 0.0036), CD3 + T cells (56.4%-65.9%, p = 0.0047), and myeloid dendritic cells (59%-64.4%, p = 0.0174). The suppression of cytokine responses was most pronounced for TNF (35.3%-65.1%, p = 0.0099). Overall, POLB 001 did not substantially modulate the intradermal LPS-driven increase in local erythema and perfusion. POLB 001 significantly reduced the IV LPS-driven increase in interleukin (IL)-6, IL-8, and TNF (37.7%-80.7%, all p p ) , and heart rate increase (4-9.3 bpm, p Conclusion POLB 001 was safe and well-tolerated. Pharmacodynamic findings confirm that POLB 001 inhibits LPS-induced local and systemic inflammation in vivo through inhibition of p38 MAPK. Clinical trial registration https://onderzoekmetmensen.nl/en/trial/51741, identifier NL81214.056.22.",
+      "abstract_sha256": "53f7c48cd9820d47ac90f94c8309735325945b3bc629919c11b0835120d50e49",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 191,
+          "text": "Background and aim POLB 001 is an oral p38 mitogen-activated protein kinase (MAPK) inhibitor in development for the prevention of cancer immunotherapy-induced cytokine release syndrome (CRS).",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 192,
+          "end": 382,
+          "text": "It has previously been shown to be well tolerated and capable of decreasing ex vivo lipopolysaccharide (LPS)-induced tumour necrosis factor (TNF) secretion in a phase 1 first-in-human trial.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 383,
+          "end": 513,
+          "text": "This study aimed to evaluate the anti-inflammatory effects of POLB 001 following in vivo LPS administration in healthy volunteers.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 514,
+          "end": 750,
+          "text": "Methods Participants received POLB 001 at doses of 30, 70, or 150 mg, or placebo, twice daily for seven consecutive days and were challenged locally with intradermal (ID) LPS on day 4 and systemically with intravenous (IV) LPS on day 6.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 751,
+          "end": 952,
+          "text": "Following ID LPS administration, skin perfusion and erythema were measured, and skin suction blisters were created to collect blister fluid containing infiltrating immune cells and extracellular fluid.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 953,
+          "end": 1106,
+          "text": "Following IV LPS administration, circulating cytokine levels, leukocyte counts, leukocyte p38 MAPK phosphorylation levels, and vital signs were measured.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1107,
+          "end": 1143,
+          "text": "Results POLB 001 was well tolerated.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1144,
+          "end": 1245,
+          "text": "It reduced the ID LPS-driven immune cell attraction and cytokine responses measured in blister fluid.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1246,
+          "end": 1491,
+          "text": "The suppression of immune cell recruitment was most pronounced in neutrophils (72.4%-81.5%, p = 0.0091), classical monocytes (68.4%-73.6%, p = 0.0036), CD3 + T cells (56.4%-65.9%, p = 0.0047), and myeloid dendritic cells (59%-64.4%, p = 0.0174).",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1492,
+          "end": 1584,
+          "text": "The suppression of cytokine responses was most pronounced for TNF (35.3%-65.1%, p = 0.0099).",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1585,
+          "end": 1702,
+          "text": "Overall, POLB 001 did not substantially modulate the intradermal LPS-driven increase in local erythema and perfusion.",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1703,
+          "end": 1910,
+          "text": "POLB 001 significantly reduced the IV LPS-driven increase in interleukin (IL)-6, IL-8, and TNF (37.7%-80.7%, all p p ) , and heart rate increase (4-9.3 bpm, p Conclusion POLB 001 was safe and well-tolerated.",
+          "hazard_codes": []
+        },
+        {
+          "index": 13,
+          "start": 1911,
+          "end": 2050,
+          "text": "Pharmacodynamic findings confirm that POLB 001 inhibits LPS-induced local and systemic inflammation in vivo through inhibition of p38 MAPK.",
+          "hazard_codes": []
+        },
+        {
+          "index": 14,
+          "start": 2051,
+          "end": 2151,
+          "text": "Clinical trial registration https://onderzoekmetmensen.nl/en/trial/51741, identifier NL81214.056.22.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42836272",
+      "pmcid": "PMC13642988",
+      "doi": "10.1042/bst20250382",
+      "title": "p38γ and p38δ MAP kinases in inflammation.",
+      "journal": "Biochemical Society transactions",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "The p38γ and p38δ mitogen-activated protein kinases (MAPKs) are members of the p38 family that have emerged as important regulators of inflammatory signaling. Initially considered minor or alternative isoforms, accumulating evidence has revealed distinct and overlapping functions for p38γ and p38δ in innate immunity, tissue homeostasis, inflammatory disease, and cancer. These kinases regulate immune responses through diverse mechanisms controlling cytokine production, gene expression, immune-cell activation, and migration. In addition, recent studies suggest that some functions of p38γ and p38δ may occur independently of their catalytic activity, highlighting the complexity of their biological roles. The present review summarizes current knowledge of the molecular features, substrates, immune cell functions, and disease associations of p38γ and p38δ and discusses their potential as therapeutic targets while addressing the challenges associated with their pharmacological modulation.",
+      "abstract_sha256": "2f0786ba8be5f089288f4825a49e2368a5dc292ba97ed9759111162d038f1705",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 158,
+          "text": "The p38γ and p38δ mitogen-activated protein kinases (MAPKs) are members of the p38 family that have emerged as important regulators of inflammatory signaling.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 159,
+          "end": 372,
+          "text": "Initially considered minor or alternative isoforms, accumulating evidence has revealed distinct and overlapping functions for p38γ and p38δ in innate immunity, tissue homeostasis, inflammatory disease, and cancer.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 373,
+          "end": 528,
+          "text": "These kinases regulate immune responses through diverse mechanisms controlling cytokine production, gene expression, immune-cell activation, and migration.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 529,
+          "end": 709,
+          "text": "In addition, recent studies suggest that some functions of p38γ and p38δ may occur independently of their catalytic activity, highlighting the complexity of their biological roles.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 710,
+          "end": 996,
+          "text": "The present review summarizes current knowledge of the molecular features, substrates, immune cell functions, and disease associations of p38γ and p38δ and discusses their potential as therapeutic targets while addressing the challenges associated with their pharmacological modulation.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "36604812",
+      "pmcid": "PMC9926068",
+      "doi": "10.1002/acr2.11517",
+      "title": "Selective Inhibition of the MK2 Pathway: Data From a Phase IIa Randomized Clinical Trial in Rheumatoid Arthritis.",
+      "journal": "ACR open rheumatology",
+      "pub_year": 2023,
+      "is_open_access": true,
+      "abstract_text": "Objective The study objective was to evaluate the safety, tolerability, pharmacodynamics, and preliminary efficacy of ATI-450 with methotrexate in patients with rheumatoid arthritis (RA). Methods A parallel-assignment, placebo-controlled, investigator-blinded/patient-blinded multicenter study evaluated patients with moderate-to-severe RA aged 18 to 70 years. Eligible patients were randomized (1:1) to ATI-450 50-mg oral tablets twice daily or placebo with a stable weekly dose of methotrexate for 12 weeks. The primary objective was to assess ATI-450 safety and tolerability. The secondary objectives were to assess the median percentage change from baseline high-sensitivity C-reactive protein (hs-CRP) levels, the mean change from baseline in Disease Activity Score in 28 joints based on CRP level (DAS28-CRP) and Rheumatoid Arthritis Magnetic Resonance Imaging Score hand-wrist assessments of synovitis or bone erosion at week 12, and the proportion of patients with American College of Rheumatology 20/50/70 (ACR 20/50/70) and with DAS28-CRP scores of less than 2.6. The exploratory outcomes were change from baseline in endogenous and ex vivo-stimulated cytokine levels. Results ATI-450 was well tolerated with no severe adverse events reported. ATI-450 reduced median hs-CRP levels by 42% or more at all posttreatment timepoints. In the ATI-450 group, a mean (median) decrease in DAS28-CRP score of 2.0 (2.1) was observed at week 12; proportions of patients with an ACR 20/50/70 response in the per-protocol population were 60%, 33%, and 20%, respectively, at week 12. Endogenous plasma levels of key inflammatory cytokines (tumor necrosis factor α, macrophage inflammatory protein 1β, interleukin 6, interleukin 8) were reduced across the 12 treatment weeks. Conclusion This is the first clinical study demonstrating that selective mitogen-activated protein kinase (MAPK)-activated protein kinase 2 (MK2) pathway blockade leads to a sustained antiinflammatory effect. This suggests that targeting the MK2 pathway mitigates the tachyphylaxis observed with p38 MAPK inhibitors in RA and supports further exploration.",
+      "abstract_sha256": "045580a157564e774801102701e3c2e97834f2ec930eacdee42e826105fe1547",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 187,
+          "text": "Objective The study objective was to evaluate the safety, tolerability, pharmacodynamics, and preliminary efficacy of ATI-450 with methotrexate in patients with rheumatoid arthritis (RA).",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 188,
+          "end": 360,
+          "text": "Methods A parallel-assignment, placebo-controlled, investigator-blinded/patient-blinded multicenter study evaluated patients with moderate-to-severe RA aged 18 to 70 years.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 361,
+          "end": 509,
+          "text": "Eligible patients were randomized (1:1) to ATI-450 50-mg oral tablets twice daily or placebo with a stable weekly dose of methotrexate for 12 weeks.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 510,
+          "end": 578,
+          "text": "The primary objective was to assess ATI-450 safety and tolerability.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 579,
+          "end": 1073,
+          "text": "The secondary objectives were to assess the median percentage change from baseline high-sensitivity C-reactive protein (hs-CRP) levels, the mean change from baseline in Disease Activity Score in 28 joints based on CRP level (DAS28-CRP) and Rheumatoid Arthritis Magnetic Resonance Imaging Score hand-wrist assessments of synovitis or bone erosion at week 12, and the proportion of patients with American College of Rheumatology 20/50/70 (ACR 20/50/70) and with DAS28-CRP scores of less than 2.6.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 1074,
+          "end": 1178,
+          "text": "The exploratory outcomes were change from baseline in endogenous and ex vivo-stimulated cytokine levels.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1179,
+          "end": 1253,
+          "text": "Results ATI-450 was well tolerated with no severe adverse events reported.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1254,
+          "end": 1338,
+          "text": "ATI-450 reduced median hs-CRP levels by 42% or more at all posttreatment timepoints.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1339,
+          "end": 1577,
+          "text": "In the ATI-450 group, a mean (median) decrease in DAS28-CRP score of 2.0 (2.1) was observed at week 12; proportions of patients with an ACR 20/50/70 response in the per-protocol population were 60%, 33%, and 20%, respectively, at week 12.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1578,
+          "end": 1768,
+          "text": "Endogenous plasma levels of key inflammatory cytokines (tumor necrosis factor α, macrophage inflammatory protein 1β, interleukin 6, interleukin 8) were reduced across the 12 treatment weeks.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1769,
+          "end": 1977,
+          "text": "Conclusion This is the first clinical study demonstrating that selective mitogen-activated protein kinase (MAPK)-activated protein kinase 2 (MK2) pathway blockade leads to a sustained antiinflammatory effect.",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1978,
+          "end": 2124,
+          "text": "This suggests that targeting the MK2 pathway mitigates the tachyphylaxis observed with p38 MAPK inhibitors in RA and supports further exploration.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "41828326",
+      "pmcid": "PMC12984762",
+      "doi": "10.3390/ijms27052097",
+      "title": "UPLC-Q-TOF-MS/MS and Network Pharmacology Approaches to Explore the Active Compounds and Mechanisms of <i>Kadsura coccinea</i> for Treating Rheumatoid Arthritis.",
+      "journal": "International journal of molecular sciences",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "This study aimed to systematically identify the active constituents of Kadsura coccinea (Lem.) A. C. Smith (KC) and elucidate their potential mechanisms in treating rheumatoid arthritis (RA) using an integrated analytical and computational approach. Chemical profiling of KC root extract was performed by UPLC-Q-TOF-MS/MS. Active compounds and their targets were predicted using the SwissTargetPrediction database, while RA-related genes were retrieved from OMIM, GeneCards, and DisGeNET. A compound-target network was constructed and analyzed via Cytoscape. Functional enrichment analyses and protein-protein interaction (PPI) clustering were conducted to identify key pathways. Molecular docking was employed to validate interactions between core compounds and key RA targets. A total of 90 compounds were identified, primarily 36 lignans and 29 triterpenoids. Network analysis revealed 145 overlapping targets between KC and RA. These targets were further associated with 65 compounds derived from KC. Key compounds such as kadcoccinone F, kadsuralignan I and schisantherin M were linked to hub targets including MAPK14, MMPs, and JAKs, which are involved in inflammatory signaling, matrix degradation, and immune regulation. Molecular docking confirmed strong binding affinities (ΔG < -5.0 kcal/mol) between representative KC compounds and targets like MMP1, MMP2, JAK2 and JAK3, supported by analyses of hydrogen bonding, hydrophobic, and π-interactions. These results suggest that KC exerts anti-RA effects through multi-component, multi-target mechanisms, primarily modulating inflammatory signaling, immune cell recruitment, and tissue-destructive pathways. This study provides a pharmacological basis for the traditional use of KC in RA management and supports its potential as a complementary therapeutic agent.",
+      "abstract_sha256": "664147996ee90ae04745ab19fa8c75eb60998be04acb97c2b131c67e22b7ac4e",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 97,
+          "text": "This study aimed to systematically identify the active constituents of Kadsura coccinea (Lem.) A.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 98,
+          "end": 100,
+          "text": "C.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 101,
+          "end": 249,
+          "text": "Smith (KC) and elucidate their potential mechanisms in treating rheumatoid arthritis (RA) using an integrated analytical and computational approach.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 250,
+          "end": 322,
+          "text": "Chemical profiling of KC root extract was performed by UPLC-Q-TOF-MS/MS.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 323,
+          "end": 488,
+          "text": "Active compounds and their targets were predicted using the SwissTargetPrediction database, while RA-related genes were retrieved from OMIM, GeneCards, and DisGeNET.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 489,
+          "end": 558,
+          "text": "A compound-target network was constructed and analyzed via Cytoscape.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 559,
+          "end": 679,
+          "text": "Functional enrichment analyses and protein-protein interaction (PPI) clustering were conducted to identify key pathways.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 680,
+          "end": 778,
+          "text": "Molecular docking was employed to validate interactions between core compounds and key RA targets.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 779,
+          "end": 862,
+          "text": "A total of 90 compounds were identified, primarily 36 lignans and 29 triterpenoids.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 863,
+          "end": 931,
+          "text": "Network analysis revealed 145 overlapping targets between KC and RA.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 932,
+          "end": 1004,
+          "text": "These targets were further associated with 65 compounds derived from KC.",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1005,
+          "end": 1228,
+          "text": "Key compounds such as kadcoccinone F, kadsuralignan I and schisantherin M were linked to hub targets including MAPK14, MMPs, and JAKs, which are involved in inflammatory signaling, matrix degradation, and immune regulation.",
+          "hazard_codes": []
+        },
+        {
+          "index": 13,
+          "start": 1229,
+          "end": 1459,
+          "text": "Molecular docking confirmed strong binding affinities (ΔG < -5.0 kcal/mol) between representative KC compounds and targets like MMP1, MMP2, JAK2 and JAK3, supported by analyses of hydrogen bonding, hydrophobic, and π-interactions.",
+          "hazard_codes": []
+        },
+        {
+          "index": 14,
+          "start": 1460,
+          "end": 1665,
+          "text": "These results suggest that KC exerts anti-RA effects through multi-component, multi-target mechanisms, primarily modulating inflammatory signaling, immune cell recruitment, and tissue-destructive pathways.",
+          "hazard_codes": []
+        },
+        {
+          "index": 15,
+          "start": 1666,
+          "end": 1821,
+          "text": "This study provides a pharmacological basis for the traditional use of KC in RA management and supports its potential as a complementary therapeutic agent.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "38668342",
+      "pmcid": "PMC11052502",
+      "doi": "10.3390/metabo14040214",
+      "title": "Unveiling the Nexus: Cellular Metabolomics Unravels the Impact of Estrogen on Nicotinamide Metabolism in Mitigating Rheumatoid Arthritis Pathogenesis.",
+      "journal": "Metabolites",
+      "pub_year": 2024,
+      "is_open_access": true,
+      "abstract_text": "Rheumatoid arthritis (RA) is a metabolic joint disorder influenced by hormonal regulation, notably estrogen, which plays a cytoprotective role against inflammation. While estrogen's impact on RA pathogenesis has been studied, the altered metabolite expression under estrogen's influence remains unexplored. This study investigated the changes in the metabolome of synovial fibroblasts isolated from RA patients under 17β-estradiol (E2) using the liquid chromatography with tandem mass spectrometry (LC-MS/MS) approach followed by multivariate and biological pathway analysis along with in vitro validation. Results identified 3624 m / z , among which eight metabolites were significant ( p + and 1-methynicotinamide (1-MNA) upregulated by E2 induction in RA-FLS. PharmMapper analysis identified potential gene targets of 1-MNA, which were further matched with RA gene targets, and thus, STAT1, MAPK14, MMP3, and MMP9 were concluded to be the common targets. E2 treatment affected the expression of these gene targets and ameliorated the development of oxidative stress associated with RA inflammation, which can be attributed to increased concentration of 1-MNA. Thus, an LC-MS/MS-based metabolomics study revealed the prominent role of estrogen in preventing inflammatory progression in RA by altering metabolite concentration, which can support its therapeutic capacity in remitting RA.",
+      "abstract_sha256": "e399b3589d5057094c4eab51769b2005230aa6d6d1dd0b9ec1f525c80a06d777",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 164,
+          "text": "Rheumatoid arthritis (RA) is a metabolic joint disorder influenced by hormonal regulation, notably estrogen, which plays a cytoprotective role against inflammation.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 165,
+          "end": 306,
+          "text": "While estrogen's impact on RA pathogenesis has been studied, the altered metabolite expression under estrogen's influence remains unexplored.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 307,
+          "end": 606,
+          "text": "This study investigated the changes in the metabolome of synovial fibroblasts isolated from RA patients under 17β-estradiol (E2) using the liquid chromatography with tandem mass spectrometry (LC-MS/MS) approach followed by multivariate and biological pathway analysis along with in vitro validation.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 607,
+          "end": 762,
+          "text": "Results identified 3624 m / z , among which eight metabolites were significant ( p + and 1-methynicotinamide (1-MNA) upregulated by E2 induction in RA-FLS.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 763,
+          "end": 957,
+          "text": "PharmMapper analysis identified potential gene targets of 1-MNA, which were further matched with RA gene targets, and thus, STAT1, MAPK14, MMP3, and MMP9 were concluded to be the common targets.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 958,
+          "end": 1162,
+          "text": "E2 treatment affected the expression of these gene targets and ameliorated the development of oxidative stress associated with RA inflammation, which can be attributed to increased concentration of 1-MNA.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1163,
+          "end": 1388,
+          "text": "Thus, an LC-MS/MS-based metabolomics study revealed the prominent role of estrogen in preventing inflammatory progression in RA by altering metabolite concentration, which can support its therapeutic capacity in remitting RA.",
+          "hazard_codes": []
+        }
+      ]
+    }
+  ],
+  "pack_sha256": "b7fd4a9ec7d52a46022fc06c9b14e2f5036e2ca05325cf5f70f086141c2c5fe2"
+}

@@ -1,0 +1,851 @@
+{
+  "symbol": "FAAH",
+  "approved_name": "fatty acid amide hydrolase",
+  "ensembl_id": "ENSG00000117480",
+  "uniprot_id": "O00519",
+  "therapeutic_area": "Neurodegeneration",
+  "primary_disease_id": "HP_0012531",
+  "primary_disease_name": "Pain",
+  "clinical_context": "Evaluate small-molecule FAAH inhibition for chronic osteoarthritis pain and neuropsychiatric disorders.",
+  "opentargets": {
+    "overall_association_score": 0.6087,
+    "genetic_association_score": 0.0,
+    "datatype_scores": {
+      "literature": 0.0654,
+      "clinical": 0.9979
+    },
+    "top_associated_diseases": [
+      {
+        "disease_id": "MONDO_0005277",
+        "disease_name": "migraine disorder",
+        "score": 0.6178
+      },
+      {
+        "disease_id": "HP_0012531",
+        "disease_name": "Pain",
+        "score": 0.6087
+      },
+      {
+        "disease_id": "HP_0002315",
+        "disease_name": "Headache",
+        "score": 0.6065
+      },
+      {
+        "disease_id": "HP_0001742",
+        "disease_name": "Nasal congestion",
+        "score": 0.6024
+      },
+      {
+        "disease_id": "HP_0001945",
+        "disease_name": "Fever",
+        "score": 0.6021
+      }
+    ],
+    "tractability": {
+      "small_molecule": true,
+      "antibody": true,
+      "protac": true,
+      "other_modalities": false,
+      "active_labels": [
+        "SM:Approved Drug",
+        "SM:High-Quality Ligand",
+        "SM:Druggable Family",
+        "AB:UniProt SigP or TMHMM",
+        "PR:Database Ubiquitination",
+        "PR:Half-life Data",
+        "PR:Small Molecule Binder"
+      ]
+    },
+    "safety_liabilities": [
+      {
+        "event": "adverse events",
+        "datasource": "ClinPGx",
+        "biosamples": [],
+        "effects": []
+      },
+      {
+        "event": "be THC dependent",
+        "datasource": "ClinPGx",
+        "biosamples": [],
+        "effects": []
+      },
+      {
+        "event": "be tetrahydrocannabinol (THC) dependent",
+        "datasource": "ClinPGx",
+        "biosamples": [],
+        "effects": []
+      },
+      {
+        "event": "post-operative nausea and vomiting",
+        "datasource": "ClinPGx",
+        "biosamples": [],
+        "effects": []
+      },
+      {
+        "event": "post-operative nausea and vomiting (PONV)",
+        "datasource": "ClinPGx",
+        "biosamples": [],
+        "effects": []
+      },
+      {
+        "event": "respiratory depression",
+        "datasource": "ClinPGx",
+        "biosamples": [],
+        "effects": []
+      },
+      {
+        "event": "weight gain",
+        "datasource": "ClinPGx",
+        "biosamples": [],
+        "effects": []
+      },
+      {
+        "event": "weight gain of more than 7% of baseline body weight",
+        "datasource": "ClinPGx",
+        "biosamples": [],
+        "effects": []
+      }
+    ],
+    "drug_warnings": [],
+    "has_safety_signal": true,
+    "known_drugs_count": 3,
+    "max_clinical_phase": 2,
+    "raw_opentargets_max_phase": 4,
+    "clinical_candidates": [
+      {
+        "drug_name": "REDAFAMDASTAT",
+        "chembl_id": "CHEMBL1651534",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_2",
+        "phase_num": 2,
+        "is_nonselective_off_target": false,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_2",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "The study stopped based on Pfizer portfolio prioritization and not due to safety and/or efficacy concern or change in benefit:risk assessment of PF-04457845."
+          },
+          {
+            "stage": "PHASE_1",
+            "status": "TERMINATED",
+            "categories": [
+              "Business_Administrative"
+            ],
+            "why_stopped": "no more funding available"
+          }
+        ]
+      },
+      {
+        "drug_name": "JNJ-42165279",
+        "chembl_id": "CHEMBL4297294",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_2",
+        "phase_num": 2,
+        "is_nonselective_off_target": false,
+        "stopped_trials": []
+      },
+      {
+        "drug_name": "ACETAMINOPHEN",
+        "chembl_id": "CHEMBL112",
+        "drug_type": "Small molecule",
+        "max_stage": "PHASE_4",
+        "phase_num": 4,
+        "is_nonselective_off_target": true,
+        "stopped_trials": [
+          {
+            "stage": "PHASE_4",
+            "status": "TERMINATED",
+            "categories": [
+              "Invalid_Reason"
+            ],
+            "why_stopped": "ENT surgery stopped at the recruiting hospital"
+          },
+          {
+            "stage": "PHASE_4",
+            "status": "TERMINATED",
+            "categories": [
+              "Insufficient_Enrollment"
+            ],
+            "why_stopped": "7% enrollment. Study terminated after a small number of recruited patients"
+          },
+          {
+            "stage": "PHASE_4",
+            "status": "TERMINATED",
+            "categories": [
+              "Negative"
+            ],
+            "why_stopped": "Interim analysis revealed a negative effect."
+          },
+          {
+            "stage": "PHASE_4",
+            "status": "TERMINATED",
+            "categories": [
+              "Study_Design"
+            ],
+            "why_stopped": "Practice on postoperative pain management changed"
+          }
+        ]
+      }
+    ],
+    "clinical_trials": [
+      {
+        "nct_id": "NCT00836082",
+        "title": "A Multiple Dose Trial Evaluating the Safety, Tolerability, Pharmacokinetics and Pharmacodynamics of PF-04457845 in Healthy Volunteers",
+        "phases": [
+          "PHASE1"
+        ],
+        "overall_status": "COMPLETED",
+        "why_stopped": ""
+      },
+      {
+        "nct_id": "NCT01618656",
+        "title": "Safety and Efficacy of a FAAH-Inhibitor to Treat Cannabis Withdrawal",
+        "phases": [
+          "PHASE2"
+        ],
+        "overall_status": "COMPLETED",
+        "why_stopped": ""
+      },
+      {
+        "nct_id": "NCT02134080",
+        "title": "FAAH Inhibitor Trial for Adults With Tourette Syndrome",
+        "phases": [
+          "PHASE1"
+        ],
+        "overall_status": "TERMINATED",
+        "why_stopped": "no more funding available"
+      }
+    ],
+    "source_sha256": "093662e46a903744bea634dc3dbf0fb87b76f86420f925f305ab8825037d2c1e"
+  },
+  "gnomad": {
+    "pli": 0.0,
+    "loeuf": 1.1151,
+    "missense_z": 1.1642,
+    "oe_lof": 0.9041,
+    "constraint_source": "gnomAD_v4",
+    "high_lof_intolerance": false,
+    "source_sha256": "ea9f4c150f64302dddf4c72723355bac85a51fea3730f279f945cd936be60eef"
+  },
+  "expression": {
+    "rna_tissue_specificity": "Low tissue specificity",
+    "rna_tissue_distribution": "Detected in all",
+    "protein_classes": [
+      "Enzymes",
+      "Metabolic proteins",
+      "Predicted membrane proteins"
+    ],
+    "subcellular_locations": [
+      "Cytosol"
+    ],
+    "vital_organ_tpm": {
+      "liver": 34.83,
+      "small_intestine": 40.74,
+      "kidney": 37.98,
+      "brain": 68.46,
+      "bone_marrow_blood": 9.23,
+      "heart": 6.18,
+      "lung": 23.98
+    },
+    "vital_organ_proteomics": {
+      "brain": 18234.8,
+      "lung": 19148.73,
+      "bone_marrow_blood": 6209.17,
+      "liver": 12093.71,
+      "kidney": 1806.34
+    },
+    "vital_organ_red_flags": [
+      "high_brain_rna_tpm:68.46",
+      "high_liver_rna_tpm:34.83",
+      "high_small_intestine_rna_tpm:40.74",
+      "high_kidney_rna_tpm:37.98",
+      "ubiquitous_housekeeping_expression"
+    ],
+    "source_sha256": "3b7ea281dd4fa6fde4fbfdd8dde3cd6f1cade7fd2437a6445974bace1bcc715f"
+  },
+  "mechanism": {
+    "function_summary": "Catalyzes the hydrolysis of endogenous amidated lipids like the sleep-inducing lipid oleamide ((9Z)-octadecenamide), the endocannabinoid anandamide (N-(5Z,8Z,11Z,14Z-eicosatetraenoyl)-ethanolamine), as well as other fatty amides, to their corresponding fatty acids, thereby regulating the signaling functions of these molecules (PubMed:17015445, PubMed:19926788, PubMed:9122178). Hydrolyzes polyunsaturated substrate anandamide preferentially as compared to monounsaturated substrates (PubMed:17015445, PubMed:9122178). It can also catalyze the hydrolysis of the endocannabinoid 2-arachidonoylglycerol (2-(5Z,8Z,11Z,14Z-eicosatetraenoyl)-glycerol) (P",
+    "reactome_pathways": [
+      {
+        "pathway_id": "R-HSA-2142753",
+        "name": "Arachidonate metabolism",
+        "top_level": "Metabolism"
+      }
+    ],
+    "string_interactors": [
+      {
+        "partner_symbol": "MGLL",
+        "score": 0.971
+      },
+      {
+        "partner_symbol": "CNR1",
+        "score": 0.97
+      },
+      {
+        "partner_symbol": "NAPEPLD",
+        "score": 0.932
+      },
+      {
+        "partner_symbol": "GATB",
+        "score": 0.894
+      },
+      {
+        "partner_symbol": "FABP5",
+        "score": 0.894
+      },
+      {
+        "partner_symbol": "DAGLA",
+        "score": 0.891
+      }
+    ],
+    "source_sha256": "54106f6d15d8d68ce79a36b5c2f64a363dede4cd92ab2648e42ff15e09475410"
+  },
+  "literature": [
+    {
+      "pmid": "42209468",
+      "pmcid": "PMC13219800",
+      "doi": "10.1038/s41398-026-04120-4",
+      "title": "Enhancing anandamide signalling through fatty acid amide hydrolase inhibition: An update on the pharmacological strategy for treating psychiatric disorders.",
+      "journal": "Translational psychiatry",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Endocannabinoids (eCBs) are lipid-derived neuromodulators that regulate numerous neurophysiological processes by modulating synaptic transmission. Synthesised on demand in response to increased postsynaptic intracellular calcium or activation of postsynaptic G-protein coupled receptors, eCBs are rapidly degraded, resulting in transient, tightly regulated signalling. Dysregulation in the endocannabinoid system (ECS), including altered peripheral and central eCB concentrations and/or cannabinoid-1 receptor (CB 1 R) expression, has been observed across psychiatric syndromes, including major depressive disorder, psychotic disorders, and post-traumatic stress disorder (PTSD). These associations have prompted growing interest in pharmacological strategies targeting the ECS. Though medical cannabis is increasingly prescribed for psychiatric symptoms, its clinical use remains controversial due to limited high-quality evidence, psychotropic side effects, and regulatory constraints. An alternative is to enhance the signalling of a principal eCB, anandamide (AEA), potentially offering more physiologically constrained CB 1 R engagement, by inhibiting fatty acid amide hydrolase (FAAH), the main enzyme degrading AEA and its congener, N-acylethanolamines (NAE), oleoylethanolamide (OEA) and palmitoylethanolamide (PEA). This review consolidates recent clinical evidence for FAAH inhibitors, examining their influence on AEA, safety and efficacy in ameliorating symptoms across a range of psychiatric conditions, including depression, anxiety, PTSD, and cannabis use disorder (CUD). Presently, only two compounds, PF-04457845 (JZP150) and JNJ-42165279, have progressed to Phase II trials, demonstrating modest clinical benefit in CUD, with no efficacy in PTSD or osteoarthritis pain. Herein, we discuss emerging insights, safety considerations, broader mechanistic implications, and future directions for FAAH-targeted therapeutics, advocating for a precision medicine approach to realise their potential in the treatment of psychiatric disorders.",
+      "abstract_sha256": "57975955884ea4a155934c53981d13db363c730ab3991f69d8f6dcc0f6c55c94",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 146,
+          "text": "Endocannabinoids (eCBs) are lipid-derived neuromodulators that regulate numerous neurophysiological processes by modulating synaptic transmission.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 147,
+          "end": 368,
+          "text": "Synthesised on demand in response to increased postsynaptic intracellular calcium or activation of postsynaptic G-protein coupled receptors, eCBs are rapidly degraded, resulting in transient, tightly regulated signalling.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 369,
+          "end": 679,
+          "text": "Dysregulation in the endocannabinoid system (ECS), including altered peripheral and central eCB concentrations and/or cannabinoid-1 receptor (CB 1 R) expression, has been observed across psychiatric syndromes, including major depressive disorder, psychotic disorders, and post-traumatic stress disorder (PTSD).",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 680,
+          "end": 778,
+          "text": "These associations have prompted growing interest in pharmacological strategies targeting the ECS.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 779,
+          "end": 987,
+          "text": "Though medical cannabis is increasingly prescribed for psychiatric symptoms, its clinical use remains controversial due to limited high-quality evidence, psychotropic side effects, and regulatory constraints.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 988,
+          "end": 1324,
+          "text": "An alternative is to enhance the signalling of a principal eCB, anandamide (AEA), potentially offering more physiologically constrained CB 1 R engagement, by inhibiting fatty acid amide hydrolase (FAAH), the main enzyme degrading AEA and its congener, N-acylethanolamines (NAE), oleoylethanolamide (OEA) and palmitoylethanolamide (PEA).",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1325,
+          "end": 1586,
+          "text": "This review consolidates recent clinical evidence for FAAH inhibitors, examining their influence on AEA, safety and efficacy in ameliorating symptoms across a range of psychiatric conditions, including depression, anxiety, PTSD, and cannabis use disorder (CUD).",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1587,
+          "end": 1787,
+          "text": "Presently, only two compounds, PF-04457845 (JZP150) and JNJ-42165279, have progressed to Phase II trials, demonstrating modest clinical benefit in CUD, with no efficacy in PTSD or osteoarthritis pain.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1788,
+          "end": 2051,
+          "text": "Herein, we discuss emerging insights, safety considerations, broader mechanistic implications, and future directions for FAAH-targeted therapeutics, advocating for a precision medicine approach to realise their potential in the treatment of psychiatric disorders.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "30113139",
+      "pmcid": "PMC6582431",
+      "doi": "10.1002/cmdc.201800393",
+      "title": "Discovery of a Potent, Long-Acting, and CNS-Active Inhibitor (BIA 10-2474) of Fatty Acid Amide Hydrolase.",
+      "journal": "ChemMedChem",
+      "pub_year": 2018,
+      "is_open_access": true,
+      "abstract_text": "Fatty acid amide hydrolase (FAAH) can be targeted for the treatment of pain associated with various medical conditions. Herein we report the design and synthesis of a novel series of heterocyclic-N-carboxamide FAAH inhibitors that have a good alignment of potency, metabolic stability and selectivity for FAAH over monoacylglycerol lipase (MAGL) and carboxylesterases (CEs). Lead optimization efforts carried out with benzotriazolyl- and imidazolyl-N-carboxamide series led to the discovery of clinical candidate 8 l (3-(1-(cyclohexyl(methyl)carbamoyl)-1H-imidazol-4-yl)pyridine 1-oxide; BIA 10-2474) as a potent and long-acting inhibitor of FAAH. However, during a Phase I clinical trial with compound 8 l, unexpected and unpredictable serious neurological adverse events occurred, affecting five healthy volunteers, including the death of one subject.",
+      "abstract_sha256": "3d87c8e6c797899be9c5348e8e5bb4b01166b77644e50a56aabca2ada7eb48ff",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 119,
+          "text": "Fatty acid amide hydrolase (FAAH) can be targeted for the treatment of pain associated with various medical conditions.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 120,
+          "end": 374,
+          "text": "Herein we report the design and synthesis of a novel series of heterocyclic-N-carboxamide FAAH inhibitors that have a good alignment of potency, metabolic stability and selectivity for FAAH over monoacylglycerol lipase (MAGL) and carboxylesterases (CEs).",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 375,
+          "end": 647,
+          "text": "Lead optimization efforts carried out with benzotriazolyl- and imidazolyl-N-carboxamide series led to the discovery of clinical candidate 8 l (3-(1-(cyclohexyl(methyl)carbamoyl)-1H-imidazol-4-yl)pyridine 1-oxide; BIA 10-2474) as a potent and long-acting inhibitor of FAAH.",
+          "hazard_codes": [
+            "line_end_hyphenation"
+          ]
+        },
+        {
+          "index": 4,
+          "start": 648,
+          "end": 853,
+          "text": "However, during a Phase I clinical trial with compound 8 l, unexpected and unpredictable serious neurological adverse events occurred, affecting five healthy volunteers, including the death of one subject.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "36283077",
+      "pmcid": "PMC9670861",
+      "doi": "10.1021/acs.accounts.2c00521",
+      "title": "Chemical Probes to Control and Visualize Lipid Metabolism in the Brain.",
+      "journal": "Accounts of chemical research",
+      "pub_year": 2022,
+      "is_open_access": true,
+      "abstract_text": "Signaling lipids, such as the endocannabinoids, play an important role in the brain. They regulate synaptic transmission and control various neurophysiological processes, including pain sensation, appetite, memory formation, stress, and anxiety. Unlike classical neurotransmitters, lipid messengers are produced on demand and degraded by metabolic enzymes to control their lifespan and signaling actions. Chemical biology approaches have become one of the main driving forces to study and unravel the physiological role of lipid messengers in the brain. Here, we review how the development and use of chemical probes has allowed one to study endocannabinoid signaling by (i) inhibiting the biosynthetic and metabolic enzymes; (ii) visualizing the activity of these enzymes; and (iii) controlling the release and transport of the endocannabinoids. Activity-based probes were instrumental to guide the discovery of highly selective and in vivo active inhibitors of the biosynthetic (DAGL, NAPE-PLD) and metabolic (MAGL, FAAH) enzymes of endocannabinoids. These inhibitors allowed one to study the role of these enzymes in animal models of disease. For instance, the DAGL-MAGL axis was shown to control neuroinflammation and the NAPE-PLD-FAAH axis to regulate emotional behavior. Activity-based protein profiling and chemical proteomics were essential to guide the drug discovery and development of compounds targeting MAGL and FAAH, such as ABX-1431 (Lu AG06466) and PF-04457845, respectively. These experimental drugs are now in clinical trials for multiple indications, including multiple sclerosis and post-traumatic stress disorders. Activity-based probes have also been used to visualize the activity of these lipid metabolizing enzymes with high spatial resolution in brain slices, thereby showing the cell type-specific activity of these lipid metabolizing enzymes. The transport, release, and uptake of signaling lipids themselves cannot, however, be captured by activity-based probes in a spatiotemporal controlled manner. Therefore, bio-orthogonal lipids equipped with photoreactive, photoswitchable groups or photocages have been developed. These chemical probes were employed to investigate the protein interaction partners of the endocannabinoids, such as putative membrane transporters, as well as to study the functional cellular responses within milliseconds upon irradiation. Finally, genetically encoded sensors have recently been developed to monitor the real-time release of endocannabinoids with high spatiotemporal resolution in cultured neurons, acute brain slices, and in vivo mouse models. It is anticipated that the combination of chemical probes, highly selective inhibitors, and sensors with advanced (super resolution) imaging modalities, such as PharmacoSTORM and correlative light-electron microscopy, will uncover the fundamental basis of lipid signaling at nanoscale resolution in the brain. Furthermore, chemical biology approaches enable the translation of these fundamental discoveries into clinical solutions for brain diseases with aberrant lipid signaling.",
+      "abstract_sha256": "eda21de032d550ebc270ad37da5e4beee8be1f7108825f046d06fbc7104a8ddb",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 84,
+          "text": "Signaling lipids, such as the endocannabinoids, play an important role in the brain.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 85,
+          "end": 245,
+          "text": "They regulate synaptic transmission and control various neurophysiological processes, including pain sensation, appetite, memory formation, stress, and anxiety.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 246,
+          "end": 404,
+          "text": "Unlike classical neurotransmitters, lipid messengers are produced on demand and degraded by metabolic enzymes to control their lifespan and signaling actions.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 405,
+          "end": 553,
+          "text": "Chemical biology approaches have become one of the main driving forces to study and unravel the physiological role of lipid messengers in the brain.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 554,
+          "end": 846,
+          "text": "Here, we review how the development and use of chemical probes has allowed one to study endocannabinoid signaling by (i) inhibiting the biosynthetic and metabolic enzymes; (ii) visualizing the activity of these enzymes; and (iii) controlling the release and transport of the endocannabinoids.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 847,
+          "end": 1052,
+          "text": "Activity-based probes were instrumental to guide the discovery of highly selective and in vivo active inhibitors of the biosynthetic (DAGL, NAPE-PLD) and metabolic (MAGL, FAAH) enzymes of endocannabinoids.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1053,
+          "end": 1145,
+          "text": "These inhibitors allowed one to study the role of these enzymes in animal models of disease.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1146,
+          "end": 1276,
+          "text": "For instance, the DAGL-MAGL axis was shown to control neuroinflammation and the NAPE-PLD-FAAH axis to regulate emotional behavior.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1277,
+          "end": 1491,
+          "text": "Activity-based protein profiling and chemical proteomics were essential to guide the drug discovery and development of compounds targeting MAGL and FAAH, such as ABX-1431 (Lu AG06466) and PF-04457845, respectively.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1492,
+          "end": 1635,
+          "text": "These experimental drugs are now in clinical trials for multiple indications, including multiple sclerosis and post-traumatic stress disorders.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1636,
+          "end": 1870,
+          "text": "Activity-based probes have also been used to visualize the activity of these lipid metabolizing enzymes with high spatial resolution in brain slices, thereby showing the cell type-specific activity of these lipid metabolizing enzymes.",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1871,
+          "end": 2029,
+          "text": "The transport, release, and uptake of signaling lipids themselves cannot, however, be captured by activity-based probes in a spatiotemporal controlled manner.",
+          "hazard_codes": []
+        },
+        {
+          "index": 13,
+          "start": 2030,
+          "end": 2149,
+          "text": "Therefore, bio-orthogonal lipids equipped with photoreactive, photoswitchable groups or photocages have been developed.",
+          "hazard_codes": []
+        },
+        {
+          "index": 14,
+          "start": 2150,
+          "end": 2390,
+          "text": "These chemical probes were employed to investigate the protein interaction partners of the endocannabinoids, such as putative membrane transporters, as well as to study the functional cellular responses within milliseconds upon irradiation.",
+          "hazard_codes": []
+        },
+        {
+          "index": 15,
+          "start": 2391,
+          "end": 2612,
+          "text": "Finally, genetically encoded sensors have recently been developed to monitor the real-time release of endocannabinoids with high spatiotemporal resolution in cultured neurons, acute brain slices, and in vivo mouse models.",
+          "hazard_codes": []
+        },
+        {
+          "index": 16,
+          "start": 2613,
+          "end": 2922,
+          "text": "It is anticipated that the combination of chemical probes, highly selective inhibitors, and sensors with advanced (super resolution) imaging modalities, such as PharmacoSTORM and correlative light-electron microscopy, will uncover the fundamental basis of lipid signaling at nanoscale resolution in the brain.",
+          "hazard_codes": []
+        },
+        {
+          "index": 17,
+          "start": 2923,
+          "end": 3093,
+          "text": "Furthermore, chemical biology approaches enable the translation of these fundamental discoveries into clinical solutions for brain diseases with aberrant lipid signaling.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42064236",
+      "pmcid": "PMC13125159",
+      "doi": "10.1016/j.bbadva.2026.100191",
+      "title": "Structural modification of 5-alkyl-4-phenyl-thiazole-based fatty acid amide hydrolase and soluble epoxide hydrolase inhibitors to alleviate orofacial inflammatory pain in the rat.",
+      "journal": "BBA advances",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Orofacial pain is difficult to manage. Treatments like nonsteroidal anti-inflammatory drugs (NSAIDs), and serotonin agonists provide limited relief or produce side effects. These limitations highlight the need for alternative strategies that reduce orofacial pain without adverse effects. One approach is polypharmacology, where a single compound modulates multiple targets involved in pain. Fatty acid amide hydrolase (FAAH) and soluble epoxide hydrolase (sEH) are regulators of pain that can be targeted simultaneously to enhance antinociceptive efficacy. We previously reported that the 4-phenylthiazole-based dual FAAH/sEH inhibitor SW-17 does not alleviate acute orofacial pain in rats, and it showed low stability in rat liver microsomes. We introduced electronic and steric modifications to the thiazole and phenyl rings of the 4-phenylthiazole scaffold to improve the stability and better understand structure-activity relationship of this set of analogs. An 11-compound library was synthesized by varying alkyl groups at position 5 of the thiazole ring and substituents on the phenyl ring. Several analogs exhibited nanomolar potency at both enzymes. The most potent compound, 4j , exhibited IC 50 values of 18.7 nM and 25.1 nM for human FAAH and sEH, respectively. 4j was evaluated in rat liver microsomes where it exhibited relatively low metabolic stability but better than SW-17 . ADMET studies indicated that 4j possesses promising safety features. At 3 mg/kg, 4j reversed acute orofacial inflammatory pain, whereas SW-17 was ineffective. This effect was comparable to sumatriptan and did not reduce voluntary wheel running. These findings imply that optimized dual FAAH/sEH inhibitors can alleviate orofacial pain without affecting normal behavior.",
+      "abstract_sha256": "7897bcede78686234b1caafa7b2c989871c4a1a373aae22ee0da8ee07d165968",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 38,
+          "text": "Orofacial pain is difficult to manage.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 39,
+          "end": 172,
+          "text": "Treatments like nonsteroidal anti-inflammatory drugs (NSAIDs), and serotonin agonists provide limited relief or produce side effects.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 173,
+          "end": 288,
+          "text": "These limitations highlight the need for alternative strategies that reduce orofacial pain without adverse effects.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 289,
+          "end": 391,
+          "text": "One approach is polypharmacology, where a single compound modulates multiple targets involved in pain.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 392,
+          "end": 557,
+          "text": "Fatty acid amide hydrolase (FAAH) and soluble epoxide hydrolase (sEH) are regulators of pain that can be targeted simultaneously to enhance antinociceptive efficacy.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 558,
+          "end": 744,
+          "text": "We previously reported that the 4-phenylthiazole-based dual FAAH/sEH inhibitor SW-17 does not alleviate acute orofacial pain in rats, and it showed low stability in rat liver microsomes.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 745,
+          "end": 963,
+          "text": "We introduced electronic and steric modifications to the thiazole and phenyl rings of the 4-phenylthiazole scaffold to improve the stability and better understand structure-activity relationship of this set of analogs.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 964,
+          "end": 1098,
+          "text": "An 11-compound library was synthesized by varying alkyl groups at position 5 of the thiazole ring and substituents on the phenyl ring.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1099,
+          "end": 1159,
+          "text": "Several analogs exhibited nanomolar potency at both enzymes.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1160,
+          "end": 1393,
+          "text": "The most potent compound, 4j , exhibited IC 50 values of 18.7 nM and 25.1 nM for human FAAH and sEH, respectively. 4j was evaluated in rat liver microsomes where it exhibited relatively low metabolic stability but better than SW-17 .",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1394,
+          "end": 1462,
+          "text": "ADMET studies indicated that 4j possesses promising safety features.",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1463,
+          "end": 1552,
+          "text": "At 3 mg/kg, 4j reversed acute orofacial inflammatory pain, whereas SW-17 was ineffective.",
+          "hazard_codes": []
+        },
+        {
+          "index": 13,
+          "start": 1553,
+          "end": 1638,
+          "text": "This effect was comparable to sumatriptan and did not reduce voluntary wheel running.",
+          "hazard_codes": []
+        },
+        {
+          "index": 14,
+          "start": 1639,
+          "end": 1763,
+          "text": "These findings imply that optimized dual FAAH/sEH inhibitors can alleviate orofacial pain without affecting normal behavior.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "41965551",
+      "pmcid": "PMC13097742",
+      "doi": "10.1186/s10194-026-02356-5",
+      "title": "Distribution and subacute modulation of endocannabinoid metabolizing enzymes in the trigeminal complex and midbrain in a pre-clinical model of post-traumatic headache.",
+      "journal": "The journal of headache and pain",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "BACKGROUND: Post-traumatic headache (PTH) is a debilitating neurological sequela of mild traumatic brain injury (mTBI) characterized by secondary cephalic pain. The endocannabinoid system (ECS) is a critical modulator of nociception, yet the specific spatiotemporal changes in its metabolic machinery within cephalic pain circuits following mTBI are poorly understood. METHODS: Using in-situ hybridization (ISH), we first characterized the levels of gene expression of major endocannabinoid (eCB) synthesizing enzymes (Napepld, Gde1, Dagla, Daglb), hydrolyzing enzymes (Faah, Mgll) and cannabinoid receptors (Cnr1 and Cnr2) in the trigeminal complex (trigeminal ganglion - TG, trigeminal root entry zone - TREZ, and trigeminal nucleus caudalis - TNC) and midbrain (periaqueductal gray - PAG, dorsal raphe - DR) regions involved in the modulation of pain. Subsequently, employing a mouse model of repetitive closed head mTBI that induces cephalic pain, we assessed global eCB enzymatic gene expression changes via qPCR and region-specific changes via ISH at one-week post-injury. RESULTS: Baseline characterization revealed complex co-expression patterns, with Gde1 and Daglb transcripts being significantly more abundant than Napepld and Dagla in the TG, TNC, and PAG. Seven days post-mTBI, coinciding with the onset of PTH-like symptoms, we identified a significant upregulation of the hydrolyzing enzymes Faah in the peripheral TREZ but not in the TG sensory neurons. Centrally, although no difference was observed in the TNC, mTBI induced an upregulation of Mgll in the ventrolateral PAG (vlPAG) and the DR, particularly within DR VGlut3+ neurons. CONCLUSION: These findings demonstrate a novel neuropathological mechanism whereby mTBI triggers a persistent, region-specific upregulation of genes encoding eCB-degrading enzymes. Thus, sub-acute modulation of eCB hydrolyzing enzymes in critical peripheral and central pain-modulating regions may contribute to the maintenance of cephalic pain associated with mTBI. CLINICAL TRIAL NUMBER: Not applicable.",
+      "abstract_sha256": "245d0f812d14144d1d2f3ef513949dad61ab64352a5f3a1c725731eb6b7cd7bb",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 160,
+          "text": "BACKGROUND: Post-traumatic headache (PTH) is a debilitating neurological sequela of mild traumatic brain injury (mTBI) characterized by secondary cephalic pain.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 161,
+          "end": 368,
+          "text": "The endocannabinoid system (ECS) is a critical modulator of nociception, yet the specific spatiotemporal changes in its metabolic machinery within cephalic pain circuits following mTBI are poorly understood.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 369,
+          "end": 854,
+          "text": "METHODS: Using in-situ hybridization (ISH), we first characterized the levels of gene expression of major endocannabinoid (eCB) synthesizing enzymes (Napepld, Gde1, Dagla, Daglb), hydrolyzing enzymes (Faah, Mgll) and cannabinoid receptors (Cnr1 and Cnr2) in the trigeminal complex (trigeminal ganglion - TG, trigeminal root entry zone - TREZ, and trigeminal nucleus caudalis - TNC) and midbrain (periaqueductal gray - PAG, dorsal raphe - DR) regions involved in the modulation of pain.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 855,
+          "end": 1078,
+          "text": "Subsequently, employing a mouse model of repetitive closed head mTBI that induces cephalic pain, we assessed global eCB enzymatic gene expression changes via qPCR and region-specific changes via ISH at one-week post-injury.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 1079,
+          "end": 1268,
+          "text": "RESULTS: Baseline characterization revealed complex co-expression patterns, with Gde1 and Daglb transcripts being significantly more abundant than Napepld and Dagla in the TG, TNC, and PAG.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 1269,
+          "end": 1469,
+          "text": "Seven days post-mTBI, coinciding with the onset of PTH-like symptoms, we identified a significant upregulation of the hydrolyzing enzymes Faah in the peripheral TREZ but not in the TG sensory neurons.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 1470,
+          "end": 1650,
+          "text": "Centrally, although no difference was observed in the TNC, mTBI induced an upregulation of Mgll in the ventrolateral PAG (vlPAG) and the DR, particularly within DR VGlut3+ neurons.",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1651,
+          "end": 1831,
+          "text": "CONCLUSION: These findings demonstrate a novel neuropathological mechanism whereby mTBI triggers a persistent, region-specific upregulation of genes encoding eCB-degrading enzymes.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1832,
+          "end": 2017,
+          "text": "Thus, sub-acute modulation of eCB hydrolyzing enzymes in critical peripheral and central pain-modulating regions may contribute to the maintenance of cephalic pain associated with mTBI.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 2018,
+          "end": 2056,
+          "text": "CLINICAL TRIAL NUMBER: Not applicable.",
+          "hazard_codes": []
+        }
+      ]
+    },
+    {
+      "pmid": "42548995",
+      "pmcid": "PMC13430258",
+      "doi": "10.1016/j.ynpai.2026.100227",
+      "title": "Sex-specific differences in nociceptive behaviour and the amygdala endocannabinoid system in the rat monoiodoacetate-induced knee osteoarthritis model.",
+      "journal": "Neurobiology of pain (Cambridge, Mass.)",
+      "pub_year": 2026,
+      "is_open_access": true,
+      "abstract_text": "Introduction Osteoarthritis (OA) is a chronic, progressive joint disorder with higher prevalence and pain severity in women than men. The endocannabinoid system (ECS) modulates pain and shows sexual dimorphism, yet sex-specific alterations in central ECS signalling in OA pain remain under-investigated. Objectives We investigated sex-dependent differences in pain-related behaviours and central ECS signalling in the rat monoiodoacetate (MIA) model of knee OA pain. Methods Adult male and female Sprague-Dawley rats (8-9 weeks old) received an intra-articular injection of either MIA (2 mg/50 μL) or saline (Sham control) in the left knee. Pain-related behaviours were assessed over 63 days post-injection. The influence of oestrous cycle stage on pain-related behaviours was examined in 100 additional MIA-injected female rats. Endocannabinoids [anandamide (AEA), 2-arachidonoylglycerol (2-AG)] and N -acylethanolamines [palmitoylethanolamide (PEA), oleoylethanolamide (OEA)] were quantified in brain and spinal cord regions (LC-MS/MS), and ECS-related gene expression ( Faah , Mgll , Cnr1 , Cnr2 ) was assessed (RT-qPCR). Results MIA females exhibited greater weight-bearing deficits and hind paw mechanical hypersensitivity than males throughout the study period. Oestrous cycle stage did not influence MIA-induced pain-related behaviours. MIA males showed lateralised ECS signalling in the amygdala, with elevated endocannabinoid and N -acylethanolamine levels in the ipsilateral/left amygdala, a pattern absent in females. A bilateral reduction of Mgll expression in the amygdala was observed in MIA female rats compared to Sham controls. Conclusions In the MIA model, female rats demonstrate greater nociceptive behaviour and a different amygdala ECS profile, compared with males, paving the way for further investigation of ECS-mediated mechanisms underlying sex differences in OA pain.",
+      "abstract_sha256": "1a26ce920d59c754b46eafec0178eaf7802ed7ff4d021b788c5ec687e7e70fab",
+      "sentences": [
+        {
+          "index": 1,
+          "start": 0,
+          "end": 133,
+          "text": "Introduction Osteoarthritis (OA) is a chronic, progressive joint disorder with higher prevalence and pain severity in women than men.",
+          "hazard_codes": []
+        },
+        {
+          "index": 2,
+          "start": 134,
+          "end": 303,
+          "text": "The endocannabinoid system (ECS) modulates pain and shows sexual dimorphism, yet sex-specific alterations in central ECS signalling in OA pain remain under-investigated.",
+          "hazard_codes": []
+        },
+        {
+          "index": 3,
+          "start": 304,
+          "end": 466,
+          "text": "Objectives We investigated sex-dependent differences in pain-related behaviours and central ECS signalling in the rat monoiodoacetate (MIA) model of knee OA pain.",
+          "hazard_codes": []
+        },
+        {
+          "index": 4,
+          "start": 467,
+          "end": 640,
+          "text": "Methods Adult male and female Sprague-Dawley rats (8-9 weeks old) received an intra-articular injection of either MIA (2 mg/50 μL) or saline (Sham control) in the left knee.",
+          "hazard_codes": []
+        },
+        {
+          "index": 5,
+          "start": 641,
+          "end": 707,
+          "text": "Pain-related behaviours were assessed over 63 days post-injection.",
+          "hazard_codes": []
+        },
+        {
+          "index": 6,
+          "start": 708,
+          "end": 829,
+          "text": "The influence of oestrous cycle stage on pain-related behaviours was examined in 100 additional MIA-injected female rats.",
+          "hazard_codes": []
+        },
+        {
+          "index": 7,
+          "start": 830,
+          "end": 1124,
+          "text": "Endocannabinoids [anandamide (AEA), 2-arachidonoylglycerol (2-AG)] and N -acylethanolamines [palmitoylethanolamide (PEA), oleoylethanolamide (OEA)] were quantified in brain and spinal cord regions (LC-MS/MS), and ECS-related gene expression ( Faah , Mgll , Cnr1 , Cnr2 ) was assessed (RT-qPCR).",
+          "hazard_codes": []
+        },
+        {
+          "index": 8,
+          "start": 1125,
+          "end": 1267,
+          "text": "Results MIA females exhibited greater weight-bearing deficits and hind paw mechanical hypersensitivity than males throughout the study period.",
+          "hazard_codes": []
+        },
+        {
+          "index": 9,
+          "start": 1268,
+          "end": 1343,
+          "text": "Oestrous cycle stage did not influence MIA-induced pain-related behaviours.",
+          "hazard_codes": []
+        },
+        {
+          "index": 10,
+          "start": 1344,
+          "end": 1528,
+          "text": "MIA males showed lateralised ECS signalling in the amygdala, with elevated endocannabinoid and N -acylethanolamine levels in the ipsilateral/left amygdala, a pattern absent in females.",
+          "hazard_codes": []
+        },
+        {
+          "index": 11,
+          "start": 1529,
+          "end": 1644,
+          "text": "A bilateral reduction of Mgll expression in the amygdala was observed in MIA female rats compared to Sham controls.",
+          "hazard_codes": []
+        },
+        {
+          "index": 12,
+          "start": 1645,
+          "end": 1894,
+          "text": "Conclusions In the MIA model, female rats demonstrate greater nociceptive behaviour and a different amygdala ECS profile, compared with males, paving the way for further investigation of ECS-mediated mechanisms underlying sex differences in OA pain.",
+          "hazard_codes": []
+        }
+      ]
+    }
+  ],
+  "pack_sha256": "b66ce0188d41464f51ca31ce626a2c93f901ed9a8f7b3296f7a7459fe23b4a61"
+}
