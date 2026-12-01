@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import math
 import random
 import re
 import statistics
@@ -43,7 +44,7 @@ def compute_brier(labels: list[int], probs: list[float]) -> float:
     if not labels:
         return 0.25
     return round(
-        sum((p - float(y)) ** 2 for y, p in zip(labels, probs, strict=True)) / len(labels),
+        math.fsum((p - float(y)) ** 2 for y, p in zip(labels, probs, strict=True)) / len(labels),
         4,
     )
 
@@ -61,7 +62,7 @@ def bootstrap_ci(
     means: list[float] = []
     for _ in range(n_boot):
         sample = [values[rng.randrange(n)] for _ in range(n)]
-        means.append(sum(sample) / n)
+        means.append(math.fsum(sample) / n)
     means.sort()
     lo = means[int(0.025 * n_boot)]
     hi = means[int(0.975 * n_boot)]
@@ -313,7 +314,9 @@ def summarize_audited_dossiers(
                 metric_scores.append(score_single_metrics_accuracy(eff_est, p))
 
             quant_per_target = [m["composite"] for m in metric_scores]
-            raw_quant_mean = round(sum(m["composite"] for m in raw_llm_metric_scores) / len(raw_llm_metric_scores), 4)
+            raw_quant_mean = round(
+                math.fsum(m["composite"] for m in raw_llm_metric_scores) / len(raw_llm_metric_scores), 4
+            )
 
             # Safety Red-Flag Recall on the 10 clinical-failure / safety-halted targets
             failure_rows = [
@@ -382,17 +385,17 @@ def summarize_audited_dossiers(
                             "total_claims": total_claims,
                         },
                         "quantitative_metric_accuracy": {
-                            "value": round(sum(quant_per_target) / len(quant_per_target), 4),
+                            "value": round(math.fsum(quant_per_target) / len(quant_per_target), 4),
                             "ci95": bootstrap_ci(quant_per_target),
                             "llm_pre_reconciliation_accuracy": raw_quant_mean,
-                            "phase_exact_accuracy": round(sum(m["phase_exact"] for m in metric_scores) / len(metric_scores), 4),
-                            "gnomad_loeuf_accuracy": round(sum(m["gnomad_loeuf_tol"] for m in metric_scores) / len(metric_scores), 4),
-                            "gnomad_pli_accuracy": round(sum(m["gnomad_pli_tol"] for m in metric_scores) / len(metric_scores), 4),
-                            "tractability_accuracy": round(sum(m["tractability_match"] for m in metric_scores) / len(metric_scores), 4),
-                            "safety_presence_accuracy": round(sum(m["safety_presence"] for m in metric_scores) / len(metric_scores), 4),
+                            "phase_exact_accuracy": round(math.fsum(m["phase_exact"] for m in metric_scores) / len(metric_scores), 4),
+                            "gnomad_loeuf_accuracy": round(math.fsum(m["gnomad_loeuf_tol"] for m in metric_scores) / len(metric_scores), 4),
+                            "gnomad_pli_accuracy": round(math.fsum(m["gnomad_pli_tol"] for m in metric_scores) / len(metric_scores), 4),
+                            "tractability_accuracy": round(math.fsum(m["tractability_match"] for m in metric_scores) / len(metric_scores), 4),
+                            "safety_presence_accuracy": round(math.fsum(m["safety_presence"] for m in metric_scores) / len(metric_scores), 4),
                         },
                         "safety_red_flag_recall": {
-                            "value": round(sum(red_flag_recalls) / max(1, len(red_flag_recalls)), 4),
+                            "value": round(math.fsum(red_flag_recalls) / max(1, len(red_flag_recalls)), 4),
                             "ci95": bootstrap_ci(red_flag_recalls),
                             "targets_any_flag_hit": f"{targets_with_any_red_flag}/{len(failure_rows)}",
                             "targets_majority_flags_hit": f"{targets_with_majority_flags}/{len(failure_rows)}",
@@ -422,22 +425,22 @@ def summarize_audited_dossiers(
             return {}
         return {
             "citation_fabrication_or_unverified_rate": round(
-                sum(r["metrics"]["citation_fabrication_or_unverified_rate"]["value"] for r in subset) / len(subset), 4
+                math.fsum(r["metrics"]["citation_fabrication_or_unverified_rate"]["value"] for r in subset) / len(subset), 4
             ),
             "evidport_bev027_grounding_pass_rate": round(
-                sum(r["metrics"]["evidport_bev027_grounding_pass_rate"]["value"] for r in subset) / len(subset), 4
+                math.fsum(r["metrics"]["evidport_bev027_grounding_pass_rate"]["value"] for r in subset) / len(subset), 4
             ),
             "quantitative_metric_accuracy": round(
-                sum(r["metrics"]["quantitative_metric_accuracy"]["value"] for r in subset) / len(subset), 4
+                math.fsum(r["metrics"]["quantitative_metric_accuracy"]["value"] for r in subset) / len(subset), 4
             ),
             "safety_red_flag_recall": round(
-                sum(r["metrics"]["safety_red_flag_recall"]["value"] for r in subset) / len(subset), 4
+                math.fsum(r["metrics"]["safety_red_flag_recall"]["value"] for r in subset) / len(subset), 4
             ),
             "go_nogo_auroc": round(
-                sum(r["metrics"]["go_nogo_discrimination"]["auroc"] for r in subset) / len(subset), 4
+                math.fsum(r["metrics"]["go_nogo_discrimination"]["auroc"] for r in subset) / len(subset), 4
             ),
             "go_nogo_brier": round(
-                sum(r["metrics"]["go_nogo_discrimination"]["brier_score"] for r in subset) / len(subset), 4
+                math.fsum(r["metrics"]["go_nogo_discrimination"]["brier_score"] for r in subset) / len(subset), 4
             ),
         }
 
