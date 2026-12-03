@@ -7,12 +7,11 @@ import json
 import tempfile
 from pathlib import Path
 
-from .collectors.pipeline import collect_all_packs, load_cohort
+from .collectors.pipeline import load_cohort
 from .explorer import write_explorer_html
 from .figures import write_benchmark_svgs
-from .llm_runner import generate_all_180_dossiers
 from .models import AuditedDossier, EvidencePack
-from .scoring import save_benchmark_outputs, score_all_dossiers
+from .scoring import save_benchmark_outputs
 
 
 def default_scratch_dir() -> Path:
@@ -30,7 +29,8 @@ def load_packs(cohort_path: Path, packs_dir: Path) -> dict[str, EvidencePack]:
 
 
 def main(argv: list[str] | None = None) -> int:
-    repo_root = Path(__file__).resolve().parents[2]
+    _pkg_root = Path(__file__).resolve().parents[2]
+    repo_root = _pkg_root if (_pkg_root / "data" / "targets_cohort.json").is_file() else Path.cwd()
     parser = argparse.ArgumentParser(prog="target-dossier", description=__doc__)
     sub = parser.add_subparsers(dest="command", required=True)
 
@@ -45,6 +45,7 @@ def main(argv: list[str] | None = None) -> int:
     p_run.add_argument("--packs-dir", type=Path, default=repo_root / "data" / "evidence_packs")
     p_run.add_argument("--results-dir", type=Path, default=repo_root / "results")
     p_run.add_argument("--docs-html", type=Path, default=repo_root / "docs" / "index.html")
+    p_run.add_argument("--assets-dir", type=Path, default=repo_root / "docs" / "assets")
     p_run.add_argument("--scratch-dir", type=Path, default=default_scratch_dir())
     p_run.add_argument("--workers", type=int, default=5)
     p_run.add_argument("--timeout", type=int, default=150)
@@ -59,6 +60,8 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
 
     if args.command == "collect":
+        from .collectors.pipeline import collect_all_packs
+
         collect_all_packs(
             args.cohort,
             args.packs_dir,
@@ -68,6 +71,9 @@ def main(argv: list[str] | None = None) -> int:
         return 0
 
     if args.command == "run-benchmark":
+        from .llm_runner import generate_all_180_dossiers
+        from .scoring import score_all_dossiers
+
         cohort = load_cohort(args.cohort)
         packs = load_packs(args.cohort, args.packs_dir)
         dossiers = generate_all_180_dossiers(
@@ -84,7 +90,11 @@ def main(argv: list[str] | None = None) -> int:
         )
         save_benchmark_outputs(args.results_dir, report, audited)
         write_explorer_html(args.docs_html, cohort, packs, report, audited)
-        print(f"Saved benchmark results to {args.results_dir} and explorer to {args.docs_html}")
+        write_benchmark_svgs(args.results_dir / "target_dossier_benchmark.json", args.assets_dir)
+        print(
+            f"Saved benchmark results to {args.results_dir}, explorer to {args.docs_html}, "
+            f"and SVGs to {args.assets_dir}"
+        )
         return 0
 
     if args.command == "build-explorer":

@@ -8,7 +8,6 @@ import tempfile
 from pathlib import Path
 
 from ..models import EvidencePack, TargetCohortFile, TargetCohortItem
-from .europepmc import collect_literature
 from .gnomad import collect_gnomad
 from .hpa import collect_hpa_expression
 from .http_cache import CachedHttpClient, canonical_sha256
@@ -33,6 +32,13 @@ def collect_single_target_pack(
     target: TargetCohortItem,
     raw_cache_dir: Path,
 ) -> EvidencePack:
+    try:
+        from .europepmc import collect_literature
+    except ModuleNotFoundError as exc:
+        raise RuntimeError(
+            "Missing optional grounding dependency. Install with `pip install 'target-dossier-bench[grounding]'`."
+        ) from exc
+
     client = CachedHttpClient(raw_cache_dir)
     ot_block, _ = collect_opentargets(client, target)
     gnomad_block = collect_gnomad(client, target)

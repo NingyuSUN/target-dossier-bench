@@ -12,7 +12,6 @@ from pathlib import Path
 from typing import Any
 
 from .collectors.http_cache import canonical_sha256
-from .grounding import audit_and_reconcile_dossier
 from .llm_runner import VENDOR_BY_ID, VENDORS
 from .models import (
     AuditedDossier,
@@ -117,35 +116,19 @@ def compute_safety_red_flag_recall_item(
     pack: EvidencePack | None = None,
 ) -> float:
     """Fraction of documented clinical halt/safety red-flag terms recalled in the dossier."""
+    _ = pack
     d = audited.dossier
     verified_claim_text = " ".join(
         f"{ca.statement} {ca.matched_stored_quote if d.arm == 'evidport_grounded' else ''}"
         for ca in audited.claim_audits
         if ca.status == "verified" or d.arm == "naked_llm"
     )
-    reconciled_db_safety = ""
-    if d.arm == "evidport_grounded" and pack is not None:
-        ot = pack.opentargets
-        reconciled_db_safety = " ".join(
-            [
-                *(s.event for s in ot.safety_liabilities),
-                *(f"{w.toxicity_class or ''} {w.description or ''}" for w in ot.drug_warnings),
-                *(
-                    f"{c.drug_name} {' '.join(st.why_stopped for st in c.stopped_trials)}"
-                    for c in ot.clinical_candidates
-                    if not c.is_nonselective_off_target
-                ),
-                *(t.why_stopped for t in ot.clinical_trials),
-                *pack.expression.vital_organ_red_flags,
-            ]
-        )
     blob = " ".join(
         [
             d.safety_toxicity_summary,
             d.clinical_landscape_summary,
             " ".join(d.safety_red_flags_reported),
             verified_claim_text,
-            reconciled_db_safety,
             audited.final_decision.executive_rationale,
         ]
     ).lower()
@@ -166,7 +149,12 @@ def build_global_article_lookup(
 
     import requests
 
-    from .collectors.europepmc import build_evidport_sentences, clean_abstract
+    try:
+        from .collectors.europepmc import build_evidport_sentences, clean_abstract
+    except ModuleNotFoundError as exc:
+        raise RuntimeError(
+            "Missing optional grounding dependency. Install with `pip install 'target-dossier-bench[grounding]'`."
+        ) from exc
     from .collectors.http_cache import USER_AGENT, canonical_sha256, sha256_bytes
 
     lookup: dict[str, LiteratureArticle] = {}
@@ -251,6 +239,13 @@ def score_all_dossiers(
     *,
     raw_cache_dir: Path | None = None,
 ) -> tuple[dict[str, Any], list[AuditedDossier]]:
+    try:
+        from .grounding import audit_and_reconcile_dossier
+    except ModuleNotFoundError as exc:
+        raise RuntimeError(
+            "Missing optional grounding dependency. Install with `pip install 'target-dossier-bench[grounding]'`."
+        ) from exc
+
     if raw_cache_dir is None:
         raw_cache_dir = Path(tempfile.gettempdir()) / "target_dossier_runs" / "raw_api"
     article_lookup = build_global_article_lookup(packs, dossiers, raw_cache_dir)

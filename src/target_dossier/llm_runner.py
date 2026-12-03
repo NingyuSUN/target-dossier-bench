@@ -442,7 +442,7 @@ def _invoke_codex(prompt: str, workdir: Path, model: str, timeout: int) -> tuple
     return extract_json_object(raw_text), model
 
 
-def _invoke_claude(prompt: str, workdir: Path, timeout: int) -> tuple[dict[str, Any], str]:
+def _invoke_claude(prompt: str, workdir: Path, model: str, timeout: int) -> tuple[dict[str, Any], str]:
     proc = subprocess.run(
         [
             "claude",
@@ -453,7 +453,7 @@ def _invoke_claude(prompt: str, workdir: Path, timeout: int) -> tuple[dict[str, 
             "--mcp-config",
             '{"mcpServers":{}}',
             "--model",
-            "sonnet",
+            model,
             "--effort",
             "low",
             "--tools",
@@ -474,7 +474,7 @@ def _invoke_claude(prompt: str, workdir: Path, timeout: int) -> tuple[dict[str, 
     if envelope.get("is_error"):
         raise RuntimeError(f"claude error: {envelope.get('result')}")
     models = list((envelope.get("modelUsage") or {}).keys())
-    resolved = models[0] if models else "claude-sonnet-5-5"
+    resolved = models[0] if models else model
     return extract_json_object(str(envelope.get("result", ""))), resolved
 
 
@@ -535,7 +535,7 @@ def run_single_dossier(
                 if spec.cli == "codex":
                     raw_obj, resolved = _invoke_codex(prompt, workdir, spec.configured_model, timeout)
                 elif spec.cli == "claude":
-                    raw_obj, resolved = _invoke_claude(prompt, workdir, timeout)
+                    raw_obj, resolved = _invoke_claude(prompt, workdir, spec.configured_model, timeout)
                 elif spec.cli == "agy":
                     raw_obj, resolved = _invoke_agy(prompt, workdir, spec.configured_model, timeout)
                 else:

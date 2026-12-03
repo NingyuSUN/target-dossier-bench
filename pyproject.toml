@@ -24,7 +24,6 @@ keywords = [
 dependencies = [
   "pydantic>=2.7",
   "requests>=2.31",
-  "pyyaml>=6.0",
 ]
 
 [project.optional-dependencies]

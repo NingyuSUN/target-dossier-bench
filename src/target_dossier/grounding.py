@@ -6,7 +6,7 @@ import re
 from typing import Any
 
 from bioevidence_validator.semantic_support import SemanticJudgment, SemanticSupportChecker
-from evidport.quoting import align, sentence_span, sentences
+from evidport.quoting import align, sentence_bounds, sentences
 from evidport.verification import evaluate_quote_gate
 
 from .models import (
@@ -69,7 +69,7 @@ CLINICAL_HUMAN_RE = re.compile(
     re.IGNORECASE,
 )
 
-PERCENT_RE = re.compile(r"\b(\d+(?:\.\d+)?)\s*%")
+PERCENT_RE = re.compile(r"\b(\d+(?:\.\d+)?)\s*(?:%|percent\b|per\s+cent\b)")
 
 
 def _collapse(text: str) -> str:
@@ -107,11 +107,11 @@ class DossierSemanticEvaluator:
         c_pcts = [float(x) for x in PERCENT_RE.findall(c_low)]
         q_pcts = [float(x) for x in PERCENT_RE.findall(q_low)]
         if c_pcts:
+            if not q_pcts:
+                return SemanticJudgment("unsupported", "unverified_percentage")
             for cp in c_pcts:
-                if q_pcts and all(abs(cp - qp) > 1.5 for qp in q_pcts):
+                if all(abs(cp - qp) > 1.5 for qp in q_pcts):
                     return SemanticJudgment("contradicted", "percentage_mismatch")
-                if not q_pcts and str(int(cp)) not in q_low:
-                    return SemanticJudgment("unsupported", "unverified_percentage")
 
         # 2. Check clinical polarity reversal (quote states failure/halt while claim asserts positive efficacy)
         quote_has_failure = any(term in q_low for term in FAILURE_TERMS)
@@ -145,53 +145,59 @@ def verify_evidport_quote(
 
     Returns (admitted, route, matched_stored_quote, differences).
     """
-    abstract = _collapse(article.abstract_text)
-    title_and_abs = _collapse(f"{article.title}. {article.abstract_text}")
+    raw_abstract = article.abstract_text
+    abstract = _collapse(raw_abstract)
+    raw_title_and_abs = f"{article.title}. {raw_abstract}"
+    title_and_abs = _collapse(raw_title_and_abs)
     block: dict[str, Any] = {
-        "text": abstract,
+        "text": raw_abstract,
         "kind": "paragraph",
         "location_accuracy": "region",
         "issues": [],
         "superscripts": [],
         "symbol_font_spans": [],
-        "independent_reading": {"text": abstract, "engine": "europepmc-xml"},
     }
 
-    # Route 1: EvidPort sentence-position quoting (`sentence_span`) when index is valid and matches
-    if sentence_index is not None and 1 <= sentence_index <= len(article.sentences):
-        pos_quote = sentence_span(abstract, sentence_index)
+    # Route 1: EvidPort sentence-position quoting (`sentence_bounds`) over collapsed abstract text
+    abstract_spans = sentences(abstract)
+    if sentence_index is not None and 1 <= sentence_index <= len(abstract_spans):
+        pos_start, pos_end = sentence_bounds(abstract, sentence_index)
+        pos_quote = abstract[pos_start:pos_end]
         typed_clean = _collapse(verbatim_quote)
-        if not typed_clean or typed_clean == pos_quote or align(pos_quote, typed_clean):
-            sent_obj = article.sentences[sentence_index - 1]
+        if typed_clean and (typed_clean == pos_quote or align(pos_quote, typed_clean)):
             gate, _ = evaluate_quote_gate(
                 block,
-                (sent_obj.start, sent_obj.end),
-                mode="hybrid_hazard_first",
+                (pos_start, pos_end),
+                mode="prefer_sentence_positions",
                 quoted_by_position=True,
                 matches=_sentence_matches,
             )
-            route = gate["route"] or "sentence_position"
+            if gate["route"] is None:
+                reason = gate["blocking"][0] if gate["blocking"] else "quote_hazard_blocked"
+                return False, reason, "", []
             diffs = [] if typed_clean == pos_quote else ["aligned_to_sentence_position"]
-            return True, route, pos_quote, diffs
+            return True, gate["route"], pos_quote, diffs
 
     typed = _collapse(verbatim_quote)
     if len(typed) < 20:
         return False, "quote_too_short_or_missing", "", []
 
-    # Route 2: Exact sentence span in abstract
-    spans = [sp for sp in sentences(abstract) if abstract[sp[0] : sp[1]] == typed]
+    # Route 2: Exact sentence span in collapsed abstract text
+    spans = [sp for sp in abstract_spans if abstract[sp[0] : sp[1]] == typed]
     if spans:
         gate, _ = evaluate_quote_gate(
             block,
             spans[0] if len(spans) == 1 else None,
-            mode="hybrid_hazard_first",
+            mode="prefer_sentence_positions",
             quoted_by_position=False,
             matches=_sentence_matches,
         )
-        if gate["route"]:
-            return True, gate["route"], typed, []
+        if gate["route"] is None:
+            reason = gate["blocking"][0] if gate["blocking"] else "quote_hazard_blocked"
+            return False, reason, "", []
+        return True, gate["route"], typed, []
 
-    # Route 3: EvidPort `align` over abstract or title+abstract (never substitutes letters or digits!)
+    # Route 3: EvidPort `align` over collapsed abstract or title+abstract (never substitutes letters or digits!)
     aligned = align(abstract, typed)
     if len(aligned) == 1:
         row = aligned[0]
@@ -200,21 +206,37 @@ def verify_evidport_quote(
             gate, _ = evaluate_quote_gate(
                 block,
                 (int(row["start"]), int(row["end"])),
-                mode="hybrid_hazard_first",
+                mode="prefer_sentence_positions",
                 quoted_by_position=False,
                 matches=lambda t, q: q in t,
             )
-            route = gate["route"] or "aligned_substring"
-            return True, route, matched_q, list(row.get("differences") or [])
+            if gate["route"] is None:
+                reason = gate["blocking"][0] if gate["blocking"] else "quote_hazard_blocked"
+                return False, reason, "", []
+            return True, "aligned_substring", matched_q, list(row.get("differences") or [])
 
     aligned_full = align(title_and_abs, typed)
-    if len(aligned_full) == 1 and len(str(aligned_full[0]["quote"])) >= 24:
-        return (
-            True,
-            "aligned_title_or_abstract",
-            str(aligned_full[0]["quote"]),
-            list(aligned_full[0].get("differences") or []),
-        )
+    if len(aligned_full) == 1:
+        row_full = aligned_full[0]
+        matched_full = str(row_full["quote"])
+        if len(matched_full) >= 24:
+            title_block = {**block, "text": raw_title_and_abs}
+            gate_full, _ = evaluate_quote_gate(
+                title_block,
+                (int(row_full["start"]), int(row_full["end"])),
+                mode="prefer_sentence_positions",
+                quoted_by_position=False,
+                matches=lambda t, q: q in t,
+            )
+            if gate_full["route"] is None:
+                reason = gate_full["blocking"][0] if gate_full["blocking"] else "quote_hazard_blocked"
+                return False, reason, "", []
+            return (
+                True,
+                "aligned_title_or_abstract",
+                matched_full,
+                list(row_full.get("differences") or []),
+            )
 
     return False, "quote_not_found_in_source", "", []
 
@@ -541,9 +563,13 @@ def audit_and_reconcile_dossier(
         reconciled_fields.append("max_clinical_phase")
     if abs(est.genetic_association_score - ot.genetic_association_score) > 0.05:
         reconciled_fields.append("genetic_association_score")
-    if gn.loeuf is not None and (est.gnomad_loeuf is None or abs(est.gnomad_loeuf - gn.loeuf) > 0.05):
+    if (gn.loeuf is None and est.gnomad_loeuf is not None) or (
+        gn.loeuf is not None and (est.gnomad_loeuf is None or abs(est.gnomad_loeuf - gn.loeuf) > 0.05)
+    ):
         reconciled_fields.append("gnomad_loeuf")
-    if gn.pli is not None and (est.gnomad_pli is None or abs(est.gnomad_pli - gn.pli) > 0.05):
+    if (gn.pli is None and est.gnomad_pli is not None) or (
+        gn.pli is not None and (est.gnomad_pli is None or abs(est.gnomad_pli - gn.pli) > 0.05)
+    ):
         reconciled_fields.append("gnomad_pli")
     if est.tractability_sm != ot.tractability.small_molecule:
         reconciled_fields.append("tractability_sm")

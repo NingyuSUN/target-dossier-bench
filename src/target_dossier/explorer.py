@@ -836,7 +836,10 @@ HTML_TEMPLATE = """<!doctype html>
         const sentsHtml = packArt.sentences.map(s => {
           const isMatch = aud.evidport_admitted && (
             (claim.sentence_index && s.index === claim.sentence_index) ||
-            (aud.matched_stored_quote && s.text.includes(aud.matched_stored_quote))
+            (aud.matched_stored_quote && (
+              s.text.includes(aud.matched_stored_quote) ||
+              aud.matched_stored_quote.includes(s.text)
+            ))
           );
           return `<span class="sent-span ${isMatch ? 'matched' : ''}"><span class="sent-idx">[S${s.index}]</span>${escapeHtml(s.text)}</span> `;
         }).join("");
