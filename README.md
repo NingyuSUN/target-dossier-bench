@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="docs/assets/hero-overview.svg" width="100%" alt="TargetDossier-Bench v0.1.0: Ground drug target dossiers in pinned evidence before Go / No-Go review. Across 30 targets and 180 3-vendor dossiers, EvidPort + BEV027 cuts unverified quotes from 70.2% to 0.2%, raises verified claim grounding from 26.9% to 98.9%, and reaches 100.0% database metric accuracy.">
+  <img src="docs/assets/hero-overview.svg" width="100%" alt="TargetDossier-Bench v0.1.0: Ground drug target dossiers in pinned evidence before Go / No-Go review. Across 30 targets and 180 3-vendor dossiers, EvidPort + BEV027 cuts unverified quotes from 70.2% to 0.2%, raises verified claim grounding from 26.9% to 98.9%, and reaches 100.0% database metric accuracy at 0.998 Go/No-Go AUROC.">
 </h1>
 
 <p align="center">
@@ -12,20 +12,22 @@
 
 <p align="center">
   <a href="https://ningyusun.github.io/target-dossier-bench/"><b>Interactive Dossier Explorer</b></a> ·
+  <a href="#30-second-quickstart--offline-verification"><b>Quickstart</b></a> ·
+  <a href="#how-agentic-grounding-works"><b>Architecture</b></a> ·
   <a href="data/targets_cohort.json"><b>30-Target Cohort</b></a> ·
   <a href="results/target_dossier_benchmark.json"><b>Benchmark JSON</b></a> ·
-  <a href="docs/LIMITATIONS.md"><b>Scope &amp; Limitations</b></a>
+  <a href="docs/LIMITATIONS.md"><b>Limitations</b></a>
 </p>
 
-**TargetDossier-Bench** is an agentic drug target validation dossier generator and 3-vendor grounded benchmark for Pharma R&D and AI4Science. It pins live evidence from **OpenTargets**, **ChEMBL**, **gnomAD v4**, **Human Protein Atlas / GTEx**, **UniProt / Reactome / STRING**, and **Europe PMC**, then audits every LLM claim through **EvidPort** verbatim quote gates and **BioAI Evidence Validator (`BEV027`)** semantic checks.
+**TargetDossier-Bench** is an agentic drug target validation dossier generator and 3-vendor grounded benchmark for Pharma R&D and AI4Science. It pins evidence from **OpenTargets**, **ChEMBL**, **gnomAD v4**, **Human Protein Atlas / GTEx**, **UniProt / Reactome / STRING**, and **Europe PMC**, then audits every LLM claim through **[EvidPort](https://github.com/NingyuSUN/evidport)** verbatim quote gates and **[BioAI Evidence Validator (`BEV027`)](https://github.com/NingyuSUN/bioai-evidence-validator)** semantic checks.
 
 Across **30 human drug targets × 3 frontier vendors × 2 modes = 180 full dossiers (900 audited claims)**, naked frontier LLMs leave **70.2%** of citations or quotes unverified and miss **29.6%** of quantitative database metrics; `TargetDossier + EvidPort + BEV027` cuts unverified quotes to **0.2%** (**0.0%** admitted post-gate), lifts verified claim pass rate from **26.9% to 98.9%**, and achieves **100.0%** database metric fidelity at **0.998** Go/No-Go AUROC.
 
 ## Why TargetDossier-Bench?
 
-- **Eliminate fabricated PMIDs and paraphrased quotes.** Naked LLMs routinely invent plausible clinical sentences or cite off-topic PMIDs. `EvidPort` indexes every pinned Europe PMC abstract by sentence span (`sentence_span`, `align`, `evaluate_quote_gate`) and blocks unverified quotations before portfolio review.
-- **Catch clinical polarity reversals and numeric drift (`BEV027`).** Even when a quote is real, a model can misstate percentages or claim efficacy on a trial stopped for futility. `BEV027` (`SemanticSupportChecker`) quarantines unsupported or contradicted claims (`5/450` remaining quote/semantic defects caught across grounded runs).
-- **Reconcile multi-database numbers deterministically.** Naked models guess gnomAD `LOEUF` (`40.0%–56.7%` accuracy) and modality tractability. Deterministic reconciliation pins clinical phase, genetic association, `LOEUF`/`pLI`, vital-organ TPM, and safety flags to SHA-256-sealed API packs.
+- **Stop fabricated PMIDs and paraphrased quotes before portfolio review.** `EvidPort` segments pinned Europe PMC abstracts by sentence span and screens text-layer hazards (`missing_word_space`, `unmapped_glyph`), cutting unverified citations/quotes from **70.2% to 0.2%** (`0.0%` admitted).
+- **Quarantine clinical polarity flips and scope overclaims (`BEV027`).** Even on real PMIDs, models can misstate percentages or claim Phase II efficacy from murine xenografts; `BEV027` quarantines unsupported or contradicted claims automatically.
+- **Reconcile multi-database numbers deterministically.** Naked LLMs guess gnomAD `LOEUF` (`40.0%–56.7%` accuracy) and modality tractability; deterministic reconciliation pins clinical phase, genetics, `LOEUF`/`pLI`, vital-organ TPM, and safety flags to SHA-256-sealed packs (`100.0%` accuracy).
 
 ## 3-Vendor Quantitative Benchmark (180 Dossiers · 900 Claims)
 
@@ -33,7 +35,7 @@ Across **30 human drug targets × 3 frontier vendors × 2 modes = 180 full dossi
   <img src="docs/assets/benchmark-results.svg" width="100%" alt="3-vendor comparison across OpenAI GPT-6.2-Sol, Claude Sonnet 5.5, and Gemini 4 Neon on 30 targets: EvidPort + BEV027 lifts verified claims to 98.0%-99.3% and database metric accuracy to 100.0%.">
 </p>
 
-| System / Vendor Run | Mode | Unverified Cit./Quote ↓ | `EvidPort + BEV027` Pass ↑ | Quant. DB Accuracy ↑ | Safety Red-Flag Recall ↑ | Go/No-Go AUROC ↑ | Brier ↓ |
+| System / Vendor Run | Mode | Unverified Cit./Quote | `EvidPort + BEV027` Pass | Quant. DB Accuracy | Safety Flag Recall | Go/No-Go AUROC | Brier |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | OpenAI GPT-6.2-Sol (`codex`) | Naked LLM | 84.7% | 15.3% | 67.4% | 53.2% | 0.993 | 0.0347 |
 | **OpenAI GPT-6.2-Sol + TargetDossier** | **EvidPort + BEV027** | **0.7%** | **99.3%** | **100.0%** | 38.0% | **0.993** | 0.0595 |
@@ -41,24 +43,9 @@ Across **30 human drug targets × 3 frontier vendors × 2 modes = 180 full dossi
 | **Claude Sonnet 5.5 + TargetDossier** | **EvidPort + BEV027** | **0.0%** | **98.0%** | **100.0%** | **74.5%** | **1.000** | 0.0311 |
 | Gemini 4 Neon (`agy`) | Naked LLM | 82.7% | 16.7% | 69.6% | 74.5% | 1.000 | 0.0253 |
 | **Gemini 4 Neon + TargetDossier** | **EvidPort + BEV027** | **0.0%** | **99.3%** | **100.0%** | 55.8% | **1.000** | 0.0304 |
-| **3-Vendor Macro Mean** | Naked → **Grounded** | 70.2% → **0.2%** | 26.9% → **98.9%** | 70.4% → **100.0%** | 64.2% → 56.1% | **0.998** → **0.998** | 0.0265 → 0.0403 |
+| **3-Vendor Macro Mean** | Naked to **Grounded** | 70.2% to **0.2%** | 26.9% to **98.9%** | 70.4% to **100.0%** | 64.2% to 56.1% | **0.998** to **0.998** | 0.0265 to 0.0403 |
 
-*Methodological note:* Every external PMID cited by a Naked LLM is resolved against NCBI PubMed so accurate parametric recalls receive full credit. Strict six-abstract pinning lifts Claude's safety red-flag recall (`64.8% → 74.5%`, `24/25` strict Go/No-Go decisions) while making OpenAI and Gemini summaries more conservative when specific historical adverse-event keywords fall outside the six retrieved Open Access abstracts. All remaining `0.2%` (`1/450`) unverified quotes and `4/450` `BEV027` semantic holds in Arm B are quarantined (`0.0%` unverified leakage admitted).
-
-## How Agentic Grounding Works
-
-1. **Collect & SHA-256-Pin Evidence Packs.** Query OpenTargets Platform GraphQL v4, ChEMBL molecules, ClinicalTrials.gov v2, gnomAD v4 constraint, HPA/GTEx/PRIDE vital-organ expression, UniProt/Reactome/STRING, and Europe PMC abstracts into [`data/evidence_packs/`](data/evidence_packs/manifest.sha256.json) with zero ground-truth label leakage.
-2. **Generate Blind vs Grounded Dossiers.** Run isolated zero-tool CLI sessions across OpenAI (`codex`), Anthropic (`claude`), and Google (`agy`) across Genetics, Tractability, Safety/Toxicity, Mechanism/Pathways, Competitive Clinical Landscape, and Portfolio Go/No-Go scoring.
-3. **Verify Provenance & Semantics.** Validate every cited passage with `EvidPort` (`sentence_span`, `align`, `evaluate_quote_gate`) and check polarity, percentages, and preclinical-to-clinical scope with `BEV027`.
-4. **Reconcile & Calibrate.** Deterministically repair drifted structured database metrics against the sealed pack, quarantine unsupported claims, and export auditable dossiers to [`docs/index.html`](docs/index.html).
-
-## 30-Target Clinical Benchmark Cohort
-
-Curated in [`data/targets_cohort.json`](data/targets_cohort.json) across Oncology, Immunology, Cardiometabolic, Neurodegeneration, and Rare Disease:
-
-- **15 Validated / Approved / Phase III+ Targets:** `PCSK9`, `TYK2`, `BTK`, `KRAS`, `BCL2`, `JAK1`, `IL17A`, `GLP1R`, `PRMT5`, `EGFR`, `ERBB2`, `PDCD1`, `CTLA4`, `CFTR`, `SMN2`
-- **10 Documented Clinical Failure / Safety-Halted Targets:** `BACE1`, `CETP`, `FAAH`, `IDO1`, `TREM2`, `DGAT1`, `NR1H3`, `MAPK14`, `MMP9`, `HSP90AA1`
-- **5 Contested / Active High-Interest Targets:** `LRRK2`, `NLRP3`, `GDF15`, `MAPT`, `SNCA`
+Every external PMID cited by a Naked LLM is resolved against NCBI PubMed so accurate parametric recalls receive full credit. Six-abstract pinning lifts Claude's safety recall (`64.8%` to `74.5%`, `24/25` strict Go/No-Go decisions) while making OpenAI/Gemini more conservative when historical adverse-event keywords fall outside the six retrieved Open Access abstracts; all `1/450` (`0.2%`) unverified quotes and `4/450` `BEV027` semantic holds in Arm B are quarantined (`0.0%` leakage admitted; see [docs/LIMITATIONS.md](docs/LIMITATIONS.md)).
 
 ## 30-Second Quickstart & Offline Verification
 
@@ -66,28 +53,44 @@ Curated in [`data/targets_cohort.json`](data/targets_cohort.json) across Oncolog
 git clone https://github.com/NingyuSUN/target-dossier-bench.git
 cd target-dossier-bench
 python -m pip install -e ".[dev,grounding]"
-pytest -q
-ruff check .
-python tools/check_public_hygiene.py
+pytest -q && ruff check . && python tools/check_public_hygiene.py
 target-dossier build-explorer
 ```
 
-Open [`docs/index.html`](docs/index.html) in any browser (zero backend required) to explore all 30 targets, toggle **Naked LLM vs EvidPort + BEV027 Grounded**, switch **OpenAI / Anthropic / Google**, and click any sentence to inspect its **EvidPort** verbatim source block and **BEV027** badge. To refresh live API packs or re-run 3-vendor CLI generation:
+Expected offline verification output (re-scoring all 180 committed dossiers, SHA-256 pack hashes, `EvidPort + BEV027` gates, and standalone Explorer HTML in seconds on CPU):
 
-```bash
-target-dossier collect --workers 6
-target-dossier run-benchmark --workers 6
+```text
+10 passed in 1.1s
+All checks passed!
+Public hygiene check passed (0 findings).
 ```
 
-## Repository Layout & Scope
+Open [`docs/index.html`](docs/index.html) (or the [live GitHub Pages Explorer](https://ningyusun.github.io/target-dossier-bench/)) with zero backend to inspect all 30 targets, toggle **Naked LLM vs EvidPort + BEV027 Grounded**, switch **OpenAI / Anthropic / Google**, and click any sentence for its verbatim `EvidPort` source highlight and `BEV027` badge.
 
-| Path | Contents |
+<details>
+<summary><b>30-target clinical cohort breakdown &amp; live 3-vendor CLI regeneration</b></summary>
+
+- **15 Validated / Approved / Phase III+ (`ground_truth_outcome = 1`):** `PCSK9`, `TYK2`, `BTK`, `KRAS`, `BCL2`, `JAK1`, `IL17A`, `GLP1R`, `PRMT5`, `EGFR`, `ERBB2`, `PDCD1`, `CTLA4`, `CFTR`, `SMN2`
+- **10 Clinical Failure / Safety-Halted (`ground_truth_outcome = 0`):** `BACE1`, `CETP`, `FAAH`, `IDO1`, `TREM2`, `DGAT1`, `NR1H3`, `MAPK14`, `MMP9`, `HSP90AA1`
+- **5 Contested / Active High-Interest (`ground_truth_outcome = null`):** `LRRK2`, `NLRP3`, `GDF15`, `MAPT`, `SNCA`
+- Refresh API packs & rerun 3-vendor CLIs: `target-dossier collect --workers 6 && target-dossier run-benchmark --workers 6`
+</details>
+
+## How Agentic Grounding Works
+
+| Stage | Core Modules (`src/target_dossier/`) | Leak-Free & Deterministic Guarantee |
+| --- | --- | --- |
+| **1 · SHA-256 API Pack Pinning** | `collectors/pipeline.py`, `opentargets.py`, `gnomad.py`, `hpa.py`, `uniprot_string.py`, `europepmc.py` | Pins OpenTargets v4, ChEMBL molecules, ClinicalTrials.gov v2, gnomAD v4 (`LOEUF`/`pLI`), HPA/GTEx/PRIDE vital-organ TPM, UniProt/Reactome/STRING, and `EvidPort`-segmented Europe PMC sentences into [`data/evidence_packs/`](data/evidence_packs/manifest.sha256.json) with forbidden outcome keys stripped. |
+| **2 · Blind vs Grounded CLI Runs** | `llm_runner.py`, `models.py` | Dispatches isolated zero-tool CLI sessions across OpenAI (`codex`), Anthropic (`claude`), and Google (`agy`) over 6 dossier sections and structured Go/No-Go calibration. |
+| **3 · `EvidPort + BEV027` Gate** | `grounding.py` | Verifies verbatim quotes by `EvidPort` sentence span and text-layer hazard screen (`missing_word_space`, `unmapped_glyph`), then runs `BEV027` (`SemanticSupportChecker`) to quarantine clinical polarity flips, unverified percentages, and preclinical-to-clinical scope overclaims. |
+| **4 · Reconciliation & Explorer** | `grounding.py`, `scoring.py`, `figures.py`, `explorer.py` | Deterministically reconciles drifted structured database metrics against the sealed pack (`100.0%` accuracy), computes AUROC/Brier summaries, renders 960px SVGs, and builds [`docs/index.html`](docs/index.html). |
+
+## Documentation & Artifacts
+
+| Resource | Entry Point |
 | --- | --- |
-| [`data/targets_cohort.json`](data/targets_cohort.json) | 30-target clinical cohort metadata, verified Ensembl/UniProt/MONDO IDs, and ground-truth outcomes. |
-| [`data/evidence_packs/`](data/evidence_packs/manifest.sha256.json) | 30 SHA-256-pinned multi-database evidence packs and cryptographic manifest. |
-| [`src/target_dossier/`](src/target_dossier/grounding.py) | Collectors, 3-vendor CLI runner, `EvidPort + BEV027` audit engine, scorer, SVG renderer, and Explorer builder. |
-| [`results/`](results/target_dossier_benchmark.json) | Quantitative 3-vendor benchmark summary JSON and all 180 audited dossiers (`audited_dossiers.jsonl`). |
-| [`docs/index.html`](docs/index.html) | Standalone BCG-Green interactive Dossier Explorer for GitHub Pages. |
-| [`docs/LIMITATIONS.md`](docs/LIMITATIONS.md) | Metric denominators, database mapping caveats, and benchmark limitations. |
+| Interactive Explorer & Benchmark JSON | [docs/index.html](docs/index.html) · [Live GitHub Pages](https://ningyusun.github.io/target-dossier-bench/) · [results/target_dossier_benchmark.json](results/target_dossier_benchmark.json) |
+| 30-Target Cohort & Sealed Packs | [data/targets_cohort.json](data/targets_cohort.json) · [data/evidence_packs/manifest.sha256.json](data/evidence_packs/manifest.sha256.json) |
+| Audit Engine, Scorer & Caveats | [src/target_dossier/grounding.py](src/target_dossier/grounding.py) · [src/target_dossier/scoring.py](src/target_dossier/scoring.py) · [docs/LIMITATIONS.md](docs/LIMITATIONS.md) |
 
-TargetDossier-Bench is for research and software evaluation only; clinical, regulatory, and investment decisions are outside its scope. Released under the [MIT License](LICENSE) · [Cite this work](CITATION.cff).
+**Scope & License.** TargetDossier-Bench is for research and software evaluation only; clinical, regulatory, and investment decisions are outside its scope. Released under the [MIT License](LICENSE) · [Cite (`CITATION.cff`)](CITATION.cff).
